@@ -1,7 +1,8 @@
 /* Offline support. App files: network first (so new paths show up), saved copy when offline or slow.
    Progress is NOT stored here; it lives in localStorage and survives updates. */
-const APP = "thumbwise-app-v1", FONTS = "thumbwise-fonts-v1";
-const SHELL = ["./", "library.json", "manifest.webmanifest", "icons/icon-192.png"];
+const APP = "thumbwise-app-v1";
+const SHELL = ["./", "library.json", "manifest.webmanifest", "icons/icon-192.png",
+  "fonts/anton-latin-400-normal.woff2", "fonts/anton-latin-ext-400-normal.woff2", "fonts/caprasimo-latin-400-normal.woff2", "fonts/caprasimo-latin-ext-400-normal.woff2", "fonts/fraunces-latin-ext-opsz-normal.woff2", "fonts/fraunces-latin-ext-wght-italic.woff2", "fonts/fraunces-latin-opsz-normal.woff2", "fonts/fraunces-latin-wght-italic.woff2"];
 
 self.addEventListener("install", e => e.waitUntil((async () => {
   const c = await caches.open(APP);
@@ -12,25 +13,13 @@ self.addEventListener("install", e => e.waitUntil((async () => {
 })()));
 
 self.addEventListener("activate", e => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k.startsWith("thumbwise-") && k !== APP && k !== FONTS) await caches.delete(k);
+  for (const k of await caches.keys()) if (k.startsWith("thumbwise-") && k !== APP) await caches.delete(k);
   await self.clients.claim();
 })()));
-
-self.addEventListener("message", e => {
-  const urls = (e.data && e.data.keep) || [];
-  e.waitUntil(caches.open(FONTS).then(c => Promise.allSettled(urls.map(async u => {
-    if (await c.match(u)) return;
-    await c.put(u, await fetch(u, {mode: "cors", credentials: "omit"}));
-  }))));
-});
 
 self.addEventListener("fetch", e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== "GET") return;
-  if (/^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)) {
-    e.respondWith(caches.open(FONTS).then(async c => (await c.match(r.url)) || fetch(r)));
-    return;
-  }
   if (u.origin !== location.origin || !u.href.startsWith(self.registration.scope)) return;
   e.respondWith(appFile(e, r));
 });

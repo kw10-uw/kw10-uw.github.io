@@ -54,7 +54,8 @@
       "slides": 118,
       "minutes": 30,
       "checked": false,
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "art": "loaf"
     },
     {
       "id": "client-portal-data",
@@ -66,7 +67,8 @@
       "slides": 70,
       "minutes": 18,
       "checked": true,
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "art": "laptop"
     },
     {
       "id": "colombia",
@@ -78,7 +80,8 @@
       "slides": 107,
       "minutes": 27,
       "checked": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-25",
+      "art": "coffee"
     },
     {
       "id": "italy",
@@ -90,7 +93,8 @@
       "slides": 96,
       "minutes": 24,
       "checked": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-25",
+      "art": "colosseum"
     },
     {
       "id": "netherlands",
@@ -102,7 +106,8 @@
       "slides": 97,
       "minutes": 24,
       "checked": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-25",
+      "art": "windmill"
     },
     {
       "id": "poland",
@@ -114,7 +119,8 @@
       "slides": 98,
       "minutes": 24,
       "checked": false,
-      "updated": "2026-12-25"
+      "updated": "2026-12-25",
+      "art": "bison"
     }
   ]
 }
