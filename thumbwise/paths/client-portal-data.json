@@ -1,0 +1,1781 @@
+{
+ "id": "client-portal-data",
+ "world": "work",
+ "project": null,
+ "title": "Client portals on warehouse data",
+ "subtitle": "Isolate tenants, serve data fast, earn trust",
+ "promise": "After this path you can explain how a hosted portal keeps each client in their own data, choose how to serve warehouse numbers to a web app without a runaway bill, and design a client view where every number and recommendation can be traced and acted on.",
+ "rhythm": "One lesson a day: three lessons and a short final, about 20 minutes in all.",
+ "concepts": [
+  {
+   "name": "Tenant isolation models",
+   "intro": 1,
+   "reused": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Server-side authorization (IDOR)",
+   "intro": 1,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Sessions vs tokens & identity providers",
+   "intro": 1,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Least privilege & row-level security",
+   "intro": 1,
+   "reused": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "OLAP vs OLTP",
+   "intro": 2,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Warehouse compute billing",
+   "intro": 2,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Precomputed serving layer",
+   "intro": 2,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Caching & freshness",
+   "intro": 2,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Defined metrics (semantic layer)",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Evidence-linked recommendations",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "client-portal-data-1",
+   "n": 1,
+   "title": "How does a portal keep each client in their own data?",
+   "hook": "Change one number in the address bar and see another client's report. It happens more than you'd think.",
+   "explain": "The server checks who you are and what you own on every request, and the database enforces the same rule as a second wall.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Keeping each client in their own data",
+     "body": "Today: the rule that stops one client reading another's numbers. Your server code should check it on every request. The database can check it again: an optional second wall many solutions skip as too complex.",
+     "fields": {
+      "hook": "Change one name in the address bar. Whose revenue do you see?"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "ink",
+     "art": "laptop",
+     "role": "hook",
+     "title": "One swappable name exposed thousands of shops",
+     "body": "OWASP describes this attack: a platform shows shops revenue charts from /shops/{shopName}/revenue_data.json. An attacker could list every shop name through another endpoint, then a simple script swaps the name in the URL. Result: thousands of stores' sales data.",
+     "fields": {
+      "image_desc": "A browser address bar showing /shops/{shopName}/revenue_data.json with the shop name highlighted and a cursor about to replace it. Behind it, a revenue bar chart.",
+      "caption": "One name in the URL decides whose data"
+     },
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "client-portal-data-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "art": "shield",
+     "title": "Ranked the top web risk in 2021",
+     "body": "OWASP ranked Broken Access Control the most concerning web security vulnerability in its 2021 Top 10. In OWASP's API list, broken object level authorization is rated easy to exploit and widespread.",
+     "fields": {
+      "value": "#1",
+      "unit": "web risk",
+      "context": "Broken Access Control in OWASP's 2021 Top 10"
+     },
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Signed in is not the same as isolated",
+     "body": "Signing in proves who someone is. Isolation is a separate job: using the client's tenant to limit which data each request can touch. Here, a tenant is one client organisation.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Once a client signs in, they can only see their own data."
+       },
+       {
+        "label": "Fact",
+        "value": "A user can be signed in and authorized, and still reach another tenant's data."
+       }
+      ]
+     },
+     "art": null,
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: is signing in enough?",
+     "body": "",
+     "fields": {
+      "question": "A client has a valid session. Does that stop them reading another client's charts?",
+      "options": [
+       "Yes, signing in is enough",
+       "No, every request still needs a tenant check",
+       "Only if passwords are hashed with Argon2"
+      ],
+      "correct": 1,
+      "explanation": "Signing in proves who they are. It doesn't necessarily block another tenant's data, so each request must still be limited to their own tenant."
+     },
+     "art": null,
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "client-portal-data-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Silo or pool: separate or share",
+     "body": "Many systems mix both; AWS calls that the bridge model. One thing to avoid: a separate table for each client inside one database. It gets hard to query, manage and update.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Silo: a database per client",
+        "value": "Each client's data is isolated. But it costs more than sharing, because each client gets its own database."
+       },
+       {
+        "label": "Pool: shared tables with a tenant column",
+        "value": "Usually the lowest cost. Your code and the tenant ID keep data apart."
+       }
+      ]
+     },
+     "art": null,
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "desk",
+     "art": "relay",
+     "title": "How the tenant travels with each request",
+     "body": "Store the user-to-client link by fixed, unique IDs. A cookie carries a session ID the server looks up; a token can carry a tenant claim itself. Either way, it arrives with every request.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Link",
+        "text": "User linked to their tenant, e.g. by invite"
+       },
+       {
+        "label": "Sign in",
+        "text": "They get a session cookie or a token"
+       },
+       {
+        "label": "Each request",
+        "text": "Browser sends cookie, or token in header"
+       },
+       {
+        "label": "Server reads",
+        "text": "Tenant from it, or checked against user's access"
+       }
+      ]
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · MDN Web Docs, 'Using HTTP cookies' · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "ink",
+     "art": "shield",
+     "title": "Like a hotel key card",
+     "body": "The front desk checks who you are once. After that, your card opens only your room, and every door checks it, every time. A portal needs the same: one sign-in, then a check on each request.",
+     "fields": {
+      "familiar": "A hotel key card",
+      "concept": "Tenant checks on every request",
+      "pairs": [
+       {
+        "familiar": "Front desk checks ID",
+        "real": "Sign-in"
+       },
+       {
+        "familiar": "Card coded to room",
+        "real": "Tenant linked to session"
+       },
+       {
+        "familiar": "Every door checks card",
+        "real": "Server checks every request"
+       }
+      ],
+      "where_it_breaks": "Hotel doors check cards themselves. Your portal checks only where you set it up."
+     },
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "art": "speech",
+     "title": "Using a session cookie? Set three flags",
+     "body": "HttpOnly: JavaScript can't read it, which helps against XSS. Secure: sent only over HTTPS. SameSite=Strict: only sent on requests from your own site. And issue a fresh session cookie at every sign-in.",
+     "fields": {
+      "image_desc": "A Set-Cookie response header, e.g. Set-Cookie: id=a3fWa; Secure; HttpOnly; SameSite=Strict, with the three attributes highlighted.",
+      "caption": "Three flags on one Set-Cookie header"
+     },
+     "source": "MDN Web Docs, 'Using HTTP cookies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Spot the mistake in this handler",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "GET /api/charts?client_id=42. The handler checks the session is valid, then runs SELECT ... WHERE client_id = the client_id from the URL. What's the mistake?",
+      "options": [
+       "It uses GET",
+       "It trusts the client_id the browser sent",
+       "The URL is too long",
+       "It uses SQL"
+      ],
+      "correct": 1,
+      "reveal": "It trusts the client_id the browser sent. Change 42 to 43 and a valid session reads another client's charts. Take the tenant from the session or token, and check access on every request. Random IDs help, but don't replace the check."
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Your own passwords, or a managed provider?",
+     "body": "Microsoft calls running your own identity system an antipattern. Hashing and salting are often not enough. Two caveats: plan for the provider being down, and your authorization data can still live in your app.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Self-managed passwords",
+        "value": "You store password hashes, run MFA, throttle sign-ins, detect brute-force attacks and keep audit logs."
+       },
+       {
+        "label": "Managed identity provider",
+        "value": "The vendor runs infrastructure and operations. MFA and conditional access included. Typically supports current identity standards."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "ink",
+     "art": "shield",
+     "title": "The check, on every single request",
+     "body": "Put this check in one shared place, such as Django middleware, not route by route. In OWASP's words: \"Validating permissions correctly on just the majority of requests is insufficient.\"",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Read tenant",
+        "text": "Take it from the session or token"
+       },
+       {
+        "label": "Load record",
+        "text": "Fetch the record the request asks for"
+       },
+       {
+        "label": "Check access",
+        "text": "May this user do this action on it?"
+       },
+       {
+        "label": "Deny default",
+        "text": "Anything not explicitly allowed is refused"
+       }
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "One missed check is all it takes",
+     "body": "OWASP: \"an attacker only needs to find one way in.\" If 49 of your 50 endpoints check the tenant, the 50th is the leak. That's why the check belongs in one shared place.",
+     "fields": {
+      "value": "1",
+      "unit": "missed check",
+      "context": "can put a resource's confidentiality at risk"
+     },
+     "art": null,
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "desk",
+     "art": "gears",
+     "title": "The second wall: row-level security in PostgreSQL",
+     "body": "You switch it on per table and add a policy. The policy runs on each row before your query's own conditions. No policy means no rows: default deny. The catch: each query must carry the user and tenant.",
+     "fields": {
+      "image_desc": "The two SQL lines from the PostgreSQL docs: ALTER TABLE accounts ENABLE ROW LEVEL SECURITY; and CREATE POLICY account_managers ON accounts TO managers USING (manager = current_user);",
+      "caption": "Two statements from the PostgreSQL docs"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Who walks straight past the second wall",
+     "body": "So connect your portal with an account that has only the privileges it needs, not as the table owner. After launch, review those permissions for privilege creep.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Superusers and BYPASSRLS roles",
+        "value": "Always bypass row security"
+       },
+       {
+        "label": "The table owner",
+        "value": "Normally bypasses it, unless FORCE ROW LEVEL SECURITY is set"
+       },
+       {
+        "label": "A separate non-owner app role",
+        "value": "Every row must pass the policy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: the query that forgot its filter",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Your portal connects to PostgreSQL as the owner of the charts table. You enable RLS with a tenant policy. A query forgets its WHERE filter. What does client A see?",
+      "options": [
+       "Only client A's rows",
+       "No rows",
+       "Every client's rows",
+       "An error"
+      ],
+      "correct": 2,
+      "reveal": "Every client's rows. Table owners normally bypass row security, so the policy never runs. Fix: connect as a role that doesn't own the table and isn't a superuser or BYPASSRLS role. FORCE ROW LEVEL SECURITY alone won't stop superusers.",
+      "recall_of": "client-portal-data-1-14"
+     },
+     "art": null,
+     "source": "PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Try it on your panel this week",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Find out where each screen of your panel gets its client from, and prove that one client can't read another's data.",
+      "materials": [
+       "Your panel's list of screens",
+       "Two test client accounts"
+      ],
+      "steps": [
+       "List every screen and the queries it runs.",
+       "For each, note where the client ID comes from: session or token, or URL or request body. If URL or body, check the server verifies it against the user's access.",
+       "Sign in as test client A and change an ID in a request to client B's.",
+       "Turn that into an automated test that fails if the cross-client read works. Block deploys while it fails."
+      ],
+      "check_in": "Tenant from session or token, or always verified against access?"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-1-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "shield",
+     "title": "You now understand how portals keep clients apart",
+     "body": "Two walls out of the browser's reach: your server checks every request. With row-level security on and an app role that isn't owner, superuser or BYPASSRLS, the database checks every row.",
+     "fields": {
+      "chain": [
+       "Signing in is not isolation",
+       "Each user is linked to their tenant at onboarding",
+       "The tenant comes from the session or token, or is verified against the user's access on every request",
+       "The server checks every request and denies by default",
+       "Row-level security, under an app role that isn't owner, superuser or BYPASSRLS, is the second wall"
+      ]
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-1-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: serving warehouse data fast and cheaply",
+     "body": "Your clients are walled off. Next lesson: how to get their numbers from the warehouse into the portal quickly, without a runaway bill.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "client-portal-data-2",
+   "n": 2,
+   "title": "How do you serve warehouse data to a web app fast and cheaply?",
+   "hook": "A warehouse can scan billions of rows, yet a dashboard that queries it on every click can be slow and costly.",
+   "explain": "The warehouse does the heavy computing ahead of time; a small precomputed, cached serving layer answers the app.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Serving warehouse data fast and cheaply",
+     "body": "Today: where the heavy computing should happen, what your app should read instead, and how to estimate the bill for your own panel.",
+     "fields": {
+      "hook": "Built for petabytes. So why can every click cost you?"
+     },
+     "source": "Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP)",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "art": "relay",
+     "title": "Remember how the tenant travels? Each trip counts",
+     "body": "Each page view sends requests to your server. Today's question: what should each of those requests touch?",
+     "fields": {
+      "from": "Lesson 1 · How the tenant travels",
+      "then": "The tenant comes from the session or token, or is verified against the user's access on every request",
+      "now": "If each request also runs a warehouse query, each one can wake the warehouse. Auto-resume is on by default."
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "ink",
+     "art": "clock",
+     "role": "hook",
+     "title": "The one-minute minimum on every wake-up",
+     "body": "A query that wakes the warehouse is billed a full minute, even if it takes seconds. Billing then runs per second until auto-suspend. Snowflake suggests a low auto-suspend, such as 5 or 10 minutes or less. Suspended: no credits.",
+     "fields": {
+      "value": "60",
+      "unit": "seconds",
+      "context": "billed each time a warehouse starts or resumes"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "client-portal-data-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Built for analysis, not for clicks",
+     "body": "Your portal sits in between: it reads a lot, but each page wants a few numbers for one client, now. Microsoft notes most workloads aren't entirely OLTP. In Snowflake, a 'warehouse' is the compute that runs queries, billed while running.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Analytical (OLAP), like your data warehouse",
+        "value": "Heavy reads, low writes. Aggregates over large data. Refreshes at slower intervals; suits strategic decisions."
+       },
+       {
+        "label": "Transactional (OLTP), like an app database",
+        "value": "Heavy writes, moderate reads. Records interactions as they happen and makes them immediately available to client apps."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP) · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what is a warehouse for?",
+     "body": "",
+     "fields": {
+      "question": "Which job is a data warehouse optimised for?",
+      "options": [
+       "Many small writes as users click",
+       "Heavy reads and aggregates over lots of data",
+       "Storing user sessions"
+      ],
+      "correct": 1,
+      "explanation": "Analytical (OLAP) stores are optimised for heavy reads and few writes, especially aggregates over large data. Recording clicks as they happen is OLTP's job."
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "client-portal-data-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "gears",
+     "title": "The billing cycle of a warehouse",
+     "body": "Auto-suspend is a trade-off. Lower costs less: Snowflake suggests 5 or 10 minutes or less. Longer keeps the table cache, avoiding slower first queries; Snowflake recommends at least 10 minutes for that. Fit it to your workload.",
+     "fields": {
+      "is_cycle": true,
+      "steps": [
+       {
+        "label": "Size",
+        "text": "X-Small (Gen1): 1 credit/hour, doubling per size"
+       },
+       {
+        "label": "Resume",
+        "text": "Any query wakes it; 1-minute minimum"
+       },
+       {
+        "label": "Run",
+        "text": "Billed per second until auto-suspend fires"
+       },
+       {
+        "label": "Suspend",
+        "text": "No credits, but its data cache drops"
+       }
+      ]
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Same panel: 220 credits or 3.5 to 8",
+     "body": "Assumed: X-Small, 1 credit/hour. A: awake 10 hours on 22 workdays. B: 6-minute job on 30 nights, plus 1-10 minutes before auto-suspend; app reads its own database, not Snowflake. Not counted: storage, that database's own cost.",
+     "fields": {
+      "mode": "size_bars",
+      "rows": [
+       {
+        "label": "A: query the warehouse on every view",
+        "value": "220 credits a month"
+       },
+       {
+        "label": "B: nightly summary copied to your app database",
+        "value": "3.5 to 8 credits a month"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "desk",
+     "art": "oven",
+     "title": "Like a bakery that bakes before opening",
+     "body": "Compute in advance what each screen needs, so nothing is recomputed per request. Microsoft's general Materialized View pattern: a precomputed copy that can live in another store, like your app's database. Not a Snowflake materialized view.",
+     "fields": {
+      "familiar": "A bakery that bakes before opening",
+      "concept": "A precomputed serving table",
+      "pairs": [
+       {
+        "familiar": "Oven at night",
+        "real": "Scheduled warehouse refresh"
+       },
+       {
+        "familiar": "Shelf of ready loaves",
+        "real": "Precomputed serving table"
+       },
+       {
+        "familiar": "Loaf over the counter",
+        "real": "The app's quick read"
+       }
+      ],
+      "where_it_breaks": "Stale bread looks stale. A failed refresh silently serves old numbers."
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "fridge",
+     "title": "A short cache in front of it",
+     "body": "Microsoft calls this cache-aside; its example expiry is five minutes. Too short, and you keep hitting the store. Too long, and data goes stale. It suits read-heavy data that changes rarely and tolerates some staleness.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Look",
+        "text": "Check the cache for this item"
+       },
+       {
+        "label": "Miss",
+        "text": "Not there? Read the serving table"
+       },
+       {
+        "label": "Store",
+        "text": "Add it with an expiry, say 5 minutes"
+       },
+       {
+        "label": "Return",
+        "text": "Send it back to the app"
+       }
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "art": "clock",
+     "title": "How fresh is fresh enough?",
+     "body": "Decide the staleness each screen can accept first. Build the new version, then swap, so readers keep the last complete one. Alert when the view gets older than you accept.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Scheduled refresh, e.g. nightly",
+        "value": "Changes show up only at the next refresh."
+       },
+       {
+        "label": "Event-driven refresh",
+        "value": "Updates when source data changes. Can add heavy overhead and compute cost if it changes fast."
+       }
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Predict: does client B get A's cached result?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Client A's chart ran SELECT ... WHERE client_id = 'A'. Client B opens the same chart: same SQL, but client_id = 'B'. Does B reuse A's cached result?",
+      "options": [
+       "Yes, it's the same chart",
+       "No",
+       "Only on a bigger warehouse"
+      ],
+      "correct": 1,
+      "reveal": "No. Reuse needs, among other conditions, an exact query match and unchanged table data. Even then it isn't guaranteed. Results expire 24 hours after last use (up to 31 days). Each client's query differs, so don't count on this cache to cut the bill."
+     },
+     "source": "Snowflake Documentation: Using persisted query results, Working with materialized views, Hybrid tables, Hybrid tables limitations",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "ink",
+     "art": "race",
+     "title": "Default concurrency level: 8",
+     "body": "A default, not a hard cap: the real number depends on each query's size and complexity. Out of resources, a single-cluster warehouse queues statements. In Auto-scale multi-cluster mode, more clusters start, each billing credits.",
+     "fields": {
+      "value": "8",
+      "unit": "default concurrency level",
+      "context": "a warehouse default; real concurrency depends on each query"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Spot the mistake: the Monday morning queue",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Monday 9:00. 40 clients open the portal; each dashboard fires 6 warehouse queries at one X-Small. Pages hang in the queue. The team resizes it to Large, 8 credits an hour. The mistake?",
+      "options": [
+       "X-Small can never run a dashboard",
+       "Resizing isn't meant for concurrency",
+       "They should turn off auto-suspend"
+      ],
+      "correct": 1,
+      "reveal": "Snowflake: resizing is not intended for concurrency issues. For queuing, it points to more warehouses or a multi-cluster warehouse; every running cluster bills. Deeper fix: serve the 240 page-view queries from a summary table in your app's own database."
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "art": "gears",
+     "title": "Hybrid tables: fast reads, still need a warehouse",
+     "body": "A row store with indexes, for low latency and high concurrency, e.g. serving precomputed aggregates to a UI. But reads are queries, so they need a running warehouse. Trade-offs: larger storage, no result-cache reuse, 2 TB per database.",
+     "fields": {
+      "image_desc": "A block of horizontal rows with an index tab on the side, labelled 'hybrid table: row store + indexes', inside a box labelled 'Snowflake', next to a small API/UI box reading from it through a running warehouse. No speed figures.",
+      "caption": "A row store built for quick reads"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL) · Snowflake Documentation: Using persisted query results, Working with materialized views, Hybrid tables, Hybrid tables limitations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "desk",
+     "art": "shield",
+     "title": "Remember the second wall? Copies need one too",
+     "body": "Microsoft: caching sensitive data may be inappropriate, especially in a shared cache; retrieve it from the primary source. If you do cache, cache only what's safe, tagged with its tenant; the server still checks every request.",
+     "fields": {
+      "from": "Lesson 1 · The second wall",
+      "then": "With row-level security on and an app role that isn't owner, superuser or BYPASSRLS, the database checks every row.",
+      "now": "Summary tables are copies of client data. Their store needs the same or stricter access controls, and the refresh must exclude out-of-scope rows."
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Build it, or buy embedded analytics?",
+     "body": "Considerations, not a verdict: this is one product's documentation. Compare other tools, and what fits your hosting, before you decide.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Build it yourself",
+        "value": "You build and run the summary tables, refresh jobs and cache."
+       },
+       {
+        "label": "Buy, e.g. Power BI embed for customers",
+        "value": "Your own sign-in; clients need no Power BI licence. Production needs a purchased capacity. No R or Python visuals."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn: Power BI embedded analytics overview",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "From lesson 1: which account reads?",
+     "body": "",
+     "fields": {
+      "question": "The portal only reads the serving tables. Which account should it use?",
+      "options": [
+       "The account that owns the tables",
+       "A separate non-owner role that only reads what it needs",
+       "An admin role, so reads never fail"
+      ],
+      "correct": 1,
+      "explanation": "Lesson 1: connect your portal with an account that has only the privileges it needs, not as the table owner. Here, that means read-only.",
+      "recall_of": "client-portal-data-1-14"
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-2-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Try it on your panel this week",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Estimate your panel's monthly warehouse credits two ways: querying on every page view, or reading a nightly summary copied into your app's own database. Then write how stale each screen may be.",
+      "materials": [
+       "Your warehouse size, clusters and auto-suspend setting",
+       "Last week's query history",
+       "Your list of panel screens"
+      ],
+      "steps": [
+       "Count page views per day and the hours they spread over.",
+       "Look up your warehouse size, its credits per hour, its cluster count and its auto-suspend minutes.",
+       "Option A: hours awake × credits per hour × running clusters × working days.",
+       "Option B: (nightly summary query minutes + auto-suspend minutes) ÷ 60 × credits per hour × 30. This only holds if the app reads the summary from its own database.",
+       "Next to each screen, write the staleness it can accept: minutes, hours or a day."
+      ],
+      "check_in": "A vs B: how many credits a month?"
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-2-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "oven",
+     "title": "You now understand fast, cheap warehouse serving",
+     "body": "The warehouse does the heavy computing on a schedule. The app reads a precomputed, tenant-scoped table in its own database. Cache briefly, only what's safe, tagged with its tenant. Your data warehouse is not your app database.",
+     "fields": {
+      "chain": [
+       "A Snowflake warehouse bills while it runs: at least a minute per resume, then until auto-suspend",
+       "Any query in Snowflake, even on a summary or hybrid table, needs a warehouse and can wake it",
+       "Data warehouses are built for heavy analytical reads; a Snowflake warehouse's default concurrency level is 8",
+       "So compute ahead on a schedule and copy the summary into your app's own database",
+       "Cache briefly, and only data safe to cache, tagged with its tenant; every copy keeps the same or stricter access controls"
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP) · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL) · Snowflake Documentation: Using persisted query results, Working with materialized views, Hybrid tables, Hybrid tables limitations",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-2-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: what makes a dashboard trustworthy?",
+     "body": "Your clients' numbers now arrive fast and cheaply. Next lesson: how to make them trust those numbers, and act on them.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "client-portal-data-3",
+   "n": 3,
+   "title": "What makes a client dashboard trustworthy and actionable?",
+   "hook": "A chart nobody can explain is a chart nobody acts on.",
+   "explain": "Every number traces to one defined metric with a source and a refresh time, and every recommendation links to its evidence and a decision.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Dashboards clients trust, and act on",
+     "body": "Today: define each number once, show where it comes from and how fresh it is, and tie each recommendation to its evidence and the decision it asks for.",
+     "fields": {
+      "hook": "Today's question: can your client tell what each number means?"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "ink",
+     "role": "hook",
+     "title": "Two tiles, two answers, same question",
+     "body": "Illustrative: the overview says 1,240 active customers; the marketing page says 1,310. Both queries ran correctly. They just define 'active' differently. Which does your client believe? Values that contradict each other aren't consistent.",
+     "fields": {
+      "image_desc": "One client's portal with two metric tiles, both labelled 'Active customers': 1,240 on the Overview tab and 1,310 on the Marketing tab. A small 'illustrative' tag in the corner.",
+      "caption": "Same label, two different numbers"
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "client-portal-data-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Accurate isn't the same as fit for purpose",
+     "body": "The UK government's data quality framework treats quality as fitness for purpose, and accuracy as just one of its dimensions. It also says: give clear definitions, and don't presume users know much about data quality.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "If the numbers are accurate, the data is good enough."
+       },
+       {
+        "label": "Fact",
+        "value": "Quality is fitness for purpose: accurate, but also consistent, and timely enough for the use."
+       }
+      ]
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: which dimension broke?",
+     "body": "",
+     "fields": {
+      "question": "Two tiles labelled 'active customers' show 1,240 and 1,310. Which dimension fits best?",
+      "options": [
+       "Timeliness",
+       "Consistency",
+       "Validity"
+      ],
+      "correct": 1,
+      "explanation": "Consistency: two tiles with the same label show contradicting values. The fix is one clear definition. Validity is about range and format; timeliness, lag."
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "client-portal-data-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "desk",
+     "title": "Lead with what the client decides",
+     "body": "The dashboard is an overview, a single place to monitor the current state. Clients can drill into reports for the rest, so add a detail only if they need to monitor it.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Ask",
+        "text": "Which metrics help this client decide?"
+       },
+       {
+        "label": "Top left",
+        "text": "Highest-level number goes top left"
+       },
+       {
+        "label": "Accent",
+        "text": "Big on a card, with context"
+       },
+       {
+        "label": "Trim",
+        "text": "Remove all but essentials; fit one screen"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "ink",
+     "art": "scroll",
+     "title": "Like one master recipe for every branch",
+     "body": "A semantic layer holds each metric's definition in one place. Downstream tools and apps query it for the number. In dbt's words: if a definition changes, it's refreshed everywhere it's invoked.",
+     "fields": {
+      "familiar": "One master recipe for a restaurant chain",
+      "concept": "One central metric definition (a semantic layer)",
+      "pairs": [
+       {
+        "familiar": "Master recipe card",
+        "real": "The metric's one definition"
+       },
+       {
+        "familiar": "Each branch kitchen",
+        "real": "Each dashboard or app"
+       },
+       {
+        "familiar": "Change the card once",
+        "real": "Change reaches every screen"
+       }
+      ],
+      "where_it_breaks": "Cooks drift; the layer writes the SQL itself, but only for screens using it."
+     },
+     "source": "dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Define it once, or in each tool?",
+     "body": "Honest framing: the case for a central layer comes from dbt's own documentation, and its Semantic Layer needs a dbt Starter or Enterprise account. Ask yourself: how many places will show this number?",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Central semantic layer (e.g. dbt)",
+        "value": "Defined once in the modelling layer. Same definition whatever tool reads it. A change refreshes everywhere."
+       },
+       {
+        "label": "Inside each dashboard tool",
+        "value": "The alternative dbt names: definitions kept in the BI layer. Our sources don't argue its case."
+       }
+      ]
+     },
+     "art": null,
+     "source": "dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "desk",
+     "art": "clock",
+     "title": "Remember the refresh schedule? Show it",
+     "body": "The UK data quality framework: data is timely if the lag between collection and availability suits the intended use. We suggest showing when the data was last refreshed, on screen, so clients can judge that.",
+     "fields": {
+      "from": "Lesson 2 · How fresh is fresh enough?",
+      "then": "You decided the staleness each screen can accept, then picked how to refresh, such as nightly.",
+      "now": "We suggest a freshness label that reports it: 'Updated nightly, last run 02:00'. Clients can't see your schedule unless you show it."
+     },
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "ink",
+     "title": "Our suggested anatomy of a trustworthy number",
+     "body": "Our suggested labels, built on the UK framework's advice to give clear definitions and quality information. Two come from Microsoft: keep values to 3-4 numerals ('3.4 million', not '3,400,000') and time frames consistent.",
+     "fields": {
+      "base_diagram": "metric-card",
+      "labels": [
+       {
+        "text": "Value, max 3-4 numerals",
+        "points_to": "the big number"
+       },
+       {
+        "text": "One-line definition",
+        "points_to": "info link under the title"
+       },
+       {
+        "text": "Source",
+        "points_to": "source line"
+       },
+       {
+        "text": "Updated: last refresh time",
+        "points_to": "footer timestamp"
+       },
+       {
+        "text": "Clear, consistent time frame",
+        "points_to": "period label"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview') · UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "When a chart has no data yet",
+     "body": "Day one, a new client sees a blank chart. A good empty state says why it's empty and when data will appear, or what to do next. If it's an error, be more specific, so they can fix it.",
+     "fields": {
+      "image_desc": "Two tiles side by side. Left: a blank chart reading only 'No data'. Right: an empty state titled 'Your first results are on the way', body 'They arrive after tonight's refresh.' Wording illustrative.",
+      "caption": "'No data' vs 'First results after tonight's refresh'"
+     },
+     "art": null,
+     "source": "IBM Carbon Design System, 'Empty states' pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "gears",
+     "title": "Predict: one definition changes",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Your metrics live in a central semantic layer. Your team changes 'active customer' from 30 days to 90. Three portal screens read it from the layer. How many must you edit?",
+      "options": [
+       "Three, one per screen",
+       "One, the busiest",
+       "None: the change reaches all three"
+      ],
+      "correct": 2,
+      "reveal": "None, once the change is deployed. A changed definition is refreshed everywhere it's invoked. But clients may see the number jump, so warn them first: the UK framework says inform users in advance about changes that could affect quality."
+     },
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "desk",
+     "art": "handshake",
+     "title": "From analysis to a published recommendation",
+     "body": "Borrowed as a model from UK government analysis guidance (the AQuA Book), not a rule written for portals. Its sign-off should follow your organisation's procedures and be proportionate to the analysis.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Analyst",
+        "text": "Does the analysis behind the advice"
+       },
+       {
+        "label": "Logs",
+        "text": "Records assumptions and decisions made"
+       },
+       {
+        "label": "Assurer",
+        "text": "Checks the work, reports its state"
+       },
+       {
+        "label": "Approver",
+        "text": "Approves only if it meets the standard"
+       }
+      ]
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "ink",
+     "art": "speech",
+     "title": "A recommendation card, worked example",
+     "body": "Illustrative. Top left: the headline. Below it: the evidence chart on the same time frame, one logged assumption, the decision you're asking for, and who reviewed it. Borrowed from UK government guidance: be open about limitations.",
+     "fields": {
+      "image_desc": "A card at the top left of a client view. Headline: 'Move 20% of paid-social budget to email'. Small evidence chart: 'Email vs paid social, 1-31 October'. Assumption: 'Assumes email list size stays flat'. Decision: 'Approve the shift for November?'. Footer: 'Reviewed by: lead analyst, 4 Nov'. All content illustrative.",
+      "caption": "Headline, evidence, assumption, decision, reviewer"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Spot the mistake on this card",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "It's May. A card says 'Email beat paid social last month.' Under it: an evidence chart filtered to March, one assumption note, and 'Reviewed by: lead analyst'. What's wrong?",
+      "options": [
+       "It names a reviewer",
+       "Headline and chart cover different months",
+       "It logs an assumption"
+      ],
+      "correct": 1,
+      "reveal": "'Last month' now means April, but the chart shows March. Microsoft's guidance: don't put last month next to a chart filtered to a specific month. Keep time frames distinct and consistent: label it 'March'."
+     },
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Promoted or certified: show who checked",
+     "body": "One product's example (Microsoft Power BI). Anyone can request certification, but only people an administrator names can certify. Your portal can make a similar difference visible to clients: 'ready, not yet reviewed' versus 'reviewed'.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Promoted",
+        "value": "The creators think it's ready to share."
+       },
+       {
+        "label": "Certified",
+        "value": "An authorised reviewer confirmed it meets quality standards."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "desk",
+     "art": "shield",
+     "title": "Remember the server check? Publish is an action",
+     "body": "In the borrowed AQuA model, an approver signs off work only if it meets the standard. In Power BI, only users an administrator names can certify. Bring back lesson 1's check: your server decides who may publish.",
+     "fields": {
+      "from": "Lesson 1 · The check, on every single request",
+      "then": "Your server asked on every request: may this user do this action on it? Anything not explicitly allowed was refused.",
+      "now": "'Publish recommendation' is an action too. Applying lesson 1: allow it only for named approvers, checked on the server every time."
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "clock",
+     "role": "recall",
+     "title": "From lesson 2: when the refresh fails",
+     "body": "",
+     "fields": {
+      "question": "Nightly refresh failed; the last complete table stays live, no freshness label. Clients see:",
+      "options": [
+       "An error message",
+       "Yesterday's numbers, looking current",
+       "Empty charts"
+      ],
+      "correct": 1,
+      "explanation": "Lesson 2: a failed refresh silently serves old numbers, looking current. Our suggested 'Updated' time tells clients they aren't up to date.",
+      "recall_of": "client-portal-data-2-07"
+     },
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-3-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Try it on your portal this week",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Make every number in your panel traceable, and one recommendation actionable.",
+      "materials": [
+       "Your list of panel screens",
+       "Your refresh schedule from lesson 2",
+       "One real recommendation you'd give a client"
+      ],
+      "steps": [
+       "List every metric your panel will show.",
+       "For each: a one-line definition, its source table and its refresh time.",
+       "Flag any metric defined differently in two places.",
+       "Sketch one view: a recommendation top left, its evidence chart, one assumption.",
+       "Decide who approves it before a client sees it."
+      ],
+      "check_in": "Any metric with two definitions?"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview') · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-3-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "medal",
+     "title": "You now understand trustworthy, actionable dashboards",
+     "body": "Every number traces to one defined metric, with its source and refresh time easy to find. Every recommendation links to its evidence, its assumptions and a decision, and is published only once an approver signs it off.",
+     "fields": {
+      "chain": [
+       "Lead with the client's decision, top left; detail one click away",
+       "Define each metric once, in plain words, used everywhere",
+       "Our recommendation: show each number's source and when it was refreshed",
+       "Link each recommendation to evidence, assumptions and the decision",
+       "Applying lesson 1's server check: only named approvers can publish."
+      ]
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview') · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-3-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: design a client portal end to end",
+     "body": "No new lesson. Just you, and portal situations you haven't seen yet, using isolation, serving and trust together.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "client-portal-data-final",
+   "n": 4,
+   "title": "Can you design a client portal end to end?",
+   "hook": "No new lesson. Just you, and portal situations you haven't seen yet.",
+   "explain": "Use isolation, serving and trust together on new situations.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Design a client portal, end to end",
+     "body": "Three recalls from your lessons, three portal situations you haven't seen, about 3 to 4 minutes. Isolation, serving and trust, used together.",
+     "fields": {
+      "hook": "No new lesson. Just you, and portal situations you haven't seen."
+     },
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "shield",
+     "role": "recall",
+     "title": "Lesson 1: the second wall",
+     "body": "Your portal connects to PostgreSQL as the owner of the charts table. Row-level security is on, with a tenant policy.",
+     "fields": {
+      "question": "A query forgets its tenant filter. What does client A see?",
+      "options": [
+       "Only client A's rows",
+       "No rows",
+       "Every client's rows"
+      ],
+      "correct": 2,
+      "explanation": "Every client's rows. Table owners normally bypass row security. Connect as an app role that isn't owner, superuser or BYPASSRLS.",
+      "recall_of": "client-portal-data-1-15"
+     },
+     "source": "PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "New situation: the shared chart cache",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "The portal reads a nightly summary in your app's database, behind a 5-minute cache keyed 'revenue_chart_october'. Client A opens the chart at 9:00; client B at 9:02. What's the mistake?",
+      "options": [
+       "The 5-minute expiry",
+       "The cache key has no tenant in it",
+       "The summary is only nightly"
+      ],
+      "correct": 1,
+      "reveal": "B gets A's chart: same key, no database read. Microsoft: sensitive data may be inappropriate to cache, especially when users share the cache; always retrieve it from the primary source. If you do cache, lesson 1 applies: put the tenant in the key.",
+      "recall_of": "client-portal-data-2-14"
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "ink",
+     "art": "clock",
+     "role": "recall",
+     "title": "Lesson 2: the cost of waking up",
+     "body": "",
+     "fields": {
+      "question": "A warehouse resumes for a 5-second query. Minimum seconds billed?",
+      "min": 0,
+      "max": 120,
+      "step": 5,
+      "answer": 60,
+      "unit": "seconds",
+      "explanation": "60. Each start or resume bills a full minute, then per second until auto-suspend. Many tiny wake-ups from page views add up.",
+      "recall_of": "client-portal-data-2-02"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "shield",
+     "title": "New situation: the quick CSV export",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A new route, GET /api/export?client_id=42, returns a CSV of rows WHERE client_id = the URL value. The button is hidden from other clients. It was added outside the shared middleware. The mistake?",
+      "options": [
+       "CSV is the wrong format",
+       "It trusts the URL and a hidden button, with no server check",
+       "It reads the summary table"
+      ],
+      "correct": 1,
+      "reveal": "Change 42 to 43: another client's file. OWASP: never rely on client-side access checks; one missed check can expose data. Put the route behind the shared check. Take the tenant from the token's claim, or verify it against the user's access records.",
+      "recall_of": "client-portal-data-1-11"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "desk",
+     "role": "recall",
+     "title": "Lesson 3: which dimension broke?",
+     "body": "Illustrative numbers. Both queries read the same data at the same time; each screen counts 'active' its own way.",
+     "fields": {
+      "question": "Overview says 1,240 active customers; Marketing says 1,310, same month. Which dimension broke?",
+      "options": [
+       "Timeliness",
+       "Consistency",
+       "Accuracy"
+      ],
+      "correct": 1,
+      "explanation": "Consistency: two values for the same thing contradict each other. Fix: define 'active' once and use that definition on every screen.",
+      "recall_of": "client-portal-data-3-03"
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "speech",
+     "title": "New situation: a 12% jump",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A published card says 'Active customers up 12% since September: expand the loyalty scheme.' September came from the 30-day 'active' query; October from the 90-day one. What do you predict?",
+      "options": [
+       "A real trend: expand the scheme",
+       "The jump may come from the definition change",
+       "A stale cache"
+      ],
+      "correct": 1,
+      "reveal": "The two months count 'active' differently, so they can't be compared, and the evidence doesn't support the advice. Define the metric once, recompute both months, and have the approver check the evidence before republishing. Warn clients before definitions change.",
+      "recall_of": "client-portal-data-3-10"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "medal",
+     "title": "You can now design a client portal",
+     "body": "One portal, three jobs. Isolate each client on the server and in the database. Serve small precomputed copies, for example from your app's database. Trace every number and recommendation to its definition and evidence.",
+     "fields": {
+      "chain": [
+       "The tenant comes from a token claim, or is verified against the user's access records, on every request",
+       "The server checks every request and denies by default; one missed check can expose data",
+       "Row-level security, under an app role that isn't owner, superuser or BYPASSRLS, is the second wall",
+       "The warehouse computes on a schedule into a small copy that can live in your app's database, optionally behind a short per-tenant cache; every copy and cache entry carries its tenant",
+       "Every number has one definition, a source and a refresh time; every recommendation links to its evidence. Our own rule, borrowing the AQuA Book's approver and lesson 1's server check: only the approver can publish, checked on the server"
+      ]
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies' · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "signal",
+     "art": "medal",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "client-portal-data-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "ink",
+     "title": "Your knowledge map",
+     "body": "Every idea you met, and the lessons where it came back.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "client-portal-data-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "draft",
+     "title": "Where next?",
+     "body": "Paths that start where this one ends.",
+     "fields": {
+      "next": [
+       {
+        "title": "Signing in with a managed identity provider",
+        "why": "Lesson 1's antipattern warning, put into practice"
+       },
+       {
+        "title": "Testing and monitoring data refresh jobs",
+        "why": "Catch silently stale numbers before your clients do"
+       },
+       {
+        "title": "Hosting and deploying your portal",
+        "why": "The hosting decision this path left open"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ]
+}

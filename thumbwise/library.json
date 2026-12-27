@@ -1,6 +1,12 @@
 {
   "worlds": [
     {
+      "id": "work",
+      "title": "My work",
+      "tagline": "Go deeper into what you're building",
+      "art": "laptop"
+    },
+    {
       "id": "food-science",
       "title": "Food science",
       "tagline": "The chemistry in your kitchen",
@@ -48,6 +54,18 @@
       "slides": 118,
       "minutes": 30,
       "checked": false,
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "client-portal-data",
+      "world": "work",
+      "project": null,
+      "title": "Client portals on warehouse data",
+      "subtitle": "Isolate tenants, serve data fast, earn trust",
+      "lessons": 4,
+      "slides": 70,
+      "minutes": 18,
+      "checked": true,
       "updated": "2026-12-13"
     },
     {
