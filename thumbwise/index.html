@@ -780,6 +780,26 @@ function installCard(){if(INSTALLED||/claude/.test(location.hostname)||window.to
   return "";}
 function wireInstall(){const b=$("install");if(b)b.addEventListener("click",()=>{const e=installEvt;installEvt=null;e.prompt();e.userChoice.finally(renderHome);});}
 
+/* ================= backup: progress lives on this device, so let people keep a copy ================= */
+function backupBox(){return `<details class="settings"><summary>Back up progress</summary><div class="fontpick"><p class="small-note">Progress is saved on this device. Save a copy now and then, or use one to move to a new phone.</p><div class="row-btns"><button class="ghost" type="button" id="bk-save">Save a copy</button><button class="ghost" type="button" id="bk-load">Restore a copy</button><input type="file" id="bk-file" accept=".json,application/json" hidden></div></div></details>`;}
+const isObj=x=>!!x&&typeof x==="object"&&!Array.isArray(x);
+/* Restoring only adds: finished lessons, answers and notes already here are kept, and the longer time wins. */
+function mergeProgress(b){
+  if(!isObj(b)||b.app!=="thumbwise"||!isObj(b.progress))throw new Error("not a backup");
+  const p=b.progress;for(const k of ["done","ans","notes","tries","time","pos","an","prog"])if(p[k]!==undefined&&!isObj(p[k]))throw new Error("damaged backup");
+  for(const k of ["done","ans","notes","tries","pos","an"])S[k]={...p[k],...S[k]};
+  for(const [k,v] of Object.entries(p.time||{}))if(Number.isFinite(v))S.time[k]=Math.max(S.time[k]||0,v);
+  S.prog=S.prog||{};for(const [k,v] of Object.entries(p.prog||{}))if(isObj(v)&&Number.isFinite(v.done)&&Number.isFinite(v.total)&&(!S.prog[k]||v.done>S.prog[k].done))S.prog[k]={done:v.done,total:v.total};
+  if(!S.last&&isObj(p.last))S.last=p.last;}
+function wireBackup(){
+  $("bk-save").addEventListener("click",async()=>{save();
+    const f=new File([JSON.stringify({app:"thumbwise",saved:new Date().toISOString(),progress:S})],"thumbwise-progress.json",{type:"application/json"});
+    if(IOS&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});}catch(e){if(e.name!=="AbortError")toast("Couldn't save the copy");}return;}
+    const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);});
+  $("bk-load").addEventListener("click",()=>$("bk-file").click());
+  $("bk-file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;
+    try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast("Progress restored");}catch(err){toast("That file isn't a Thumbwise backup");}});}
+
 /* ================= notes ================= */
 $("note-btn").addEventListener("click",()=>{const s=cur.slides[curIdx];const bg=document.createElement("div");bg.className="sheet-bg";
   bg.innerHTML=`<div class="sheet" role="dialog" aria-label="Note on this slide"><h3>Note on this slide</h3><p>${esc((cur.final?"Final":"Lesson "+cur.n)+" · "+(curIdx+1)+" · "+s.title)}</p><textarea id="note-text" placeholder="Boring? Confusing? Loved it? Anything goes.">${esc(S.notes[s.id]||"")}</textarea><div class="row-btns"><button class="ghost" type="button" data-c>Cancel</button><button class="big-btn" type="button" data-s style="font-size:15px;padding:11px">Save note</button></div></div>`;
@@ -818,8 +838,9 @@ function renderCategories(){
      return `<button class="wt wt-${w.id}" type="button" data-w="${w.id}"><span class="wt-art">${art(w.art)}</span><span class="wt-txt"><b>${esc(w.title)}</b><span>${esc(w.tagline)}</span></span><span class="wt-n">${n?n+" path"+(n>1?"s":""):(w.id==="work"?"New":"Soon")}</span></button>`;}).join("")}</div>
    ${total?`<p class="small-note">You've learned for ${mins(total)} minutes so far.</p>`:""}
    <details class="settings"><summary>Text font</summary>${fontPicker()}</details>
+   ${backupBox()}
   </div>`;
-  wireInstall();
+  wireInstall();wireBackup();
   const c=$("cont");if(c)c.addEventListener("click",()=>showPath(S.last.path,S.last.lesson));
   $("home").querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{VIEW={screen:"world",world:b.dataset.w};renderHome();navTo(1);}));
   wireFontPicker();
