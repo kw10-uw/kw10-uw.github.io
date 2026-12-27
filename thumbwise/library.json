@@ -1,0 +1,102 @@
+{
+  "worlds": [
+    {
+      "id": "food-science",
+      "title": "Food science",
+      "tagline": "The chemistry in your kitchen",
+      "art": "loaf"
+    },
+    {
+      "id": "how-things-work",
+      "title": "How things work",
+      "tagline": "The machines around you, opened up",
+      "art": "gears"
+    },
+    {
+      "id": "space",
+      "title": "Space",
+      "tagline": "Scale, light and the far away",
+      "art": "planet"
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "tagline": "The events that shaped today",
+      "art": "scroll"
+    },
+    {
+      "id": "countries",
+      "title": "Geography",
+      "tagline": "Get to know a country before you go",
+      "art": "globe"
+    },
+    {
+      "id": "animals",
+      "title": "Animals",
+      "tagline": "Superpowers, minds and everyday animals",
+      "art": "paw"
+    }
+  ],
+  "paths": [
+    {
+      "id": "fermentation",
+      "world": "food-science",
+      "project": null,
+      "title": "Fermentation",
+      "subtitle": "How microbes cook for us",
+      "lessons": 7,
+      "slides": 118,
+      "minutes": 30,
+      "checked": false,
+      "updated": "2026-12-13"
+    },
+    {
+      "id": "colombia",
+      "world": "countries",
+      "project": null,
+      "title": "Colombia",
+      "subtitle": "Two seas, three ranges, many stories",
+      "lessons": 7,
+      "slides": 107,
+      "minutes": 27,
+      "checked": false,
+      "updated": "2026-12-25"
+    },
+    {
+      "id": "italy",
+      "world": "countries",
+      "project": null,
+      "title": "Italy",
+      "subtitle": "Old cities, young country",
+      "lessons": 7,
+      "slides": 96,
+      "minutes": 24,
+      "checked": false,
+      "updated": "2026-12-25"
+    },
+    {
+      "id": "netherlands",
+      "world": "countries",
+      "project": null,
+      "title": "The Netherlands",
+      "subtitle": "Low land, clear words",
+      "lessons": 7,
+      "slides": 97,
+      "minutes": 24,
+      "checked": false,
+      "updated": "2026-12-25"
+    },
+    {
+      "id": "poland",
+      "world": "countries",
+      "project": null,
+      "title": "Poland",
+      "subtitle": "The country that came back",
+      "lessons": 7,
+      "slides": 98,
+      "minutes": 24,
+      "checked": false,
+      "updated": "2026-12-25"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Thumbwise",
+  "short_name": "Thumbwise",
+  "description": "Same thumb. Smarter scroll.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF6E4",
+  "theme_color": "#FFF6E4",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

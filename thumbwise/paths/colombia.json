@@ -1,0 +1,2902 @@
+{
+ "id": "colombia",
+ "world": "countries",
+ "project": null,
+ "title": "Colombia",
+ "subtitle": "Two seas, three ranges, many stories",
+ "promise": "After this path you can read the map, pack for any city, follow the history behind the headlines, order a tinto and travel with more care.",
+ "rhythm": "One lesson a day: a week to get to know Colombia.",
+ "concepts": [
+  {
+   "name": "Two coasts",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Three Andes ranges",
+   "intro": 1,
+   "reused": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Regions apart",
+   "intro": 1,
+   "reused": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Thermal floors",
+   "intro": 2,
+   "reused": [
+    3,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "The 6 °C rule",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "El Dorado",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Independence, 1810 to 1819",
+   "intro": 3,
+   "reused": []
+  },
+  {
+   "name": "Gran Colombia and Panama",
+   "intro": 3,
+   "reused": []
+  },
+  {
+   "name": "The conflict and its victims",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Peace deal of 2016",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Indigenous, African and Spanish roots",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "Coffee country",
+   "intro": 2,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "No dar papaya",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Altitude care",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "map": {
+  "w": 340,
+  "h": 384,
+  "lon0": -82.5,
+  "lat1": 13.6,
+  "kx": 20,
+  "ky": 20,
+  "country": "M223.6 34.8L210.8 38.7L205.0 48.1L201.1 49.7L196.2 55.3L192.6 62.2L189.9 76.2L182.7 88.1L186.1 88.1L188.8 86.8L190.8 89.3L194.1 89.8L196.7 99.4L201.7 104.4L202.2 106.3L202.8 110.3L201.1 112.7L200.6 121.5L202.1 123.7L205.8 124.6L209.9 131.3L212.1 132.2L217.6 131.3L227.4 132.3L235.3 130.2L242.2 132.5L247.4 132.9L261.5 149.5L264.6 150.0L271.3 148.0L280.6 148.9L292.8 146.2L298.6 147.2L300.4 148.4L301.2 151.5L300.5 153.4L298.5 155.3L297.2 160.8L293.5 166.6L292.9 181.9L296.8 194.7L303.8 203.7L302.9 205.5L293.3 214.1L292.8 216.1L294.7 215.3L297.6 216.1L298.6 218.2L305.8 224.2L307.4 232.0L312.3 244.8L312.5 247.5L308.4 248.3L307.6 237.9L302.0 229.7L298.9 230.5L293.7 236.2L291.3 237.0L289.3 236.2L286.1 232.3L284.9 235.1L286.5 237.6L263.6 237.6L259.1 236.5L253.0 237.8L253.0 250.8L263.8 251.0L266.7 254.7L266.9 258.8L264.3 259.5L260.6 257.4L248.9 260.4L248.6 274.8L251.5 278.3L257.3 282.2L257.8 287.3L261.0 292.0L262.0 295.9L250.7 356.7L243.2 348.3L239.4 349.3L235.3 347.6L248.5 327.0L248.1 325.2L230.6 316.1L226.1 318.3L222.1 318.7L214.9 315.1L210.3 318.5L205.6 320.0L202.1 320.6L197.5 319.0L191.2 319.9L186.9 317.6L187.5 313.6L186.1 308.6L180.1 305.9L179.6 301.0L176.7 297.0L172.7 295.9L168.9 292.6L165.1 291.4L161.6 283.6L154.9 278.0L154.0 276.0L151.1 275.8L147.2 273.0L145.5 272.8L144.3 274.1L134.5 270.2L128.6 265.1L124.6 263.2L122.2 263.9L121.5 266.8L120.1 267.3L113.4 267.0L102.1 264.1L100.6 259.3L97.0 257.5L95.9 255.2L93.4 255.5L83.8 251.1L76.4 246.3L69.5 239.5L70.8 237.0L74.1 235.0L78.5 236.5L79.0 233.5L77.4 230.9L78.2 224.9L81.7 222.3L88.7 221.8L92.5 217.5L93.7 217.7L96.6 214.4L96.1 211.2L98.8 210.5L101.7 205.2L102.9 205.0L108.5 193.7L106.7 194.8L104.7 194.1L104.4 190.8L102.8 193.1L101.5 190.8L101.8 187.0L99.6 187.7L102.9 184.0L104.3 177.6L103.2 175.2L102.5 165.5L99.3 161.3L105.0 156.4L100.6 148.5L100.5 146.3L102.0 146.5L102.6 140.5L101.2 138.2L99.5 138.1L92.0 127.4L95.1 121.3L94.8 118.0L98.3 121.1L99.2 120.7L103.0 117.9L103.1 115.3L106.1 112.6L100.4 102.0L102.1 99.1L113.0 110.2L111.8 111.3L112.1 113.2L114.3 113.4L115.2 112.0L114.6 105.8L113.6 102.7L111.6 100.5L124.5 92.2L129.5 84.7L131.9 83.4L137.2 83.0L137.9 81.2L136.4 77.4L139.2 67.9L138.8 67.3L135.8 69.1L138.9 65.4L141.1 59.8L153.1 49.8L163.4 52.1L160.2 53.3L159.7 54.7L162.0 56.7L167.1 45.6L176.5 46.6L183.7 46.1L195.6 37.8L204.5 34.2L207.3 28.2L210.6 27.2L215.7 23.6L220.1 23.4L224.8 25.3L227.3 31.1L223.6 34.8ZM87.7 221.2L86.2 220.8L86.4 219.1L87.7 221.2Z",
+  "around": "M400.0 101.0L400.0 190.0L400.0 188.9L399.1 190.3L395.8 191.6L394.7 198.5L392.9 200.1L390.6 200.1L383.2 193.1L379.5 194.1L376.9 193.2L369.6 193.4L366.2 189.5L358.5 189.2L354.2 186.5L353.6 187.4L356.6 191.8L365.6 200.3L365.6 207.9L369.8 218.6L369.1 222.0L382.2 223.8L382.1 227.5L380.7 229.3L369.8 233.4L367.7 239.6L365.9 241.4L363.9 242.9L360.3 242.9L355.4 246.9L349.5 248.8L342.8 254.6L340.5 258.2L338.9 258.2L339.5 255.1L337.1 252.6L333.8 253.3L328.8 256.3L324.0 257.0L312.5 247.5L305.7 226.5L305.8 224.2L298.6 218.2L297.6 216.1L294.7 215.3L292.8 216.1L293.3 214.1L302.9 205.5L303.8 203.7L296.8 194.7L292.9 181.9L293.5 166.6L297.2 160.8L298.5 155.3L300.5 153.4L301.2 151.5L300.4 148.4L298.6 147.2L292.8 146.2L280.6 148.9L271.3 148.0L264.6 150.0L261.5 149.5L247.4 132.9L242.2 132.5L235.3 130.2L227.4 132.3L217.6 131.3L212.1 132.2L209.9 131.3L205.8 124.6L202.1 123.7L200.6 121.5L201.1 112.7L202.8 110.3L202.2 106.3L201.7 104.4L196.7 99.4L194.1 89.8L190.8 89.3L188.8 86.8L186.1 88.1L182.7 88.1L189.9 76.2L192.6 62.2L196.2 55.3L201.1 49.7L205.0 48.1L210.8 38.7L223.6 34.8L220.2 37.6L210.9 40.6L211.1 43.7L213.3 48.2L217.2 51.7L215.4 52.1L218.1 58.9L216.7 63.1L210.9 69.8L207.7 75.7L210.5 80.9L214.8 85.3L214.4 87.0L216.3 90.5L219.3 91.0L225.2 88.8L228.3 85.0L228.9 77.9L220.1 61.3L219.1 56.4L220.8 55.3L220.6 52.7L245.3 44.5L248.1 41.6L252.3 43.1L253.9 42.5L254.5 41.2L253.7 38.6L246.1 39.5L244.3 34.3L245.9 30.0L249.9 28.4L252.8 30.9L254.8 38.5L257.4 42.4L265.3 41.6L273.4 43.4L282.0 48.8L284.6 54.4L283.5 55.8L284.1 58.2L287.2 62.1L292.6 62.6L310.2 59.8L325.1 59.4L327.9 60.5L328.2 62.5L333.0 66.8L347.4 70.6L353.0 70.0L366.2 62.8L373.3 63.0L375.4 61.9L372.7 60.8L365.0 61.1L364.0 59.3L380.1 59.1L396.0 57.0L400.0 58.0L400.0 57.2L400.0 61.1L391.7 61.4L396.3 66.2L396.8 68.0L395.2 70.9L398.0 69.7L398.0 67.7L399.7 68.5L400.0 101.0ZM250.7 356.7L250.6 358.0L248.9 358.7L245.2 358.0L241.9 355.0L234.0 355.5L230.5 359.0L213.1 362.1L202.9 367.7L196.0 373.3L192.3 374.5L190.4 384.7L185.3 394.0L187.3 401.3L180.0 405.6L174.8 410.1L173.9 413.6L175.6 418.2L170.7 419.6L170.0 423.1L175.6 427.7L174.5 430.7L177.1 433.5L179.0 438.9L182.8 441.6L184.0 444.0L276.3 444.0L74.8 444.0L69.8 436.2L62.5 428.7L57.6 417.9L50.1 407.4L47.8 405.0L27.2 393.1L26.7 389.5L28.2 388.2L31.4 388.8L32.4 384.7L26.6 375.3L27.8 372.6L23.3 365.4L25.4 356.7L34.0 346.6L43.5 339.8L44.5 340.5L46.4 349.6L43.9 352.1L40.2 352.2L40.2 355.3L42.9 356.2L40.4 360.6L42.3 361.3L47.2 357.9L54.1 361.5L57.2 361.1L59.7 362.8L60.0 365.4L63.4 370.6L69.3 371.4L71.6 369.2L71.8 366.3L76.3 363.2L76.4 358.5L81.6 347.5L83.1 339.9L84.3 340.0L85.5 341.8L86.8 341.3L86.3 339.0L92.8 331.6L116.4 323.3L128.2 314.7L138.6 302.6L141.8 290.5L145.0 291.0L144.8 283.8L137.5 274.5L143.2 274.8L145.5 272.8L151.1 275.8L154.0 276.0L154.9 278.0L157.7 279.4L161.6 283.6L165.1 291.4L168.9 292.6L172.7 295.9L176.7 297.0L179.6 301.0L180.1 305.9L186.1 308.6L187.5 313.6L186.9 317.6L191.2 319.9L197.5 319.0L202.1 320.6L205.6 320.0L210.3 318.5L214.9 315.1L222.1 318.7L226.1 318.3L230.6 316.1L248.1 325.2L248.5 327.0L235.3 347.6L239.4 349.3L243.2 348.3L250.7 356.7ZM102.5 98.8L100.4 102.0L106.1 112.6L103.1 115.3L103.0 117.9L99.2 120.7L98.3 121.1L94.8 118.0L95.1 121.3L92.0 127.4L86.6 121.1L81.6 110.8L84.3 110.2L84.4 107.0L87.2 104.3L94.8 109.3L89.7 105.5L88.0 102.1L85.5 104.1L82.0 101.9L82.6 103.9L81.8 104.9L79.7 99.4L68.3 92.1L59.9 92.6L56.3 95.0L53.7 99.2L55.0 100.1L47.5 105.0L42.6 106.2L40.8 107.7L40.8 110.5L48.5 118.7L49.8 122.0L47.8 123.3L44.3 123.5L41.2 126.5L36.7 127.5L33.1 127.6L32.0 126.5L28.7 114.0L26.8 114.9L26.1 118.6L24.6 119.5L19.9 117.6L15.4 109.2L10.5 107.7L6.8 108.1L5.3 105.8L2.7 106.5L-3.6 105.6L-7.3 107.1L-7.6 110.6L-10.5 105.2L-7.2 102.9L-7.1 99.3L-8.3 97.2L-4.6 93.7L-8.8 90.8L-8.8 83.0L-6.0 80.2L-2.9 81.9L-1.3 80.5L2.6 83.4L3.2 87.8L6.2 88.2L5.1 91.4L8.4 93.3L14.4 92.9L12.1 89.2L19.1 95.5L22.9 96.4L33.2 94.3L39.1 90.4L47.5 87.8L58.5 80.0L67.8 81.3L71.4 83.4L79.9 83.9L88.3 87.3L102.5 98.8ZM72.0 106.5L71.6 107.4L70.7 105.5L70.8 103.3L72.3 102.8L73.2 105.0L72.0 106.5ZM17.9 125.3L14.6 124.6L13.0 122.9L13.8 120.2L15.4 119.6L16.6 121.5L16.1 123.5L17.9 125.3ZM5.3 84.4L5.1 85.3L3.6 83.6L4.8 83.4L5.3 84.4ZM68.7 106.9L67.8 107.8L68.1 106.1L68.7 106.9ZM285.9 29.1L284.9 31.4L282.6 26.0L285.6 27.4L285.9 29.1ZM252.0 23.0L248.7 21.1L249.3 19.7L252.0 23.0ZM275.0 30.8L270.1 29.2L266.9 26.0L266.8 24.4L275.0 30.8ZM144.3 274.1L140.5 275.1L137.5 274.5L144.8 283.8L145.0 291.0L141.8 290.5L138.6 302.6L128.2 314.7L116.4 323.3L92.8 331.6L86.3 339.0L86.8 341.3L85.5 341.8L84.3 340.0L83.1 339.9L81.6 347.5L76.4 358.5L76.3 363.2L71.8 366.3L71.6 369.2L69.3 371.4L63.4 370.6L60.0 365.4L59.7 362.8L57.2 361.1L54.1 361.5L47.2 357.9L42.3 361.3L40.4 360.6L42.9 356.2L40.2 355.3L40.2 352.2L43.9 352.1L46.4 349.6L44.5 340.5L43.5 339.8L50.7 335.2L55.4 323.6L53.6 319.1L53.2 313.3L52.1 314.9L52.4 320.5L51.5 323.0L49.4 323.1L49.9 319.1L44.3 326.1L31.4 317.4L30.7 315.8L34.6 313.5L34.8 310.7L33.3 304.6L34.0 299.7L32.0 293.6L33.2 291.5L38.9 289.0L40.9 283.7L44.4 284.4L42.3 283.7L40.4 279.4L47.3 272.1L49.1 268.9L49.5 263.8L48.2 256.3L49.3 255.3L51.9 254.8L55.2 252.4L57.7 252.6L60.7 250.8L72.0 247.9L73.5 246.1L72.8 242.9L76.4 246.3L86.4 252.6L93.4 255.5L95.9 255.2L97.0 257.5L100.6 259.3L102.1 264.1L113.4 267.0L120.1 267.3L121.5 266.8L122.2 263.9L124.6 263.2L128.6 265.1L134.5 270.2L144.3 274.1ZM47.4 331.5L47.0 332.2L44.5 331.9L45.5 327.1L48.4 325.4L51.8 326.5L48.1 328.9L47.4 331.5ZM71.8 246.9L70.2 246.1L72.0 244.8L71.8 246.9ZM312.5 247.5L323.1 256.7L328.8 256.3L336.4 252.3L339.5 255.1L338.9 258.2L340.5 258.2L347.9 249.8L355.4 246.9L360.3 242.9L363.9 242.9L365.9 241.4L367.7 239.6L369.8 233.4L381.3 228.9L382.2 223.8L369.1 222.0L369.8 218.6L365.6 207.9L365.6 200.3L358.6 194.0L353.6 187.4L355.6 186.5L358.5 189.2L366.2 189.5L369.6 193.4L376.9 193.2L379.5 194.1L383.2 193.1L390.6 200.1L392.9 200.1L394.7 198.5L395.8 191.6L399.1 190.3L400.0 188.9L400.0 190.0L400.0 166.8L400.0 444.0L182.9 443.3L182.8 441.6L179.0 438.9L177.1 433.5L174.5 430.7L175.6 427.7L170.0 423.1L170.7 419.6L175.6 418.2L173.9 413.6L174.8 410.1L180.0 405.6L187.3 401.3L185.3 394.0L190.4 384.7L192.3 374.5L196.0 373.3L202.9 367.7L213.1 362.1L230.5 359.0L234.0 355.5L241.9 355.0L245.2 358.0L250.6 358.0L262.0 295.9L261.0 292.0L257.8 287.3L257.3 282.2L251.5 278.3L248.6 274.8L248.9 260.4L260.6 257.4L264.3 259.5L266.9 258.8L266.7 254.7L263.8 251.0L253.0 250.8L253.0 237.8L259.1 236.5L263.6 237.6L286.5 237.6L284.9 235.1L286.1 232.3L289.3 236.2L291.3 237.0L293.7 236.2L298.9 230.5L302.0 229.7L307.6 237.9L308.4 248.3L312.5 247.5Z",
+  "rivers": "M119.9 233.1L126.4 234.0L134.2 229.6L136.2 228.0L142.5 216.5L144.7 208.2L153.6 188.1L152.8 183.6L158.4 148.8L161.3 144.7L163.7 138.7L168.9 135.0L172.0 130.4L173.0 110.6L174.2 109.0M174.1 109.0L174.3 101.3L173.1 95.5L171.2 92.2L159.9 87.0L154.3 83.2L152.9 75.8L153.5 72.3L151.8 69.4L155.5 58.3L155.4 55.2L153.1 49.8",
+  "source": "Natural Earth, 1:50m",
+  "labels": [
+   {
+    "t": "Caribbean Sea",
+    "lon": -78.2,
+    "lat": 12.4,
+    "sea": 1
+   },
+   {
+    "t": "Pacific",
+    "lon": -80.6,
+    "lat": 4.6,
+    "sea": 1
+   },
+   {
+    "t": "Venezuela",
+    "lon": -67.6,
+    "lat": 8.2
+   },
+   {
+    "t": "Brazil",
+    "lon": -67.3,
+    "lat": -2.6
+   },
+   {
+    "t": "Peru",
+    "lon": -74.6,
+    "lat": -4.2
+   },
+   {
+    "t": "Ecuador",
+    "lon": -78.6,
+    "lat": -1.4
+   },
+   {
+    "t": "Panama",
+    "lon": -81,
+    "lat": 8.4
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "co-where",
+   "n": 1,
+   "title": "Where is Colombia, really?",
+   "hook": "Two oceans, three mountain ranges and a huge piece of the Amazon.",
+   "explain": "Two coasts, three Andes ranges and the Amazon make one country feel like several.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "co-where-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Where is Colombia, really?",
+     "body": "Before the food, the music and the history: get the map into your head.",
+     "fields": {
+      "hook": "Two oceans, three mountain ranges and a huge piece of the Amazon."
+     },
+     "art": "andes",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-where-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "One country, two seas",
+     "body": "Colombia is the only country in South America with a coast on both the Caribbean and the Pacific. It sits at the top corner of the continent, where it meets Central America.",
+     "fields": {
+      "value": "2",
+      "unit": "coasts",
+      "context": "the Caribbean and the Pacific"
+     },
+     "art": "ship",
+     "source": "Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-where-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Tap your way around",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Bogotá",
+        "lon": -74.07,
+        "lat": 4.71,
+        "text": "The capital, on a high plateau in the Andes."
+       },
+       {
+        "name": "Medellín",
+        "lon": -75.57,
+        "lat": 6.24,
+        "text": "The big city of Antioquia, in a mountain valley."
+       },
+       {
+        "name": "Cartagena",
+        "lon": -75.5,
+        "lat": 10.4,
+        "text": "A hot port city on the Caribbean coast."
+       },
+       {
+        "name": "Pacific coast",
+        "lon": -77.3,
+        "lat": 3.9,
+        "text": "The other ocean, on the west side."
+       },
+       {
+        "name": "Leticia",
+        "lon": -69.94,
+        "lat": -4.2,
+        "text": "An Amazon River town where Colombia, Peru and Brazil meet."
+       }
+      ],
+      "eyebrow": "Five places to know"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Geography of Colombia' · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "country_card",
+     "surface": "passport",
+     "title": "Colombia at a glance",
+     "body": "The peso uses the $ sign too, so a menu price of $20,000 means pesos, not dollars.",
+     "fields": {
+      "flag": [
+       {
+        "color": "#FCD116",
+        "size": 2
+       },
+       {
+        "color": "#003893",
+        "size": 1
+       },
+       {
+        "color": "#CE1126",
+        "size": 1
+       }
+      ],
+      "flag_alt": "Flag of Colombia: yellow, blue and red stripes",
+      "facts": [
+       {
+        "label": "Capital",
+        "value": "Bogotá"
+       },
+       {
+        "label": "People",
+        "value": "About 53 million"
+       },
+       {
+        "label": "Main language",
+        "value": "Spanish"
+       },
+       {
+        "label": "Also spoken",
+        "value": "65 Indigenous languages, 2 creoles"
+       },
+       {
+        "label": "Money",
+        "value": "Colombian peso (COP)"
+       },
+       {
+        "label": "Time",
+        "value": "UTC−5"
+       },
+       {
+        "label": "Phone code",
+        "value": "+57"
+       },
+       {
+        "label": "Plugs",
+        "value": "Types A and B, 110 V"
+       }
+      ]
+     },
+     "art": null,
+     "source": "DANE population projections (July 2025) · CIA World Factbook, 'Colombia' · Wikipedia, 'Languages of Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Is it all jungle?",
+     "body": "The rainforest is enormous, but it is thinly populated. The big cities are up in the mountains or by the Caribbean.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Most of Colombia lives in the jungle."
+       },
+       {
+        "label": "Fact",
+        "value": "Most people live in the Andean highlands and along the Caribbean coast."
+       }
+      ]
+     },
+     "art": null,
+     "source": "UNEP country profile, Colombia · Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Quick check: who lives next door?",
+     "body": "",
+     "fields": {
+      "question": "Which country does not share a border with Colombia?",
+      "options": [
+       "Chile",
+       "Venezuela",
+       "Peru",
+       "Panama"
+      ],
+      "correct": 0,
+      "explanation": "Chile is much further south. Colombia's five neighbors are Venezuela, Brazil, Peru, Ecuador and Panama."
+     },
+     "art": null,
+     "source": "CIA World Factbook, 'Colombia'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-where-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "map",
+     "surface": "atlas",
+     "title": "The Andes split into three",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Western range",
+        "lon": -76.4,
+        "lat": 4.6,
+        "text": "The lowest of the three."
+       },
+       {
+        "name": "Central range",
+        "lon": -75.35,
+        "lat": 5.7,
+        "text": "The highest of the three."
+       },
+       {
+        "name": "Eastern range",
+        "lon": -73.2,
+        "lat": 6.3,
+        "text": "Bogotá sits on a high plateau here."
+       },
+       {
+        "name": "Sierra Nevada",
+        "lon": -73.7,
+        "lat": 10.85,
+        "text": "Separate from the Andes, right by the Caribbean."
+       }
+      ],
+      "eyebrow": "Follow the mountains",
+      "note": "Mountain symbols show the ranges roughly, not exactly.",
+      "ranges": [
+       {
+        "pts": [
+         [
+          -77.9,
+          1.2
+         ],
+         [
+          -76.9,
+          3.2
+         ],
+         [
+          -76.4,
+          4.6
+         ],
+         [
+          -76.2,
+          7.2
+         ]
+        ]
+       },
+       {
+        "pts": [
+         [
+          -77.1,
+          1.5
+         ],
+         [
+          -76.1,
+          3
+         ],
+         [
+          -75.35,
+          4.8
+         ],
+         [
+          -75.3,
+          6.8
+         ]
+        ]
+       },
+       {
+        "pts": [
+         [
+          -76.4,
+          1.8
+         ],
+         [
+          -75,
+          3.2
+         ],
+         [
+          -73.9,
+          4.9
+         ],
+         [
+          -72.9,
+          6.6
+         ],
+         [
+          -73,
+          8.6
+         ]
+        ]
+       },
+       {
+        "pts": [
+         [
+          -74,
+          10.8
+         ],
+         [
+          -73.2,
+          10.8
+         ]
+        ]
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Geography of Colombia' · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "passport",
+     "title": "Think of a fork",
+     "body": "Near the border with Ecuador, the single Andes chain divides into three.",
+     "fields": {
+      "familiar": "A fork",
+      "concept": "How the Andes split",
+      "pairs": [
+       {
+        "familiar": "The handle",
+        "real": "One Andes chain in the south"
+       },
+       {
+        "familiar": "Three prongs",
+        "real": "Western, Central and Eastern ranges"
+       },
+       {
+        "familiar": "Gaps between prongs",
+        "real": "The Cauca and Magdalena river valleys"
+       }
+      ],
+      "where_it_breaks": "A fork's prongs match. The Central range is the highest and the Western range is the lowest."
+     },
+     "art": "fork",
+     "source": "Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Snow above a tropical beach",
+     "body": "The Sierra Nevada de Santa Marta is the highest coastal mountain range in the world. Its top peaks are about 5,700 m high, with a small permanent snow cap, and only about 42 km from the Caribbean.",
+     "fields": {
+      "value": "42",
+      "unit": "km",
+      "context": "from Caribbean beach to snowy peaks"
+     },
+     "art": "andes",
+     "source": "NASA Earth Observatory, 'Sierra Nevada de Santa Marta' · Wikipedia, 'Sierra Nevada de Santa Marta'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Mountains make short trips long",
+     "body": "Bogotá and Medellín are about 245 km apart in a straight line. By road it is around 415 km. The bus takes roughly 9 to 11 hours. The flight takes about one.",
+     "fields": {
+      "caption": "245 km by air, 415 km by road"
+     },
+     "art": "bus",
+     "source": "Hostelworld and Gecko Routes, Bogotá to Medellín guides · Kayak",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-where-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Five days, two cities",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "You have five days for Bogotá and Medellín. How do you get from one to the other?",
+      "options": [
+       "Daytime bus: it looks close on the map",
+       "Rent a car and do it in an afternoon",
+       "Fly"
+      ],
+      "correct": 2,
+      "reveal": "Flying makes sense here: about 1 hour in the air instead of 9 to 11 on a mountain road. With more time, the bus is the cheaper, scenic option."
+     },
+     "art": "plane",
+     "source": "Hostelworld and Gecko Routes, Bogotá to Medellín guides",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-where-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "A bird superpower",
+     "body": "All those heights and climates create many habitats. Colombia ranks first in the world for bird species and for orchids.",
+     "fields": {
+      "value": "1,800+",
+      "unit": "",
+      "context": "bird species, more than any other country"
+     },
+     "art": "parrot",
+     "source": "Convention on Biological Diversity, Colombia country profile · Wikipedia, 'Fauna of Colombia'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-where-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "How much is Amazon?",
+     "body": "",
+     "fields": {
+      "question": "How much of Colombia's mainland is in the Amazon region?",
+      "unit": "%",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "answer": 42,
+      "explanation": "About 42%, in the south and southeast. Estimates differ a little depending on how the region is drawn."
+     },
+     "art": null,
+     "source": "SINCHI Amazon research institute · Universidad Nacional de Colombia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-where-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Recall: the coasts",
+     "body": "",
+     "fields": {
+      "question": "What makes Colombia unique in South America?",
+      "options": [
+       "It has no mountains",
+       "It has both a Caribbean and a Pacific coast",
+       "It has the longest border with Chile"
+      ],
+      "correct": 1,
+      "explanation": "No other South American country touches both the Caribbean and the Pacific.",
+      "recall_of": "co-where-01"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-where-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "One country, many Colombias",
+     "body": "Geography is the reason the food, music and weather change so much from place to place.",
+     "fields": {
+      "chain": [
+       "Colombia touches two seas",
+       "The Andes split into three ranges",
+       "Mountains cut regions off from each other",
+       "Each region grew its own way of life"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-where-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Next: Why is it spring in Medellín and cold in Bogotá?",
+     "body": "Same country, same day, very different jacket.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "co-altitude",
+   "n": 2,
+   "title": "Why is it spring in Medellín and cold in Bogotá?",
+   "hook": "Here, you change season by going up or down.",
+   "explain": "Near the equator, altitude decides the temperature, not the time of year.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "co-altitude-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Why is it spring in Medellín and cold in Bogotá?",
+     "body": "Forget summer and winter. The number that matters is meters above the sea.",
+     "fields": {
+      "hook": "Here, you change season by going up or down."
+     },
+     "art": "floors",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-altitude-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Same day, two climates",
+     "body": "Neither city is having a strange day. These are normal averages for each place, all year round.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "Cartagena, at sea level",
+        "value": "About 27.5 °C on average"
+       },
+       {
+        "label": "Bogotá, about 2,600 m up",
+        "value": "About 14 °C on average"
+       }
+      ]
+     },
+     "art": null,
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia' · weather-and-climate.com",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-altitude-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "No four seasons here",
+     "body": "Colombia lies on the equator, so the sun is strong all year. Temperatures barely change from month to month, and there is no summer or winter like further north or south.",
+     "fields": {
+      "caption": "The equator crosses the south of Colombia"
+     },
+     "art": "globe",
+     "source": "Weather Atlas, 'Colombia climate' · Map data: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-altitude-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "atlas",
+     "title": "A mountain with floors",
+     "body": "Colombians call these bands pisos térmicos: thermal floors. The exact limits differ a little between sources.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Hot land: below 1,000 m, above 24 °C",
+        "x": 50,
+        "y": 86
+       },
+       {
+        "text": "Mild land: 1,000 to 2,000 m, about 17 to 24 °C",
+        "x": 50,
+        "y": 60
+       },
+       {
+        "text": "Cold land: 2,000 to 3,000 m, about 12 to 17 °C",
+        "x": 50,
+        "y": 37
+       },
+       {
+        "text": "Páramo and snow: higher still",
+        "x": 52,
+        "y": 15
+       }
+      ]
+     },
+     "art": "floors",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-altitude-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "The rule of thumb",
+     "body": "Climb 1,000 meters and the air is about 6 °C cooler. It works in any season, so you can estimate the weather from the altitude alone.",
+     "fields": {
+      "value": "6",
+      "unit": "°C cooler",
+      "context": "for every 1,000 m you climb"
+     },
+     "art": "thermometer",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-altitude-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "passport",
+     "title": "Think of a tall building",
+     "body": "Moving between Colombian cities is like taking an elevator.",
+     "fields": {
+      "familiar": "A tall building",
+      "concept": "Thermal floors",
+      "pairs": [
+       {
+        "familiar": "Ground floor",
+        "real": "Hot Caribbean coast"
+       },
+       {
+        "familiar": "Middle floors",
+        "real": "Mild Medellín and coffee country"
+       },
+       {
+        "familiar": "Top floors",
+        "real": "Cool Bogotá"
+       }
+      ],
+      "where_it_breaks": "A building has clear lines between floors. On a mountain, the change is gradual."
+     },
+     "art": "building",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-altitude-06",
+     "order": 6,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Quick check: what sets the temperature?",
+     "body": "",
+     "fields": {
+      "question": "What tells you most about a Colombian town's temperature?",
+      "options": [
+       "The month",
+       "Its distance from Bogotá",
+       "Its altitude"
+      ],
+      "correct": 2,
+      "explanation": "Altitude. The month matters more for rain than for heat."
+     },
+     "art": null,
+     "source": "colombia.travel, 'Weather'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-altitude-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Three cities, three jackets",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Cartagena",
+        "lon": -75.5,
+        "lat": 10.4,
+        "text": "Sea level, about 27.5 °C. Light clothes."
+       },
+       {
+        "name": "Medellín",
+        "lon": -75.57,
+        "lat": 6.24,
+        "text": "About 1,500 m, about 22 °C. Its nickname: City of Eternal Spring."
+       },
+       {
+        "name": "Bogotá",
+        "lon": -74.07,
+        "lat": 4.71,
+        "text": "About 2,600 m, about 14 °C. Bring a jacket."
+       }
+      ],
+      "eyebrow": "Average temperatures"
+     },
+     "art": null,
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia' · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-altitude-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "How much cooler?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You leave Medellín (about 1,500 m) for Bogotá (about 2,600 m). Using the 6 °C rule, how much cooler should it be?",
+      "options": [
+       "About 1 °C",
+       "About 7 °C",
+       "About 15 °C"
+      ],
+      "correct": 1,
+      "reveal": "About 1,100 m higher × 6 °C per 1,000 m is roughly 7 °C. The real averages, 22 and 14 °C, differ by about 8. A good estimate!"
+     },
+     "art": "thermometer",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-altitude-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Coffee loves the middle floors",
+     "body": "Coffee grows on mild mountain slopes. The land is too steep for big machines, so farmers pick the ripe fruit by hand. Many areas get two harvests a year.",
+     "fields": {
+      "caption": "Ripe coffee fruit, picked by hand"
+     },
+     "art": "coffee",
+     "source": "Knowledge at Wharton on Colombian coffee · colombia.travel, 'Coffee regions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-altitude-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "navy",
+     "title": "Remember the three ranges?",
+     "body": "This is why regions close together on the map can feel like different countries.",
+     "fields": {
+      "from": "Lesson 1",
+      "then": "The Andes split into three ranges with deep valleys.",
+      "now": "Each slope has hot, mild and cold land stacked on top of each other."
+     },
+     "art": "andes",
+     "source": "Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "co-altitude-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Seasons mean rain, not heat",
+     "body": "This pattern fits the Andes best. The Caribbean coast has one long wet season, and the Amazon follows its own calendar.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "Usually drier",
+        "value": "December to March, and July to August"
+       },
+       {
+        "label": "Usually wetter",
+        "value": "April to May, and October to November"
+       }
+      ]
+     },
+     "art": null,
+     "source": "colombia.travel, 'Weather' · Remitly, 'Weather in Colombia'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-altitude-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "One bag, three cities",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "You fly to Cartagena, Medellín and Bogotá in one trip. What do you pack?",
+      "options": [
+       "Layers: light clothes, plus a jacket and something for rain",
+       "Only beach clothes: it is the tropics",
+       "A heavy winter coat"
+      ],
+      "correct": 0,
+      "reveal": "Layers. You will meet about 27 °C, 22 °C and 14 °C in one trip, and the mountains can be rainy. A heavy coat is too much."
+     },
+     "art": "passport",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-altitude-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "Your turn: a mountain town",
+     "body": "",
+     "fields": {
+      "question": "A town sits at 2,000 m. Sea level is 28 °C. With the 6 °C rule, how warm is the town?",
+      "unit": "°C",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "answer": 16,
+      "explanation": "2,000 m × 6 °C per 1,000 m is 12 °C cooler. 28 − 12 = 16 °C."
+     },
+     "art": null,
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-altitude-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Read the altitude, know the weather",
+     "body": "You can now guess the weather in any Colombian town with one number.",
+     "fields": {
+      "chain": [
+       "Colombia lies on the equator",
+       "So the month hardly changes the heat",
+       "Height does: about 6 °C per 1,000 m",
+       "Check the altitude before you pack"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-altitude-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Next: How did Colombia become Colombia?",
+     "body": "A golden king, a flower vase and a country that split apart.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "co-history",
+   "n": 3,
+   "title": "How did Colombia become Colombia?",
+   "hook": "A golden king, a flower vase and a country that split apart.",
+   "explain": "Indigenous nations, Spanish rule, independence and separation shaped the country.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "co-history-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "How did Colombia become Colombia?",
+     "body": "Five centuries in a few minutes, starting with the people who were already there.",
+     "fields": {
+      "hook": "A golden king, a flower vase and a country that split apart."
+     },
+     "art": "raft",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-history-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "The people of the highlands",
+     "body": "Long before the Spanish came, the Muisca lived in the highlands around today's Bogotá. The city's name comes from Bacatá, their main settlement there. This small golden raft is in the Gold Museum in Bogotá.",
+     "fields": {
+      "caption": "The Muisca raft, found in 1969"
+     },
+     "art": "raft",
+     "source": "Wikipedia, 'Muisca raft' · Wikipedia, 'Bogotá'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-history-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "El Dorado was not a city",
+     "body": "In accounts of the ritual, a new ruler was covered in gold dust and floated out on a raft while gold was thrown into the lake. Experts still debate the details.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "El Dorado was a lost city of gold."
+       },
+       {
+        "label": "Fact",
+        "value": "The name first meant a person: \"the golden one\", a Muisca ruler."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'El Dorado' · Wikipedia, 'Muisca raft'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-history-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Quick check: the golden one",
+     "body": "",
+     "fields": {
+      "question": "What did \"El Dorado\" first describe?",
+      "options": [
+       "A gold mine",
+       "A ruler covered in gold",
+       "A Spanish ship"
+      ],
+      "correct": 1,
+      "explanation": "A ruler. The story of a golden city grew later."
+     },
+     "art": null,
+     "source": "Wikipedia, 'El Dorado'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-history-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Four places in the story",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Santa Marta",
+        "lon": -74.2,
+        "lat": 11.24,
+        "text": "Founded in 1525. Colombia's oldest surviving Spanish city."
+       },
+       {
+        "name": "Bogotá",
+        "lon": -74.07,
+        "lat": 4.71,
+        "text": "Founded by the Spanish in 1538, on Muisca land."
+       },
+       {
+        "name": "San Basilio de Palenque",
+        "lon": -75.2,
+        "lat": 10.1,
+        "text": "Home of Palenquero, a creole language you will meet next."
+       },
+       {
+        "name": "Panama",
+        "lon": -79.52,
+        "lat": 8.98,
+        "text": "Once part of the same country. Keep it in mind."
+       }
+      ],
+      "eyebrow": "Tap through history"
+     },
+     "art": null,
+     "source": "City of Santa Marta, history page · Wikipedia, 'Bogotá' and 'Palenquero' · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-history-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "The town that freed itself",
+     "body": "People who escaped slavery built their own fortified communities, called palenques. San Basilio de Palenque is the famous one. Its language, Palenquero, mixes Spanish with African languages and is still spoken today.",
+     "fields": {
+      "caption": "A language born from freedom"
+     },
+     "art": "speech",
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "co-history-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "passport",
+     "title": "Road to independence",
+     "body": "Independence was declared in 1810, but winning it took nine more years.",
+     "fields": {
+      "events": [
+       {
+        "date": "1525",
+        "event": "The Spanish found Santa Marta"
+       },
+       {
+        "date": "1538",
+        "event": "The Spanish found Bogotá"
+       },
+       {
+        "date": "1810",
+        "event": "20 July: Bogotá forms its own government"
+       },
+       {
+        "date": "1819",
+        "event": "Bolívar wins at Boyacá"
+       }
+      ]
+     },
+     "art": null,
+     "source": "City of Santa Marta · Wikipedia, 'Colombian War of Independence' · Wikipedia, 'Timeline of Colombian history'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-history-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "A revolution and a flower vase",
+     "body": "On 20 July 1810, a group asked the Spanish merchant José González Llorente to lend them a vase. He refused, a fight broke out, and it grew into a revolt. What is left of the object is in a Bogotá museum, though historians debate if it was really a vase.",
+     "fields": {
+      "caption": "The most famous vase in Colombia"
+     },
+     "art": "vase",
+     "source": "Museo de la Independencia, via Google Arts & Culture · colombia.travel",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-history-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Spot the mistake: Independence Day",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "\"Colombia's Independence Day marks the battle that finally beat Spain.\" What is wrong?",
+      "options": [
+       "It marks 20 July 1810, when it began, not the 1819 victory",
+       "Nothing, that is right",
+       "Colombia was never a Spanish colony"
+      ],
+      "correct": 0,
+      "reveal": "Independence Day is 20 July, for the events of 1810. The decisive battle, Boyacá, came in 1819."
+     },
+     "art": "vase",
+     "source": "Wikipedia, 'Colombian War of Independence'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-history-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "atlas",
+     "title": "One big country falls apart",
+     "body": "All of this happened in about twelve years.",
+     "fields": {
+      "steps": [
+       {
+        "label": "1819",
+        "text": "Bolívar founds a large republic, now called Gran Colombia."
+       },
+       {
+        "label": "Four in one",
+        "text": "It covers today's Colombia, Venezuela, Ecuador and Panama."
+       },
+       {
+        "label": "1830 to 1831",
+        "text": "It breaks apart. Colombia and Panama stay together."
+       }
+      ]
+     },
+     "art": "scroll",
+     "source": "Wikipedia, 'Gran Colombia' · Michigan State University globalEDGE, 'Colombia: History'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-history-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "When did Panama leave?",
+     "body": "",
+     "fields": {
+      "question": "In which year did Panama separate from Colombia?",
+      "unit": "",
+      "min": 1830,
+      "max": 1950,
+      "step": 1,
+      "answer": 1903,
+      "explanation": "1903. The new country then gave the United States control of the zone for the Panama Canal. Colombia only recognized Panama in 1909."
+     },
+     "art": null,
+     "source": "Wikipedia, 'History of Panama (1821–1903)'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-history-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "navy",
+     "title": "Mountains again",
+     "body": "Local loyalties are still strong. Ask someone where they are from and you will often hear a region first.",
+     "fields": {
+      "from": "Lesson 1",
+      "then": "Three ranges and thick forest cut regions off from each other.",
+      "now": "That made one big country hard to hold together."
+     },
+     "art": "andes",
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "co-history-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Recall: what changes with height?",
+     "body": "",
+     "fields": {
+      "question": "Bogotá was founded high in the Andes. What does that mean for its weather?",
+      "options": [
+       "Hot all year",
+       "Snow every winter",
+       "Cool all year"
+      ],
+      "correct": 2,
+      "explanation": "About 2,600 m up means about 14 °C, all year round.",
+      "recall_of": "co-altitude-01"
+     },
+     "art": null,
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-history-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "From many peoples to one country",
+     "body": "Colombia did not start with Spain, and its borders were not final until the 20th century.",
+     "fields": {
+      "chain": [
+       "Muisca and many other peoples",
+       "Spanish cities from 1525",
+       "Independence: 1810 to 1819",
+       "Gran Colombia splits by 1831",
+       "Panama leaves in 1903"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-history-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Next: What happened in the conflict?",
+     "body": "The part of the story most people only know from TV.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "co-conflict",
+   "n": 4,
+   "title": "What happened in the conflict, and what's it like now?",
+   "hook": "Most people know the TV version. The real story is longer.",
+   "explain": "A decades-long war with many sides, a 2016 peace deal, and violence that continues in some regions.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "co-conflict-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "What happened in the conflict, and what's it like now?",
+     "body": "This lesson talks about war and its victims. It is short and factual.",
+     "fields": {
+      "hook": "Most people know the TV version. The real story is longer."
+     },
+     "art": "candle",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-conflict-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "The TV version leaves a lot out",
+     "body": "Drug money fueled the war, but the war began before the famous cartels and went on after them.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "What TV shows",
+        "value": "A few drug lords in the 1980s and 90s"
+       },
+       {
+        "label": "What happened",
+        "value": "Decades of war between guerrillas, paramilitaries and the state"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Colombia Truth Commission, Final Report (2022) · Wikipedia, 'Colombian conflict'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-conflict-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "passport",
+     "title": "How it started",
+     "body": "Accounts differ on some dates: the FARC took its name between 1964 and 1966.",
+     "fields": {
+      "events": [
+       {
+        "date": "1948",
+        "event": "Popular leader Jorge Eliécer Gaitán is murdered"
+       },
+       {
+        "date": "1948–58",
+        "event": "La Violencia: about 200,000 die"
+       },
+       {
+        "date": "1958",
+        "event": "The two big parties agree to share power"
+       },
+       {
+        "date": "1964",
+        "event": "Guerrilla groups FARC and ELN take shape"
+       }
+      ]
+     },
+     "art": null,
+     "source": "VOA, 'How Colombia's conflict evolved' · Wikipedia, 'Colombian conflict' · Stanford Mapping Militants, 'ELN'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-conflict-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "The human cost",
+     "body": "The Truth Commission counted at least 450,664 people killed between 1985 and 2018. It found that about eight in ten were civilians.",
+     "fields": {
+      "value": "450,664",
+      "unit": "people",
+      "context": "killed, at the very least"
+     },
+     "art": null,
+     "source": "Colombia Truth Commission, Final Report (2022), as reported by Al Jazeera and ABColombia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-conflict-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "atlas",
+     "title": "Who did the killing?",
+     "body": "No side was innocent, and most victims were not fighters. For the rest, the responsible group is other or unknown.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Paramilitaries: about 45%",
+        "text": "Armed groups that fought the guerrillas"
+       },
+       {
+        "label": "Guerrillas: about 27%",
+        "text": "FARC, ELN and others"
+       },
+       {
+        "label": "State agents: about 12%",
+        "text": "Including civilians killed and passed off as fighters"
+       }
+      ]
+     },
+     "art": "scroll",
+     "source": "Colombia Truth Commission, Final Report (2022), as reported by Statista and ABColombia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-conflict-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Quick check: the victims",
+     "body": "",
+     "fields": {
+      "question": "Who were most of the people killed?",
+      "options": [
+       "Drug traffickers",
+       "Civilians",
+       "Soldiers"
+      ],
+      "correct": 1,
+      "explanation": "Civilians: about eight in ten, according to the Truth Commission."
+     },
+     "art": null,
+     "source": "Colombia Truth Commission, Final Report (2022)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-conflict-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Forced to leave home",
+     "body": "Millions of people had to leave their homes and land because of the war, often for the edges of bigger cities. Many families you meet carry this story.",
+     "fields": {
+      "value": "7.7",
+      "unit": "million",
+      "context": "people displaced, 1985 to 2019"
+     },
+     "art": "bus",
+     "source": "Colombia Truth Commission, Final Report (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-conflict-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "atlas",
+     "title": "The 2016 peace deal",
+     "body": "President Juan Manuel Santos won the Nobel Peace Prize that same October.",
+     "fields": {
+      "steps": [
+       {
+        "label": "The deal",
+        "text": "The government and the FARC agree to end their war."
+       },
+       {
+        "label": "2 October: the vote",
+        "text": "Voters reject it, 50.2% to 49.8%."
+       },
+       {
+        "label": "November: a new version",
+        "text": "A revised deal is signed, and Congress approves it."
+       }
+      ]
+     },
+     "art": "scroll",
+     "source": "Wikipedia, 'Colombian conflict'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-conflict-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Is the war over?",
+     "body": "The 2016 deal ended the war with one group. The UN says armed violence affected more than 2.6 million people between January and November 2026.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Peace came everywhere in 2016."
+       },
+       {
+        "label": "Fact",
+        "value": "The ELN, FARC dissidents and the Clan del Golfo are still active in some regions."
+       }
+      ]
+     },
+     "art": null,
+     "source": "UN figures, via Colombia One (24 Dec 2026) · WOLA (2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-conflict-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Medellín then and now",
+     "body": "In 1991 it was one of the most violent cities in the world. In 2024 it had its lowest number of murders since 1976.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "1991",
+        "value": "6,809 murders"
+       },
+       {
+        "label": "2024",
+        "value": "310 murders"
+       }
+      ]
+     },
+     "art": null,
+     "source": "El Colombiano · City of Medellín",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-conflict-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "A cable car as a bus line",
+     "body": "In 2004 Medellín opened a cable car linked to its metro. It was a pioneer of cable cars as everyday city transport, and it connected steep, poor neighborhoods to the rest of the city.",
+     "fields": {
+      "caption": "Metrocable, Line K"
+     },
+     "art": "cablecar",
+     "source": "World Resources Institute, 'In Medellín, Metrocable Connects People' · Wikipedia, 'Metrocable (Medellín)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-conflict-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "A first conversation",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "You meet someone from Medellín. What is a good way to start?",
+      "options": [
+       "A Pablo Escobar joke",
+       "\"Is it still dangerous here?\"",
+       "\"What do you love most about your city?\""
+      ],
+      "correct": 2,
+      "reveal": "Ask about their city. Many families lost people in those years, so a drug-lord joke can hurt. If they want to talk about the past, listen."
+     },
+     "art": "speech",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-conflict-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Recall: where people live",
+     "body": "",
+     "fields": {
+      "question": "Where do most Colombians live?",
+      "options": [
+       "In the Andean highlands and on the Caribbean coast",
+       "In the Amazon",
+       "On the Pacific coast"
+      ],
+      "correct": 0,
+      "explanation": "The highlands and the Caribbean coast, as you saw in lesson 1.",
+      "recall_of": "co-where-04"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-conflict-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Longer, and closer, than on TV",
+     "body": "Knowing this helps you listen better, and read the news with more care.",
+     "fields": {
+      "chain": [
+       "Political violence from 1948",
+       "Guerrillas, paramilitaries and the state",
+       "At least 450,664 killed, mostly civilians",
+       "A peace deal with the FARC in 2016",
+       "Violence continues in some regions"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-conflict-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Next: What do people eat, dance to and celebrate?",
+     "body": "Corn, coffee, drums and a very big carnival.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ],
+   "quiet": true
+  },
+  {
+   "id": "co-culture",
+   "n": 5,
+   "title": "What do people eat, dance to and celebrate?",
+   "hook": "Every region has its own plate and its own rhythm.",
+   "explain": "Regional food and music grew from Indigenous, African and Spanish roots.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "co-culture-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "What do people eat, dance to and celebrate?",
+     "body": "Arrive hungry. Stay for the drums.",
+     "fields": {
+      "hook": "Every region has its own plate and its own rhythm."
+     },
+     "art": "arepa",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-culture-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Start with the arepa",
+     "body": "A flat, round corn cake, and one of the oldest cooked foods in Colombia. Its name is thought to come from an Indigenous word for corn. You will meet many regional versions.",
+     "fields": {
+      "caption": "Corn, shaped and grilled"
+     },
+     "art": "arepa",
+     "source": "Wikipedia, 'Colombian cuisine'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-culture-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Eat and dance around the map",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Bogotá: ajiaco",
+        "lon": -74.07,
+        "lat": 4.71,
+        "text": "Chicken soup with three kinds of potato, corn and the herb guascas."
+       },
+       {
+        "name": "Coffee region",
+        "lon": -75.69,
+        "lat": 4.75,
+        "text": "A coffee landscape on the UNESCO World Heritage List since 2011."
+       },
+       {
+        "name": "Medellín: bandeja paisa",
+        "lon": -75.57,
+        "lat": 6.3,
+        "text": "A huge plate of beans, rice, meat, egg, avocado and more."
+       },
+       {
+        "name": "Barranquilla",
+        "lon": -74.8,
+        "lat": 10.96,
+        "text": "Home of Colombia's biggest carnival."
+       },
+       {
+        "name": "Valledupar: vallenato",
+        "lon": -73.25,
+        "lat": 10.46,
+        "text": "Accordion music from the Caribbean lowlands."
+       }
+      ],
+      "eyebrow": "Five flavors"
+     },
+     "art": null,
+     "source": "Lonely Planet, 'What to eat in Colombia' · UNESCO · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Ajiaco, a soup for cold days",
+     "body": "Three local potatoes do different jobs: pastusa makes it thick, sabanera holds its shape and the small yellow criolla adds sweetness. Guascas, a local herb, gives the special taste.",
+     "fields": {
+      "caption": "Bogotá's favorite bowl"
+     },
+     "art": "soup",
+     "source": "Lonely Planet, 'What to eat in Colombia' · Voyageurs du Monde",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Quick check: what is in ajiaco?",
+     "body": "",
+     "fields": {
+      "question": "What makes ajiaco special?",
+      "options": [
+       "Coconut and fish",
+       "Three kinds of potato and guascas",
+       "Ten different beans"
+      ],
+      "correct": 1,
+      "explanation": "Three potatoes, chicken, corn and the herb guascas. A warm soup makes sense in a city at 14 °C."
+     },
+     "art": null,
+     "source": "Lonely Planet, 'What to eat in Colombia'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-culture-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "A coffee giant",
+     "body": "Colombia usually ranks third in the world for coffee, behind Brazil and Vietnam. It is known for arabica, the milder kind of bean.",
+     "fields": {
+      "value": "3rd",
+      "unit": "",
+      "context": "largest coffee producer in the world"
+     },
+     "art": "coffee",
+     "source": "Wikipedia, 'Coffee production in Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "atlas",
+     "title": "Cumbia has three roots",
+     "body": "Cumbia comes from the Caribbean coast. In its sound you can hear the peoples who met there.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Drums, of African origin",
+        "x": 50,
+        "y": 60
+       },
+       {
+        "text": "Gaita flutes, of Indigenous origin",
+        "x": 29,
+        "y": 22
+       },
+       {
+        "text": "Verses shaped by Spanish poetry",
+        "x": 73,
+        "y": 16
+       }
+      ]
+     },
+     "art": "cumbia",
+     "source": "NPR, 'Cumbia in Colombia' · Wikipedia, 'Cumbia (Colombia)'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-culture-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "passport",
+     "title": "Think of a braid",
+     "body": "You cannot pull out one strand and still have cumbia.",
+     "fields": {
+      "familiar": "A braid",
+      "concept": "Cumbia",
+      "pairs": [
+       {
+        "familiar": "First strand",
+        "real": "African drums"
+       },
+       {
+        "familiar": "Second strand",
+        "real": "Indigenous flutes"
+       },
+       {
+        "familiar": "Third strand",
+        "real": "Spanish verses"
+       }
+      ],
+      "where_it_breaks": "Strands in a braid stay separate and equal. In music they changed each other, and they met under colonial rule and slavery."
+     },
+     "art": "braid",
+     "source": "NPR, 'Cumbia in Colombia'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Vallenato: three instruments",
+     "body": "An accordion, a small hand drum called caja and a scraper called guacharaca. In 2015 UNESCO listed traditional vallenato as heritage in need of urgent protection.",
+     "fields": {
+      "caption": "Accordion, caja, guacharaca"
+     },
+     "art": "accordion",
+     "source": "UNESCO Intangible Cultural Heritage, Vallenato (2015)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Try it yourself: find the three roots",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Play a traditional cumbia with gaitas. Which sound do you think carries the melody?",
+      "options": [
+       "The gaita flutes",
+       "The drums",
+       "The maracas"
+      ],
+      "correct": 0,
+      "reveal": "The gaitas play the melody while the drums keep the pulse. Listen again and follow one instrument at a time.",
+      "materials": [
+       "Any music app",
+       "Three minutes"
+      ],
+      "steps": [
+       "Search for \"gaita cumbia\"",
+       "First follow only the drums",
+       "Then follow only the flutes"
+      ],
+      "check_in": "Can you hear each one now?"
+     },
+     "art": "drum",
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-culture-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Four days of carnival",
+     "body": "The Carnival of Barranquilla fills the four days before Lent with dance, masks and drums. UNESCO lists it as heritage of humanity.",
+     "fields": {
+      "caption": "Barranquilla, before Lent"
+     },
+     "art": "mask",
+     "source": "UNESCO Intangible Cultural Heritage, Carnival of Barranquilla",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "co-culture-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Flowers on their backs",
+     "body": "In August, Medellín holds the Feria de las Flores. Its stars are the silleteros: flower farmers who parade with huge flower displays on their backs. The fair goes back to 1957.",
+     "fields": {
+      "caption": "A silletero display"
+     },
+     "art": "flowers",
+     "source": "City of Medellín, Feria de las Flores",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "A writer from the Caribbean",
+     "body": "Gabriel García Márquez was born in Aracataca, near the coast. He won the Nobel Prize in Literature in 1982 for stories where the fantastic and the real live side by side.",
+     "fields": {
+      "caption": "Nobel Prize, 1982"
+     },
+     "art": "book",
+     "source": "NobelPrize.org, Literature 1982",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-culture-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "navy",
+     "title": "Why does the food change so much?",
+     "body": "Hot, mild and cold land grow different things, so each region cooks differently.",
+     "fields": {
+      "from": "Lesson 2",
+      "then": "Height decides the temperature.",
+      "now": "It also shapes the plate: highland potatoes in Bogotá, coffee on the mild slopes."
+     },
+     "art": "floors",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "co-culture-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Recall: coffee country",
+     "body": "",
+     "fields": {
+      "question": "Why does coffee grow well on the mild mountain slopes?",
+      "options": [
+       "They are the coldest places",
+       "They are flat",
+       "They have the mild climate of the middle floors"
+      ],
+      "correct": 2,
+      "explanation": "Coffee likes the mild middle floors. The slopes are steep, which is why it is picked by hand.",
+      "recall_of": "co-altitude-09"
+     },
+     "art": null,
+     "source": "colombia.travel, 'Coffee regions'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-culture-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Taste and rhythm come from place",
+     "body": "Ask what people eat and dance to where they grew up. You will get a great answer.",
+     "fields": {
+      "chain": [
+       "Mountains created separate regions",
+       "Each has its own climate and crops",
+       "Indigenous, African and Spanish roots mixed",
+       "So every region has its own plate and rhythm"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-culture-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Next: What should you know before you go?",
+     "body": "Height, health, safety, money and the words that help.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "co-travel",
+   "n": 6,
+   "title": "What should you know before you go?",
+   "hook": "A little preparation makes the trip easier, and safer.",
+   "explain": "Altitude, health, safety, money and a few phrases to use on day one.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "co-travel-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "What should you know before you go?",
+     "body": "Rules and safety change. Each tip shows when it was checked, so look at official advice again before you book.",
+     "fields": {
+      "hook": "A little preparation makes the trip easier, and safer."
+     },
+     "art": "passport",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-travel-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Your first days in Bogotá",
+     "body": "Bogotá is about 2,600 m up. Headache, tiredness and nausea can start 2 to 12 hours after you arrive.",
+     "fields": {
+      "topic": "altitude",
+      "dos": [
+       "Take the first two days slowly",
+       "Go to a lower place if you feel worse while resting"
+      ],
+      "donts": [
+       "Drink alcohol in the first 48 hours",
+       "Do hard exercise in the first 48 hours"
+      ],
+      "checked_on": "25 Dec 2026",
+      "links": [
+       {
+        "label": "CDC: high altitudes",
+        "url": "https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes"
+       }
+      ]
+     },
+     "art": null,
+     "source": "CDC Yellow Book, 'High-Altitude Travel and Altitude Illness'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Getting in",
+     "body": "Many passports get up to 90 days without a visa. Check-Mig opens 72 hours before your flight. It seems to be optional, but some airlines ask for it.",
+     "fields": {
+      "topic": "entry rules",
+      "dos": [
+       "Check the visa rule for your own passport",
+       "Fill in Check-Mig on the official site: it is free"
+      ],
+      "donts": [
+       "Pay a website to fill in Check-Mig for you",
+       "Assume last year's rules still apply"
+      ],
+      "checked_on": "25 Dec 2026",
+      "links": [
+       {
+        "label": "Migración Colombia",
+        "url": "https://www.migracioncolombia.gov.co"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Vaccines and water",
+     "body": "Arriving from Brazil, Angola, Uganda or DR Congo? You need a yellow fever certificate. UK advice calls tap water safe only in Bogotá.",
+     "fields": {
+      "topic": "health",
+      "dos": [
+       "Ask a clinic about yellow fever: it is advised for most areas below 2,300 m",
+       "Drink bottled or filtered water on the coast and in the countryside"
+      ],
+      "donts": [
+       "Leave the vaccine to the last minute: the certificate counts after 10 days",
+       "Take ice in drinks if you are unsure of the water"
+      ],
+      "checked_on": "25 Dec 2026",
+      "links": [
+       {
+        "label": "TravelHealthPro",
+        "url": "https://travelhealthpro.org.uk/countries/colombia"
+       },
+       {
+        "label": "GOV.UK health",
+        "url": "https://www.gov.uk/foreign-travel-advice/colombia/health"
+       }
+      ]
+     },
+     "art": null,
+     "source": "TravelHealthPro (UK), Colombia · GOV.UK travel advice, Colombia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Quick check: first night in Bogotá",
+     "body": "",
+     "fields": {
+      "question": "You land in Bogotá from sea level. What is the best plan for tonight?",
+      "options": [
+       "A long run",
+       "A walk, water and an early night",
+       "Salsa and cocktails"
+      ],
+      "correct": 1,
+      "explanation": "Take it easy. The CDC advises no alcohol or hard exercise for the first 48 hours at this height."
+     },
+     "art": null,
+     "source": "CDC Yellow Book, 'High-Altitude Travel and Altitude Illness'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "co-travel-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Moving around safely",
+     "body": "Criminals sometimes drug people with scopolamine to rob them, and often find them on dating apps.",
+     "fields": {
+      "topic": "safety",
+      "dos": [
+       "Book taxis ahead or by app",
+       "Watch your drink being made and keep it with you",
+       "Call 123 in an emergency (Spanish only)"
+      ],
+      "donts": [
+       "Stop a taxi on the street",
+       "Take drinks or cigarettes from strangers",
+       "Meet a dating app match somewhere private"
+      ],
+      "checked_on": "25 Dec 2026",
+      "links": [
+       {
+        "label": "US advice",
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/colombia.html"
+       },
+       {
+        "label": "UK advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security"
+       }
+      ]
+     },
+     "art": null,
+     "source": "US State Department, Colombia travel advisory · GOV.UK travel advice, Colombia · Government of Canada travel advice, Colombia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "\"Don't give papaya\"",
+     "body": "No dar papaya is a warning Colombians use all the time: do not make yourself an easy target. A phone left on a café table is giving papaya. So is a flashy watch on a dark street.",
+     "fields": {
+      "caption": "No dar papaya"
+     },
+     "art": "papaya",
+     "source": "FluentU and The Culture Trip, Colombian slang guides",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Places to check first",
+     "body": "US advice also says to stay away from the Venezuelan border. For the country as a whole it says \"reconsider travel\". Checked 25 Dec 2026: look again before you go.",
+     "fields": {
+      "pins": [
+       {
+        "name": "Arauca",
+        "lon": -70.76,
+        "lat": 6.9,
+        "text": "\"Do not travel\" in US advice."
+       },
+       {
+        "name": "Norte de Santander",
+        "lon": -72.7,
+        "lat": 8.2,
+        "text": "\"Do not travel\" in US advice. The Catatumbo area is here."
+       },
+       {
+        "name": "Cauca",
+        "lon": -76.9,
+        "lat": 2.4,
+        "text": "\"Do not travel\" in US advice, except the city of Popayán."
+       },
+       {
+        "name": "Valle del Cauca",
+        "lon": -76.5,
+        "lat": 4.0,
+        "text": "\"Do not travel\" in US advice, except the city of Cali."
+       }
+      ],
+      "eyebrow": "Know before you book"
+     },
+     "art": null,
+     "source": "US State Department, Colombia travel advisory (March 2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Your phone is at 4%",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "It is 11 pm in Medellín and your phone is almost dead. A taxi is passing. What do you do?",
+      "options": [
+       "Wave it down",
+       "Walk and look for a charger",
+       "Go back inside and ask the restaurant to book you one"
+      ],
+      "correct": 2,
+      "reveal": "Ask the restaurant to book one. Several governments advise against stopping taxis on the street. Next time, carry a power bank."
+     },
+     "art": "speech",
+     "source": "US State Department, Colombia travel advisory · GOV.UK travel advice, Colombia",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-travel-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Tipping",
+     "body": "Restaurants can suggest a tip, but never more than 10% of the bill.",
+     "fields": {
+      "topic": "money",
+      "dos": [
+       "Expect to be asked if you want to add the tip",
+       "Say yes, no or a different amount: all are fine"
+      ],
+      "donts": [
+       "Feel forced: tipping is voluntary by law",
+       "Add a second tip without checking the bill"
+      ],
+      "checked_on": "25 Dec 2026",
+      "links": []
+     },
+     "art": null,
+     "source": "Colombia, Ley 1935 of 2018",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "phrases",
+     "surface": "passport",
+     "title": "Four phrases you will hear",
+     "body": "Tap a card to see what it means.",
+     "fields": {
+      "lang": "es",
+      "cards": [
+       {
+        "phrase": "¿Qué más?",
+        "say": "keh MAHS",
+        "meaning": "\"How's it going?\" It looks like \"what else?\", but it is a friendly hello."
+       },
+       {
+        "phrase": "Un tinto",
+        "say": "oon TEEN-toh",
+        "meaning": "A small black coffee. In Spain, the same words get you red wine."
+       },
+       {
+        "phrase": "A la orden",
+        "say": "ah lah OR-den",
+        "meaning": "\"At your service\" or \"you're welcome\". You hear it in every shop."
+       },
+       {
+        "phrase": "No dar papaya",
+        "say": "noh dar pah-PAH-yah",
+        "meaning": "\"Don't make yourself an easy target.\""
+       }
+      ]
+     },
+     "art": null,
+     "source": "FluentU, The Culture Trip and StoryLearning, Colombian slang guides",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "phrases",
+     "surface": "passport",
+     "title": "Four phrases you will need",
+     "body": "Say them out loud before you tap.",
+     "fields": {
+      "lang": "es",
+      "cards": [
+       {
+        "phrase": "¿Cuánto cuesta?",
+        "say": "KWAN-toh KWES-tah",
+        "meaning": "How much is it?"
+       },
+       {
+        "phrase": "La cuenta, por favor",
+        "say": "lah KWEN-tah por fah-VOR",
+        "meaning": "The bill, please."
+       },
+       {
+        "phrase": "Sin hielo, por favor",
+        "say": "seen YEH-loh por fah-VOR",
+        "meaning": "No ice, please."
+       },
+       {
+        "phrase": "¿Me pide un taxi, por favor?",
+        "say": "meh PEE-deh oon TAK-see por fah-VOR",
+        "meaning": "Could you call me a taxi, please?"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "co-travel-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "You order \"un tinto\"",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "In Bogotá you ask for \"un tinto\". What arrives?",
+      "options": [
+       "A small black coffee",
+       "A glass of red wine",
+       "A dark beer"
+      ],
+      "correct": 0,
+      "reveal": "Coffee! In Colombia a tinto is a small black coffee."
+     },
+     "art": "tinto",
+     "source": "FluentU, 'Colombian Slang'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-travel-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Recall: pack for height",
+     "body": "",
+     "fields": {
+      "question": "You add a night at 2,600 m to your beach trip. What do you need?",
+      "options": [
+       "Nothing extra",
+       "A warm layer and an easy first day",
+       "Snow boots"
+      ],
+      "correct": 1,
+      "explanation": "Expect about 14 °C, and give your body time to adjust.",
+      "recall_of": "co-altitude-12"
+     },
+     "art": null,
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-travel-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Ready, not worried",
+     "body": "A few habits cover most of what you need. The rest is saying hello.",
+     "fields": {
+      "chain": [
+       "Check official advice and entry rules",
+       "Sort vaccines early",
+       "Go easy on day one in Bogotá",
+       "Book taxis and do not give papaya",
+       "Greet people: ¿Qué más?"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-travel-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Final: Are you ready for Colombia?",
+     "body": "No new facts. Just you and seven travel situations.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "co-final",
+   "n": 7,
+   "title": "Are you ready for Colombia?",
+   "hook": "No new facts. Just you and seven travel situations.",
+   "explain": "Use the whole path to plan, eat, talk and travel well.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "co-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Are you ready for Colombia?",
+     "body": "Seven situations that use everything from the six lessons.",
+     "fields": {
+      "hook": "No new facts. Just you and seven travel situations."
+     },
+     "art": "plane",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "co-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "The two-ocean plan",
+     "body": "",
+     "fields": {
+      "question": "A friend wants to swim in the Caribbean and the Pacific without leaving one South American country. Where should they go?",
+      "options": [
+       "Colombia",
+       "Peru",
+       "Brazil"
+      ],
+      "correct": 0,
+      "explanation": "Colombia is the only one with both coasts.",
+      "recall_of": "co-where-01"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Geography of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "A town you do not know",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You are invited to a wedding in a Colombian town at 2,500 m. It is July. What do you expect?",
+      "options": [
+       "Hot summer weather",
+       "Snow",
+       "A cool day: bring a jacket"
+      ],
+      "correct": 2,
+      "reveal": "The month does not matter much. At 2,500 m, expect roughly 13 °C with the 6 °C rule."
+     },
+     "art": "thermometer",
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "One last estimate",
+     "body": "",
+     "fields": {
+      "question": "Sea level is 28 °C. A coffee farm is at 1,500 m. How warm is it there?",
+      "unit": "°C",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "answer": 19,
+      "explanation": "1,500 m × 6 °C per 1,000 m is 9 °C cooler. 28 − 9 = 19 °C: mild, and good for coffee."
+     },
+     "art": null,
+     "source": "World Bank Climate Knowledge Portal, Colombia · Wikipedia, 'Climate of Colombia'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "The golden city tour",
+     "body": "",
+     "fields": {
+      "question": "A tour promises \"the ruins of the golden city of El Dorado\". What do you know?",
+      "options": [
+       "It is in the Amazon",
+       "El Dorado first meant a golden ruler, not a city",
+       "The Spanish moved it to Bogotá"
+      ],
+      "correct": 1,
+      "explanation": "The name first described a Muisca ruler covered in gold.",
+      "recall_of": "co-history-02"
+     },
+     "art": null,
+     "source": "Wikipedia, 'El Dorado'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend asks: \"So was the war just about Pablo Escobar?\" Which answer is best?",
+      "options": [
+       "Yes, and it ended when he died.",
+       "No, it was a war with Venezuela.",
+       "No. It was a long war between guerrillas, paramilitaries and the state. Drug money fueled it, and most of the dead were civilians."
+      ],
+      "correct": 2,
+      "reveal": "The long answer covers the sides, the drug money and the victims. It also leaves room for what is still going on today."
+     },
+     "art": "speech",
+     "source": "Colombia Truth Commission, Final Report (2022)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Drinks with a new match",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Someone from a dating app invites you to their apartment for drinks on your first night in Bogotá. What do you do?",
+      "options": [
+       "Suggest coffee in a busy café, and keep your drink with you",
+       "Go: they seem nice",
+       "Go, but text a friend first"
+      ],
+      "correct": 0,
+      "reveal": "Meet in a busy public place. Dating apps are a known way to find victims for drugging and robbery. And alcohol on night one at this height is a bad idea anyway."
+     },
+     "art": "tinto",
+     "source": "GOV.UK travel advice, Colombia · CDC Yellow Book, 'High-Altitude Travel and Altitude Illness'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "co-final-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Reading the bill",
+     "body": "",
+     "fields": {
+      "question": "The waiter asks if you want to add the 10% tip. What is true?",
+      "options": [
+       "You must pay it",
+       "It is voluntary: you can say yes, no or choose another amount",
+       "It is a tourist tax"
+      ],
+      "correct": 1,
+      "explanation": "Tipping is voluntary by law, and a suggested tip cannot be more than 10%.",
+      "recall_of": "co-travel-09"
+     },
+     "art": null,
+     "source": "Colombia, Ley 1935 of 2018",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "co-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Colombia in five steps",
+     "body": "If you can explain this chain, you know more than most visitors.",
+     "fields": {
+      "chain": [
+       "Two coasts, three ranges, one Amazon",
+       "Height decides the weather",
+       "Regions grew apart, each with its own culture",
+       "A long war, and a peace still being built",
+       "Travel with respect and a little care"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "co-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "marigold",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": "medal",
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "co-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "navy",
+     "title": "Your knowledge map",
+     "body": "Every idea you met, and the lessons where it came back.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "co-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "atlas",
+     "title": "Where next?",
+     "body": "More countries can follow the same seven steps.",
+     "fields": {
+      "next": [
+       {
+        "title": "Peru",
+        "why": "The Andes again, with a very different story"
+       },
+       {
+        "title": "Panama",
+        "why": "What happened after 1903"
+       },
+       {
+        "title": "Mexico",
+        "why": "Corn, altitude and a much older city"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ]
+}

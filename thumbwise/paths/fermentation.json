@@ -1,0 +1,2914 @@
+{
+ "id": "fermentation",
+ "world": "food-science",
+ "project": null,
+ "title": "Fermentation",
+ "subtitle": "How microbes cook for us",
+ "promise": "After this path you can explain why bread rises, sourdough is sour, yogurt sets, pickles keep, and wine stops at about 15%, and spot the same trick in foods you've never studied.",
+ "rhythm": "One lesson a day: a week to understand fermentation.",
+ "concepts": [
+  {
+   "name": "Yeast",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Fermentation = energy without air",
+   "intro": 2,
+   "reused": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "CO₂ gas",
+   "intro": 1,
+   "reused": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Gluten web",
+   "intro": 1,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Lactic acid bacteria",
+   "intro": 3,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Acid & pH",
+   "intro": 3,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Protein gel",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Salt picks the winners",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Microbe succession",
+   "intro": 3,
+   "reused": [
+    5
+   ]
+  },
+  {
+   "name": "Alcohol tolerance",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Vinegar (acetic acid)",
+   "intro": 3,
+   "reused": [
+    6
+   ]
+  },
+  {
+   "name": "Moulds ferment too",
+   "intro": 7,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "bread-rise",
+   "n": 1,
+   "title": "Why does bread rise?",
+   "hook": "Up to 80% of a loaf is air. Who put it there?",
+   "explain": "Yeast makes gas, gluten traps it, and the oven sets the foam.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bread-rise-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Why does bread rise?",
+     "body": "Up to 80% of a loaf can be empty air. Where does it all come from? 3 chapters, about 6 minutes.",
+     "fields": {
+      "hook": "Your bread can be mostly air. Something alive helped put it there."
+     },
+     "art": "loaf",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bread-rise-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Up to 80% of bread is air",
+     "body": "As much as 80% of a loaf's final volume can be empty air space. All of it sits inside bubbles. So the real question is: how do the bubbles get there?",
+     "fields": {
+      "value": "80",
+      "unit": "%",
+      "context": "of bread's final volume can be empty air"
+     },
+     "art": "crumb",
+     "role": "hook",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "bread-rise-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Look closely: bread is a foam",
+     "body": "The soft inside of bread, the crumb, is made of bubbles with elastic walls. Scientists call bread a foam: a gas held inside a solid, the same kind of material as styrofoam.",
+     "fields": {
+      "image_desc": "Macro photo of a bread slice showing the crumb: many small and large bubbles separated by thin walls. Public-domain or licensed photo.",
+      "caption": "The crumb: bubbles with elastic walls"
+     },
+     "art": "crumb",
+     "source": "Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Bread doesn't need yeast to rise",
+     "body": "Many breads use yeast, but it isn't required. Baking soda or high-pressure aeration can make the gas instead. Even with no yeast at all, air bubbles kneaded into dough help make a fluffy flatbread.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Bread needs yeast to rise."
+       },
+       {
+        "label": "Fact",
+        "value": "Baking soda or high-pressure aeration can also leaven bread."
+       }
+      ]
+     },
+     "art": "loaf",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Your dough is alive",
+     "body": "Yeast is a single-celled fungus. Baker's yeast, Saccharomyces cerevisiae, is the same species used for brewing. People have eaten yeast-raised bread for 6,000 years. Yeast spores float in the air, so the first yeast bread was probably an accident.",
+     "fields": {
+      "image_desc": "Microscope photograph of Saccharomyces cerevisiae (baker's yeast) cells, some budding. Public-domain or licensed image.",
+      "caption": "Baker's yeast under a microscope"
+     },
+     "art": "microscope",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: no yeast, no rise?",
+     "body": "Think about what puts the gas in dough.",
+     "fields": {
+      "question": "Can bread rise without any yeast?",
+      "options": [
+       "Yes",
+       "No"
+      ],
+      "correct": 0,
+      "explanation": "Yes. Baking soda or high-pressure aeration can leaven bread, and even without yeast, kneaded-in air bubbles help make a fluffy flatbread.",
+      "recall_of": "bread-rise-03"
+     },
+     "art": null,
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bread-rise-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Two proteins build a stretchy web",
+     "body": "Wheat flour has two key proteins. Glutenin forms long chains that bond to each other. Gliadin sits between them and lets them slide. Add water, and together they form gluten: an elastic web.",
+     "fields": {
+      "base_diagram": "gluten-network",
+      "labels": [
+       {
+        "text": "Glutenin: long chains",
+        "points_to": "long bonded glutenin strands"
+       },
+       {
+        "text": "Gliadin: lets chains slide",
+        "points_to": "gliadin molecules between the strands"
+       },
+       {
+        "text": "Add water",
+        "points_to": "water around the proteins"
+       },
+       {
+        "text": "Gluten network",
+        "points_to": "the whole connected web"
+       }
+      ]
+     },
+     "art": "gluten",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Gluten'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Glutenin acts like tiny springs",
+     "body": "Glutenin molecules are coiled and kinked. Stretch the dough and they straighten out. Let go, and the dough pulls back to its old shape. That bounce-back is elasticity.",
+     "fields": {
+      "familiar": "A coiled spring",
+      "concept": "Why dough is elastic",
+      "pairs": [
+       {
+        "familiar": "Coiled spring",
+        "real": "Kinked glutenin molecule"
+       },
+       {
+        "familiar": "Pulling it straight",
+        "real": "Stretching the dough"
+       },
+       {
+        "familiar": "Spring snaps back",
+        "real": "Dough pulls back"
+       }
+      ],
+      "where_it_breaks": "Springs are separate objects; glutenin molecules bond into long chains forming one connected network."
+     },
+     "art": "spring",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Kneading does two jobs",
+     "body": "First, it stretches and organises glutenin into an elastic network. Second, it folds in tiny air bubbles. Later, these become starter bubbles that fill up with the yeast's gas.",
+     "fields": {
+      "image_desc": "Photo of hands kneading dough on a floured counter, the dough stretched out mid-push. Public-domain or licensed photo.",
+      "caption": "Kneading: stretch the web, add bubbles"
+     },
+     "art": "dough",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "What yeast actually does",
+     "body": "The yeast's carbon dioxide spreads into the tiny air bubbles made by kneading and enlarges them. The gluten web holds the gas in, so the whole dough rises.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Starch splits",
+        "text": "Flour enzymes break starch into simple sugars"
+       },
+       {
+        "label": "Yeast feeds",
+        "text": "Yeast ferments those simple sugars"
+       },
+       {
+        "label": "Gas out",
+        "text": "Out come alcohol and carbon dioxide"
+       },
+       {
+        "label": "Bubbles grow",
+        "text": "CO2 fills kneaded bubbles; gluten traps it"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "yeast",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Gluten'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Warm dough can double in about an hour",
+     "body": "Proofing is the rest while yeast ferments the dough and makes gas. Set in a warm place, above 75°F, dough takes about 45 to 60 minutes to double in size.",
+     "fields": {
+      "value": "2x",
+      "unit": "its size",
+      "context": "in about 45 to 60 minutes, somewhere warm"
+     },
+     "art": "clock",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-11",
+     "order": 11,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Sugar feeds yeast; salt strengthens gluten",
+     "body": "Yeast can feed on flour's own sugars, but breaking them down takes time. Added sugar is food it can use right away. In small amounts, salt's ions stop glutenin proteins repelling each other, so they pack closer.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Sugar",
+        "value": "Ready food for yeast: speeds up rising"
+       },
+       {
+        "label": "Salt",
+        "value": "A small amount makes the gluten web stronger"
+       }
+      ]
+     },
+     "art": "sugarsalt",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-11b",
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "fridge",
+     "draft": true,
+     "title": "Predict: dough in the fridge overnight",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You make dough tonight and leave it in the fridge until morning. What happens?",
+      "options": [
+       "It doesn't rise at all",
+       "It rises slowly, and tastes deeper",
+       "It rises faster than on the counter"
+      ],
+      "correct": 1,
+      "reveal": "Cold slows yeast down but doesn't stop it. Overnight the dough rises slowly, and the long rest gives time for more flavour. Bakers call it cold proofing."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "bread-rise-12",
+     "order": 12,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what holds the gas?",
+     "body": "Yeast makes the gas. Something has to keep it in.",
+     "fields": {
+      "question": "What traps the yeast's gas so the dough can rise?",
+      "options": [
+       "Starch",
+       "Gluten",
+       "Salt",
+       "Water"
+      ],
+      "correct": 1,
+      "explanation": "Gluten. Glutenin and gliadin form an elastic web, and the yeast's carbon dioxide gets trapped inside it, so the dough rises.",
+      "recall_of": "bread-rise-09"
+     },
+     "art": null,
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bread-rise-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Into a 200°C oven",
+     "body": "The surface of the dough meets this heat at once. The centre has to wait for heat to travel inward, so the outside warms up much more quickly than the middle.",
+     "fields": {
+      "value": "200",
+      "unit": "°C",
+      "context": "typical oven setting; the outside heats much faster"
+     },
+     "art": "oven",
+     "role": "hook",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II'",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "bread-rise-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Oven rise: steam is the main driver",
+     "body": "The yeast's carbon dioxide helps, but on its own it is too small to account for the rise. After a short burst, heat kills the yeast, so it stops making gas. Water turning into expanding steam does the main work.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "In the oven, the yeast's gas does all the rising."
+       },
+       {
+        "label": "Fact",
+        "value": "Expanding steam is the main factor; the yeast's gas, expanding as it heats, helps too."
+       }
+      ]
+     },
+     "art": "steam",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Inside one bubble in the oven",
+     "body": "Heat turns water on the bubble's inner surface into expanding steam. The carbon dioxide inside expands too, because gases grow when heated. Yeast speeds up at first, best around 40°C, then slows and dies from 50°C, so no new gas.",
+     "fields": {
+      "base_diagram": "bubble-cross-section",
+      "labels": [
+       {
+        "text": "Water turns to steam",
+        "points_to": "inner surface of the bubble wall"
+       },
+       {
+        "text": "Steam expands",
+        "points_to": "arrows pushing the wall outward"
+       },
+       {
+        "text": "Warm CO2 expands",
+        "points_to": "gas inside the bubble"
+       },
+       {
+        "text": "Yeast dies from 50°C",
+        "points_to": "yeast cells in the wall"
+       }
+      ]
+     },
+     "art": "bubble",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Like blowing up tiny balloons",
+     "body": "Each bubble's wall is a very thin sheet of gluten, like a balloon's rubber skin. First the yeast's gas inflates it. In the oven, expanding steam pushes it bigger still.",
+     "fields": {
+      "familiar": "Blowing up a balloon",
+      "concept": "How bread bubbles grow",
+      "pairs": [
+       {
+        "familiar": "Rubber skin",
+        "real": "Thin gluten sheets"
+       },
+       {
+        "familiar": "Your breath",
+        "real": "CO2, then steam"
+       },
+       {
+        "familiar": "Balloon grows",
+        "real": "Each bubble grows"
+       }
+      ],
+      "where_it_breaks": "Rubber stays stretchy and sealed. Starch stiffens bread's walls; bubbles then pop into a sponge."
+     },
+     "art": "balloon",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Starch sets the walls around 70°C",
+     "body": "Wheat flour is about 70% starch. Around 70°C, starch soaks up water, swells and turns rigid. Now the dough can't expand further. Pressure can still crack it, so bakers slash some loaves to choose where it opens.",
+     "fields": {
+      "image_desc": "Photo of a baked loaf whose slashes have opened neatly along the cuts. Public-domain or licensed photo.",
+      "caption": "Slashes tell the loaf where to open"
+     },
+     "art": "loaf",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "How the foam becomes a loaf",
+     "body": "If the water vapour stayed trapped, it would condense and shrink as the bread cooled, and the loaf would collapse. The crust browns through Maillard reactions between sugars and amino acids.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Walls set",
+        "text": "Starch makes the bubble walls rigid"
+       },
+       {
+        "label": "Bubbles pop",
+        "text": "Gas breaks through, joining holes like a sponge"
+       },
+       {
+        "label": "Steam escapes",
+        "text": "Vapour leaves, so the loaf won't collapse"
+       },
+       {
+        "label": "Crust browns",
+        "text": "Dry surface browns, visibly from about 130°C"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "crumb",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess the setting point",
+     "body": "Drag the slider to your best guess.",
+     "fields": {
+      "question": "At about what temperature does wheat starch set and stop the rise?",
+      "min": 30,
+      "max": 200,
+      "answer": 70,
+      "unit": "°C",
+      "explanation": "About 70°C. Starch swells and turns rigid, so from then on the dough can't expand any further."
+     },
+     "art": "thermometer",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bread-rise-20",
+     "order": 20,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now understand why bread rises",
+     "body": "Next time you slice a loaf, you're looking at a foam: bubbles blown up by yeast gas in a gluten web, pushed bigger by steam, then set by starch. Finally they pop into a sponge, letting steam escape.",
+     "fields": {
+      "chain": [
+       "Yeast turns sugar into carbon dioxide",
+       "Gluten traps the gas in kneaded bubbles",
+       "Oven heat turns water into expanding steam",
+       "Starch sets the bubble walls at about 70°C",
+       "The result: a foam that can be up to 80% air"
+      ]
+     },
+     "art": null,
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread' · Wikipedia, 'Gluten'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bread-rise-21",
+     "order": 21,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Next: what is yeast actually doing?",
+     "body": "Why would a living thing make gas and alcohol on purpose?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "yeast",
+   "n": 2,
+   "title": "What is yeast actually doing?",
+   "hook": "Why would a living thing make gas and alcohol on purpose?",
+   "explain": "Fermentation is how a cell gets energy without air, and gas and alcohol are its leftovers.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "yeast-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "yeast",
+     "title": "What is yeast actually doing?",
+     "body": "Last time, yeast made the gas that raised the bread. Today: why a living thing makes gas and alcohol at all.",
+     "fields": {
+      "hook": "Yeast doesn't make bubbles for your bread. It makes them for itself."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "yeast-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "art": "yeast",
+     "role": "hook",
+     "title": "Billions of cells in one gram",
+     "body": "Fresh baker's yeast is a living crowd. Each cell is far too small to see, but together they can raise a whole loaf.",
+     "fields": {
+      "value": "~10",
+      "unit": "billion",
+      "context": "living cells in one gram of fresh yeast"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yeast-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "art": "bubbles",
+     "title": "Remember the bubbles? That's yeast's exhaust",
+     "body": "For the yeast, that gas is waste, like the exhaust from a car engine. So what is the yeast actually running on?",
+     "fields": {
+      "from": "Lesson 1 · Why does bread rise?",
+      "then": "Yeast's CO₂ filled the kneaded bubbles and raised the dough.",
+      "now": "That CO₂ is a leftover. Today: the engine that makes it."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "yeast-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "microscope",
+     "title": "Yeast is a fungus, a cousin of mushrooms",
+     "body": "Yeast is a fungus made of a single cell. It multiplies by budding: a small bump swells out of the cell and splits off as a new one.",
+     "fields": {
+      "caption": "Budding yeast cells, hugely magnified"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "sugarsalt",
+     "title": "Sugar in, energy out, leftovers out",
+     "body": "Every living cell needs energy. Yeast gets it by splitting sugar. Without air, it can only split each sugar part of the way, and the rest leaves as waste.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Sugar in",
+        "text": "Yeast takes in sugar from the dough"
+       },
+       {
+        "label": "Split",
+        "text": "Each sugar molecule is split in two"
+       },
+       {
+        "label": "Energy",
+        "text": "A small amount of energy is captured"
+       },
+       {
+        "label": "Leftovers",
+        "text": "Alcohol and CO₂ leave the cell"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "art": "factory",
+     "title": "Like a factory line that empties its bins",
+     "body": "Splitting sugar fills up small helper molecules, like bins on a factory line. If the bins stay full, the line stops. Making alcohol empties them, so the line keeps running.",
+     "fields": {
+      "familiar": "A factory line",
+      "concept": "Why yeast makes alcohol",
+      "pairs": [
+       {
+        "familiar": "The production line",
+        "real": "Sugar splitting"
+       },
+       {
+        "familiar": "Bins filling up",
+        "real": "Loaded helper molecules"
+       },
+       {
+        "familiar": "Emptying the bins",
+        "real": "Making alcohol"
+       }
+      ],
+      "where_it_breaks": "There are no real bins. The helpers are molecules that carry electrons, and nobody runs the line."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "art": "flame",
+     "title": "With air vs without air",
+     "body": "With oxygen, yeast can break sugar all the way down and gets far more energy from it. Fermenting gives only a fraction, but it works with no air at all.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Without air",
+        "value": "About 2 energy units per sugar. Leftovers: alcohol + CO₂"
+       },
+       {
+        "label": "With air",
+        "value": "About 30 energy units per sugar. Leftovers: CO₂ + water"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "draft",
+     "art": "microscope",
+     "title": "Who figured out yeast is alive",
+     "body": "For thousands of years people baked and brewed without knowing why it worked. Microscopes, then careful experiments, gave the answer: living cells, working with enzymes.",
+     "fields": {
+      "events": [
+       {
+        "date": "1680",
+        "event": "Leeuwenhoek sees yeast cells"
+       },
+       {
+        "date": "1857–60",
+        "event": "Pasteur: living microbes ferment"
+       },
+       {
+        "date": "1897",
+        "event": "Buchner: yeast juice ferments too"
+       },
+       {
+        "date": "1907",
+        "event": "Nobel Prize for Buchner"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "balloon",
+     "title": "Try it yourself: the balloon test",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Three bottles, each with a spoon of dry yeast and a balloon over the top. Which balloon inflates most?",
+      "options": [
+       "Warm water only",
+       "Warm water + sugar",
+       "Very hot water + sugar"
+      ],
+      "correct": 1,
+      "reveal": "Warm water + sugar. Yeast needs food, and it has to stay alive: very hot water kills it. Water alone gives little or nothing.",
+      "materials": [
+       "3 small bottles",
+       "3 balloons",
+       "Dry yeast",
+       "Sugar",
+       "Warm and very hot water (an adult pours the hot one)"
+      ],
+      "check_in": "Check the balloons after 30 minutes"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yeast-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "title": "Quick check: why does yeast make alcohol?",
+     "body": "",
+     "fields": {
+      "question": "Why does yeast make alcohol when there's no air?",
+      "options": [
+       "To flavour the bread",
+       "To keep getting energy",
+       "Because oxygen poisons it",
+       "To store food for later"
+      ],
+      "correct": 1,
+      "explanation": "Making alcohol empties the helper molecules, so splitting sugar can keep giving energy with no air."
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "yeast-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "art": "yeast",
+     "role": "hook",
+     "title": "Yeast ferments even when air is around",
+     "body": "Here's the twist. Given plenty of sugar, baker's yeast ferments even with oxygen all around. Scientists call it the Crabtree effect.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Yeast only ferments when there's no oxygen."
+       },
+       {
+        "label": "Fact",
+        "value": "With lots of sugar, baker's yeast ferments even in air."
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yeast-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "race",
+     "title": "Why waste sugar? Speed, and poison",
+     "body": "Fermenting gets energy out of sugar faster, even though most of the sugar's energy goes unused. And the alcohol left behind harms many competing microbes. Scientists think that's why yeast does it.",
+     "fields": {
+      "caption": "Grab the sugar first, poison the neighbours"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "art": "runner",
+     "title": "Your muscles ferment too, when you sprint",
+     "body": "When you sprint, your muscles use sugar faster than oxygen arrives, so they ferment some of it, like yeast. Your leftover isn't alcohol, though. It's lactate. Remember that word.",
+     "fields": {
+      "from": "This lesson · yeast",
+      "then": "Yeast: sugar → alcohol + CO₂",
+      "now": "Your sprinting muscles: sugar → lactate. You'll meet it again in lesson 3."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "yeast-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "jar",
+     "title": "Predict: yeast in a sealed jar",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You add yeast to grape juice and screw the lid on tight. A few days later, what has built up inside?",
+      "options": [
+       "Only alcohol",
+       "Gas pressure and alcohol",
+       "Nothing: yeast needs air",
+       "Vinegar"
+      ],
+      "correct": 1,
+      "reveal": "Gas pressure and alcohol. The CO₂ has nowhere to go, so the pressure keeps rising. Never seal a fermenting jar tight: it can burst. More in lesson 6."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yeast-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "role": "recall",
+     "title": "From lesson 1: what traps the gas?",
+     "body": "",
+     "fields": {
+      "question": "In dough, what traps the yeast's gas?",
+      "options": [
+       "Starch",
+       "Gluten",
+       "Sugar",
+       "Salt"
+      ],
+      "correct": 1,
+      "explanation": "Gluten: the stretchy protein web from lesson 1.",
+      "recall_of": "bread-rise-12"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "yeast-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now understand what yeast is doing",
+     "body": "Bubbles in bread and alcohol in wine are the same thing: the waste from a tiny fungus getting energy the fast way.",
+     "fields": {
+      "chain": [
+       "Yeast needs energy, like every cell",
+       "Without air, it splits sugar only part of the way",
+       "Making alcohol keeps the process running",
+       "CO₂ and alcohol leave as waste",
+       "We use that waste: bread, wine, beer"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "yeast-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Next: why does sourdough taste sour?",
+     "body": "Yeast has partners in some jars. They make acid instead of alcohol.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "sourdough",
+   "n": 3,
+   "title": "Why does sourdough taste sour?",
+   "hook": "Bread from only flour and water. Where does the yeast come from?",
+   "explain": "A starter is a team of wild yeast and lactic acid bacteria, and the acid is the bacteria's leftover.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "sourdough-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "starter",
+     "title": "Why does sourdough taste sour?",
+     "body": "Some of the best bread in the world uses no packet of yeast at all. Today: the tiny zoo that raises it, and where the sour comes from.",
+     "fields": {
+      "hook": "Flour and water, left alone, can raise bread. Where does the yeast come from?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "sourdough-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "art": "starter",
+     "role": "hook",
+     "title": "A starter is a zoo in a jar",
+     "body": "A sourdough starter is flour and water, fed every day. Wild yeasts and bacteria from the flour, the air and your hands move in. After a few days, a stable team takes over.",
+     "fields": {
+      "caption": "Flour + water + time"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "sourdough-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "art": "bacteria",
+     "title": "Bacteria outnumber the yeast",
+     "body": "In a typical starter, bacteria vastly outnumber the yeast cells. So sourdough isn't just yeast bread with a twist. It's mostly a bacteria bread.",
+     "fields": {
+      "value": "100:1",
+      "unit": "",
+      "context": "roughly, bacteria to yeast in a starter"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "From lesson 2: yeast's leftovers",
+     "body": "",
+     "fields": {
+      "question": "Without air, what does yeast turn sugar into?",
+      "options": [
+       "Alcohol and CO₂",
+       "Lactic acid",
+       "Oxygen and water",
+       "Vinegar"
+      ],
+      "correct": 0,
+      "explanation": "Alcohol and CO₂: the waste from yeast's fast energy trick.",
+      "recall_of": "yeast-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "sourdough-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "art": "bacteria",
+     "title": "Two teams share one jar",
+     "body": "The yeast does most of the lifting, the bacteria most of the souring. Some of the bacteria make a little gas too, which helps the rise.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Wild yeast",
+        "value": "Makes CO₂ and a little alcohol: the rise"
+       },
+       {
+        "label": "Lactic acid bacteria",
+        "value": "Make lactic and acetic acid: the sour"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "art": "starter",
+     "title": "How a starter is born in a week",
+     "body": "Every feeding brings fresh food. Every day the jar gets a little more acidic, and only microbes that like acid keep up.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Days 1–2",
+        "text": "Many microbes wake up and multiply"
+       },
+       {
+        "label": "Days 3–4",
+        "text": "Acid builds up; early microbes die off"
+       },
+       {
+        "label": "Days 5–7",
+        "text": "Acid-loving yeast and bacteria take over"
+       },
+       {
+        "label": "After",
+        "text": "Fed regularly, it can live for years"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark",
+     "art": "door",
+     "title": "Acid is the bouncer at the door",
+     "body": "The acid the bacteria make keeps most other microbes out. That's why a healthy starter rarely goes mouldy, even though it sits on the counter for days.",
+     "fields": {
+      "familiar": "A club bouncer",
+      "concept": "Why starters stay clean",
+      "pairs": [
+       {
+        "familiar": "The bouncer",
+        "real": "Acid in the jar"
+       },
+       {
+        "familiar": "Guests on the list",
+        "real": "Acid-loving yeast and bacteria"
+       },
+       {
+        "familiar": "Turned away",
+        "real": "Most moulds and spoilers"
+       }
+      ],
+      "where_it_breaks": "A bouncer chooses. Acid doesn't: it simply makes the jar too harsh for most microbes."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "art": "handshake",
+     "title": "Their deal: they don't fight over food",
+     "body": "In classic San Francisco sourdough, the main bacterium eats maltose, a sugar from flour starch. The main yeast there can't use maltose, so it eats other sugars. Less competition means they live side by side.",
+     "fields": {
+      "caption": "Different sugars, no fight"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "starter",
+     "title": "Try it yourself: start a starter",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Grow your own zoo in a jar. It takes about a week and ten minutes a day.",
+      "steps": [
+       "Day 1: mix 50 g wholegrain flour + 50 g water in a jar",
+       "Every day: throw away half, add 50 g flour + 50 g water",
+       "Watch for bubbles, a rising level and a sour smell",
+       "Day 7: it should double within hours of a feed"
+      ],
+      "check_in": "We'll check in with you on day 7"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "sourdough-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "title": "Quick check: where's the sour from?",
+     "body": "",
+     "fields": {
+      "question": "What makes sourdough taste sour?",
+      "options": [
+       "The wild yeast",
+       "Acid from bacteria",
+       "The flour itself",
+       "Added vinegar"
+      ],
+      "correct": 1,
+      "explanation": "Lactic acid bacteria. They make lactic and acetic acid as their leftovers.",
+      "recall_of": "sourdough-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "sourdough-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "art": "thermometer",
+     "role": "hook",
+     "title": "Warm and wet vs cool and stiff",
+     "body": "Bakers steer the flavour with temperature and water. The two acids taste different: lactic is soft like yogurt, acetic is sharp like vinegar.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Warm, wet starter",
+        "value": "More lactic acid: mild, creamy sour"
+       },
+       {
+        "label": "Cool, stiff starter",
+        "value": "More acetic acid: sharp, vinegary tang"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "sourdough-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "art": "runner",
+     "title": "Same molecule as your sprinting muscles",
+     "body": "Lactic acid bacteria make lactate, the same molecule your muscles make when you sprint. Yeast, bacteria and you: the same trick for getting energy without enough air.",
+     "fields": {
+      "from": "Lesson 2 · What is yeast actually doing?",
+      "then": "Your sprinting muscles turn sugar into lactate.",
+      "now": "Sourdough bacteria do the same. That lactate is the sour."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "sourdough-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "loaf",
+     "title": "Acid helps sourdough stay fresh",
+     "body": "The acids slow down mould, so sourdough often keeps longer than ordinary yeasted bread. They also change the crumb and give time for deeper flavours.",
+     "fields": {
+      "caption": "Sour, chewy, and slow to go mouldy"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "nose",
+     "title": "Spot the mistake: a strange smell",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“My starter smells like nail polish remover. Is it ruined?”",
+      "options": [
+       "Yes, throw it away",
+       "No, it's hungry: feed it",
+       "It needs more salt"
+      ],
+      "correct": 1,
+      "reveal": "It's hungry. When food runs out, the microbes make sharp-smelling by-products. Feed it and the smell usually goes. Pink or orange streaks are different: then throw it out."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "sourdough-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "art": "ph",
+     "title": "Guess how sour a starter is",
+     "body": "",
+     "fields": {
+      "question": "pH 7 is neutral, lower is more acidic. A healthy starter's pH is about…?",
+      "min": 1,
+      "max": 7,
+      "step": 0.1,
+      "answer": 3.8,
+      "unit": "pH",
+      "explanation": "Around 3.5–4: about as acidic as orange juice. Lemon juice is around 2."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "sourdough-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now understand sourdough",
+     "body": "A sourdough loaf is raised by a team: wild yeast for the lift, bacteria for the sour, and acid keeping everyone else out.",
+     "fields": {
+      "chain": [
+       "Flour and water attract wild microbes",
+       "Acid builds up and filters the team",
+       "Yeast lifts, bacteria sour",
+       "They eat different sugars, so they don't compete",
+       "Temperature tunes the flavour"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "sourdough-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Next: how does milk become yogurt?",
+     "body": "The same acid-making bacteria, without any yeast at all.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "yogurt",
+   "n": 4,
+   "title": "How does milk become yogurt?",
+   "hook": "No yeast this time. So how does a liquid turn solid overnight?",
+   "explain": "Bacteria turn milk sugar into acid, and the acid makes milk proteins stick into a gel.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "yogurt-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "yogurt",
+     "title": "How does milk become yogurt?",
+     "body": "Same acid-making bacteria as sourdough, but no yeast and no flour. Today: how a liquid sets into a gel overnight.",
+     "fields": {
+      "hook": "No yeast this time. So how does a liquid turn solid overnight?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "yogurt-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "art": "milk",
+     "role": "hook",
+     "title": "Yogurt is milk that bacteria have eaten a little",
+     "body": "Stir a spoonful of yogurt into warm milk and wait. Its bacteria eat some of the milk's sugar, lactose. Hours later, the milk is thick, tangy and keeps much longer.",
+     "fields": {
+      "caption": "One spoon in, one jar out"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yogurt-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "From lesson 3: who makes the acid?",
+     "body": "",
+     "fields": {
+      "question": "In a sourdough starter, which microbes make the acid?",
+      "options": [
+       "Wild yeast",
+       "Lactic acid bacteria",
+       "Moulds"
+      ],
+      "correct": 1,
+      "explanation": "Lactic acid bacteria. Today they work alone, in milk.",
+      "recall_of": "sourdough-09"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "yogurt-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "yogurt",
+     "title": "Milk sugar, acid, clumps, gel",
+     "body": "Four steps, one after another, over a few warm hours. Each step only happens because of the one before.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Eat",
+        "text": "Bacteria eat lactose, the milk sugar"
+       },
+       {
+        "label": "Acid",
+        "text": "They release lactic acid"
+       },
+       {
+        "label": "Clump",
+        "text": "Acid makes milk proteins stick together"
+       },
+       {
+        "label": "Set",
+        "text": "A soft protein net traps the liquid"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "art": "casein",
+     "title": "Casein: milk's tiny protein balls",
+     "body": "Most of the protein in milk is casein, packed into tiny balls called micelles. Their surfaces carry a negative charge, so they push each other away and float apart.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Casein ball (micelle)",
+        "points_to": "ball"
+       },
+       {
+        "text": "Charged, hairy surface",
+        "points_to": "edge"
+       },
+       {
+        "text": "Balls push apart",
+        "points_to": "gap"
+       },
+       {
+        "text": "Water and lactose",
+        "points_to": "around"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark",
+     "art": "magnet",
+     "title": "Like magnets that lose their push",
+     "body": "Acid cancels out the casein balls' charge. With nothing pushing them apart, they touch, stick and link up into a net.",
+     "fields": {
+      "familiar": "Two magnets, same side facing",
+      "concept": "Why milk stays liquid, then sets",
+      "pairs": [
+       {
+        "familiar": "Same poles facing",
+        "real": "Charged casein balls"
+       },
+       {
+        "familiar": "They push apart",
+        "real": "Milk stays liquid"
+       },
+       {
+        "familiar": "Push switched off",
+        "real": "Balls clump into a gel"
+       }
+      ],
+      "where_it_breaks": "It's electric charge, not magnetism, and the balls change shape as they join up."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "kitchen",
+     "art": "ph",
+     "title": "Milk sets at about pH 4.6",
+     "body": "Fresh milk is about pH 6.7. As the acid builds up, the pH drops. At about 4.6, casein loses its charge and clumps the most. Remember this number.",
+     "fields": {
+      "value": "4.6",
+      "unit": "pH",
+      "context": "where casein clumps and milk sets"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "art": "gluten",
+     "title": "Remember gluten's web? Yogurt builds one too",
+     "body": "Different proteins, same idea: a network that holds something in. Bread's web holds gas. Yogurt's web holds liquid.",
+     "fields": {
+      "from": "Lesson 1 · Why does bread rise?",
+      "then": "Gluten proteins formed a stretchy web that trapped gas.",
+      "now": "Casein proteins form a soft web that traps liquid."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "yogurt-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what thickens milk?",
+     "body": "",
+     "fields": {
+      "question": "What actually makes milk thicken into yogurt?",
+      "options": [
+       "Heat cooks it",
+       "Acid makes proteins stick together",
+       "Bacteria fill up the space",
+       "The fat hardens"
+      ],
+      "correct": 1,
+      "explanation": "Acid. It cancels casein's charge, so the protein balls stick into a net.",
+      "recall_of": "yogurt-05"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "yogurt-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "art": "thermometer",
+     "role": "hook",
+     "title": "43 °C: the bacteria's favourite",
+     "body": "The two classic yogurt bacteria like it warm, roughly 40–45 °C. Colder, and they work slowly. Much hotter, and they die. That's why yogurt is kept warm for hours.",
+     "fields": {
+      "value": "43",
+      "unit": "°C",
+      "context": "a typical temperature for making yogurt"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yogurt-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "pot",
+     "title": "Spot the mistake: still milk",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“I stirred yogurt into milk straight off the boil. Next morning, it was still just milk.” What went wrong?",
+      "options": [
+       "Not enough yogurt",
+       "The heat killed the bacteria",
+       "Milk needs added sugar"
+      ],
+      "correct": 1,
+      "reveal": "Boiling-hot milk kills the bacteria before they start. Heating milk first is fine, it even helps the texture, but let it cool to about 43 °C before adding the yogurt."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yogurt-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "kitchen",
+     "art": "milk",
+     "title": "Why yogurt can be easier to digest",
+     "body": "Many people who struggle with milk handle live yogurt better. The bacteria have used up part of the lactose, and their own enzymes help break down the rest.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Milk",
+        "value": "All of its lactose is still there"
+       },
+       {
+        "label": "Live yogurt",
+        "value": "Less lactose, plus bacteria that help digest it"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "yogurt",
+     "title": "Try it yourself: yogurt from one spoonful",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Make a whole jar of yogurt from a single spoonful. Most of the time is just waiting.",
+      "steps": [
+       "Heat 1 litre of milk until it steams, then cool to warm (about 43 °C)",
+       "Stir in 2 spoons of plain yogurt with live cultures",
+       "Keep warm 6–10 hours: wrapped in a towel, or in an oven with only the light on",
+       "Chill, taste, and keep a spoonful for next time"
+      ],
+      "check_in": "Tomorrow morning"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yogurt-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "art": "thermometer",
+     "title": "Guess the best temperature",
+     "body": "",
+     "fields": {
+      "question": "Roughly what temperature do yogurt bacteria like best?",
+      "min": 10,
+      "max": 80,
+      "step": 1,
+      "answer": 43,
+      "unit": "°C",
+      "explanation": "About 40–45 °C: warm bath, not hot tea."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "yogurt-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now understand yogurt",
+     "body": "Next time you open a pot of yogurt, you're looking at milk protein caught in a net, set by the acid of billions of bacteria.",
+     "fields": {
+      "chain": [
+       "Bacteria eat lactose",
+       "They release lactic acid",
+       "Acid cancels casein's charge",
+       "Casein balls link into a gel",
+       "The result: thick, tangy yogurt"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "yogurt-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Next: why don't pickles rot?",
+     "body": "The same bacteria, but now they're used to keep food safe for months.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "pickles",
+   "n": 5,
+   "title": "Why don't pickles rot?",
+   "hook": "Cucumbers, salt and water keep for months. Why don't they go bad?",
+   "explain": "Salt picks the microbes that win, their acid keeps everything else out, and that is how people stored food for centuries.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "pickles-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "pickles",
+     "title": "Why don't pickles rot?",
+     "body": "Long before fridges, people kept vegetables for the whole winter. Today: how bacteria became the oldest way to keep food safe.",
+     "fields": {
+      "hook": "Cucumbers, salt and water keep for months. Why don't they go bad?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "pickles-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "art": "pickles",
+     "role": "hook",
+     "title": "Kiszone vs konserwowe: two kinds of pickle",
+     "body": "Both are sour, and both keep for months. One is made sour by microbes, the other by a bottle of vinegar.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Kiszone (fermented)",
+        "value": "Salty brine. Bacteria make the acid over days"
+       },
+       {
+        "label": "Konserwowe (vinegar)",
+        "value": "Vinegar poured in. Sour from day one, then sealed"
+       }
+      ]
+     },
+     "scan": "You scanned cucumbers at the market last week. Bacteria like these live on their skin.",
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "pickles-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "From lesson 4: what turned milk sour?",
+     "body": "",
+     "fields": {
+      "question": "What made the milk sour and thick in yogurt?",
+      "options": [
+       "Lactic acid from bacteria",
+       "Alcohol from yeast",
+       "Vinegar"
+      ],
+      "correct": 0,
+      "explanation": "Lactic acid from bacteria. The same family of bacteria is in your pickle jar.",
+      "recall_of": "yogurt-03"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "pickles-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "art": "salt",
+     "title": "Salt picks the winners",
+     "body": "Fresh cucumbers carry all kinds of microbes. In salty brine, most spoilers struggle, but lactic acid bacteria cope well. Salt doesn't kill everything. It gives the right team a head start.",
+     "fields": {
+      "caption": "A pinch of salt, a big advantage"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "draft",
+     "art": "pickles",
+     "title": "Inside the jar, day by day",
+     "body": "A pickle jar is a relay of bacteria. Each team makes the jar more acidic, which suits the next team better.",
+     "fields": {
+      "events": [
+       {
+        "date": "Days 1–2",
+        "event": "Brine turns cloudy, first bubbles"
+       },
+       {
+        "date": "Days 2–4",
+        "event": "Gas-making bacteria lead"
+       },
+       {
+        "date": "Days 4+",
+        "event": "Stronger acid-makers take over"
+       },
+       {
+        "date": "Weeks",
+        "event": "Sour, stable, ready"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "art": "relay",
+     "title": "Like a relay race of microbes",
+     "body": "No single microbe makes a pickle. Each one prepares the jar for the next, until only the most acid-loving are left.",
+     "fields": {
+      "familiar": "A relay race",
+      "concept": "How a pickle ferments",
+      "pairs": [
+       {
+        "familiar": "First runner",
+        "real": "Gas-making bacteria"
+       },
+       {
+        "familiar": "The baton",
+        "real": "Rising acidity"
+       },
+       {
+        "familiar": "Last runner",
+        "real": "Acid-loving bacteria"
+       }
+      ],
+      "where_it_breaks": "In a relay, one runner stops when the next starts. In the jar, the teams overlap for days."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "art": "bubbles",
+     "title": "The bubbles are the same gas as in bread",
+     "body": "Those first bubbles in your brine are carbon dioxide. Different microbe, same leftover.",
+     "fields": {
+      "from": "Lesson 1 · Why does bread rise?",
+      "then": "Yeast's CO₂ blew up the bubbles in dough.",
+      "now": "Bacteria's CO₂ makes the brine fizz. Same gas, new jar."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "pickles-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "pickles",
+     "title": "Try it yourself: kiszone ogórki",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Watch the relay happen in your own kitchen. Ready to taste in about a week.",
+      "steps": [
+       "Pack small, firm cucumbers into a jar with dill, garlic and horseradish",
+       "Cover with brine: about 1–2 tablespoons of salt per litre of water",
+       "Keep everything under the brine, lid loose, at room temperature",
+       "Taste from day 3. When sour enough, move to a cool place"
+      ],
+      "check_in": "We'll check in on day 3"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "pickles-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "title": "Quick check: why does salt help?",
+     "body": "",
+     "fields": {
+      "question": "Why do pickles need salt?",
+      "options": [
+       "It kills every microbe",
+       "It gives acid-making bacteria a head start",
+       "It makes the sour taste"
+      ],
+      "correct": 1,
+      "explanation": "Salt holds back most spoilers while lactic acid bacteria keep working. They make the sour.",
+      "recall_of": "pickles-03"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "pickles-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "dark",
+     "art": "ship",
+     "role": "hook",
+     "title": "Sauerkraut on Captain Cook's ships",
+     "body": "Fermented cabbage keeps for months without a fridge. Cook made his crew eat it, and scurvy, the disease that killed many sailors, was rare on his voyages. Sauerkraut wasn't the only reason.",
+     "fields": {
+      "events": [
+       {
+        "date": "1768",
+        "event": "Cook's Endeavour sets sail"
+       },
+       {
+        "date": "On board",
+        "event": "Barrels and barrels of sauerkraut"
+       },
+       {
+        "date": "At sea",
+        "event": "Scurvy stays rare"
+       },
+       {
+        "date": "1771",
+        "event": "Back home after three years"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "pickles-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "kitchen",
+     "art": "shield",
+     "title": "Below pH 4.6, botulism can't grow",
+     "body": "The bacterium behind botulism makes one of the deadliest poisons known. It can't grow in food more acidic than pH 4.6. Spot it? Same number as where milk set in lesson 4.",
+     "fields": {
+      "value": "4.6",
+      "unit": "pH",
+      "context": "the food-safety line for botulism"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "pickles",
+     "title": "Spot the problem: white film",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A flat white film has formed on top of your pickle brine. What now?",
+      "options": [
+       "Throw the whole jar away",
+       "Skim it off, check the pickles below",
+       "Stir it in for flavour"
+      ],
+      "correct": 1,
+      "reveal": "A flat white film is usually kahm yeast: harmless, but it tastes off, so skim it. Fuzzy or coloured mould is different: throw it out. When in doubt, throw it out."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "pickles-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "art": "cabbage",
+     "title": "Kimchi: same science, different kitchen",
+     "body": "Korean kimchi is salted cabbage with garlic, chilli and fish sauce, soured by the same kinds of lactic acid bacteria. Sauerkraut, kimchi, kiszona kapusta: one trick, many kitchens.",
+     "fields": {
+      "caption": "One trick, many kitchens"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Mixed recall: the bubbles",
+     "body": "",
+     "fields": {
+      "question": "Which gas makes pickle brine bubble and bread rise?",
+      "options": [
+       "Oxygen",
+       "Carbon dioxide",
+       "Nitrogen",
+       "Steam"
+      ],
+      "correct": 1,
+      "explanation": "Carbon dioxide, in both. Yeast and bacteria share the same leftover.",
+      "recall_of": "pickles-06"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "pickles-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now understand pickles",
+     "body": "A jar of kiszone ogórki is a tiny food safe: salt chooses the team, the team makes acid, and the acid locks the door.",
+     "fields": {
+      "chain": [
+       "Salt gives lactic acid bacteria a head start",
+       "Teams of bacteria take turns",
+       "Acid builds up below pH 4.6",
+       "Spoilers and botulism can't grow",
+       "Food keeps for months without a fridge"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "pickles-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Next: why does wine stop at about 15%?",
+     "body": "Back to yeast, and the moment it poisons itself.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "n": 6,
+   "title": "Why does wine stop at about 15%?",
+   "hook": "Yeast keeps eating sugar. So why can't wine get any stronger?",
+   "explain": "Yeast is poisoned by its own alcohol, gas can be trapped on purpose, and other bacteria turn wine into vinegar.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "wine-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "grapes",
+     "title": "Why does wine stop at about 15%?",
+     "body": "Back to yeast. Today: where wine's yeast comes from, why it gives up, and how wine turns into vinegar.",
+     "fields": {
+      "hook": "Yeast keeps eating sugar. So why can't wine get any stronger?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "wine-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "art": "grapes",
+     "role": "hook",
+     "title": "The dusty bloom on grapes holds wild yeast",
+     "body": "That whitish dust on grapes is a natural wax called bloom. Wild yeasts live on it. Crushed grapes can start fermenting by themselves, though most winemakers add a chosen yeast.",
+     "fields": {
+      "caption": "The bloom: wax, and wild yeast"
+     },
+     "scan": "Remember the vineyard you scanned in September? That whitish dust on the grapes was partly yeast.",
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "wine-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "From lesson 2: yeast's leftovers",
+     "body": "",
+     "fields": {
+      "question": "What are yeast's two leftovers when it ferments?",
+      "options": [
+       "Alcohol and CO₂",
+       "Lactic acid and water",
+       "Oxygen and sugar"
+      ],
+      "correct": 0,
+      "explanation": "Alcohol and CO₂. Today, the alcohol is the main character.",
+      "recall_of": "yeast-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "wine-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "art": "wine",
+     "title": "From grapes to wine in four steps",
+     "body": "Grape juice is full of sugar, which makes it a feast for yeast. The rest is waiting, and knowing when to stop.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Crush",
+        "text": "Grapes are crushed; the juice is sugary"
+       },
+       {
+        "label": "Ferment",
+        "text": "Yeast turns sugar into alcohol + CO₂"
+       },
+       {
+        "label": "Stop",
+        "text": "Sugar runs out, or the yeast gives up"
+       },
+       {
+        "label": "Age",
+        "text": "Wine is cleared and left to mature"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "art": "wine",
+     "title": "About 15%: where most wine yeasts stop",
+     "body": "Alcohol is yeast's own waste, and it's toxic. As it builds up, the yeast slows down and dies. Most wine yeasts give up somewhere around 14–16% alcohol.",
+     "fields": {
+      "value": "~15",
+      "unit": "%",
+      "context": "alcohol, where most wine yeasts give up"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "art": "party",
+     "title": "Like a party in a room filling with smoke",
+     "body": "The guests make the smoke themselves, and the more they party, the thicker it gets. Eventually nobody can stay.",
+     "fields": {
+      "familiar": "A party in a smoky room",
+      "concept": "Why yeast stops",
+      "pairs": [
+       {
+        "familiar": "The guests",
+        "real": "Yeast cells"
+       },
+       {
+        "familiar": "The smoke",
+        "real": "Alcohol"
+       },
+       {
+        "familiar": "Everyone leaves",
+        "real": "Fermentation stops"
+       }
+      ],
+      "where_it_breaks": "Smoke you can see. Alcohol works silently, by damaging the yeast's cell membranes."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "art": "wine",
+     "title": "Dry vs sweet: who ran out first?",
+     "body": "Very sugary juice, chilling or filtering can stop yeast early and leave sweetness behind.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Dry wine",
+        "value": "The sugar ran out first"
+       },
+       {
+        "label": "Sweet wine",
+        "value": "The yeast stopped first, with sugar left"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "art": "champagne",
+     "title": "Champagne traps the gas, just like bread",
+     "body": "For champagne, winemakers add a little sugar and yeast, then seal the bottle. The CO₂ can't escape, so it dissolves into the wine until you pop the cork.",
+     "fields": {
+      "from": "Lesson 1 · Why does bread rise?",
+      "then": "Dough trapped yeast's gas in a gluten web.",
+      "now": "Champagne traps the same gas in a sealed bottle."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "wine-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: why does it stop?",
+     "body": "",
+     "fields": {
+      "question": "Why does wine fermentation stop?",
+      "options": [
+       "Oxygen gets in",
+       "Sugar runs out, or alcohol gets too high",
+       "The CO₂ freezes",
+       "The grapes go bad"
+      ],
+      "correct": 1,
+      "explanation": "Either the yeast eats all the sugar, or its own alcohol stops it first.",
+      "recall_of": "wine-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "wine-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "still",
+     "role": "hook",
+     "title": "Stronger drinks need a still, not yeast",
+     "body": "Yeast can't make vodka-strength drinks. Distilling can: alcohol boils at about 78 °C, below water's 100 °C, so gentle heating sends more alcohol into the vapour, which is cooled and collected.",
+     "fields": {
+      "caption": "A still: boil, cool, collect"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "wine-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "dark",
+     "art": "vinegar",
+     "title": "Open wine slowly becomes vinegar",
+     "body": "Unlike yeast, these bacteria need oxygen. Remember sourdough's sharp tang in lesson 3? Also acetic acid. The French name says it all: vin aigre, sour wine.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Open",
+        "text": "Air gets into the wine"
+       },
+       {
+        "label": "Arrive",
+        "text": "Acetic acid bacteria start to grow"
+       },
+       {
+        "label": "Convert",
+        "text": "They turn alcohol into acetic acid"
+       },
+       {
+        "label": "Vinegar",
+        "text": "The wine is now sour"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "wine",
+     "title": "Predict: an open bottle, two weeks later",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You leave half a bottle of wine open on the counter for two weeks. What happens?",
+      "options": [
+       "It gets stronger",
+       "It turns sour, towards vinegar",
+       "Nothing changes"
+      ],
+      "correct": 1,
+      "reveal": "With air, acetic acid bacteria turn the alcohol into acetic acid. That's why opened wine goes off, and why vinegar makers let air in on purpose."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "wine-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "art": "microscope",
+     "title": "Pasteur was asked to save France's wine",
+     "body": "Wine spoiling on its way to market was costing France a fortune. Pasteur showed microbes were to blame, and gentle heating was the cure.",
+     "fields": {
+      "events": [
+       {
+        "date": "1863",
+        "event": "Emperor asks Pasteur about spoiled wine"
+       },
+       {
+        "date": "1864",
+        "event": "Pasteur: microbes cause the spoiling"
+       },
+       {
+        "date": "1865",
+        "event": "Gentle heating patented: pasteurisation"
+       },
+       {
+        "date": "Today",
+        "event": "The same idea keeps milk safe"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "burst",
+     "title": "Spot the mistake: exploding bottles",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“I bottled my homemade wine and a week later, two bottles exploded.” What went wrong?",
+      "options": [
+       "Too much fruit",
+       "Bottled with sugar left and live yeast",
+       "The bottles were too cold"
+      ],
+      "correct": 1,
+      "reveal": "The yeast kept fermenting the leftover sugar in sealed bottles. CO₂ built up until the glass gave way. Bottle only when fermentation has finished."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "wine-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "art": "wine",
+     "title": "Guess the alcohol limit",
+     "body": "",
+     "fields": {
+      "question": "About how much alcohol can most wine yeasts reach before they stop?",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "answer": 15,
+      "unit": "%",
+      "explanation": "About 15%. Stronger drinks need distilling."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "wine-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now understand wine",
+     "body": "A glass of wine is the story of yeast eating until its own waste stopped it, and the vinegar is what happens when bacteria get the leftovers.",
+     "fields": {
+      "chain": [
+       "Wild or added yeast eats grape sugar",
+       "Alcohol builds up until yeast stops, about 15%",
+       "Trapped CO₂ makes sparkling wine",
+       "With air, bacteria turn alcohol into vinegar",
+       "Stronger drinks need distilling"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "wine-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Final: can you explain fermentation?",
+     "body": "No new lesson. Foods you've never studied, and you.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "n": 7,
+   "title": "Can you explain fermentation?",
+   "hook": "No new lesson. Just you, and foods you've never studied.",
+   "explain": "Use the whole idea on new foods: kombucha, miso, soy sauce.",
+   "final": true,
+   "checked": false,
+   "slides": [
+    {
+     "id": "final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark",
+     "art": "medal",
+     "title": "Can you explain fermentation?",
+     "body": "Seven challenges, about 3 minutes. Some are from your lessons, some are foods you've never studied. Do well, and you reach the top mastery level.",
+     "fields": {
+      "hook": "No new lesson. Just you, and foods you've never studied."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Lesson 1: the gas trap",
+     "body": "",
+     "fields": {
+      "question": "What traps the gas so bread can rise?",
+      "options": [
+       "Starch",
+       "Gluten",
+       "Salt",
+       "Sugar"
+      ],
+      "correct": 1,
+      "explanation": "Gluten, the stretchy protein web.",
+      "recall_of": "bread-rise-12"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "role": "recall",
+     "title": "Lesson 2: the alcohol",
+     "body": "",
+     "fields": {
+      "question": "Why does yeast make alcohol without air?",
+      "options": [
+       "To flavour food",
+       "To keep getting energy",
+       "To kill itself",
+       "To make gas"
+      ],
+      "correct": 1,
+      "explanation": "Making alcohol keeps sugar splitting going, so yeast keeps getting energy.",
+      "recall_of": "yeast-09"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "kombucha",
+     "title": "New food: kombucha",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Kombucha is sweet tea left with a rubbery “mother”. It ends up fizzy, sour and slightly alcoholic. Which microbes are at work?",
+      "options": [
+       "Only yeast",
+       "Only bacteria",
+       "Yeast and bacteria together",
+       "Moulds"
+      ],
+      "correct": 2,
+      "reveal": "Both. Yeast makes alcohol and fizz, then acetic acid bacteria turn some alcohol into acid, just like wine into vinegar. You just explained a food you never studied."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "role": "recall",
+     "art": "ph",
+     "title": "Lessons 4 and 5: the magic number",
+     "body": "",
+     "fields": {
+      "question": "Milk sets, and botulism can't grow, at about pH…?",
+      "min": 1,
+      "max": 7,
+      "step": 0.1,
+      "answer": 4.6,
+      "unit": "pH",
+      "explanation": "4.6. One number, two jobs: setting yogurt and keeping pickles safe.",
+      "recall_of": "pickles-10"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "koji",
+     "title": "New food: miso starts with a mould",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Japanese miso begins with koji, a mould grown on rice or soybeans. What does the mould do first?",
+      "options": [
+       "Makes alcohol",
+       "Breaks starch and protein into sugars and flavours",
+       "Makes the beans fizzy"
+      ],
+      "correct": 1,
+      "reveal": "Koji's enzymes break starch into sugars and protein into savoury building blocks. Then yeasts and lactic acid bacteria take over: lesson 5's relay, with a mould as the first runner."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "role": "recall",
+     "title": "Lesson 5: keeping food safe",
+     "body": "",
+     "fields": {
+      "question": "Why do kiszone ogórki keep for months?",
+      "options": [
+       "Salt and lactic acid keep spoilers out",
+       "They are boiled",
+       "Vinegar is added"
+      ],
+      "correct": 0,
+      "explanation": "Salt picks the team, the team makes acid, the acid locks the door.",
+      "recall_of": "pickles-14"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "speech",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend asks: “What is fermentation?” Which answer is best?",
+      "options": [
+       "Food going off, slowly.",
+       "Microbes getting energy from sugar without air, leaving gas, alcohol or acid that change the food.",
+       "Yeast making bread rise."
+      ],
+      "correct": 1,
+      "reveal": "The second covers all six foods. “Yeast making bread rise” is true but only one case. “Food going off” is the myth: fermentation is controlled, and its acid or alcohol often protects food."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "One idea, six foods",
+     "body": "Microbes eat sugar without air. Their leftovers, gas, alcohol and acid, raise, sour, set, preserve and, yes, intoxicate.",
+     "fields": {
+      "chain": [
+       "Bread: yeast's CO₂, trapped by gluten",
+       "Sourdough: bacteria's acid adds the tang",
+       "Yogurt: acid sets the milk protein",
+       "Pickles: acid keeps food safe",
+       "Wine: alcohol, until the yeast gives up"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "signal",
+     "art": "medal",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "source": null,
+     "checked": false,
+     "kind": "reward"
+    },
+    {
+     "id": "final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Your knowledge map",
+     "body": "Every idea you met, and the lessons where it came back.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "reward"
+    },
+    {
+     "id": "final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "kitchen",
+     "title": "Where next?",
+     "body": "Paths that start where this one ends.",
+     "fields": {
+      "next": [
+       {
+        "title": "Microbes in your gut",
+        "why": "The bacteria from yogurt and kimchi, inside you"
+       },
+       {
+        "title": "Why does browned food taste so good?",
+        "why": "Bread's crust, toast and steak: the Maillard reaction"
+       },
+       {
+        "title": "How is cheese made?",
+        "why": "Lesson 4's casein, taken much further"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  }
+ ]
+}
