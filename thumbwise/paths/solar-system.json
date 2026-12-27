@@ -1,0 +1,2609 @@
+{
+ "id": "solar-system",
+ "world": "space",
+ "project": null,
+ "title": "The Solar System",
+ "subtitle": "One star, eight planets, much nothing",
+ "promise": "After this path you can picture how big and empty the Solar System is, explain how it formed, say why the inner and outer planets are so different, and point to the moons where life might hide.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Mostly empty space",
+   "intro": 1,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "The Sun's gravity",
+   "intro": 1,
+   "reused": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "What makes a planet",
+   "intro": 1,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Collapsing cloud",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Frost line",
+   "intro": 2,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Greenhouse effect",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Magnetic shield",
+   "intro": 3,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Gas and ice giants",
+   "intro": 4,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Tidal heating",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Hidden oceans",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Kuiper belt and Oort cloud",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Heliopause",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "solar-system-1",
+   "n": 1,
+   "title": "What is out there with us?",
+   "hook": "You live on a small rock near a big fire.",
+   "explain": "One star holds nearly all the mass; eight planets, dwarf planets and small bodies circle it across huge empty distances.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "What is out there with us?",
+     "body": "One star, eight planets, and far more emptiness than any picture shows.",
+     "fields": {
+      "hook": "You live on a small rock near a big fire."
+     },
+     "art": "saturn",
+     "source": "International Astronomical Union, 'IAU 2006 General Assembly: Result of the IAU Resolution votes'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "The Sun is nearly all of it",
+     "body": "Planets, moons, comets, you: together we are the last 0.2 percent.",
+     "fields": {
+      "value": "99.8",
+      "unit": "percent",
+      "context": "of the Solar System, by mass"
+     },
+     "art": "mass",
+     "source": "NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Not really a fire",
+     "body": "Nothing burns there. Deep inside, hydrogen is pressed together into helium, and that makes light and heat.",
+     "fields": {
+      "image_desc": "A star, 150 million km away",
+      "caption": "A star, 150 million km away"
+     },
+     "art": "sun",
+     "source": "NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Small rocks, then giants",
+     "body": "Close to the Sun: Mercury, Venus, Earth, Mars. Then come four giants. Not to scale.",
+     "fields": {
+      "labels": [
+       {
+        "text": "The Sun",
+        "x": 21,
+        "y": 50
+       },
+       {
+        "text": "Four small, rocky planets",
+        "x": 45,
+        "y": 22
+       },
+       {
+        "text": "The giants begin",
+        "x": 76,
+        "y": 36
+       }
+      ]
+     },
+     "art": "system",
+     "source": "International Astronomical Union, 'IAU 2006 General Assembly: Result of the IAU Resolution votes' · NASA Science, 'Solar System: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "starfield",
+     "title": "Jupiter is absurdly big",
+     "body": "It outweighs all the other planets put together. Next to the Sun it is still small.",
+     "fields": {
+      "value": "11",
+      "unit": "Earths wide",
+      "context": "that small dot is us"
+     },
+     "art": "jupiter",
+     "source": "NASA Science, 'Jupiter: Facts' · NASA Science, 'Sun: Facts' · OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the heavyweight",
+     "body": "",
+     "fields": {
+      "question": "Which holds most of the Solar System's mass?",
+      "options": [
+       "Jupiter",
+       "The Sun",
+       "All planets together"
+      ],
+      "correct": 1,
+      "explanation": "The Sun has 99.8 percent of it."
+     },
+     "art": null,
+     "source": "NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Shrink it to a street",
+     "body": "Now you can feel it: a grape, then a whole city block of almost nothing.",
+     "fields": {
+      "familiar": "If Earth were a grape",
+      "concept": "The real sizes",
+      "pairs": [
+       {
+        "familiar": "A grape",
+        "real": "Earth"
+       },
+       {
+        "familiar": "A 1.5 metre ball",
+        "real": "The Sun"
+       },
+       {
+        "familiar": "A 150 metre walk",
+        "real": "The gap between them"
+       }
+      ],
+      "where_it_breaks": "Everything in the model stands still. In space, everything is moving."
+     },
+     "art": "empty",
+     "source": "OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Sunlight is old light",
+     "body": "To Mars it takes 13 minutes. To Neptune, about four hours.",
+     "fields": {
+      "value": "8",
+      "unit": "minutes",
+      "context": "old when it touches your face"
+     },
+     "art": "light",
+     "source": "NASA Science, 'Facts About Earth' · NASA Science, 'Mars: Facts' · NASA Science, 'Neptune: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: the Sun goes out",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Imagine the Sun switched off this second. When would you notice?",
+      "options": [
+       "At once",
+       "After about 8 minutes",
+       "The next morning"
+      ],
+      "correct": 1,
+      "reveal": "The light already on its way keeps coming for about eight minutes."
+     },
+     "art": "light",
+     "source": "NASA Science, 'Facts About Earth'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "starfield",
+     "title": "What makes a planet?",
+     "body": "Astronomers voted for these rules in 2006.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Orbit",
+        "text": "It goes around the Sun"
+       },
+       {
+        "label": "Round",
+        "text": "Its own gravity makes it a ball"
+       },
+       {
+        "label": "Clear",
+        "text": "No crowd left on its path"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "pluto",
+     "source": "International Astronomical Union, 'IAU 2006 General Assembly: Result of the IAU Resolution votes'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "What happened to Pluto?",
+     "body": "It is round and circles the Sun, but it shares its path with many other icy bodies.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Pluto was thrown out of the Solar System."
+       },
+       {
+        "label": "Fact",
+        "value": "It is still there. We now call it a dwarf planet."
+       }
+      ]
+     },
+     "art": null,
+     "source": "International Astronomical Union, 'IAU 2006 General Assembly: Result of the IAU Resolution votes' · OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: why not Pluto?",
+     "body": "",
+     "fields": {
+      "question": "Which rule does Pluto break?",
+      "options": [
+       "It is not round",
+       "It does not circle the Sun",
+       "Its path is crowded"
+      ],
+      "correct": 2,
+      "explanation": "Pluto shares its zone with many other icy bodies."
+     },
+     "art": null,
+     "source": "International Astronomical Union, 'IAU 2006 General Assembly: Result of the IAU Resolution votes'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: the Sun's size",
+     "body": "",
+     "fields": {
+      "question": "How many Earths fit side by side across the Sun?",
+      "min": 10,
+      "max": 200,
+      "answer": 100,
+      "unit": "Earths",
+      "explanation": "About 100. With Jupiters, it takes only about 10."
+     },
+     "art": null,
+     "source": "NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know what's out there",
+     "body": "Any picture that shows them close together is lying a little.",
+     "fields": {
+      "chain": [
+       "One star with nearly all the mass",
+       "Four small rocks, four giants",
+       "Dwarf planets, moons and icy crumbs",
+       "And mostly empty space"
+      ]
+     },
+     "art": null,
+     "source": "International Astronomical Union, 'IAU 2006 General Assembly: Result of the IAU Resolution votes' · NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "deep",
+     "title": "Next: how it all began",
+     "body": "Every planet is made of leftovers.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "solar-system-2",
+   "n": 2,
+   "title": "How did it all begin?",
+   "hook": "The planets are leftovers.",
+   "explain": "A cloud collapsed into a spinning disc: the centre lit up as the Sun and the rest clumped into planets, rock near the heat and ice further out.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "How did it all begin?",
+     "body": "4.6 billion years ago there was no Sun and no Earth. There was a cloud.",
+     "fields": {
+      "hook": "The planets are leftovers."
+     },
+     "art": "cloud",
+     "source": "NASA Science, 'Solar System: Facts'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "It started with a cloud",
+     "body": "A thick cloud of gas and dust fell in on itself. Nobody was there, but old rocks still carry the date.",
+     "fields": {
+      "value": "4.6",
+      "unit": "billion years ago",
+      "context": "give or take a little"
+     },
+     "art": "cloud",
+     "source": "NASA Science, 'Solar System: Facts' · OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "From cloud to star",
+     "body": "More than 99 percent of the material ended up in the middle.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Collapse",
+        "text": "Gravity pulls the cloud together"
+       },
+       {
+        "label": "Spin",
+        "text": "It turns faster as it shrinks"
+       },
+       {
+        "label": "Flatten",
+        "text": "It becomes a wide, thin disc"
+       },
+       {
+        "label": "Ignite",
+        "text": "The hot centre becomes the Sun"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "disc",
+     "source": "NASA Science, 'Solar System: Facts' · OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "starfield",
+     "title": "Like a spinning skater",
+     "body": "The disc kept turning around the centre, and the planets grew inside it.",
+     "fields": {
+      "familiar": "A skater pulling in her arms",
+      "concept": "The shrinking cloud",
+      "pairs": [
+       {
+        "familiar": "Arms go in",
+        "real": "Cloud shrinks"
+       },
+       {
+        "familiar": "She spins faster",
+        "real": "Cloud spins faster"
+       }
+      ],
+      "where_it_breaks": "A skater stays skater-shaped. The cloud flattened into a disc."
+     },
+     "art": "disc",
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the shape",
+     "body": "",
+     "fields": {
+      "question": "What shape did the spinning cloud take?",
+      "options": [
+       "A ball",
+       "A flat disc",
+       "A long tube"
+      ],
+      "correct": 1,
+      "explanation": "It flattened into a disc around the young Sun."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Dust learns to stick",
+     "body": "Grains joined into bigger and bigger chunks, some tens of kilometres across. The largest pulled in their neighbours.",
+     "fields": {
+      "image_desc": "Grains, chunks, planets",
+      "caption": "Grains, chunks, planets"
+     },
+     "art": "clump",
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Rock here, ice there",
+     "body": "The disc was hot near the Sun and cold further out. That decided which materials could turn solid.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Hot: only rock and metal",
+        "x": 30,
+        "y": 20
+       },
+       {
+        "text": "Cold: water freezes too",
+        "x": 78,
+        "y": 20
+       }
+      ]
+     },
+     "art": "frost",
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Two kinds of building site",
+     "body": "The outer cores grew so big that they could grab gas from the disc and keep it.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Near the Sun",
+        "value": "Rock and metal: small planets"
+       },
+       {
+        "label": "Far away",
+        "value": "Rock and ice too: giants"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Solar System: Facts' · OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the last crumbs",
+     "body": "",
+     "fields": {
+      "question": "How much of the mass is NOT in the Sun?",
+      "options": [
+       "0.2 percent",
+       "20 percent",
+       "Half"
+      ],
+      "correct": 0,
+      "explanation": "The Sun holds 99.8 percent. All the planets share what is left.",
+      "recall_of": "solar-system-1-01"
+     },
+     "art": null,
+     "source": "NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a colder disc",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "What if the disc had been cold much closer to the Sun? What could have formed there?",
+      "options": [
+       "Nothing at all",
+       "Worlds with a lot of ice",
+       "A second Sun"
+      ],
+      "correct": 1,
+      "reveal": "Where it is cold enough, water turns to solid ice, and that adds building material."
+     },
+     "art": "frost",
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "starfield",
+     "title": "Surprisingly fast",
+     "body": "That sounds slow. But it is only around one hundredth of the time since then.",
+     "fields": {
+      "value": "A few tens",
+      "unit": "of millions of years",
+      "context": "at most, from dust to planets"
+     },
+     "art": "clump",
+     "source": "NASA Science, 'Solar System: Facts' · OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "The crash that made the Moon",
+     "body": "Late in the building work, something big seems to have hit the young Earth. Pieces broke off and became our Moon.",
+     "fields": {
+      "image_desc": "Earth's worst day",
+      "caption": "Earth's worst day"
+     },
+     "art": "crash",
+     "source": "NASA Science, 'Facts About Earth' · OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Leftovers still out there",
+     "body": "Study one, and you hold material that is almost as old as the Sun.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Asteroids",
+        "value": "Rocky bits that never became a planet"
+       },
+       {
+        "label": "Comets",
+        "value": "Icy bits from the dawn of it all"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Comets: Facts' · NASA Science, 'Solar System: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: small and rocky",
+     "body": "",
+     "fields": {
+      "question": "Why are the inner planets small and rocky?",
+      "options": [
+       "Too hot there for ice",
+       "Jupiter ate them",
+       "They are younger"
+      ],
+      "correct": 0,
+      "explanation": "Close to the Sun only rock and metal could stay solid."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know how it began",
+     "body": "You are made of what the Sun left over.",
+     "fields": {
+      "chain": [
+       "A cloud fell in on itself",
+       "It spun into a flat disc",
+       "The middle became the Sun",
+       "Grains clumped into planets",
+       "Rock near the heat, ice and gas far out"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Solar System: Facts' · OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: why Earth is so lucky",
+     "body": "Four neighbours, four very different fates.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "solar-system-3",
+   "n": 3,
+   "title": "Why is Earth so lucky?",
+   "hook": "Its closest twin could melt lead.",
+   "explain": "Mercury, Venus, Earth and Mars began alike; size, distance and air made them end up very differently.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Why is Earth so lucky?",
+     "body": "Four rocky neighbours. Only one has an ocean, and you on it.",
+     "fields": {
+      "hook": "Its closest twin could melt lead."
+     },
+     "art": "fourrocks",
+     "source": "NASA Science, 'Facts About Earth' · NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Meet the neighbours",
+     "body": "In order from the Sun. Venus is nearly as big as Earth. Mars is about half as wide.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mercury",
+        "x": 12,
+        "y": 30
+       },
+       {
+        "text": "Venus",
+        "x": 36,
+        "y": 24
+       },
+       {
+        "text": "Earth",
+        "x": 62,
+        "y": 24
+       },
+       {
+        "text": "Mars",
+        "x": 86,
+        "y": 30
+       }
+      ]
+     },
+     "art": "fourrocks",
+     "source": "NASA Science, 'Mars: Facts' · NASA Science, 'Solar System: Facts' · NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Mercury: no blanket",
+     "body": "Up to 430 °C by day, down to −180 °C at night. With almost no air, nothing keeps the heat in.",
+     "fields": {
+      "value": "610",
+      "unit": "degrees",
+      "context": "between Mercury's hottest and coldest"
+     },
+     "art": "sun",
+     "source": "NASA Science, 'Mercury: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "starfield",
+     "title": "Which one is hottest?",
+     "body": "Being close is not everything. The air makes the difference.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Mercury",
+        "value": "Closest to the Sun, up to 430 °C"
+       },
+       {
+        "label": "Venus",
+        "value": "Further away, yet about 467 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Mercury: Facts' · NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the hottest",
+     "body": "",
+     "fields": {
+      "question": "Which planet has the hottest surface?",
+      "options": [
+       "Mercury",
+       "Venus",
+       "Mars"
+      ],
+      "correct": 1,
+      "explanation": "Venus, because of its thick air, not its distance."
+     },
+     "art": null,
+     "source": "NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Venus is a car in the sun",
+     "body": "On Venus the trap ran away with itself, and the heat kept building.",
+     "fields": {
+      "familiar": "A parked car in summer",
+      "concept": "The greenhouse effect",
+      "pairs": [
+       {
+        "familiar": "Sun shines in",
+        "real": "Sunlight brings heat"
+       },
+       {
+        "familiar": "Closed windows",
+        "real": "Thick carbon dioxide air"
+       },
+       {
+        "familiar": "It gets unbearable",
+        "real": "About 467 °C outside"
+       }
+      ],
+      "where_it_breaks": "A car traps heat behind glass. On Venus the thick air is the trap."
+     },
+     "art": "greenhouse",
+     "source": "NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Venus would crush you",
+     "body": "Heavy air, clouds of acid, and ground hot enough to melt lead. Some call it Earth's evil twin.",
+     "fields": {
+      "value": "93",
+      "unit": "times",
+      "context": "the air pressure you feel now"
+     },
+     "art": "venus",
+     "source": "NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the hot zone",
+     "body": "",
+     "fields": {
+      "question": "Why are these four planets made of rock and metal?",
+      "options": [
+       "It was too hot for ice",
+       "They were painted by dust",
+       "Gravity was weaker"
+      ],
+      "correct": 0,
+      "explanation": "Close to the young Sun, only rock and metal could turn solid.",
+      "recall_of": "solar-system-2-06"
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Mars may once have had rivers",
+     "body": "Valleys, deltas and lake beds suggest that water flowed there, billions of years ago. Today the air is too thin for it to last.",
+     "fields": {
+      "image_desc": "Dry valleys, old lakes",
+      "caption": "Dry valleys, old lakes"
+     },
+     "art": "mars",
+     "source": "NASA Science, 'Mars: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "starfield",
+     "title": "How Mars dried out",
+     "body": "This may be how a warm, wet world became a cold desert.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Shield",
+        "text": "It once had a magnetic field"
+       },
+       {
+        "label": "Lost",
+        "text": "Today there is no global field"
+       },
+       {
+        "label": "Wind",
+        "text": "Particles from the Sun hit its air"
+       },
+       {
+        "label": "Thin",
+        "text": "Much of the air may have blown away"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "rover",
+     "source": "NASA Science, 'Mars: Facts' · NASA Scientific Visualization Studio, Stripping the Martian Atmosphere",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Earth's invisible shield",
+     "body": "Earth still has a magnetic field. It turns that stream aside and protects our air.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Stream of particles from the Sun",
+        "x": 14,
+        "y": 16
+       },
+       {
+        "text": "Earth's magnetic field",
+        "x": 46,
+        "y": 22
+       },
+       {
+        "text": "Earth, with its air",
+        "x": 58,
+        "y": 72
+       }
+      ]
+     },
+     "art": "shield",
+     "source": "NASA Scientific Visualization Studio, Stripping the Martian Atmosphere",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: lost and kept",
+     "body": "",
+     "fields": {
+      "question": "What does Earth have that Mars lacks today?",
+      "options": [
+       "A global magnetic field",
+       "A rocky surface",
+       "A path around the Sun"
+      ],
+      "correct": 0,
+      "explanation": "Our field turns away the particles that stream from the Sun."
+     },
+     "art": null,
+     "source": "NASA Scientific Visualization Studio, Stripping the Martian Atmosphere",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "The only one with open sea",
+     "body": "No other planet here has liquid water on its surface. And no other place we know of has life.",
+     "fields": {
+      "value": "71",
+      "unit": "percent",
+      "context": "of its surface lies under one ocean"
+     },
+     "art": "rocky",
+     "source": "NASA Science, 'Facts About Earth'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“Venus is the hottest planet because it is the closest one to the Sun.” What is wrong?",
+      "options": [
+       "Venus is actually cold",
+       "Mercury is closer; the air makes Venus hot",
+       "Nothing is wrong"
+      ],
+      "correct": 1,
+      "reveal": "Mercury is the closest. Venus wins because its thick air traps heat."
+     },
+     "art": "shield",
+     "source": "NASA Science, 'Mercury: Facts' · NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know why Earth is lucky",
+     "body": "Not only where we are, but what we managed to keep.",
+     "fields": {
+      "chain": [
+       "Four rocky neighbours",
+       "Mercury: almost no air",
+       "Venus: far too much",
+       "Mars: too little left",
+       "Earth: air, water and a shield"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Facts About Earth' · NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "deep",
+     "title": "Next: the giants",
+     "body": "Planets with nowhere to stand.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "solar-system-4",
+   "n": 4,
+   "title": "What are the giants made of?",
+   "hook": "You could never stand on Jupiter.",
+   "explain": "Jupiter and Saturn are mostly hydrogen and helium, Uranus and Neptune mostly heavier icy materials, and all four have rings.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "What are the giants made of?",
+     "body": "Four huge planets, and not one of them has ground under it.",
+     "fields": {
+      "hook": "You could never stand on Jupiter."
+     },
+     "art": "jupiter",
+     "source": "OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "No ground at all",
+     "body": "None of the four has a solid surface. There is nothing to stand on.",
+     "fields": {
+      "value": "0",
+      "unit": "places to land",
+      "context": "on all four giants"
+     },
+     "art": "inside",
+     "source": "NASA Science, 'Jupiter: Facts' · NASA Science, 'Neptune: Facts' · OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Two kinds of giant",
+     "body": "“Ice” is the word for the material. Inside it is hot, not frozen.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Gas giants",
+        "value": "Jupiter and Saturn: mostly hydrogen and helium"
+       },
+       {
+        "label": "Ice giants",
+        "value": "Uranus and Neptune: mostly a hot, thick “icy” fluid"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Jupiter: Facts' · NASA Science, 'Saturn: Facts' · NASA Science, 'Uranus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "starfield",
+     "title": "Now you know why",
+     "body": "The recipe goes back to where they were born.",
+     "fields": {
+      "from": "Lesson 2: cold means more to build with",
+      "then": "Far from the Sun, ice added material.",
+      "now": "The young giants grew so heavy that they pulled in gas and kept it."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "solar-system-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: like the Sun",
+     "body": "",
+     "fields": {
+      "question": "Which planet is made of nearly the same stuff as the Sun?",
+      "options": [
+       "Jupiter",
+       "Mars",
+       "Uranus"
+      ],
+      "correct": 0,
+      "explanation": "Both are mostly hydrogen and helium."
+     },
+     "art": null,
+     "source": "NASA Science, 'Jupiter: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A storm wider than Earth",
+     "body": "This storm on Jupiter has been watched since 1830. In 2017 it was about 1.3 Earths wide.",
+     "fields": {
+      "image_desc": "The Great Red Spot",
+      "caption": "The Great Red Spot"
+     },
+     "art": "storm",
+     "source": "NASA Science, Juno and the Great Red Spot",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "And it is shrinking",
+     "body": "The first number comes from the Voyager flybys. The storm lost about a third of its width.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "1979",
+        "value": "About 2 Earths wide"
+       },
+       {
+        "label": "2017",
+        "value": "About 1.3 Earths wide"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, Juno and the Great Red Spot",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Saturn would float",
+     "body": "Saturn is lighter than water for its size. No other planet here is.",
+     "fields": {
+      "image_desc": "If you had a big enough bath",
+      "caption": "If you had a big enough bath"
+     },
+     "art": "float",
+     "source": "NASA Science, 'Saturn: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the hot twin",
+     "body": "",
+     "fields": {
+      "question": "What makes Venus hotter than Mercury?",
+      "options": [
+       "It is closer to the Sun",
+       "Its thick air traps heat",
+       "It has volcanoes everywhere"
+      ],
+      "correct": 1,
+      "explanation": "Carbon dioxide air holds the heat in.",
+      "recall_of": "solar-system-3-05"
+     },
+     "art": null,
+     "source": "NASA Science, 'Venus: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Rings like a sheet of paper",
+     "body": "The main rings are about as tall as a house. The whole ring system stretches up to 282,000 kilometres out.",
+     "fields": {
+      "value": "10",
+      "unit": "metres",
+      "context": "thick, but wider than a giant planet"
+     },
+     "art": "rings",
+     "source": "NASA Science, 'Saturn: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Only Saturn has rings?",
+     "body": "Uranus has mostly narrow, dark grey inner rings. Saturn's are billions of chunks of ice and rock.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Saturn is the only planet with rings."
+       },
+       {
+        "label": "Fact",
+        "value": "All four giants have them."
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Jupiter: Facts' · NASA Science, 'Neptune: Facts' · NASA Science, 'Saturn: Facts' · NASA Science, 'Uranus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "The two strange ice giants",
+     "body": "Uranus is tipped over, maybe by a huge crash. Winds on Neptune pass 2,000 kilometres an hour.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Uranus: lies on its side",
+        "x": 28,
+        "y": 16
+       },
+       {
+        "text": "Neptune: the windiest planet",
+        "x": 76,
+        "y": 16
+       }
+      ]
+     },
+     "art": "icegiants",
+     "source": "NASA Science, '10 Things: Planetary Atmospheres' · NASA Science, 'Uranus: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: drop a probe",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A probe falls into Saturn on a parachute. What will it hit first?",
+      "options": [
+       "Solid rock under the clouds",
+       "Nothing: there is no solid surface",
+       "A deep blue sea of water"
+      ],
+      "correct": 1,
+      "reveal": "Saturn has no true surface, so there is nothing to land on."
+     },
+     "art": "inside",
+     "source": "NASA Science, 'Saturn: Facts'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: tipped over",
+     "body": "",
+     "fields": {
+      "question": "Which planet lies on its side?",
+      "options": [
+       "Neptune",
+       "Saturn",
+       "Uranus"
+      ],
+      "correct": 2,
+      "explanation": "Uranus is tilted by almost 98 degrees."
+     },
+     "art": null,
+     "source": "NASA Science, 'Uranus: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know the giants",
+     "body": "Next to them, Earth is a pebble with a view.",
+     "fields": {
+      "chain": [
+       "No surface on any of them",
+       "Jupiter and Saturn: gas",
+       "Uranus and Neptune: hot “icy” fluid",
+       "All four have rings",
+       "They grew big enough to hold gas"
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System' · OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "deep",
+     "title": "Next: hidden oceans",
+     "body": "Some frozen moons hide seas that could possibly support life.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "solar-system-5",
+   "n": 5,
+   "title": "Could a moon hide an ocean?",
+   "hook": "There may be more water out there than on Earth.",
+   "explain": "Tides from a giant planet can heat an icy moon from inside, and keep an ocean liquid under the ice.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Could a moon hide an ocean?",
+     "body": "Far from the Sun, under kilometres of ice, there may be a deep, liquid sea.",
+     "fields": {
+      "hook": "There may be more water out there than on Earth."
+     },
+     "art": "europa",
+     "source": "NASA Science, 'Europa: Facts'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "A small moon, a lot of water",
+     "body": "Europa circles Jupiter. It is a bit smaller than our Moon, yet it may hold twice the water of all our seas.",
+     "fields": {
+      "value": "2×",
+      "unit": "Earth's oceans",
+      "context": "maybe, inside one small moon"
+     },
+     "art": "europa",
+     "source": "NASA Science, 'Europa: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Cut Europa open",
+     "body": "No one has seen that ocean yet. This is what scientists think lies under the ice.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ice, 15 to 25 km thick",
+        "x": 50,
+        "y": 12
+       },
+       {
+        "text": "Salty ocean, 60–150 km deep",
+        "x": 74,
+        "y": 38
+       },
+       {
+        "text": "Rock",
+        "x": 40,
+        "y": 50
+       }
+      ]
+     },
+     "art": "layersmoon",
+     "source": "NASA Science, 'Europa: Facts' · NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "starfield",
+     "title": "What keeps it liquid?",
+     "body": "This heat comes from inside.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Pull",
+        "text": "Jupiter's gravity tugs on the moon"
+       },
+       {
+        "label": "Closer",
+        "text": "Its path is not a perfect circle"
+       },
+       {
+        "label": "Tides",
+        "text": "The moon is squeezed, then released"
+       },
+       {
+        "label": "Heat",
+        "text": "Bending makes friction and warmth"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "squash",
+     "source": "NASA Science, 'Europa: Facts' · NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Feel tidal heating yourself",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "You can make this kind of heat with your fingers. All you need is a paper clip.",
+      "materials": [
+       "One metal paper clip"
+      ],
+      "steps": [
+       "Straighten part of the clip",
+       "Bend it back and forth ten times quickly",
+       "Touch the bend gently: it feels warm"
+      ],
+      "check_in": "That is how Jupiter warms Europa."
+     },
+     "art": "squash",
+     "source": "NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-5-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: where's the heat from?",
+     "body": "",
+     "fields": {
+      "question": "What keeps Europa's ocean from freezing solid?",
+      "options": [
+       "Sunlight",
+       "Being squeezed by Jupiter's gravity",
+       "Hot springs from Earth"
+      ],
+      "correct": 1,
+      "explanation": "The moon is bent again and again, and that makes heat."
+     },
+     "art": null,
+     "source": "NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A moon full of fire",
+     "body": "Its neighbour Io is caught in a tug-of-war between Jupiter and two other moons. It has hundreds of volcanoes, more active than on any other world in the Solar System.",
+     "fields": {
+      "image_desc": "Io, the volcano moon",
+      "caption": "Io, the volcano moon"
+     },
+     "art": "io",
+     "source": "NASA Science, 'Io: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Ground that moves like a tide",
+     "body": "Io is pulled by Jupiter and by two neighbouring moons. Its surface moves by as much as 100 metres.",
+     "fields": {
+      "value": "100",
+      "unit": "metres",
+      "context": "at most, up and down"
+     },
+     "art": "io",
+     "source": "NASA Science, 'Io: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: gas and ice",
+     "body": "",
+     "fields": {
+      "question": "What are Jupiter and Saturn mostly made of?",
+      "options": [
+       "Rock and iron",
+       "Hydrogen and helium",
+       "Water"
+      ],
+      "correct": 1,
+      "explanation": "Almost like the Sun, and with no ground to stand on.",
+      "recall_of": "solar-system-4-02"
+     },
+     "art": null,
+     "source": "NASA Science, 'Jupiter: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "The moon that sprays its sea",
+     "body": "In 2005 the Cassini spacecraft saw jets of water and ice shooting into space. They come from an ocean below.",
+     "fields": {
+      "image_desc": "Enceladus, by Saturn",
+      "caption": "Enceladus, by Saturn"
+     },
+     "art": "plume",
+     "source": "NASA Science, 'Enceladus'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "starfield",
+     "title": "Tiny, with most of life's ingredients",
+     "body": "Enceladus would fit inside many countries. Yet it has most of the chemistry that life needs.",
+     "fields": {
+      "value": "500",
+      "unit": "kilometres",
+      "context": "from one side to the other"
+     },
+     "art": "plume",
+     "source": "NASA Science, 'Enceladus'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-11",
+     "order": 11,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "So, is there life?",
+     "body": "Water, heat and the right chemicals are a start. Earth is still the only place where we know life exists.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Scientists have found life on Europa."
+       },
+       {
+        "label": "Fact",
+        "value": "No life found. They think it has water and the right chemicals."
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Europa: Facts' · NASA Science, 'Facts About Earth'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "deep",
+     "title": "We are going to look",
+     "body": "A NASA spacecraft, Europa Clipper, will fly past Europa dozens of times and study it closely.",
+     "fields": {
+      "image_desc": "Europa Clipper",
+      "caption": "Europa Clipper"
+     },
+     "art": "probe",
+     "source": "NASA Science, 'Europa: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New situation: a lonely moon",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "An icy moon travels in a perfect circle, far from any other moon. How likely is it to be warm inside from squeezing?",
+      "options": [
+       "Very likely",
+       "Not likely",
+       "Certain"
+      ],
+      "correct": 1,
+      "reveal": "Europa is kneaded because its path is stretched. In a perfect circle, that cause is missing."
+     },
+     "art": "layersmoon",
+     "source": "NASA Science, 'Europa: Facts' · NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the proof in the spray",
+     "body": "",
+     "fields": {
+      "question": "How do we know Enceladus has an ocean?",
+      "options": [
+       "Divers went there",
+       "Jets spray from it",
+       "It looks blue"
+      ],
+      "correct": 1,
+      "explanation": "Cassini found jets of water, fed by an ocean under the ice."
+     },
+     "art": null,
+     "source": "NASA Science, 'Enceladus'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know about hidden oceans",
+     "body": "Some moons with hidden oceans could possibly support life.",
+     "fields": {
+      "chain": [
+       "A stretched path changes the pull",
+       "The moon bends and warms up",
+       "Ice on top, sea below",
+       "Europa and Enceladus are two examples",
+       "Good places to look, no life found yet"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Saturn: Facts' · NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "deep",
+     "title": "Next: where it all ends",
+     "body": "A spacecraft from 1977 is still on its way out.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "solar-system-6",
+   "n": 6,
+   "title": "Where does the Solar System end?",
+   "hook": "Our furthest messenger left in 1977. It is still inside.",
+   "explain": "Past the Kuiper Belt comes the edge of the Sun's wind, but the Solar System reaches on to the far side of the Oort Cloud.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Where does the Solar System end?",
+     "body": "There are two big borders out there. Only one of them is the real end.",
+     "fields": {
+      "hook": "Our furthest messenger left in 1977. It is still inside."
+     },
+     "art": "voyager",
+     "source": "NASA JPL Education, Voyager 2 reaches interstellar space · NASA Science, 'Voyager: Frequently Asked Questions'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "First, a belt of rocks",
+     "body": "Asteroids are pieces of the early Solar System that never became a planet. Most circle here.",
+     "fields": {
+      "image_desc": "Between Mars and Jupiter",
+      "caption": "Between Mars and Jupiter"
+     },
+     "art": "belt",
+     "source": "NASA Science, 'Solar System: Facts' · OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Past the last planet",
+     "body": "Beyond Neptune lies a wide ring of icy bodies, the Kuiper Belt. Pluto lives there.",
+     "fields": {
+      "value": "30",
+      "unit": "times further than Earth",
+      "context": "that is Neptune, the last planet"
+     },
+     "art": "pluto",
+     "source": "NASA Science, 'Neptune: Facts' · NASA Science, 'Solar System: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dirty ice on a long trip",
+     "body": "When a comet gets close to the Sun it warms up. Gas and dust stream off and form two tails.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Frozen core",
+        "x": 78,
+        "y": 72
+       },
+       {
+        "text": "Gas tail",
+        "x": 40,
+        "y": 28
+       },
+       {
+        "text": "Dust tail",
+        "x": 34,
+        "y": 80
+       }
+      ]
+     },
+     "art": "comet",
+     "source": "NASA Science, 'Comets: Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the tails",
+     "body": "",
+     "fields": {
+      "question": "When does a comet grow tails?",
+      "options": [
+       "When it gets close to the Sun",
+       "When it leaves the Sun behind for good",
+       "Always, everywhere"
+      ],
+      "correct": 0,
+      "explanation": "Heat from the Sun drives gas and dust off the ice."
+     },
+     "art": null,
+     "source": "NASA Science, 'Comets: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Border one: where the wind stops",
+     "body": "The Sun blows a stream of particles in all directions. It makes a bubble around all the planets.",
+     "fields": {
+      "image_desc": "The Sun's own bubble",
+      "caption": "The Sun's own bubble"
+     },
+     "art": "bubble",
+     "source": "NASA JPL Education, Voyager 2 reaches interstellar space",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like water in a sink",
+     "body": "Turn on the tap and look: a smooth circle, then a ring. The outer border, the heliopause, lies further out.",
+     "fields": {
+      "familiar": "Water from a tap",
+      "concept": "The solar wind",
+      "pairs": [
+       {
+        "familiar": "Water spreads fast",
+        "real": "Particles stream outwards"
+       },
+       {
+        "familiar": "It suddenly slows",
+        "real": "Outside gas slows it"
+       },
+       {
+        "familiar": "A ring forms",
+        "real": "The termination shock"
+       }
+      ],
+      "where_it_breaks": "A sink is flat. The Sun's bubble has depth in every direction."
+     },
+     "art": "bubble",
+     "source": "NASA Science, 'Solar System: Facts' · NASA Science, Voyager 2 enters interstellar space",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "deep",
+     "title": "Two messengers",
+     "body": "Two machines from the 1970s now fly through the space between the stars.",
+     "fields": {
+      "events": [
+       {
+        "date": "1977",
+        "event": "Voyager 1 and 2 launch"
+       },
+       {
+        "date": "2012",
+        "event": "Voyager 1 crosses the border"
+       },
+       {
+        "date": "2018",
+        "event": "Voyager 2 crosses it too"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Solar System: Facts' · NASA Science, 'Voyager: Frequently Asked Questions' · NASA Science, Voyager 2 enters interstellar space",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 5: warm inside",
+     "body": "",
+     "fields": {
+      "question": "What warms the inside of Europa?",
+      "options": [
+       "Sunlight",
+       "Being bent by Jupiter's pull",
+       "A nuclear reactor"
+      ],
+      "correct": 1,
+      "explanation": "The changing pull bends the moon and makes heat.",
+      "recall_of": "solar-system-5-03"
+     },
+     "art": null,
+     "source": "NASA Science, Europa Tide Movie",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Border two: beyond the icy shell",
+     "body": "Much further out, a thick shell of icy bodies is thought to surround everything. The Sun's gravity still holds them.",
+     "fields": {
+      "image_desc": "The Oort Cloud",
+      "caption": "The Oort Cloud"
+     },
+     "art": "oort",
+     "source": "NASA Science, 'Oort Cloud: Facts' · NASA Science, Voyager 2 enters interstellar space",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "starfield",
+     "title": "A very long goodbye",
+     "body": "Flying beyond the cloud may take about 30,000 years.",
+     "fields": {
+      "value": "300",
+      "unit": "years",
+      "context": "or so, before Voyager 1 reaches the Oort Cloud"
+     },
+     "art": "oort",
+     "source": "NASA Science, 'Voyager: Frequently Asked Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "deep",
+     "title": "So has Voyager left?",
+     "body": "Voyager 1 has left the Sun's bubble, but not the Solar System.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The Sun's bubble",
+        "value": "Yes. Both Voyagers are outside it"
+       },
+       {
+        "label": "The Oort Cloud",
+        "value": "No. Getting beyond it may take 30,000 years"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Voyager: Frequently Asked Questions' · NASA Science, Voyager 2 enters interstellar space",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "solar-system-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A headline says: “Voyager 1 leaves the Solar System!” What would you correct?",
+      "options": [
+       "It never left Earth",
+       "It left the Sun's bubble, not the Solar System",
+       "It has already reached another star"
+      ],
+      "correct": 1,
+      "reveal": "It crossed into interstellar space in 2012, but the Oort Cloud is still far ahead."
+     },
+     "art": "voyager",
+     "source": "NASA Science, 'Voyager: Frequently Asked Questions'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the last border",
+     "body": "",
+     "fields": {
+      "question": "What still lies ahead of Voyager 1?",
+      "options": [
+       "The asteroid belt",
+       "Neptune",
+       "The Oort Cloud"
+      ],
+      "correct": 2,
+      "explanation": "It needs about 300 years just to reach the inner edge."
+     },
+     "art": null,
+     "source": "NASA Science, 'Voyager: Frequently Asked Questions'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know where it ends",
+     "body": "The Solar System reaches much further than its planets.",
+     "fields": {
+      "chain": [
+       "Asteroids, then the giants",
+       "The Kuiper Belt, home of Pluto",
+       "The heliopause: the wind stops",
+       "The Oort Cloud: still held by the Sun",
+       "The real end: beyond that cloud"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Oort Cloud: Facts' · NASA Science, Voyager 2 enters interstellar space",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "deep",
+     "title": "Next: the final",
+     "body": "No new facts. Just you and eight planets.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "solar-system-final",
+   "n": 7,
+   "title": "Can you explain the Solar System?",
+   "hook": "No new lesson. Just you and eight planets.",
+   "explain": "Use the ideas on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "solar-system-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Can you explain the Solar System?",
+     "body": "A few questions, some new situations, and then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and eight planets."
+     },
+     "art": "saturn",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "solar-system-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 1: the empty part",
+     "body": "",
+     "fields": {
+      "question": "In the model where Earth is a grape, how far away is the Sun?",
+      "options": [
+       "1 metre",
+       "15 metres",
+       "150 metres"
+      ],
+      "correct": 2,
+      "explanation": "About one city block, with almost nothing in between.",
+      "recall_of": "solar-system-1-06"
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '7.1 Overview of Our Planetary System'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: another star",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Around a young star you find a small planet very close in. What is it most likely made of?",
+      "options": [
+       "Mostly ice",
+       "Rock and metal",
+       "Mostly hydrogen"
+      ],
+      "correct": 1,
+      "reveal": "Near a hot young star, rock and metal are what can stay solid."
+     },
+     "art": "frost",
+     "source": "OpenStax Astronomy 2e, '14.3 Formation of the Solar System'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 3: the lost shield",
+     "body": "",
+     "fields": {
+      "question": "What may have helped Mars to lose its air?",
+      "options": [
+       "No global magnetic field",
+       "Too many volcanoes",
+       "Its red colour"
+      ],
+      "correct": 0,
+      "explanation": "Without that shield, particles from the Sun hit its upper air.",
+      "recall_of": "solar-system-3-09"
+     },
+     "art": null,
+     "source": "NASA Scientific Visualization Studio, Stripping the Martian Atmosphere",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: a landing plan",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A friend plans a base on Uranus. What is the first problem?",
+      "options": [
+       "There is no solid ground",
+       "It is too close to the Sun",
+       "It has no atmosphere"
+      ],
+      "correct": 0,
+      "reveal": "None of the four giants has a surface to build on. A moon would be a better idea."
+     },
+     "art": "inside",
+     "source": "NASA Science, 'Uranus: Facts'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 4: wide Jupiter",
+     "body": "",
+     "fields": {
+      "question": "How many Earths fit side by side across Jupiter?",
+      "min": 2,
+      "max": 40,
+      "answer": 11,
+      "unit": "Earths",
+      "explanation": "Eleven. And about ten Jupiters fit across the Sun."
+     },
+     "art": null,
+     "source": "NASA Science, 'Jupiter: Facts' · NASA Science, 'Sun: Facts'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 5: heat from bending",
+     "body": "",
+     "fields": {
+      "question": "Which moon sprays water from a hidden ocean into space?",
+      "options": [
+       "Our Moon",
+       "Io",
+       "Enceladus"
+      ],
+      "correct": 2,
+      "explanation": "Cassini saw its jets in 2005.",
+      "recall_of": "solar-system-5-09"
+     },
+     "art": null,
+     "source": "NASA Science, 'Enceladus'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "solar-system-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend asks: “Has Voyager 1 left the Solar System or not?” Which answer is best?",
+      "options": [
+       "Yes, completely",
+       "It left the Sun's bubble, but not the Solar System",
+       "No, it is near Jupiter"
+      ],
+      "correct": 1,
+      "reveal": "It crossed the heliopause in 2012. The Oort Cloud is still about 300 years ahead."
+     },
+     "art": "bubble",
+     "source": "NASA Science, 'Voyager: Frequently Asked Questions'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "solar-system-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "The whole story in five steps",
+     "body": "All of it from one cloud, 4.6 billion years ago.",
+     "fields": {
+      "chain": [
+       "A cloud became a disc, then a star",
+       "Rock near the heat, ice and gas far out",
+       "Air traps heat, a shield helps protect it",
+       "Squeezed moons can hide liquid seas",
+       "Around it all, a shell of icy bodies"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Oort Cloud: Facts' · NASA Science, 'Solar System: Facts'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "solar-system-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "deep",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "solar-system-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "draft",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "solar-system-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "starfield",
+     "title": "Where next?",
+     "body": "You know the neighbourhood. Look further out.",
+     "fields": {
+      "next": [
+       {
+        "title": "The Moon",
+        "why": "The other half of Earth's story"
+       },
+       {
+        "title": "Stars",
+        "why": "What makes them shine"
+       },
+       {
+        "title": "Black holes",
+        "why": "One of the strangest things in space"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "saturn": "<g transform=\"rotate(-16 100 80)\"><path d=\"M16 80a84 22 0 0 1 168 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\"/><path d=\"M16 80a84 22 0 0 1 168 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"12\"/><circle cx=\"100\" cy=\"80\" r=\"48\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M55 64Q100 78 145 64M53 86Q100 102 147 86M66 112Q100 122 134 112\" fill=\"none\" stroke=\"#D98F2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 80a84 22 0 0 0 168 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\"/><path d=\"M16 80a84 22 0 0 0 168 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"12\"/></g><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM172 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "system": "<circle cx=\"16\" cy=\"80\" r=\"30\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" opacity=\".5\"><path d=\"M56 20Q72 80 56 140M76 12Q94 80 76 148M98 8Q116 80 98 152M128 4Q146 80 128 156M168 4Q186 80 168 156\"/></g><circle cx=\"64\" cy=\"78\" r=\"5\" fill=\"#B9A595\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"83\" cy=\"56\" r=\"8\" fill=\"#F0C27A\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"107\" cy=\"94\" r=\"9\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M102 90q5-5 9 0t-2 8q-7 1-7-8Z\" fill=\"#4F9A6B\"/><circle cx=\"135\" cy=\"56\" r=\"7\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"96\" r=\"21\" fill=\"#E8B07A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M153 88Q172 94 191 88M152 100Q172 107 192 100\" fill=\"none\" stroke=\"#B9703E\" stroke-width=\"5\"/><ellipse cx=\"180\" cy=\"107\" rx=\"6\" ry=\"4\" fill=\"#C9342F\"/>",
+  "jupiter": "<circle cx=\"122\" cy=\"80\" r=\"68\" fill=\"#E8B07A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#B9703E\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M64 56Q122 70 180 56M58 90Q122 106 186 90\"/></g><g fill=\"none\" stroke=\"#FBE1BE\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M72 40Q122 50 172 40M59 74Q122 88 185 74M72 122Q122 134 172 122\"/></g><ellipse cx=\"148\" cy=\"108\" rx=\"16\" ry=\"10\" fill=\"#C9342F\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"122\" r=\"6.500\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M26 108V92M20 98l6 8 6-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "rocky": "<circle cx=\"54\" cy=\"86\" r=\"42\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 66q12-20 32-18t-4 20q-18 4-14 18t-16-2ZM66 88q22-8 24 6t-20 22-4-28Z\" fill=\"#4F9A6B\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"148\" cy=\"86\" r=\"28\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"78\" r=\"6\" fill=\"#B44424\"/><circle cx=\"158\" cy=\"94\" r=\"8\" fill=\"#B44424\"/><circle cx=\"152\" cy=\"70\" r=\"3\" fill=\"#B44424\"/>",
+  "sun": "<path d=\"M155 80L168 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 80L32 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 135L100 148\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 25L100 12\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 118L148 128\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 118L52 128\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 42L148 32\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 42L52 32\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"44\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><g fill=\"#F08A24\"><circle cx=\"86\" cy=\"66\" r=\"6\"/><circle cx=\"116\" cy=\"92\" r=\"8\"/><circle cx=\"96\" cy=\"104\" r=\"4\"/></g>",
+  "mass": "<path d=\"M100 26V140M66 146H134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 60L164 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 98L36 60 60 98M146 62L164 32 184 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6 98H66Q62 120 36 120T6 98Z\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140 62H190Q186 80 165 80T140 62Z\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"76\" r=\"22\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"154\" cy=\"54\" r=\"7\" fill=\"#E8B07A\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"168\" cy=\"56\" r=\"5\" fill=\"#C9B6FF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"178\" cy=\"57\" r=\"3.5\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"2.5\"/>",
+  "light": "<circle cx=\"6\" cy=\"80\" r=\"42\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"glide\"><path d=\"M66 60H126M58 80H140M66 100H126\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M132 68l14 12-14 12\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(174 80) rotate(0) scale(0.4)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"98\" y=\"140\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"20\" fill=\"currentColor\">8 min</text>",
+  "empty": "<circle cx=\"20\" cy=\"80\" r=\"9\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M34 80H178\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"2 9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"186\" cy=\"80\" r=\"3\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"20\" y=\"112\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">Sun</text><text x=\"178\" y=\"112\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">Earth</text><text x=\"104\" y=\"60\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">mostly nothing</text>",
+  "pluto": "<circle cx=\"82\" cy=\"82\" r=\"52\" fill=\"#D9B48F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 88C48 70 66 58 80 72C94 58 114 70 104 90C98 104 86 112 80 118C72 110 62 100 58 88Z\" fill=\"#F6E6D0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#A87F5C\"><circle cx=\"56\" cy=\"54\" r=\"6\"/><circle cx=\"110\" cy=\"50\" r=\"7\"/><circle cx=\"116\" cy=\"106\" r=\"5\"/></g><circle cx=\"166\" cy=\"48\" r=\"22\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"42\" r=\"4\" fill=\"#6F7A80\"/>",
+  "cloud": "<path d=\"M40 118C6 118 4 80 34 76C30 40 76 28 92 50C112 26 158 38 154 70C188 72 192 114 160 118Z\" fill=\"#7A5FC0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 96C48 80 70 66 84 78C98 62 124 72 118 92\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M30 22l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z\"/><path d=\"M172 26l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z\"/><path d=\"M100 132l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z\"/></g><g class=\"pulse\"><circle cx=\"100\" cy=\"88\" r=\"9\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "disc": "<ellipse cx=\"100\" cy=\"84\" rx=\"92\" ry=\"30\" fill=\"#7A5FC0\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"84\" rx=\"66\" ry=\"20\" fill=\"#9C82DB\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"100\" cy=\"84\" rx=\"40\" ry=\"12\" fill=\"#C9A66B\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"20\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M14 48q12-20 36-24l-6-8M50 24l-8 8M186 118q-12 18-36 22l6 8M150 140l8-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "clump": "<circle cx=\"18\" cy=\"40\" r=\"4\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"30\" cy=\"58\" r=\"5\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"16\" cy=\"76\" r=\"4\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"34\" cy=\"92\" r=\"5\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"112\" r=\"4\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M46 78h16M56 70l8 8-8 8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 68l16-12 18 8 4 20-16 14-20-6Z\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 78h12M126 70l8 8-8 8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"166\" cy=\"78\" r=\"30\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"156\" cy=\"70\" r=\"6\" fill=\"#B44424\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"176\" cy=\"88\" r=\"7\" fill=\"#B44424\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "frost": "<path d=\"M36 80L44 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 80L-36 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4 112L4 120\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4 48L4 40\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 103L32 108\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-19 103L-24 108\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M27 57L32 52\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-19 57L-24 52\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"4\" cy=\"80\" r=\"26\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M102 10V150\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"4\" stroke-dasharray=\"8 9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 56l10-8 12 6-2 14-14 4Z\" fill=\"#C9603A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 96l10-8 12 6-2 14-14 4Z\" fill=\"#C9603A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 32V64M120 40L148 56M120 56L148 40\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M172 62V94M158 70L186 86M158 86L186 70\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 96V128M122 104L150 120M122 120L150 104\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70\" y=\"150\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">rock</text><text x=\"156\" y=\"150\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">ice</text>",
+  "crash": "<g transform=\"translate(76 92) rotate(0) scale(1.15)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(142 48) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-10\" cy=\"-8\" r=\"6\" fill=\"#B44424\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"12\" cy=\"10\" r=\"8\" fill=\"#B44424\" stroke=\"currentColor\" stroke-width=\"0\"/></g><g class=\"flick\"><path d=\"M108 66l-4-20 14 10 10-16 4 20 18-2-12 14 12 12-20-2-6 16-8-16-18 2Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "fourrocks": "<circle cx=\"24\" cy=\"84\" r=\"13\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"68\" cy=\"84\" r=\"24\" fill=\"#F0C27A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M48 78q20-8 40 2M48 92q20 8 38-2\" fill=\"none\" stroke=\"#C98F42\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(124 84) rotate(0) scale(0.625)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"174\" cy=\"84\" r=\"16\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"24\" y=\"140\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"currentColor\">Me</text><text x=\"68\" y=\"140\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"currentColor\">V</text><text x=\"124\" y=\"140\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"currentColor\">E</text><text x=\"174\" y=\"140\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"currentColor\">Ma</text>",
+  "venus": "<circle cx=\"100\" cy=\"82\" r=\"58\" fill=\"#F0C27A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 62q30-16 60 0t48-4M44 88q30-14 56 0t56-2M54 112q24-10 46 0t42-4\" fill=\"none\" stroke=\"#C98F42\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"rise\"><path d=\"M70 18q-10-8 2-16M100 16q-10-8 2-16M130 18q-10-8 2-16\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "greenhouse": "<path d=\"M30 146V80C30 34 170 34 170 80V146Z\" fill=\"#DCEEF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 46V146M30 92H170M62 52V146M138 52V146\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 146q0-30-16-34 20-2 16 34 2-36 20-34-20 6-16 34Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 10L56 70M46 68l12 4 2-12\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M118 130q-14-16 0-28t0-24M150 130q-14-16 0-28t0-24\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "shield": "<g transform=\"translate(116 80) rotate(0) scale(0.65)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M116 54C116 10 66 14 66 80C66 146 116 150 116 106M126 56C150 20 190 40 196 66M126 104C150 140 190 120 196 94\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"glide\"><path d=\"M4 40H44M4 66H36M4 94H36M4 120H44\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "mars": "<circle cx=\"100\" cy=\"82\" r=\"60\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 60q20 10 34-4t34 6 26-4M52 94q24-12 40 2t52-2\" fill=\"none\" stroke=\"#A83E1C\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"28\" rx=\"16\" ry=\"5\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"114\" r=\"9\" fill=\"#B44424\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"130\" cy=\"78\" r=\"7\" fill=\"#B44424\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M80 72C90 88 106 84 112 100S132 112 134 124\" fill=\"none\" stroke=\"#6FB7D3\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "rover": "<path d=\"M4 128Q60 116 110 126T196 122V152H4Z\" fill=\"#D9603B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"44\" y=\"74\" width=\"96\" height=\"26\" rx=\"5\" fill=\"#F1ECFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"118\" r=\"14\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"94\" cy=\"118\" r=\"14\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"130\" cy=\"118\" r=\"14\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 100v6M94 100v4M124 100v6M122 74V38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"108\" y=\"22\" width=\"30\" height=\"18\" rx=\"4\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"128\" cy=\"31\" r=\"5\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M140 82h26l10 14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"58\" cy=\"118\" r=\"5\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"94\" cy=\"118\" r=\"5\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"130\" cy=\"118\" r=\"5\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "inside": "<circle cx=\"100\" cy=\"80\" r=\"66\" fill=\"#E8B07A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"80\" r=\"50\" fill=\"#F6D9A8\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"34\" fill=\"#9C82DB\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"14\" fill=\"#7E6A58\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "storm": "<rect x=\"10\" y=\"16\" width=\"180\" height=\"128\" rx=\"12\" fill=\"#E8B07A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 40Q100 58 188 40M12 122Q100 104 188 122\" fill=\"none\" stroke=\"#B9703E\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"80\" rx=\"60\" ry=\"30\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 80a36 17 0 1 1 36 17a24 11 0 1 1 22-13\" fill=\"none\" stroke=\"#F6C9B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "float": "<path d=\"M8 92q16-10 32 0t32 0 32 0 32 0 32 0 24 0V152H8Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(38 14) rotate(0) scale(0.64)\"><g transform=\"rotate(-16 100 80)\"><path d=\"M16 80a84 22 0 0 1 168 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\"/><path d=\"M16 80a84 22 0 0 1 168 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"12\"/><circle cx=\"100\" cy=\"80\" r=\"48\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M55 64Q100 78 145 64M53 86Q100 102 147 86M66 112Q100 122 134 112\" fill=\"none\" stroke=\"#D98F2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 80a84 22 0 0 0 168 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\"/><path d=\"M16 80a84 22 0 0 0 168 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"12\"/></g></g><path d=\"M8 100q16-10 32 0t32 0 32 0 32 0 32 0 24 0V152H8Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "icegiants": "<circle cx=\"56\" cy=\"80\" r=\"42\" fill=\"#9FE0E0\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"56\" cy=\"80\" rx=\"10\" ry=\"58\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"4\"/><circle cx=\"148\" cy=\"80\" r=\"40\" fill=\"#3F6FD9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M118 66q24 10 58-2M114 90q30 12 66-2\" fill=\"none\" stroke=\"#8FB4FF\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"82\" rx=\"10\" ry=\"6\" fill=\"#1E3F9C\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "rings": "<ellipse cx=\"100\" cy=\"80\" rx=\"92\" ry=\"34\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"5\"/><ellipse cx=\"100\" cy=\"80\" rx=\"76\" ry=\"27\" fill=\"none\" stroke=\"#E8B07A\" stroke-width=\"7\"/><ellipse cx=\"100\" cy=\"80\" rx=\"58\" ry=\"20\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"80\" r=\"30\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M8 80a92 34 0 0 0 184 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 80a76 27 0 0 0 152 0\" fill=\"none\" stroke=\"#E8B07A\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#EAF7FC\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"40\" cy=\"120\" r=\"4\"/><circle cx=\"158\" cy=\"122\" r=\"5\"/><circle cx=\"100\" cy=\"132\" r=\"4\"/></g>",
+  "europa": "<circle cx=\"100\" cy=\"80\" r=\"64\" fill=\"#F3EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 52q40 30 104 18M42 96q50-26 114-4M70 24q10 60-6 108M124 22q-20 50 10 114M54 118l90-70\" fill=\"none\" stroke=\"#C9764A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"70\" r=\"6\" fill=\"#D9A98A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"118\" cy=\"98\" r=\"5\" fill=\"#D9A98A\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "layersmoon": "<circle cx=\"100\" cy=\"80\" r=\"66\" fill=\"#EAF7FC\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"80\" r=\"54\" fill=\"#3F8FD0\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"36\" fill=\"#8C7B6B\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"14\" fill=\"#C9603A\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "plume": "<path d=\"M0 156C30 104 170 104 200 156Z\" fill=\"#EAF7FC\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 134l24-6M96 126h30M140 136l20 6\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"rise\"><path d=\"M70 116Q58 70 30 26M98 112Q100 60 98 10M126 114Q142 70 168 24\" fill=\"none\" stroke=\"#9FD3EA\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 114Q80 70 66 22M112 112Q120 66 134 18\" fill=\"none\" stroke=\"#CDEBF5\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "squash": "<g transform=\"translate(36 80) rotate(0) scale(0.8)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#E8B07A\" stroke=\"currentColor\" stroke-width=\"4\"/><g fill=\"none\"><path d=\"M-36-14Q0-4 36-14M-38 6Q0 18 38 6\" stroke=\"#B9703E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30-24Q0-16 30-24M-28 24Q0 34 28 24\" stroke=\"#FBE1BE\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"15\" cy=\"16\" rx=\"9\" ry=\"6\" fill=\"#C9342F\" stroke=\"#1B2A33\" stroke-width=\"2.5\"/></g><ellipse cx=\"146\" cy=\"80\" rx=\"36\" ry=\"26\" fill=\"#F3EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M124 70q20 10 44 0M122 90q24-10 48 2\" fill=\"none\" stroke=\"#C9764A\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M82 80h20M90 72l-10 8 10 8M192 62v36\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 40V26M146 120v14M138 34l8 8 8-8M138 126l8-8 8 8\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "io": "<circle cx=\"96\" cy=\"88\" r=\"54\" fill=\"#F5D94A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"76\" cy=\"74\" r=\"9\" fill=\"#C9603A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"112\" cy=\"104\" r=\"12\" fill=\"#C9603A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"84\" cy=\"114\" r=\"6\" fill=\"#8A5A33\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"120\" cy=\"74\" r=\"7\" fill=\"#8A5A33\" stroke=\"currentColor\" stroke-width=\"0\"/><g class=\"rise\"><path d=\"M132 46C138 24 150 14 160 12M136 50C150 34 166 32 176 36M128 42C128 22 132 10 136 4\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "probe": "<rect x=\"74\" y=\"64\" width=\"52\" height=\"34\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"68\" width=\"60\" height=\"26\" rx=\"3\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"134\" y=\"68\" width=\"60\" height=\"26\" rx=\"3\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M26 68v26M46 68v26M154 68v26M174 68v26M66 81h8M126 81h8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 40a26 20 0 0 0 52 0Z\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 54v10M100 40V24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"22\" r=\"4\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M88 98v14h24V98\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "belt": "<path d=\"M119 80L123 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M81 80L77 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 99L100 103\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 61L100 57\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M113 93L116 96\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M87 93L84 96\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M113 67L116 64\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M87 67L84 64\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"15\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M30 40l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 18l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 12l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M154 34l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M176 74l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M158 118l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 138l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 132l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 108l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 72l8-6 9 5-2 11-11 2Z\" fill=\"#A79A8E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "comet": "<path d=\"M150 104C110 90 60 50 14 14C40 60 90 106 136 122Z\" fill=\"#9FD3EA\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 116C96 116 50 108 10 84C44 126 100 140 144 128Z\" fill=\"#F6E6A8\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"152\" cy=\"114\" r=\"18\" fill=\"#EAF7FC\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"146\" cy=\"110\" r=\"4\" fill=\"#8FA7B5\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"158\" cy=\"120\" r=\"5\" fill=\"#8FA7B5\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "voyager": "<path d=\"M52 36C100 20 132 62 118 104C96 100 60 74 52 36Z\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 70L124 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"32\" r=\"4\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"104\" y=\"92\" width=\"34\" height=\"28\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M138 106L192 128M104 112L40 146M138 98l34-20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"166\" y=\"66\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"121\" cy=\"106\" r=\"6\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M24 16l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z\"/><path d=\"M176 18l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z\"/></g>",
+  "bubble": "<path d=\"M30 80C30 30 84 12 120 22C172 34 190 62 192 80C190 98 172 126 120 138C84 148 30 130 30 80Z\" fill=\"#3A2B82\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M99 80L103 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M69 80L65 80\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 95L84 99\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 65L84 61\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M94 90L97 93\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 90L71 93\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M94 70L97 67\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 70L71 67\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"84\" cy=\"80\" r=\"12\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"84\" cy=\"80\" rx=\"34\" ry=\"18\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"glide\"><path d=\"M4 48h18M4 80h14M4 112h18\" fill=\"none\" stroke=\"#8FD8FF\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"166\" cy=\"42\" r=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "oort": "<g fill=\"#C9B6FF\"><circle cx=\"170\" cy=\"80\" r=\"3.5\"/><circle cx=\"164\" cy=\"107\" r=\"3.5\"/><circle cx=\"149\" cy=\"129\" r=\"3.5\"/><circle cx=\"127\" cy=\"144\" r=\"3.5\"/><circle cx=\"100\" cy=\"150\" r=\"3.5\"/><circle cx=\"73\" cy=\"144\" r=\"3.5\"/><circle cx=\"51\" cy=\"129\" r=\"3.5\"/><circle cx=\"36\" cy=\"107\" r=\"3.5\"/><circle cx=\"30\" cy=\"80\" r=\"3.5\"/><circle cx=\"36\" cy=\"53\" r=\"3.5\"/><circle cx=\"51\" cy=\"31\" r=\"3.5\"/><circle cx=\"73\" cy=\"16\" r=\"3.5\"/><circle cx=\"100\" cy=\"10\" r=\"3.5\"/><circle cx=\"127\" cy=\"16\" r=\"3.5\"/><circle cx=\"149\" cy=\"31\" r=\"3.5\"/><circle cx=\"164\" cy=\"53\" r=\"3.5\"/><circle cx=\"160\" cy=\"80\" r=\"2.5\"/><circle cx=\"155\" cy=\"103\" r=\"2.5\"/><circle cx=\"142\" cy=\"122\" r=\"2.5\"/><circle cx=\"123\" cy=\"135\" r=\"2.5\"/><circle cx=\"100\" cy=\"140\" r=\"2.5\"/><circle cx=\"77\" cy=\"135\" r=\"2.5\"/><circle cx=\"58\" cy=\"122\" r=\"2.5\"/><circle cx=\"45\" cy=\"103\" r=\"2.5\"/><circle cx=\"40\" cy=\"80\" r=\"2.5\"/><circle cx=\"45\" cy=\"57\" r=\"2.5\"/><circle cx=\"58\" cy=\"38\" r=\"2.5\"/><circle cx=\"77\" cy=\"25\" r=\"2.5\"/><circle cx=\"100\" cy=\"20\" r=\"2.5\"/><circle cx=\"123\" cy=\"25\" r=\"2.5\"/><circle cx=\"142\" cy=\"38\" r=\"2.5\"/><circle cx=\"155\" cy=\"57\" r=\"2.5\"/><circle cx=\"176\" cy=\"80\" r=\"2\"/><circle cx=\"170\" cy=\"109\" r=\"2\"/><circle cx=\"153\" cy=\"133\" r=\"2\"/><circle cx=\"129\" cy=\"150\" r=\"2\"/><circle cx=\"100\" cy=\"156\" r=\"2\"/><circle cx=\"71\" cy=\"150\" r=\"2\"/><circle cx=\"47\" cy=\"133\" r=\"2\"/><circle cx=\"30\" cy=\"109\" r=\"2\"/><circle cx=\"24\" cy=\"80\" r=\"2\"/><circle cx=\"30\" cy=\"51\" r=\"2\"/><circle cx=\"47\" cy=\"27\" r=\"2\"/><circle cx=\"71\" cy=\"10\" r=\"2\"/><circle cx=\"100\" cy=\"4\" r=\"2\"/><circle cx=\"129\" cy=\"10\" r=\"2\"/><circle cx=\"153\" cy=\"27\" r=\"2\"/><circle cx=\"170\" cy=\"51\" r=\"2\"/></g><ellipse cx=\"100\" cy=\"80\" rx=\"30\" ry=\"11\" fill=\"none\" stroke=\"#8FD8FF\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"7\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3\"/>"
+ }
+}

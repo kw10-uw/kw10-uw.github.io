@@ -135,6 +135,48 @@
       "updated": "2026-12-28",
       "art": "satellite",
       "svg": "<g class=\"bob\"><g transform=\"translate(100 52) rotate(-14) scale(1.25)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><path d=\"M84 112q20 12 42-4M78 127q28 16 58-6M73 142q36 19 74-8\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"4.500\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+      "id": "octopus-and-friends",
+      "world": "animals",
+      "project": null,
+      "title": "Octopuses",
+      "subtitle": "Eight arms, three hearts, one short life",
+      "lessons": 7,
+      "slides": 111,
+      "minutes": 28,
+      "checked": true,
+      "updated": "2026-12-28",
+      "art": "octopus",
+      "svg": "<g class=\"bob\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>"
+    },
+    {
+      "id": "solar-system",
+      "world": "space",
+      "project": null,
+      "title": "The Solar System",
+      "subtitle": "One star, eight planets, much nothing",
+      "lessons": 7,
+      "slides": 108,
+      "minutes": 27,
+      "checked": true,
+      "updated": "2026-12-28",
+      "art": "saturn",
+      "svg": "<g transform=\"rotate(-16 100 80)\"><path d=\"M16 80a84 22 0 0 1 168 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\"/><path d=\"M16 80a84 22 0 0 1 168 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"12\"/><circle cx=\"100\" cy=\"80\" r=\"48\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M55 64Q100 78 145 64M53 86Q100 102 147 86M66 112Q100 122 134 112\" fill=\"none\" stroke=\"#D98F2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 80a84 22 0 0 0 168 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\"/><path d=\"M16 80a84 22 0 0 0 168 0\" fill=\"none\" stroke=\"#C9B6FF\" stroke-width=\"12\"/></g><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM172 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>"
+    },
+    {
+      "id": "ancient-rome",
+      "world": "history",
+      "project": null,
+      "title": "Ancient Rome",
+      "subtitle": "From mud huts to an empire",
+      "lessons": 7,
+      "slides": 107,
+      "minutes": 27,
+      "checked": true,
+      "updated": "2026-12-28",
+      "art": "helmet",
+      "svg": "<path d=\"M40 40C44 6 156 6 160 40L148 46C140 28 60 28 52 46Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 24v18M80 19v14M100 17v14M120 19v14M138 24v18\" stroke=\"#8E1F19\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M48 96C44 52 68 36 100 36C132 36 156 52 152 96L160 112H40Z\" fill=\"#E5A93A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 96H162V110H38Z\" fill=\"#F2C766\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 110L58 146C70 150 80 142 82 130L78 110ZM148 110L142 146C130 150 120 142 118 130L122 110Z\" fill=\"#E5A93A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"66\" r=\"8\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 78q8-20 22-24\" fill=\"none\" stroke=\"#FBE3A6\" stroke-width=\"5\" stroke-linecap=\"round\"/>"
     }
   ]
 }

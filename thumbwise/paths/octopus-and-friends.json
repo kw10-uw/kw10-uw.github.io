@@ -1,0 +1,2630 @@
+{
+ "id": "octopus-and-friends",
+ "world": "animals",
+ "project": null,
+ "title": "Octopuses",
+ "subtitle": "Eight arms, three hearts, one short life",
+ "promise": "After this path you can explain how an octopus changes colour, why most of its nerve cells are not in its brain, how it hunts and escapes, and what makes squid different.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Cephalopod",
+   "intro": 1,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Three hearts, blue blood",
+   "intro": 1,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Chromatophores",
+   "intro": 2,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Skin that copies texture",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Colour-blind camouflage",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Neurons in the arms",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Suckers that taste",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Jet propulsion",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Ink",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "One chance to breed",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Deep-sea giants",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "octopus-and-friends-1",
+   "n": 1,
+   "title": "What is an octopus, really?",
+   "hook": "Three hearts, blue blood, no bones.",
+   "explain": "A soft relative of snails: eight arms, three hearts, blue copper blood and a hard beak.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "What is an octopus, really?",
+     "body": "Soft, clever and a little alien. Meet the animal behind the arms.",
+     "fields": {
+      "hook": "Three hearts, blue blood, no bones."
+     },
+     "art": "octopus",
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "It belongs with the snails",
+     "body": "An octopus is a mollusc. So are snails and clams. They look nothing alike, but they share the same big family.",
+     "fields": {
+      "image_desc": "Molluscs, all three",
+      "caption": "Molluscs, all three"
+     },
+     "art": "family",
+     "source": "University of Hawaii, Phylum Mollusca · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "Not one octopus, but hundreds",
+     "body": "One species, Octopus wolfi, is only about 2.5 centimetres long. The giant Pacific octopus can reach 9 metres.",
+     "fields": {
+      "value": "300",
+      "unit": "species",
+      "context": "roughly, living in the ocean today"
+     },
+     "art": "octopus",
+     "source": "Smithsonian Ocean, Cephalopods · US National Park Service, Giant Pacific Octopus · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "dark",
+     "title": "The cephalopod family",
+     "body": "Squid and cuttlefish belong here too. They are all cephalopods.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Octopus",
+        "value": "Eight arms and a soft body"
+       },
+       {
+        "label": "Nautilus",
+        "value": "Grows a shell on the outside"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Hawaii, Phylum Mollusca · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: odd relatives",
+     "body": "",
+     "fields": {
+      "question": "Which of these is a close relative of the octopus?",
+      "options": [
+       "A jellyfish",
+       "A squid",
+       "A starfish"
+      ],
+      "correct": 1,
+      "explanation": "Squid, cuttlefish and nautiluses are all cephalopods, like the octopus."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "One heart is not enough",
+     "body": "Two hearts push blood through the gills. The third sends it around the rest of the body.",
+     "fields": {
+      "value": "3",
+      "unit": "hearts",
+      "context": "one main heart, two gill hearts"
+     },
+     "art": "hearts",
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Who pumps what?",
+     "body": "The main heart stops beating while the octopus swims. Swimming is an inefficient way for it to travel.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Main heart: the whole body",
+        "x": 50,
+        "y": 38
+       },
+       {
+        "text": "Gill heart",
+        "x": 22,
+        "y": 70
+       },
+       {
+        "text": "Gill heart",
+        "x": 78,
+        "y": 70
+       }
+      ]
+     },
+     "art": "hearts",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Why the blood is blue",
+     "body": "Octopus blood carries oxygen with a protein that is rich in copper. The copper is what makes it blue.",
+     "fields": {
+      "image_desc": "Cu is the sign for copper",
+      "caption": "Cu is the sign for copper"
+     },
+     "art": "blueblood",
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: walk or swim?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "An octopus wants to cross a rocky seabed without wearing itself out. What makes more sense?",
+      "options": [
+       "Swim in one long burst",
+       "Crawl on its arms"
+      ],
+      "correct": 1,
+      "reveal": "Crawling. Swimming is inefficient: it takes so much pressure that the main heart stops."
+     },
+     "art": "octopus",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: blue blood",
+     "body": "",
+     "fields": {
+      "question": "What makes octopus blood blue?",
+      "options": [
+       "Copper",
+       "Salt water",
+       "Ink"
+      ],
+      "correct": 0,
+      "explanation": "The protein that carries oxygen in its blood contains copper."
+     },
+     "art": null,
+     "source": "Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "Almost all muscle",
+     "body": "With no skeleton in the way, each arm can bend, twist, and even change its length and thickness.",
+     "fields": {
+      "value": "90",
+      "unit": "percent muscle",
+      "context": "and not a single bone"
+     },
+     "art": "arm",
+     "source": "National Wildlife Federation, Octopuses · Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Soft body, hard beak",
+     "body": "In the middle of the arms sits a sharp, hard beak. It cuts food into small bites.",
+     "fields": {
+      "image_desc": "Hidden where the arms meet",
+      "caption": "Hidden where the arms meet"
+     },
+     "art": "beak",
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "An arm works like your tongue",
+     "body": "Poke your tongue out, curl it, make it thin. No bone helps you do that.",
+     "fields": {
+      "familiar": "Your tongue",
+      "concept": "Muscle without bone",
+      "pairs": [
+       {
+        "familiar": "Your tongue",
+        "real": "An octopus arm"
+       },
+       {
+        "familiar": "No bone inside",
+        "real": "No bone inside"
+       },
+       {
+        "familiar": "Bends and gets longer",
+        "real": "Bends and gets longer"
+       }
+      ],
+      "where_it_breaks": "Your tongue has no suckers. An octopus arm has about 300."
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Scientific American, 3-D camouflage on octopus skin",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess the hearts and arms",
+     "body": "",
+     "fields": {
+      "question": "Add an octopus's hearts and arms together. What do you get?",
+      "min": 5,
+      "max": 15,
+      "answer": 11,
+      "unit": "in total",
+      "explanation": "Three hearts and eight arms make eleven."
+     },
+     "art": null,
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You now know what an octopus is",
+     "body": "A soft body, with plenty of surprises inside.",
+     "fields": {
+      "chain": [
+       "A mollusc, like snails and clams",
+       "Three hearts, two just for the gills",
+       "Copper makes its blood blue",
+       "No bones, about 90 percent muscle",
+       "A hard beak where the arms meet"
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: how it changes colour",
+     "body": "It can hide in plain sight, in less than a second.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-2",
+   "n": 2,
+   "title": "How does it change colour so fast?",
+   "hook": "It can hide in less than a second.",
+   "explain": "Muscles open tiny colour sacs, mirror cells below reflect light, and skin bumps copy the texture, though it probably sees no colours.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "How does it change colour so fast?",
+     "body": "Its skin is full of tiny colour switches, and its brain works them directly.",
+     "fields": {
+      "hook": "It can hide in less than a second."
+     },
+     "art": "hide",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Now you see it",
+     "body": "Octopuses use camouflage for two jobs: to avoid being eaten, and to surprise their own dinner.",
+     "fields": {
+      "image_desc": "Look for the eyes",
+      "caption": "Look for the eyes"
+     },
+     "art": "hide",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "That soft skin does more",
+     "body": "The same trick, on a very small scale.",
+     "fields": {
+      "from": "Lesson 1: a body of soft muscle",
+      "then": "No bones, almost all muscle.",
+      "now": "Tiny muscles in the skin itself create colour and shape."
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · National Wildlife Federation, Octopuses",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "octopus-and-friends-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Tiny bags of colour",
+     "body": "Each colour cell is a small bag of pigment with muscles around it. Pull, and the colour spreads out.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Muscles relaxed: small dots",
+        "x": 27,
+        "y": 24
+       },
+       {
+        "text": "Muscles pull: big spots",
+        "x": 63,
+        "y": 46
+       }
+      ]
+     },
+     "art": "skin",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Like stretching a balloon",
+     "body": "Thousands of these cells work together, a bit like the dots on a screen.",
+     "fields": {
+      "familiar": "A balloon filled with dye",
+      "concept": "A colour cell opening",
+      "pairs": [
+       {
+        "familiar": "Small balloon",
+        "real": "Dark little dot"
+       },
+       {
+        "familiar": "You stretch it",
+        "real": "Muscles pull"
+       },
+       {
+        "familiar": "Colour spreads out",
+        "real": "A bright patch"
+       }
+      ],
+      "where_it_breaks": "A balloon needs your hands. Here the brain sends the signal."
+     },
+     "art": "skin",
+     "source": "Smithsonian Ocean, How Octopuses and Squids Change Color",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: open or closed?",
+     "body": "",
+     "fields": {
+      "question": "What makes a colour cell look big?",
+      "options": [
+       "It fills with new ink",
+       "Muscles pull it open",
+       "It moves to the surface"
+      ],
+      "correct": 1,
+      "explanation": "Muscles around the bag pull it wide, so its colour covers more skin."
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Three kinds of skin cell",
+     "body": "Below the colour bags lie mirror cells. A third kind reflects whatever light is around.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Colour bags: pigment",
+        "x": 40,
+        "y": 26
+       },
+       {
+        "text": "Mirror cells: reflect light",
+        "x": 60,
+        "y": 55
+       },
+       {
+        "text": "Reflector cells",
+        "x": 60,
+        "y": 82
+       }
+      ]
+     },
+     "art": "layers",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Fast colours, slow colours",
+     "body": "The brain is wired straight to the muscles of the colour bags.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Colour bags",
+        "value": "Change in a fraction of a second"
+       },
+       {
+        "label": "Mirror cells",
+        "value": "Need seconds, up to a couple of minutes"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "It copies the texture too",
+     "body": "Other muscles push the skin up into bumps, ridges or spikes, so it matches rock or seaweed.",
+     "fields": {
+      "image_desc": "Same skin, two shapes",
+      "caption": "Same skin, two shapes"
+     },
+     "art": "bumps",
+     "source": "Scientific American, 3-D camouflage on octopus skin · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“An octopus hides by pumping blue blood into its skin, which slowly changes colour.” What is wrong?",
+      "options": [
+       "The blood is not blue",
+       "Muscles do it, and fast",
+       "Octopuses cannot hide"
+      ],
+      "correct": 1,
+      "reveal": "The blood really is blue, but colour comes from pigment bags pulled open by muscles, in a fraction of a second."
+     },
+     "art": "hide",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the family",
+     "body": "",
+     "fields": {
+      "question": "Which of these is a mollusc, like the octopus?",
+      "options": [
+       "A crab",
+       "A snail",
+       "A fish"
+      ],
+      "correct": 1,
+      "explanation": "Snails, clams, squid and octopuses are all molluscs.",
+      "recall_of": "octopus-and-friends-1-01"
+     },
+     "art": null,
+     "source": "University of Hawaii, Phylum Mollusca",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "The strange part",
+     "body": "Most relatives studied so far seem to be colour-blind. They have only one kind of light sensor in the eye.",
+     "fields": {
+      "image_desc": "One kind of light sensor",
+      "caption": "One kind of light sensor"
+     },
+     "art": "colourblind",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "How can it match colours?",
+     "body": "So how does it know which colour to pick? That is a very good question.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "It sees a colour and copies it."
+       },
+       {
+        "label": "Fact",
+        "value": "It probably cannot see colour at all, and still hides very well."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: seeing colour",
+     "body": "",
+     "fields": {
+      "question": "Why is octopus camouflage such a puzzle?",
+      "options": [
+       "It works only at night",
+       "It is probably colour-blind",
+       "It takes hours"
+      ],
+      "correct": 1,
+      "explanation": "Most relatives studied seem to see no colour, yet octopuses hide by changing colour."
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You now know how it hides",
+     "body": "One soft skin, thousands of tiny muscles.",
+     "fields": {
+      "chain": [
+       "Muscles pull colour bags open",
+       "The brain controls those muscles directly",
+       "Mirror cells reflect light",
+       "Skin bumps copy the texture",
+       "All that, probably without seeing colour"
+      ]
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: thinking with arms",
+     "body": "Most of its nerve cells are not in its head.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-3",
+   "n": 3,
+   "title": "Does an octopus think with its arms?",
+   "hook": "Most of its nerve cells are not in its head.",
+   "explain": "About two thirds of its neurons sit in the arms, which taste, feel and decide a lot by themselves.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Does an octopus think with its arms?",
+     "body": "So where does the thinking happen? In more places than you'd expect.",
+     "fields": {
+      "hook": "Most of its nerve cells are not in its head."
+     },
+     "art": "nerves",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "A lot of nerves for a mollusc",
+     "body": "That is a relative of the snail, playing in the league of furry pets.",
+     "fields": {
+      "value": "500",
+      "unit": "million nerve cells",
+      "context": "in the range of a rabbit, or even a dog"
+     },
+     "art": "nerves",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Where the nerve cells are",
+     "body": "Two thirds of its nerve cells sit in the arms. The rest are elsewhere, including the brain.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Central brain",
+        "x": 50,
+        "y": 20
+       },
+       {
+        "text": "Arms: two thirds",
+        "x": 22,
+        "y": 78
+       }
+      ]
+     },
+     "art": "nerves",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Like a boss with a good team",
+     "body": "The brain says what it wants. The arm works out most of the how.",
+     "fields": {
+      "familiar": "A company",
+      "concept": "How the octopus moves",
+      "pairs": [
+       {
+        "familiar": "The boss",
+        "real": "The brain"
+       },
+       {
+        "familiar": "Eight teams",
+        "real": "Eight arms"
+       },
+       {
+        "familiar": "“Get me that crab”",
+        "real": "One short signal"
+       }
+      ],
+      "where_it_breaks": "A team can say no. An arm runs moves that are built in."
+     },
+     "art": "octopus",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: count the cells",
+     "body": "",
+     "fields": {
+      "question": "What share of its nerve cells is in the arms?",
+      "options": [
+       "A tenth",
+       "A third",
+       "Two thirds"
+      ],
+      "correct": 2,
+      "explanation": "Two thirds sit in the nerve cords of the eight arms."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "How it reaches for something",
+     "body": "The brain does not have to plan every bend. The arm already knows how to stretch.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Brain",
+        "text": "Sets the direction and the speed"
+       },
+       {
+        "label": "Signal",
+        "text": "One command goes to the arm"
+       },
+       {
+        "label": "Wave",
+        "text": "Muscles tighten along the arm"
+       },
+       {
+        "label": "Grab",
+        "text": "Suckers touch and hold"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "A tongue in every sucker",
+     "body": "Millions of sensors, mostly on the rims, feel texture and taste whatever the arm touches.",
+     "fields": {
+      "value": "300",
+      "unit": "suckers per arm, roughly",
+      "context": "in two jobs: holding and tasting"
+     },
+     "art": "sucker",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Tasting by touching",
+     "body": "Cells in the suckers react to certain chemicals that do not dissolve in water. That lets an arm taste by touching.",
+     "fields": {
+      "image_desc": "Touch it, taste it",
+      "caption": "Touch it, taste it"
+     },
+     "art": "sucker",
+     "source": "Science News, How octopuses 'taste' things by touching",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Be an octopus arm",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "An octopus arm feels and tastes what it touches. Try the feeling part with one hand.",
+      "steps": [
+       "Close your eyes",
+       "Ask someone to hand you three small, safe objects",
+       "Name each one by touch alone"
+      ],
+      "check_in": "An octopus would have tasted them as well."
+     },
+     "art": "sucker",
+     "source": "Science News, How octopuses 'taste' things by touching",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the colour bags",
+     "body": "",
+     "fields": {
+      "question": "What opens the colour bags in octopus skin?",
+      "options": [
+       "Blood",
+       "Muscles",
+       "Sunlight"
+      ],
+      "correct": 1,
+      "explanation": "Tiny muscles around each bag, wired straight to the brain.",
+      "recall_of": "octopus-and-friends-2-03"
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "An arm on its own",
+     "body": "A cut-off arm still moves and reacts for hours. It can even decide how hard to grip.",
+     "fields": {
+      "value": "A few",
+      "unit": "hours",
+      "context": "that is how long a cut arm lives on"
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Suckers that skip octopus skin",
+     "body": "In tests, the suckers of a cut-off arm never grabbed anything covered in octopus skin. A substance in the skin blocks their grip.",
+     "fields": {
+      "image_desc": "Not this one",
+      "caption": "Not this one"
+     },
+     "art": "octopus",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a glove of skin",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Researchers cover an object in octopus skin and offer it to a cut-off arm. What do the suckers do?",
+      "options": [
+       "Grab it harder",
+       "Leave it alone",
+       "Change its colour"
+      ],
+      "correct": 1,
+      "reveal": "They leave it alone. The skin itself carries the signal that says: don't hold this."
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Nine brains?",
+     "body": "The arms control many routine moves themselves. The brain mostly switches those moves on.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "An octopus has nine brains: one in its head and one in each arm."
+       },
+       {
+        "label": "Fact",
+        "value": "It has one brain, plus a lot of nerve cells in the arms."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: who is in charge?",
+     "body": "",
+     "fields": {
+      "question": "The brain wants a crab. What does it send to the arm?",
+      "options": [
+       "Every single bend",
+       "One short command",
+       "Nothing at all"
+      ],
+      "correct": 1,
+      "explanation": "One command starts a wave of muscle work that runs along the arm by itself."
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You now know how it thinks",
+     "body": "Thinking here is a team sport.",
+     "fields": {
+      "chain": [
+       "Half a billion nerve cells",
+       "Two thirds sit in the arms",
+       "The brain says what, the arm says how",
+       "Suckers feel and taste",
+       "Octopus skin stops suckers from grabbing"
+      ]
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: hunting and escaping",
+     "body": "It can slip through a gap barely wider than its beak.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-4",
+   "n": 4,
+   "title": "How does it hunt and escape?",
+   "hook": "It slips through gaps barely wider than its beak.",
+   "explain": "Suckers, a beak and venom catch the prey; jets, ink and a soft body get it away.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "How does it hunt and escape?",
+     "body": "A soft body is easy to eat. So the octopus has a full box of tricks.",
+     "fields": {
+      "hook": "It slips through gaps barely wider than its beak."
+     },
+     "art": "squeeze",
+     "source": "US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "forest",
+     "title": "At home in a crack",
+     "body": "Octopuses spend much of their time in dens: small holes in rock or coral. They mostly live alone.",
+     "fields": {
+      "image_desc": "Small, dark and safe",
+      "caption": "Small, dark and safe"
+     },
+     "art": "den",
+     "source": "National Wildlife Federation, Octopuses",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "What's for dinner",
+     "body": "The common octopus goes out hunting at dusk. Even a hard shell may not keep it out, as you will see.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "In a shell",
+        "value": "Crabs, clams and snails"
+       },
+       {
+        "label": "No shell",
+        "value": "Fish"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Common octopus · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "dark",
+     "title": "How to open a clam",
+     "body": "Drilling can take hours. Once it is through, dinner is ready almost at once.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Grip",
+        "text": "Suckers hold the shell tight"
+       },
+       {
+        "label": "Drill",
+        "text": "It bores in; saliva dissolves the shell"
+       },
+       {
+        "label": "Through",
+        "text": "The animal inside dies almost at once"
+       },
+       {
+        "label": "Eat",
+        "text": "The beak chops it into bites"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "beak",
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: hard shells",
+     "body": "",
+     "fields": {
+      "question": "How can an octopus get through a thick shell?",
+      "options": [
+       "It smashes it on a rock",
+       "It drills a hole",
+       "It waits until it opens"
+      ],
+      "correct": 1,
+      "explanation": "It drills, and its saliva helps to dissolve the shell."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Are octopuses dangerous?",
+     "body": "The venom is meant for crabs and other prey, not for you.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Only a few octopuses are venomous."
+       },
+       {
+        "label": "Fact",
+        "value": "All of them are, but only blue-ringed ones are known to kill people."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Tiny, bright and deadly",
+     "body": "The blue-lined octopus carries a venom that paralyses. Its bright markings are a warning: hands off.",
+     "fields": {
+      "value": "4.5",
+      "unit": "centimetres",
+      "context": "the size its museum page gives"
+     },
+     "art": "bluering",
+     "source": "Australian Museum, Blue-lined Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: tasting",
+     "body": "",
+     "fields": {
+      "question": "How does an arm know it has found food in a dark crack?",
+      "options": [
+       "Suckers taste it",
+       "The eyes see it",
+       "The beak smells it"
+      ],
+      "correct": 0,
+      "explanation": "Cells in the suckers feel and taste at the same time.",
+      "recall_of": "octopus-and-friends-3-07"
+     },
+     "art": null,
+     "source": "Science News, How octopuses 'taste' things by touching",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Trick one: the water jet",
+     "body": "Strong muscles squeeze water out of its body through a tube. The push sends it swimming off.",
+     "fields": {
+      "image_desc": "Water out, octopus away",
+      "caption": "Water out, octopus away"
+     },
+     "art": "jet",
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Like letting go of a balloon",
+     "body": "Push something one way, and you go the other way.",
+     "fields": {
+      "familiar": "An open balloon",
+      "concept": "How the jet works",
+      "pairs": [
+       {
+        "familiar": "Balloon full of air",
+        "real": "Body full of water"
+       },
+       {
+        "familiar": "Air rushes out",
+        "real": "Water rushes out"
+       },
+       {
+        "familiar": "Balloon flies away",
+        "real": "Octopus shoots off"
+       }
+      ],
+      "where_it_breaks": "A balloon squeezes with stretchy rubber. An octopus uses strong muscles."
+     },
+     "art": "jet",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Trick two: ink",
+     "body": "A dark cloud bursts from an ink sac. The ink also irritates, so an attacker gets more than a bad view.",
+     "fields": {
+      "image_desc": "A cloud, and it's gone",
+      "caption": "A cloud, and it's gone"
+     },
+     "art": "ink",
+     "source": "Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Trick three: squeeze",
+     "body": "Most of its body is soft, so it can squeeze through tiny gaps.",
+     "fields": {
+      "from": "Lesson 1: no bones, one beak",
+      "then": "No bones, but a hard beak.",
+      "now": "If a gap is slightly bigger than the beak, the whole animal can follow."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses · US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "octopus-and-friends-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: the smallest gap",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Imagine an octopus with a beak as wide as a coin. Which gap could it slip through?",
+      "options": [
+       "Only one as wide as its head",
+       "One a little wider than the coin",
+       "None, it is too big"
+      ],
+      "correct": 1,
+      "reveal": "The beak is hard and most of the body is soft. So the beak sets the limit."
+     },
+     "art": "jar",
+     "source": "National Wildlife Federation, Octopuses · US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "sea",
+     "title": "Hiding works both ways",
+     "body": "Camouflage helps it to stay alive, and to eat.",
+     "fields": {
+      "from": "Lesson 2: skin that changes",
+      "then": "Colour and bumps copy the seabed.",
+      "now": "The same skin can hide it from its own prey."
+     },
+     "art": null,
+     "source": "Scientific American, 3-D camouflage on octopus skin · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "octopus-and-friends-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what sets the limit?",
+     "body": "",
+     "fields": {
+      "question": "Which body part decides how small a gap can be?",
+      "options": [
+       "The head",
+       "The beak",
+       "The longest arm"
+      ],
+      "correct": 1,
+      "explanation": "Most of the body is soft. The beak is hard."
+     },
+     "art": null,
+     "source": "US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "You now know its tricks",
+     "body": "Soft does not mean helpless.",
+     "fields": {
+      "chain": [
+       "Suckers hold, beak and venom finish",
+       "It drills into hard shells",
+       "A water jet pushes it along",
+       "Ink clouds an attacker's view",
+       "A soft body squeezes through tiny gaps"
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sea",
+     "title": "Next: a short life",
+     "body": "So much talent, and so little time to use it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-5",
+   "n": 5,
+   "title": "Why does it live so briefly?",
+   "hook": "A clever animal with very little time.",
+   "explain": "Octopuses breed once. The mother guards her eggs without eating, and dies.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Why does it live so briefly?",
+     "body": "The common octopus gets one or two years. Its end is built into its body.",
+     "fields": {
+      "hook": "A clever animal with very little time."
+     },
+     "art": "hourglass",
+     "source": "Wikipedia, Common octopus",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Old at two",
+     "body": "Some species are done in less than half a year. Even the giant Pacific octopus gets only four or five years.",
+     "fields": {
+      "value": "1–2",
+      "unit": "years",
+      "context": "the life of a common octopus"
+     },
+     "art": "hourglass",
+     "source": "US National Park Service, Giant Pacific Octopus · Wikipedia, Common octopus · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "One chance to be a parent",
+     "body": "Most octopuses breed in a single period of their lives. After that, they die.",
+     "fields": {
+      "image_desc": "Once, and only once",
+      "caption": "Once, and only once"
+     },
+     "art": "octopus",
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "forest",
+     "title": "A male's special arm",
+     "body": "That one arm is built differently. It hands over small packets of sperm.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Seven arms",
+        "value": "For walking, holding and tasting"
+       },
+       {
+        "label": "One arm",
+        "value": "Also passes sperm to the female"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: how often?",
+     "body": "",
+     "fields": {
+      "question": "How many times does a typical octopus breed?",
+      "options": [
+       "Every spring",
+       "Once in its life",
+       "Every month"
+      ],
+      "correct": 1,
+      "explanation": "One breeding period, and then its life ends."
+     },
+     "art": null,
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Half a million tiny eggs",
+     "body": "A common octopus can lay that many. She then stays with them.",
+     "fields": {
+      "value": "500,000",
+      "unit": "eggs",
+      "context": "in one clutch of a common octopus"
+     },
+     "art": "eggs",
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "What the mother does",
+     "body": "In most shallow-water species this can last one to three months. By the time the eggs hatch, she is dead or dying.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Lay",
+        "text": "She lays a clutch of eggs"
+       },
+       {
+        "label": "Guard",
+        "text": "She stays and protects them"
+       },
+       {
+        "label": "Fan",
+        "text": "She fans water to clean them"
+       },
+       {
+        "label": "Fast",
+        "text": "She stops eating"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "eggs",
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE · Smithsonian Ocean, Cephalopods · University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: a safe place",
+     "body": "",
+     "fields": {
+      "question": "Where do octopuses spend much of their time?",
+      "options": [
+       "In open water",
+       "In small dens",
+       "On the beach"
+      ],
+      "correct": 1,
+      "explanation": "They live in holes and cracks in rock or coral, mostly alone.",
+      "recall_of": "octopus-and-friends-4-01"
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "The longest wait of all",
+     "body": "A deep-sea octopus off California guarded her eggs for almost four and a half years. No other known animal sits on eggs that long.",
+     "fields": {
+      "value": "53",
+      "unit": "months",
+      "context": "on the same rock, with the same eggs"
+     },
+     "art": "deep",
+     "source": "National Geographic, Octopus cares for her eggs for 53 months · Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Two very patient parents",
+     "body": "The water there is about 3 °C. Sitting still in that cold helped her to last so long.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Emperor penguin",
+        "value": "About 2 months on the egg"
+       },
+       {
+        "label": "Deep-sea octopus",
+        "value": "53 months with her eggs"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Geographic, Octopus cares for her eggs for 53 months · Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: did she eat?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "She stayed with her eggs for 53 months. Could she have gone all that time without a meal?",
+      "options": [
+       "No, impossible",
+       "Yes, it is possible",
+       "Only if fish swam into her mouth"
+      ],
+      "correct": 1,
+      "reveal": "She never left the eggs, and she may not have eaten the whole time."
+     },
+     "art": "deep",
+     "source": "National Geographic, Octopus cares for her eggs for 53 months",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A switch in her body",
+     "body": "Why does she stop eating? The cause seems to be an organ called the optic gland. Its chemistry changes after she breeds.",
+     "fields": {
+      "image_desc": "The optic gland",
+      "caption": "The optic gland"
+     },
+     "art": "nerves",
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "dark",
+     "title": "How we found the switch",
+     "body": "Mothers without the gland left their eggs and started to eat. So the gland seems to be behind their decline.",
+     "fields": {
+      "events": [
+       {
+        "date": "1977",
+        "event": "Gland removed: mothers eat again"
+       },
+       {
+        "date": "Later",
+        "event": "They live for months longer"
+       },
+       {
+        "date": "Today",
+        "event": "Its chemistry is being mapped"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the gland",
+     "body": "",
+     "fields": {
+      "question": "What happened when the optic gland was removed?",
+      "options": [
+       "Mothers ate and lived longer",
+       "The eggs hatched at once",
+       "Nothing changed"
+      ],
+      "correct": 0,
+      "explanation": "They left the eggs, fed again and lived months longer."
+     },
+     "art": null,
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You now know why its life is short",
+     "body": "One life, one try, and sometimes half a million eggs.",
+     "fields": {
+      "chain": [
+       "It breeds only once",
+       "The mother guards the eggs",
+       "She stops eating",
+       "A gland seems to be the cause",
+       "The young start alone"
+      ]
+     },
+     "art": null,
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE · University of Chicago News, What causes the octopus death spiral? · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: squid and the giants",
+     "body": "Down in the dark, something has eyes as big as footballs.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-6",
+   "n": 6,
+   "title": "How are squid different?",
+   "hook": "Down there, eyes grow as big as footballs.",
+   "explain": "Squid are fast hunters with two extra tentacles, and the colossal squid is the heaviest animal without a backbone.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "How are squid different?",
+     "body": "Relatives of the octopus, built to swim fast and hunt. Some of them are enormous.",
+     "fields": {
+      "hook": "Down there, eyes grow as big as footballs."
+     },
+     "art": "squid",
+     "source": "Te Papa, Colossal squid exhibition",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Count the limbs",
+     "body": "The two tentacles are much longer than the arms, and they can be pulled back in.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Octopus",
+        "value": "Eight arms"
+       },
+       {
+        "label": "Squid",
+        "value": "Eight arms and two long tentacles"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus · Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Crawler and swimmer",
+     "body": "Squid are active hunters and fast swimmers. An octopus spends much of its time in a den.",
+     "fields": {
+      "image_desc": "Relatives, two lives",
+      "caption": "Relatives, two lives"
+     },
+     "art": "versus",
+     "source": "National Wildlife Federation, Octopuses · Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Parts of a squid",
+     "body": "No shell on the outside. Inside, only a part called the pen remains.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Fins",
+        "x": 28,
+        "y": 22
+       },
+       {
+        "text": "Body with a pen inside",
+        "x": 66,
+        "y": 36
+       },
+       {
+        "text": "Eight arms",
+        "x": 50,
+        "y": 72
+       },
+       {
+        "text": "Two long tentacles",
+        "x": 80,
+        "y": 86
+       }
+      ]
+     },
+     "art": "squid",
+     "source": "Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Some squid can fly",
+     "body": "They shoot out of the sea on a water jet and glide. It is the same jet an octopus uses.",
+     "fields": {
+      "value": "50",
+      "unit": "metres",
+      "context": "at most, gliding through the air"
+     },
+     "art": "jet",
+     "source": "Wikipedia, Octopus · Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: spot the squid",
+     "body": "",
+     "fields": {
+      "question": "You see eight arms and two much longer tentacles. What is it?",
+      "options": [
+       "An octopus",
+       "A squid",
+       "A nautilus"
+      ],
+      "correct": 1,
+      "explanation": "Octopuses have eight arms and no long tentacles."
+     },
+     "art": null,
+     "source": "Wikipedia, Squid",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Into the dark",
+     "body": "Giant squid seem to live between about 300 and 1,000 metres down. The first photos of a live one at home came only in 2004.",
+     "fields": {
+      "image_desc": "Where giants live",
+      "caption": "Where giants live"
+     },
+     "art": "deep",
+     "source": "Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "The giant squid",
+     "body": "That is the estimate for the largest females. Without the long tentacles, about 5 metres is the limit.",
+     "fields": {
+      "value": "13",
+      "unit": "metres",
+      "context": "with the tentacles stretched out"
+     },
+     "art": "giant",
+     "source": "Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Twenty-metre monsters?",
+     "body": "Tentacles can be stretched like elastic bands. That is likely where the tall stories came from.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Giant squid grow to 20 metres or more."
+       },
+       {
+        "label": "Fact",
+        "value": "No such animal has been scientifically documented."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 5: a short life",
+     "body": "",
+     "fields": {
+      "question": "What do most octopuses do after breeding?",
+      "options": [
+       "Breed again next year",
+       "Die",
+       "Move to deeper water"
+      ],
+      "correct": 1,
+      "explanation": "They breed once, and then their lives end.",
+      "recall_of": "octopus-and-friends-5-02"
+     },
+     "art": null,
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Longest or heaviest?",
+     "body": "The colossal squid is the heaviest known animal without a backbone. It lives in the seas around Antarctica.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Giant squid",
+        "value": "Longer: up to about 13 metres"
+       },
+       {
+        "label": "Colossal squid",
+        "value": "Heavier: at least 495 kilos"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Te Papa, Colossal squid exhibition · Wikipedia, Colossal squid · Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "An eye as big as a football",
+     "body": "The colossal squid has the largest eyes of any known animal. They help it to spot prey in the deep.",
+     "fields": {
+      "value": "27",
+      "unit": "centimetres",
+      "context": "across: one single eye"
+     },
+     "art": "bigeye",
+     "source": "Te Papa, Colossal squid exhibition · Wikipedia, Colossal squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess the weight",
+     "body": "",
+     "fields": {
+      "question": "How heavy is the colossal squid at the Te Papa museum?",
+      "min": 50,
+      "max": 1000,
+      "answer": 495,
+      "unit": "kilos",
+      "explanation": "495 kilos. A fishing boat caught it in the Southern Ocean in 2007."
+     },
+     "art": null,
+     "source": "Te Papa, How big is the colossal squid? · Wikipedia, Colossal squid",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "forest",
+     "title": "Finally caught on camera",
+     "body": "The heaviest invertebrate on Earth was filmed at home for the first time in March 2025.",
+     "fields": {
+      "events": [
+       {
+        "date": "2004",
+        "event": "Giant squid photographed alive at home"
+       },
+       {
+        "date": "2007",
+        "event": "A 495-kilo colossal squid is caught"
+       },
+       {
+        "date": "2025",
+        "event": "Colossal squid filmed alive at home"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Te Papa, Colossal squid exhibition · Wikipedia, Colossal squid · Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the big two",
+     "body": "",
+     "fields": {
+      "question": "Which one is the heaviest?",
+      "options": [
+       "Giant squid",
+       "Giant Pacific octopus",
+       "Colossal squid"
+      ],
+      "correct": 2,
+      "explanation": "The colossal squid: at least 495 kilos. The giant squid is longer but lighter."
+     },
+     "art": null,
+     "source": "Wikipedia, Colossal squid · Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You now know the squid",
+     "body": "The sea still hides animals we have hardly met.",
+     "fields": {
+      "chain": [
+       "Octopus relatives, faster life",
+       "Two extra long tentacles",
+       "The same water jet",
+       "Giant squid: up to about 13 metres",
+       "Colossal squid: the heaviest, with the biggest eyes"
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Colossal squid · Wikipedia, Giant squid · Wikipedia, Squid",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: the final",
+     "body": "No new facts. Just you and everything you know.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-final",
+   "n": 7,
+   "title": "Can you explain the octopus?",
+   "hook": "No new lesson. Just you and everything you know.",
+   "explain": "Use every idea on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Can you explain the octopus?",
+     "body": "A few questions, some new situations, and then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and everything you know."
+     },
+     "art": "octopus",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 1: the heart",
+     "body": "",
+     "fields": {
+      "question": "Which heart stops while an octopus swims?",
+      "options": [
+       "The main one",
+       "One gill heart",
+       "None of them"
+      ],
+      "correct": 0,
+      "explanation": "Swimming takes so much pressure that the main heart stops. That is an inefficient way to travel.",
+      "recall_of": "octopus-and-friends-1-06"
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: a sleepy patch",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A pale octopus has a small patch of skin without working nerves. The rest of the animal turns dark. What does the patch most likely do?",
+      "options": [
+       "Turns dark too",
+       "Stays pale",
+       "Turns blue"
+      ],
+      "correct": 1,
+      "reveal": "Without a signal the muscles don't pull, so the colour bags there stay small."
+     },
+     "art": "skin",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, How Octopuses and Squids Change Color",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 3: who decides?",
+     "body": "",
+     "fields": {
+      "question": "An arm reaches for a crab. What does the brain mostly control?",
+      "options": [
+       "Every sucker",
+       "Speed and direction",
+       "Nothing"
+      ],
+      "correct": 1,
+      "explanation": "The arm handles the details of stretching by itself.",
+      "recall_of": "octopus-and-friends-3-05"
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: the aquarium lid",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You build a tank for an octopus. The lid has a gap. How do you know if it is safe?",
+      "options": [
+       "The gap is smaller than its head",
+       "The gap is smaller than its beak",
+       "The gap is smaller than one arm"
+      ],
+      "correct": 1,
+      "reveal": "Most of its body is soft, but the beak is hard. It can fit through gaps only slightly larger than its beak."
+     },
+     "art": "squeeze",
+     "source": "National Wildlife Federation, Octopuses · US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 3: the arms' share",
+     "body": "",
+     "fields": {
+      "question": "Out of every 100 nerve cells, about how many are in the arms?",
+      "min": 0,
+      "max": 100,
+      "answer": 67,
+      "unit": "of 100",
+      "explanation": "About two thirds. Only one third is found elsewhere in the body."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 5: the last job",
+     "body": "",
+     "fields": {
+      "question": "Why does an octopus mother stop eating?",
+      "options": [
+       "There is no food",
+       "A gland changes her body",
+       "Her beak falls off"
+      ],
+      "correct": 1,
+      "explanation": "The optic gland changes its chemistry after she lays her eggs.",
+      "recall_of": "octopus-and-friends-5-11"
+     },
+     "art": null,
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend asks: “Isn't a squid just a long octopus?” Which answer is best?",
+      "options": [
+       "Yes, only the shape differs",
+       "No: squid have two extra long tentacles and live as fast swimmers",
+       "No: squid are fish"
+      ],
+      "correct": 1,
+      "reveal": "Both are cephalopods, but squid have eight arms plus two tentacles, a pen inside, and a life of fast swimming."
+     },
+     "art": "versus",
+     "source": "Wikipedia, Squid",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "The whole octopus in five steps",
+     "body": "That is a lot of animal for such a short life.",
+     "fields": {
+      "chain": [
+       "A soft mollusc with no bones",
+       "Skin that muscles can repaint",
+       "Arms that run most of their own moves",
+       "Jet, ink and tight gaps to escape",
+       "One chance to breed, then the end"
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses · Robison, Seibel & Drazen 2014, PLOS ONE · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "forest",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "octopus-and-friends-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "octopus-and-friends-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "sea",
+     "title": "Where next?",
+     "body": "You know the octopus. The sea has more.",
+     "fields": {
+      "next": [
+       {
+        "title": "Whales and dolphins",
+        "why": "Meet the sperm whale, which hunts giant squid"
+       },
+       {
+        "title": "Sharks",
+        "why": "Another hunter you may have wrong"
+       },
+       {
+        "title": "Bees",
+        "why": "From one clever loner to a whole hive"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "octopus": "<g class=\"bob\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+  "hide": "<path d=\"M6 150C10 112 40 96 62 104C78 74 118 72 134 100C160 90 190 112 194 150Z\" fill=\"#7C8F6B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#5E7352\"><circle cx=\"40\" cy=\"128\" r=\"8\"/><circle cx=\"164\" cy=\"126\" r=\"9\"/><circle cx=\"60\" cy=\"118\" r=\"4\"/></g><path d=\"M66 150C62 118 74 88 100 88C126 88 138 118 134 150Z\" fill=\"#8FA07A\" stroke=\"#5E7352\" stroke-width=\"4\" stroke-dasharray=\"7 7\"/><g fill=\"#5E7352\"><circle cx=\"86\" cy=\"104\" r=\"4\"/><circle cx=\"116\" cy=\"106\" r=\"6\"/><circle cx=\"100\" cy=\"140\" r=\"6\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"88\" cy=\"122\" r=\"9\"/><circle cx=\"112\" cy=\"122\" r=\"9\"/></g><g fill=\"#1B2A33\"><rect x=\"82\" y=\"120\" width=\"12\" height=\"5\" rx=\"2.500\"/><rect x=\"106\" y=\"120\" width=\"12\" height=\"5\" rx=\"2.500\"/></g><path d=\"M20 70C10 50 30 40 20 20M34 78C26 58 46 46 38 26M176 84C188 62 166 50 178 28\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"9\" stroke-linecap=\"round\"/>",
+  "hearts": "<g class=\"pulse\"><path transform=\"translate(100 56) scale(1.35)\" d=\"M0 26C-40-2-24-30 0-12C24-30 40-2 0 26Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path transform=\"translate(44 112) scale(0.85)\" d=\"M0 26C-40-2-24-30 0-12C24-30 40-2 0 26Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"translate(156 112) scale(0.85)\" d=\"M0 26C-40-2-24-30 0-12C24-30 40-2 0 26Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 82L56 92M130 82L144 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "skin": "<rect x=\"10\" y=\"14\" width=\"180\" height=\"132\" rx=\"16\" fill=\"#F7D9C2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 16V144\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><g fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"><circle cx=\"38\" cy=\"46\" r=\"6\"/><circle cx=\"70\" cy=\"60\" r=\"6\"/><circle cx=\"44\" cy=\"94\" r=\"6\"/><circle cx=\"74\" cy=\"116\" r=\"6\"/></g><g class=\"pulse\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"><circle cx=\"126\" cy=\"46\" r=\"17\"/><circle cx=\"164\" cy=\"64\" r=\"17\"/><circle cx=\"128\" cy=\"98\" r=\"17\"/><circle cx=\"164\" cy=\"116\" r=\"17\"/></g><g stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M126 24v-4M126 68v4M104 46h-1M148 46h3M128 76v-3M128 120v5M106 98h-3\"/></g>",
+  "family": "<g transform=\"translate(50 46) rotate(0) scale(0.9)\"><path d=\"M-40 22H44c8-14-4-24-10-16l-8 8H-30Z\" fill=\"#E8C08A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-8\" cy=\"-6\" r=\"27\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8-6m-15 0a15 15 0 1 1 15 15a9 9 0 1 1 8-9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 6l-4-14M44 8l4-14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(148 46) rotate(0) scale(1)\"><path d=\"M-36 0C-30-34 30-34 36 0L8 18H-8Z\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-36 4C-30 34 30 34 36 4L8 18H-8Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-24V10M-18-20l10 30M18-20l-10 30\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(58 78) rotate(0) scale(0.5)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+  "beak": "<path d=\"M20 24C70 0 130 0 180 24C190 80 160 140 100 152C40 140 10 80 20 24Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"44\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"44\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"84\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"84\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"118\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"118\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"72\" r=\"36\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M76 60C84 42 116 42 124 60C124 74 110 88 100 96C98 84 88 72 76 60Z\" fill=\"#2B2B33\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 84C84 98 116 98 120 84L108 90L100 82L92 90Z\" fill=\"#45454F\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "blueblood": "<g class=\"bob\"><path d=\"M66 14C40 54 28 72 28 94a38 38 0 0 0 76 0C104 72 92 54 66 14Z\" fill=\"#3F83C4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 96a20 20 0 0 0 16 20\" fill=\"none\" stroke=\"#BFE0F5\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"66\" y=\"102\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"26\" fill=\"#fff\">Cu</text><path d=\"M152 52C136 78 128 90 128 104a24 24 0 0 0 48 0C176 90 168 78 152 52Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140 108a13 13 0 0 0 11 12\" fill=\"none\" stroke=\"#F0A79A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "layers": "<rect x=\"14\" y=\"16\" width=\"172\" height=\"128\" rx=\"12\" fill=\"#F7D9C2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"42\" r=\"13\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"42\" r=\"9\" fill=\"#F0A81E\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"42\" r=\"14\" fill=\"#5A2A20\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"146\" cy=\"42\" r=\"10\" fill=\"#F0A81E\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"42\" r=\"8\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"/><path d=\"M14 66H186\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M160 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 104H186\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"104\" width=\"172\" height=\"40\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"118\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"60\" cy=\"130\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"90\" cy=\"116\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"120\" cy=\"130\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"150\" cy=\"118\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"172\" cy=\"130\" r=\"3\" fill=\"#C9C3B4\"/><g class=\"up\"><path d=\"M96 2v24M88 18l8 9 8-9\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bumps": "<path d=\"M10 118H92V70C84 50 20 50 10 70Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 118H190V74l-6-16-8 10-6-20-10 16-6-24-10 22-8-14-8 18-10-8Z\" fill=\"#A8602F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"50\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">smooth</text><text x=\"150\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">spiky</text><path d=\"M20 74q30-14 58-6\" fill=\"none\" stroke=\"#FFB38F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "colourblind": "<path d=\"M8 78C40 28 116 28 148 78C116 128 40 128 8 78Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"78\" cy=\"78\" r=\"34\" fill=\"#E5A93A\" stroke=\"#1B2A33\" stroke-width=\"4\"/><rect x=\"52\" y=\"70\" width=\"52\" height=\"16\" rx=\"8\" fill=\"#1B2A33\"/><rect x=\"158\" y=\"24\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"52\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"80\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#8A8A8A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"108\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#6E6E6E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+  "nerves": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F6B79A\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F6B79A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F6B79A\"/><g fill=\"#EFA07E\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g><g fill=\"none\" stroke=\"#2C5AA0\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M92 82C68 110 38 92 18 100M95 90C70 116 44 116 32 140M97 94C78 122 66 126 66 146M99 96C98 120 97 132 98 148M108 82C132 110 162 92 182 100M105 90C130 116 156 116 168 140M103 94C122 122 134 126 134 146M101 96C102 120 103 132 102 148\"/></g><ellipse cx=\"100\" cy=\"54\" rx=\"15\" ry=\"9\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "arm": "<path d=\"M4 122C60 132 96 104 110 70C122 40 156 22 178 44C194 64 176 90 158 78C150 70 160 60 166 64C150 52 138 66 132 84C116 126 66 160 4 154Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"140\" r=\"10\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"136\" r=\"10\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"75\" cy=\"125\" r=\"9\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"108\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"111\" cy=\"88\" r=\"7\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"123\" cy=\"68\" r=\"6\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"139\" cy=\"52\" r=\"5\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "sucker": "<circle cx=\"76\" cy=\"82\" r=\"58\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"76\" cy=\"82\" r=\"42\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M94 82L112 82\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 82L40 82\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 100L76 118\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 64L76 46\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M89 95L101 107\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M63 95L51 107\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M89 69L101 57\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M63 69L51 57\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"82\" r=\"14\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><circle cx=\"158\" cy=\"46\" r=\"8\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"176\" cy=\"74\" r=\"6\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"154\" cy=\"96\" r=\"7\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"178\" cy=\"112\" r=\"8\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\"/></g>",
+  "jar": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"112\" rx=\"16\" fill=\"#D8EEF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g transform=\"translate(64 66) rotate(0) scale(0.36)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><rect x=\"56\" y=\"10\" width=\"88\" height=\"22\" rx=\"6\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M70 12v18M86 12v18M102 12v18M118 12v18M132 12v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 90C170 86 176 50 158 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 90C170 86 176 50 158 28\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 56v50\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "crab": "<g transform=\"translate(100 92) rotate(0) scale(1.9)\"><path d=\"M-26 6l-14 8M-24 12l-10 12M26 6l14 8M24 12l10 12M-22-6C-38-10-40-26-30-30M22-6C38-10 40-26 30-30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-36-38a10 10 0 1 1 6 16l4-9ZM36-38a10 10 0 1 0-6 16l-4-9Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"4\" rx=\"28\" ry=\"17\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8-12v-8M8-12v-8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-8\" cy=\"-22\" r=\"4\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"8\" cy=\"-22\" r=\"4\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "jet": "<g transform=\"translate(94 58) rotate(0) scale(1)\"><path d=\"M-6-4C30-22 52-14 78-24M-4 2C32-6 54 4 82-4M-4 8C30 10 54 20 80 16M-6 14C26 28 46 34 72 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6-4C30-22 52-14 78-24M-4 2C32-6 54 4 82-4M-4 8C30 10 54 20 80 16M-6 14C26 28 46 34 72 34\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6-24C-30-40-74-26-76 6C-74 36-30 46 6 32Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-6\" r=\"10\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12.0\" y=\"-8.2\" width=\"12.0\" height=\"4.5\" rx=\"2.0\" fill=\"#1B2A33\"/><path d=\"M-2 28l16 16-10 8-16-20Z\" fill=\"#C94F24\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"glide\" fill=\"none\" stroke=\"#7CC4D8\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M118 116h30M126 128h44M116 140h26\"/></g>",
+  "ink": "<g transform=\"translate(4 20) rotate(0) scale(0.62)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><g class=\"pulse\"><path d=\"M128 40C118 20 146 8 158 24C176 14 196 32 184 50C200 66 188 90 170 86C164 104 138 102 134 86C114 88 106 66 120 56C118 48 122 42 128 40Z\" fill=\"#2B2B40\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M136 50q10-10 18 0t18-2M134 70q12 8 24 0\" fill=\"none\" stroke=\"#5D5D7A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 116c8 8-4 14 4 22M166 110c8 8-4 14 4 22\" fill=\"none\" stroke=\"#2B2B40\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bluering": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F2C24E\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F2C24E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F2C24E\"/><g fill=\"#E0A52E\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g><circle cx=\"82\" cy=\"32\" r=\"8\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"114\" cy=\"28\" r=\"9\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"98\" cy=\"48\" r=\"6\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"128\" cy=\"56\" r=\"5\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"74\" cy=\"54\" r=\"5\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"40\" cy=\"96\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"160\" cy=\"96\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"62\" cy=\"122\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"138\" cy=\"122\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/>",
+  "squeeze": "<rect x=\"86\" y=\"4\" width=\"28\" height=\"152\" rx=\"4\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"84\" y=\"66\" width=\"32\" height=\"26\" fill=\"#1B2A33\"/><g transform=\"translate(-4 32) rotate(0) scale(0.5)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><path d=\"M60 84C84 70 112 76 134 78C160 80 166 104 148 106M60 92C84 84 112 84 136 92C158 104 150 128 134 122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 84C84 70 112 76 134 78C160 80 166 104 148 106M60 92C84 84 112 84 136 92C158 104 150 128 134 122\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "den": "<path d=\"M6 150C6 70 56 26 104 26C156 26 194 74 194 150Z\" fill=\"#8C7B6B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 150C46 104 70 80 100 80C130 80 154 104 154 150Z\" fill=\"#2A2230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(54 86) rotate(0) scale(0.46)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><circle cx=\"54\" cy=\"66\" r=\"8\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"140\" cy=\"56\" r=\"10\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"100\" cy=\"46\" r=\"6\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"170\" cy=\"110\" r=\"7\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"28\" cy=\"118\" r=\"7\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "eggs": "<path d=\"M6 12H194V34C160 40 130 28 100 36C70 42 40 28 6 36Z\" fill=\"#8C7B6B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 34V116M58 34V130M142 34V130M174 34V116\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 46v5M32 60v5M20 74v5M32 88v5M20 102v5M52 46v5M64 60v5M52 74v5M64 88v5M52 102v5M64 116v5M136 46v5M148 60v5M136 74v5M148 88v5M136 102v5M148 116v5M168 46v5M180 60v5M168 74v5M180 88v5M168 102v5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 46v5M32 60v5M20 74v5M32 88v5M20 102v5M52 46v5M64 60v5M52 74v5M64 88v5M52 102v5M64 116v5M136 46v5M148 60v5M136 74v5M148 88v5M136 102v5M148 116v5M168 46v5M180 60v5M168 74v5M180 88v5M168 102v5\" fill=\"none\" stroke=\"#FFF3DC\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(64 74) rotate(0) scale(0.38)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+  "hatch": "<ellipse cx=\"56\" cy=\"84\" rx=\"34\" ry=\"52\" fill=\"#FFF3DC\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M56 32V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"78\" r=\"6\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"66\" cy=\"78\" r=\"6\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M40 96v14M50 98v16M62 98v16M72 96v14\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(106 54) rotate(8) scale(0.42)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g></g><text x=\"148\" y=\"142\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">baby</text>",
+  "hourglass": "<rect x=\"46\" y=\"8\" width=\"108\" height=\"16\" rx=\"6\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"46\" y=\"136\" width=\"108\" height=\"16\" rx=\"6\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M58 24H142C142 60 110 66 110 80C110 94 142 100 142 136H58C58 100 90 94 90 80C90 66 58 60 58 24Z\" fill=\"#EAF5F7\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 44H130C124 62 104 66 100 78C96 66 76 62 70 44Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 134C68 112 90 112 100 100C110 112 132 112 134 134Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 78V100\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "squid": "<g class=\"bob\"><g transform=\"translate(100 56) rotate(0) scale(0.92)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#E88AA0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#E88AA0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#E88AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g></g>",
+  "versus": "<g transform=\"translate(-4 34) rotate(0) scale(0.52)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><path d=\"M102 16V146\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(152 60) rotate(0) scale(0.74)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#E88AA0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#E88AA0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#E88AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g>",
+  "giant": "<g transform=\"translate(52 118) rotate(-90) scale(0.92)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#C9485B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#C9485B\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#9C3243\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#9C3243\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#9C3243\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#C9485B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g><g transform=\"translate(168 134) scale(.52)\"><circle cx=\"0\" cy=\"-18\" r=\"7\" fill=\"#F2C9A0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 24V-2q0-8 8-8t8 8V24Z\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M4 148H194\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bigeye": "<circle cx=\"62\" cy=\"80\" r=\"52\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"80\" r=\"36\" fill=\"#7CC4D8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"80\" r=\"20\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"54\" cy=\"70\" r=\"6\" fill=\"#fff\"/><circle cx=\"154\" cy=\"92\" r=\"34\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 78l13 9-5 15h-16l-5-15Z\" fill=\"#1B2A33\" stroke=\"#1B2A33\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M154 78V60M167 87l18-5M162 102l10 18M146 102l-10 18M141 87l-18-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "nautilus": "<path d=\"M118 116C60 160 6 110 20 62C34 12 104 4 130 44C150 78 128 92 118 116Z\" fill=\"#FFF3DC\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#C9602B\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M34 44l22 14M58 24l12 24M88 20l-2 24M24 78l24-2M32 108l22-14\"/></g><circle cx=\"80\" cy=\"78\" r=\"9\" fill=\"#C9602B\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M118 112C146 112 148 78 132 62\" fill=\"#E8A87C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 76C160 70 170 84 188 78M136 88C160 88 170 100 188 98M132 100C152 106 160 118 178 118\" fill=\"none\" stroke=\"#E8A87C\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"92\" r=\"8\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"121.2\" y=\"90.2\" width=\"9.6\" height=\"3.6\" rx=\"1.6\" fill=\"#1B2A33\"/>",
+  "deep": "<rect x=\"20\" y=\"8\" width=\"160\" height=\"144\" rx=\"10\" fill=\"#8FD3E6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"48\" width=\"156\" height=\"36\" fill=\"#3F8FB8\"/><rect x=\"22\" y=\"84\" width=\"156\" height=\"66\" rx=\"8\" fill=\"#14304F\"/><g transform=\"translate(140 108) rotate(-70) scale(0.42)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#E88AA0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#E88AA0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#E88AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g><path d=\"M40 22h20l6 10H34ZM48 22V12\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"64\" y=\"72\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#fff\">200 m</text><text x=\"66\" y=\"112\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#fff\">1,000 m</text><g class=\"flick\" fill=\"#B8F28A\"><circle cx=\"50\" cy=\"132\" r=\"3\"/><circle cx=\"90\" cy=\"138\" r=\"2.500\"/><circle cx=\"76\" cy=\"126\" r=\"2\"/></g>"
+ }
+}
