@@ -121,6 +121,20 @@
       "checked": false,
       "updated": "2026-12-25",
       "flag": "pl"
+    },
+    {
+      "id": "gps",
+      "world": "how-things-work",
+      "project": null,
+      "title": "How GPS finds you",
+      "subtitle": "Listening to clocks in space",
+      "lessons": 1,
+      "slides": 20,
+      "minutes": 5,
+      "checked": true,
+      "updated": "2026-12-28",
+      "art": "satellite",
+      "svg": "<g class=\"bob\"><g transform=\"translate(100 52) rotate(-14) scale(1.25)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><path d=\"M84 112q20 12 42-4M78 127q28 16 58-6M73 142q36 19 74-8\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"4.500\" stroke-linecap=\"round\"/></g>"
     }
   ]
 }

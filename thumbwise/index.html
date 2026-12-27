@@ -768,7 +768,7 @@ const scanBox=s=>s.scan?`<div class="scan"><small>Spotted in the wild · scanner
 const optsHTML=(s,opts)=>`<div class="opts">${opts.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><i>${"ABCD"[i]}</i><span>${esc(o)}</span></button>`).join("")}</div><div class="rv"></div>`;
 
 const T={
-series_cover(s,L){const n=L.final?"Final":`Lesson ${L.n} of ${LES().length-1}`;const m=Math.round(L.slides.length*15/60);
+series_cover(s,L){const N=LES().filter(l=>!l.final).length,n=L.final?"Final":N<2?"One lesson":`Lesson ${L.n} of ${N}`;const m=Math.round(L.slides.length*15/60);
   return `<div class="inner cover"><span class="chip qz">${n} · ${esc(D.title)}</span><h1 class="cover-title">${esc(s.title)}</h1><p class="cover-hook">${esc(s.fields.hook)}</p><p class="body">${esc(s.body)}</p><div class="artbox">${art(s.art)}</div><div class="metas"><span>${L.slides.length} slides</span><span>~${m} min</span><span>3 chapters</span></div><div class="swipe"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>Swipe up to start</div></div>`;},
 big_number(s){const f=s.fields;
   return `<div class="inner"><div class="eyebrow">${s.role==="hook"?"Here's a number":"Big number"}</div>${s.art?`<div class="flexart">${art(s.art)}</div>`:""}<div class="bign"><b data-count="${esc(f.value)}">${esc(f.value)}</b><span>${esc(f.unit)}</span></div><div class="ctx">${esc(f.context)}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
@@ -982,7 +982,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast("Progress restored");}catch(err){toast("That file isn't a Thumbwise backup");}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.27-b73c5794"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.28-5c7ff740"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
