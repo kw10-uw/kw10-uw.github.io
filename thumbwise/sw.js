@@ -38,9 +38,12 @@ self.addEventListener("fetch", e => {
 async function appFile(e, r) {
   const c = await caches.open(APP);
   const key = r.mode === "navigate" ? "./" : r;
-  const saved = await c.match(key, {ignoreSearch: true});
-  const net = fetch(r).then(async res => { if (res.ok) await c.put(key, res.clone()); return res; });
+  // The host lets browsers reuse files for 10 minutes, so always ask it whether they changed.
+  const fresh = r.cache === "reload";
+  const net = fetch(r.url, {cache: fresh ? "reload" : "no-cache", credentials: "same-origin"}).then(async res => { if (res.ok) await c.put(key, res.clone()); return res; });
   e.waitUntil(net.catch(() => {}));
+  if (fresh) return net; // update checks must never get a saved copy
+  const saved = await c.match(key, {ignoreSearch: true});
   if (!saved) return net;
   const slow = new Promise(done => setTimeout(done, 2500, saved));
   return Promise.race([net.then(res => res.ok ? res : saved, () => saved), slow]);

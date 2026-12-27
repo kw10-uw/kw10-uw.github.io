@@ -749,7 +749,7 @@ function setIdx(i){if(!cur)return;curIdx=i;S.pos[cur.id]=i;const L=cur,n=L.slide
   const s=L.slides[i];const spans=$("chbar").querySelectorAll("i");[1,2,3].forEach((c,k)=>{const idx=L.slides.map((x,j)=>x.chapter===c?j:-1).filter(j=>j>=0);const done=idx.filter(j=>j<=i).length;spans[k].style.width=(done/idx.length*100)+"%";});
   if(["next_lesson","whats_next"].includes(s.template)||(L.final&&i>=n-3)){if(!S.done[L.id]){S.done[L.id]=true;S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};}}
   $("note-btn").style.color=S.notes[s.id]?C.tom:"";save();}
-function goHome(){if(ticker)clearInterval(ticker);if(D){S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};VIEW={screen:"path",world:D.world};}save();$("journey").hidden=true;$("home").hidden=false;renderHome();navTo(2);}
+function goHome(){if(ticker)clearInterval(ticker);if(D){S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};VIEW={screen:"path",world:D.world};}save();$("journey").hidden=true;$("home").hidden=false;renderHome();navTo(2);applyUpdate();}
 
 $("exit").addEventListener("click",()=>navBack(goHome));
 $("font-btn").addEventListener("click",()=>{const k=Object.keys(FONTS);S.font=k[(k.indexOf(S.font)+1)%k.length];applyFont();save();toast("Text font: "+FONTS[S.font].name);});
@@ -800,6 +800,26 @@ function wireBackup(){
   $("bk-file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;
     try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast("Progress restored");}catch(err){toast("That file isn't a Thumbwise backup");}});}
 
+/* ================= updates: check on open and on return, reload only outside a lesson ================= */
+const BUILD="2026.12.27-f3171e8d"; /* tools/web/build.py fills this in */
+let updating=false,updateReady=false,lastCheck=0;
+const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
+async function checkUpdate(manual){
+  if(BUILD==="dev"||updating||(!manual&&Date.now()-lastCheck<30000))return;updating=true;lastCheck=Date.now();
+  try{const v=(await (await freshFile("version.json")).json()).version;
+    if(v===BUILD){if(manual)toast("You have the latest version");}
+    else{const page=await (await freshFile("./")).text();
+      if(!page.includes(`BUILD="${v}"`)){if(manual)toast("Update is on its way. Try in a minute.");}
+      else{const lib=await (await freshFile("library.json")).json();
+        await Promise.allSettled(lib.paths.map(p=>freshFile("paths/"+encodeURIComponent(p.id)+".json")));
+        updateReady=true;applyUpdate();}}
+  }catch(e){if(manual)toast("Couldn't check. Are you online?");}
+  updating=false;}
+function applyUpdate(){if(!updateReady||!$("journey").hidden||document.hidden)return;save();try{sessionStorage.setItem("tw-updated","1");}catch(e){}location.reload();}
+function updateBox(){return BUILD==="dev"?"":`<div class="row-btns" style="align-items:center"><button class="ghost" type="button" id="upd">Check for updates</button><span class="small-note">Version ${esc(BUILD.split("-")[0])}</span></div>`;}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){applyUpdate();checkUpdate();}});
+addEventListener("pageshow",e=>{if(e.persisted)checkUpdate();});
+
 /* ================= notes ================= */
 $("note-btn").addEventListener("click",()=>{const s=cur.slides[curIdx];const bg=document.createElement("div");bg.className="sheet-bg";
   bg.innerHTML=`<div class="sheet" role="dialog" aria-label="Note on this slide"><h3>Note on this slide</h3><p>${esc((cur.final?"Final":"Lesson "+cur.n)+" · "+(curIdx+1)+" · "+s.title)}</p><textarea id="note-text" placeholder="Boring? Confusing? Loved it? Anything goes.">${esc(S.notes[s.id]||"")}</textarea><div class="row-btns"><button class="ghost" type="button" data-c>Cancel</button><button class="big-btn" type="button" data-s style="font-size:15px;padding:11px">Save note</button></div></div>`;
@@ -839,8 +859,9 @@ function renderCategories(){
    ${total?`<p class="small-note">You've learned for ${mins(total)} minutes so far.</p>`:""}
    <details class="settings"><summary>Text font</summary>${fontPicker()}</details>
    ${backupBox()}
+   ${updateBox()}
   </div>`;
-  wireInstall();wireBackup();
+  wireInstall();wireBackup();if($("upd"))$("upd").addEventListener("click",()=>checkUpdate(true));
   const c=$("cont");if(c)c.addEventListener("click",()=>showPath(S.last.path,S.last.lesson));
   $("home").querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{VIEW={screen:"world",world:b.dataset.w};renderHome();navTo(1);}));
   wireFontPicker();
@@ -901,6 +922,6 @@ if("serviceWorker" in navigator&&!/claude/.test(location.hostname)&&/^(https:|ht
   const keepFonts=()=>navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({keep:performance.getEntriesByType("resource").map(e=>e.name).filter(u=>/^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(u))}));
   navigator.serviceWorker.register("sw.js").then(()=>{keepFonts();document.addEventListener("visibilitychange",()=>{if(document.hidden)keepFonts();});}).catch(()=>{});
 }
-fetch("library.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(l=>{LIB=l;renderHome();}).catch(()=>{$("home").innerHTML='<div class="home-in"><div class="brand"><i></i>Thumbwise</div><p class="promise">The library didn\'t load. Reload the page to try again.</p></div>';});
+fetch("library.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(l=>{LIB=l;renderHome();checkUpdate();try{if(sessionStorage.getItem("tw-updated")){sessionStorage.removeItem("tw-updated");toast("Thumbwise is up to date");}}catch(e){}}).catch(()=>{$("home").innerHTML='<div class="home-in"><div class="brand"><i></i>Thumbwise</div><p class="promise">The library didn\'t load. Reload the page to try again.</p></div>';});
 </script>
 </html>
