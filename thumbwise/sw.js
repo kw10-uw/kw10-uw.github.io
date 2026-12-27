@@ -8,7 +8,7 @@ self.addEventListener("install", e => e.waitUntil((async () => {
   const c = await caches.open(APP);
   await c.addAll(SHELL.map(u => new Request(u, {cache: "reload"})));
   const lib = await (await c.match("library.json")).json();
-  await Promise.allSettled(lib.paths.map(p => c.add("paths/" + encodeURIComponent(p.id) + ".json")));
+  await Promise.allSettled(lib.paths.flatMap(p => [c.add("paths/" + encodeURIComponent(p.id) + ".json"), ...(p.flag ? [c.add("flags/" + p.flag + ".svg")] : [])]));
   await self.skipWaiting();
 })()));
 

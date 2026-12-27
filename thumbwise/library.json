@@ -81,7 +81,7 @@
       "minutes": 27,
       "checked": false,
       "updated": "2026-12-25",
-      "art": "coffee"
+      "flag": "co"
     },
     {
       "id": "italy",
@@ -94,7 +94,7 @@
       "minutes": 24,
       "checked": false,
       "updated": "2026-12-25",
-      "art": "colosseum"
+      "flag": "it"
     },
     {
       "id": "netherlands",
@@ -107,7 +107,7 @@
       "minutes": 24,
       "checked": false,
       "updated": "2026-12-25",
-      "art": "windmill"
+      "flag": "nl"
     },
     {
       "id": "poland",
@@ -120,7 +120,7 @@
       "minutes": 24,
       "checked": false,
       "updated": "2026-12-25",
-      "art": "bison"
+      "flag": "pl"
     }
   ]
 }

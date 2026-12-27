@@ -1,0 +1,2 @@
+Flag designs are based on flag-icons by Panayiotis Lipiridis, MIT License.
+https://github.com/lipis/flag-icons
