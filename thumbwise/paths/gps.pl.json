@@ -1,0 +1,547 @@
+{
+ "id": "gps",
+ "world": "how-things-work",
+ "project": null,
+ "title": "Jak znajduje cię GPS",
+ "subtitle": "Nasłuchiwanie zegarów w kosmosie",
+ "promise": "Na tej ścieżce poznasz sposób, w jaki telefon ustala swoje położenie, znając tylko czas, i dowiesz się, dlaczego bez Einsteina GPS przestałby działać w jeden dzień.",
+ "rhythm": "One lesson, about 5 minutes.",
+ "concepts": [
+  {
+   "name": "Sygnał w jedną stronę",
+   "intro": 1,
+   "reused": []
+  },
+  {
+   "name": "Czas jako odległość",
+   "intro": 1,
+   "reused": []
+  },
+  {
+   "name": "Trilateracja",
+   "intro": 1,
+   "reused": []
+  },
+  {
+   "name": "Po co cztery satelity",
+   "intro": 1,
+   "reused": []
+  },
+  {
+   "name": "Teoria względności w kieszeni",
+   "intro": 1,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "gps-1",
+   "n": 1,
+   "title": "Skąd telefon wie, gdzie jesteś?",
+   "hook": "Nasłuchuje zegarów w kosmosie.",
+   "explain": "Telefon mierzy czas sygnałów z co najmniej czterech satelitów, których zegary ustawiono tak, by zrównoważyć skutki teorii względności.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "gps-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "Skąd telefon wie, gdzie jesteś?",
+     "body": "Nikt go nie śledzi. Telefon sam to sobie oblicza.",
+     "fields": {
+      "hook": "Nasłuchuje zegarów w kosmosie."
+     },
+     "art": "satellite",
+     "source": "NIST, on GPS and atomic clocks",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "gps-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Zegary bardzo daleko stąd",
+     "body": "Na tej wysokości lata około 30 satelitów GPS. Każdy okrąża Ziemię dwa razy na dobę.",
+     "fields": {
+      "value": "20,200",
+      "unit": "km nad ziemią",
+      "context": "wyżej niż jakikolwiek samolot"
+     },
+     "art": "orbit",
+     "source": "GPS.gov, 'Space Segment'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Kto do kogo mówi?",
+     "body": "GPS to radio działające w jedną stronę. Dlatego może z niego korzystać naraz dowolna liczba telefonów.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Mój telefon wysyła swoje położenie do satelitów."
+       },
+       {
+        "label": "Fakt",
+        "value": "To satelity nadają. Mój telefon tylko słucha."
+       }
+      ]
+     },
+     "art": null,
+     "source": "AVweb, 'GPS Explained' · NIST, on GPS and atomic clocks",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "Każdy ogłasza godzinę",
+     "body": "Na każdym satelicie są zegary atomowe. Bez przerwy nadaje tę samą prostą wiadomość: jestem tutaj, a teraz jest dokładnie ta godzina.",
+     "fields": {
+      "image_desc": "Three satellites calling out the time",
+      "caption": "Ciągle woła, nigdy nie słucha"
+     },
+     "art": "shout",
+     "source": "NIST, on GPS and atomic clocks",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Jak liczenie po błyskawicy",
+     "body": "Widzisz błysk i liczysz, aż zagrzmi. Trzy sekundy to mniej więcej kilometr.",
+     "fields": {
+      "familiar": "Burza",
+      "concept": "Mierzenie odległości czasem",
+      "pairs": [
+       {
+        "familiar": "Błysk",
+        "real": "Sygnał rusza z satelity"
+       },
+       {
+        "familiar": "Dociera grzmot",
+        "real": "Sygnał dociera do ciebie"
+       },
+       {
+        "familiar": "Przerwa",
+        "real": "Odległość od satelity"
+       }
+      ],
+      "where_it_breaks": "Fale radiowe są dużo szybsze od dźwięku, więc GPS musi liczyć w miliardowych częściach sekundy."
+     },
+     "art": "storm",
+     "source": "NOAA JetStream, 'Distance to a thunderstorm' · NOAA, 'The Global Positioning System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "W górę czy w dół?",
+     "body": "",
+     "fields": {
+      "question": "Co twój telefon wysyła do satelitów GPS?",
+      "options": [
+       "Swoje położenie",
+       "Krótkie powitanie",
+       "Nic, tylko słucha"
+      ],
+      "correct": 2,
+      "explanation": "GPS działa w jedną stronę. Satelity nadają, a resztę oblicza telefon."
+     },
+     "art": null,
+     "source": "AVweb, 'GPS Explained'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "gps-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "Czas zamienia się w odległość",
+     "body": "Światło i fale radiowe pokonują około 300 000 km na sekundę. Opóźnienie to więc tak naprawdę odległość.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Start",
+        "text": "Sygnał niesie dokładny czas wysłania"
+       },
+       {
+        "label": "Meta",
+        "text": "Telefon zapisuje, kiedy dotarł"
+       },
+       {
+        "label": "Mnożenie",
+        "text": "Opóźnienie razy prędkość światła daje odległość"
+       },
+       {
+        "label": "Powtórka",
+        "text": "To samo z kolejnymi satelitami"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "satellite",
+     "source": "NIST, on GPS and atomic clocks · NOAA, 'The Global Positioning System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "signal",
+     "title": "Dlaczego zegary muszą być tak dobre",
+     "body": "Tyle pokonuje światło w jedną miliardową sekundy. Zegar, który myli się o milionową sekundy, przesuwa cię o 300 metrów.",
+     "fields": {
+      "value": "30",
+      "unit": "cm",
+      "context": "w miliardową część sekundy"
+     },
+     "art": "ruler",
+     "source": "Invention & Technology, on GPS · NOAA, 'The Global Positioning System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Trzy okręgi spotykają się w jednym punkcie",
+     "body": "Jeden satelita umieszcza cię gdzieś na okręgu. Przy dwóch zostają dwa punkty. Trzeci wskazuje właściwy. W rzeczywistości te okręgi są sferami.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Pierwsza odległość",
+        "x": 17,
+        "y": 24
+       },
+       {
+        "text": "Druga odległość",
+        "x": 83,
+        "y": 24
+       },
+       {
+        "text": "Trzecia odległość",
+        "x": 80,
+        "y": 88
+       },
+       {
+        "text": "Jesteś tutaj",
+        "x": 50,
+        "y": 44
+       }
+      ]
+     },
+     "art": "circles",
+     "source": "NOAA, 'The Global Positioning System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Dlaczego cztery, a nie trzy?",
+     "body": "Trzy satelity ustalają, gdzie jesteś. Czwarty ustala, która jest godzina, bo zegar w telefonie nie jest wystarczająco dokładny.",
+     "fields": {
+      "value": "4",
+      "unit": "satelity",
+      "context": "minimum, żeby dobrze ustalić miejsce"
+     },
+     "art": "four",
+     "source": "NIST, on GPS and atomic clocks · NOAA, 'The Global Positioning System'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Tani zegarek i czworo przyjaciół",
+     "body": "Czworo przyjaciół z idealnymi zegarkami woła, która godzina. Jeśli każda odpowiedź różni się o tyle samo, to twój zegarek źle chodzi.",
+     "fields": {
+      "familiar": "Twój tani zegarek",
+      "concept": "Szukanie błędu zegara w telefonie",
+      "pairs": [
+       {
+        "familiar": "Twój tani zegarek",
+        "real": "Zegar w telefonie"
+       },
+       {
+        "familiar": "Cztery idealne zegarki",
+        "real": "Zegary czterech satelitów"
+       },
+       {
+        "familiar": "Wszędzie ten sam błąd",
+        "real": "Błąd zegara w telefonie"
+       }
+      ],
+      "where_it_breaks": "Telefon nie przestawia po prostu zegara. On ten błąd oblicza."
+     },
+     "art": "watch",
+     "source": "Scientific American, 'How do GPS devices work?'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-11",
+     "order": 11,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Zgadnij minimum",
+     "body": "",
+     "fields": {
+      "question": "Ilu satelitów co najmniej potrzebuje twój telefon?",
+      "min": 1,
+      "max": 10,
+      "answer": 4,
+      "unit": "satelitów",
+      "explanation": "Trzech, żeby ustalić miejsce, i jeszcze jednego, żeby poprawić zegar telefonu. Im więcej, tym lepiej."
+     },
+     "art": null,
+     "source": "NOAA, 'The Global Positioning System'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "gps-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "night",
+     "title": "Zegary w kosmosie chodzą inaczej",
+     "body": "Weź dwa identyczne zegary atomowe. Jeden zostaw na ziemi, drugi wyślij na orbitę. Po dobie nie pokażą już tego samego czasu.",
+     "fields": {
+      "image_desc": "One clock on Earth, one in orbit, showing different times",
+      "caption": "Te same zegary, inny czas"
+     },
+     "art": "twoclocks",
+     "source": "Ohio State University, Pogge, 'Real-World Relativity: GPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "blueprint",
+     "title": "Zegar w ruchu tyka wolniej",
+     "body": "Wyobraź sobie zegar, w którym światło odbija się w górę i w dół. Gdy zegar się porusza, światło ma dłuższą drogę. Nigdy nie przyspiesza, więc każde tyknięcie trwa dłużej.",
+     "fields": {
+      "familiar": "Piłka odbijana w pociągu",
+      "concept": "Czas zwalnia przy dużej prędkości",
+      "pairs": [
+       {
+        "familiar": "Odbijająca się piłka",
+        "real": "Światło w zegarze"
+       },
+       {
+        "familiar": "Widziana z peronu",
+        "real": "Dłuższa, ukośna droga"
+       },
+       {
+        "familiar": "Dłuższa droga",
+        "real": "Wolniejsze tyknięcie"
+       }
+      ],
+      "where_it_breaks": "Piłka może przyspieszyć i nadrobić. Światło nie może, więc zamiast tego rozciąga się czas."
+     },
+     "art": "train",
+     "source": "Ohio State University, Pogge, 'Real-World Relativity: GPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Prędkość kontra grawitacja",
+     "body": "Einstein przewidział oba efekty. Działają w przeciwne strony, a grawitacja wygrywa o 38 mikrosekund na dobę.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Prędkość: 14 000 km/h",
+        "value": "Zegar spóźnia się o 7 mikrosekund na dobę"
+       },
+       {
+        "label": "Słabsza grawitacja w górze",
+        "value": "Zegar spieszy się o 45 mikrosekund na dobę"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Ohio State University, Pogge, 'Real-World Relativity: GPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A gdyby nikt tego nie poprawił?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Inżynierowie nie słuchają Einsteina i wysyłają na orbitę zwykłe zegary. Co po jednej dobie dzieje się z niebieską kropką na mapie?",
+      "options": [
+       "Nic, co dałoby się zauważyć",
+       "Myli się o kilka metrów",
+       "Myli się o około 10 kilometrów"
+      ],
+      "correct": 2,
+      "reveal": "38 milionowych sekundy to niby nic, ale w każdej z nich światło pokonuje 300 metrów. Błąd rósłby o około 10 km dziennie."
+     },
+     "art": "drift",
+     "source": "Ohio State University, Pogge, 'Real-World Relativity: GPS'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "gps-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "Celowo ustawione źle",
+     "body": "Przed startem zegary ustawia się na 10,22999999543 MHz, czyli odrobinę za wolno. Na orbicie wychodzi dokładnie tyle, ile trzeba.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Oblicz",
+        "text": "Z równań Einsteina wychodzi, o ile zegar się rozjedzie"
+       },
+       {
+        "label": "Zwolnij",
+        "text": "Na Ziemi ustaw zegar trochę za wolno"
+       },
+       {
+        "label": "Wyślij",
+        "text": "Leci tam, gdzie grawitacja jest słabsza"
+       },
+       {
+        "label": "Gotowe",
+        "text": "Na orbicie tyka z właściwą prędkością"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "tune",
+     "source": "Ohio State University, Pogge, 'Real-World Relativity: GPS' · Penn State, 'The Satellite Clock'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "gps-1-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Trudne pytanie",
+     "body": "",
+     "fields": {
+      "question": "W porównaniu z zegarami na Ziemi niepoprawione zegary GPS…",
+      "options": [
+       "spóźniałyby się, bo tak szybko lecą",
+       "spieszyłyby się, bo grawitacja jest tam słabsza",
+       "chodziłyby dokładnie tak samo"
+      ],
+      "correct": 1,
+      "explanation": "Prędkość spowalnia je o 7 mikrosekund na dobę, ale słabsza grawitacja przyspiesza o 45. Grawitacja wygrywa."
+     },
+     "art": null,
+     "source": "Ohio State University, Pogge, 'Real-World Relativity: GPS'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "gps-1-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "night",
+     "title": "Już wiesz, po co w GPS Einstein",
+     "body": "Gdy niebieska kropka znów cię znajdzie, pomyśl: kilka zegarów z kosmosu właśnie podało telefonowi godzinę.",
+     "fields": {
+      "chain": [
+       "Satelity bez przerwy podają dokładny czas",
+       "Opóźnienie zdradza odległość",
+       "Cztery satelity dają miejsce i błąd zegara",
+       "Prędkość i grawitacja zmieniają bieg czasu",
+       "Wbudowana poprawka trzyma cię na mapie"
+      ]
+     },
+     "art": null,
+     "source": "NOAA, 'The Global Positioning System' · Ohio State University, Pogge, 'Real-World Relativity: GPS'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "gps-1-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "blueprint",
+     "title": "Koniec lekcji",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "satellite": "<g class=\"bob\"><g transform=\"translate(100 52) rotate(-14) scale(1.25)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><path d=\"M84 112q20 12 42-4M78 127q28 16 58-6M73 142q36 19 74-8\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"4.500\" stroke-linecap=\"round\"/></g>",
+  "orbit": "<ellipse cx=\"100\" cy=\"84\" rx=\"90\" ry=\"54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"7 8\"/><circle cx=\"100\" cy=\"84\" r=\"28\" fill=\"#5FB3D4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M82.6 74.2q9.8-9.8 16.8-1.4t2.8 14.0q-11.2 9.8-16.8 0t-2.8-12.6ZM108.4 91.0q9.8-5.6 12.6 2.8q-2.8 9.8-11.2 8.4Z\" fill=\"#4F9A6B\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g transform=\"translate(28 50) rotate(-30) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(170 54) rotate(30) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(112 138) rotate(4) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "shout": "<g transform=\"translate(38 34) rotate(-12) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(162 34) rotate(12) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 82) rotate(0) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"bob\"><path d=\"M12 58h52a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H30l-8 9v-9h-10a6 6 0 0 1-6-6v-14a6 6 0 0 1 6-6Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.500\" stroke-linejoin=\"round\"/><text x=\"38\" y=\"76\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#1B2A33\">09:41</text></g><g class=\"bob\"><path d=\"M136 58h52a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H154l-8 9v-9h-10a6 6 0 0 1-6-6v-14a6 6 0 0 1 6-6Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.500\" stroke-linejoin=\"round\"/><text x=\"162\" y=\"76\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#1B2A33\">09:41</text></g><g class=\"bob\"><path d=\"M74 110h52a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H92l-8 9v-9h-10a6 6 0 0 1-6-6v-14a6 6 0 0 1 6-6Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.500\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"128\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#1B2A33\">09:41</text></g>",
+  "storm": "<path d=\"M30 74c-16 0-20-26 0-29 0-22 34-28 42-10 14-9 32 2 27 17 18 1 17 22 0 22Z\" fill=\"#8FA7B5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"flick\"><path d=\"M66 78L50 110h15l-9 32 32-42H71l12-22Z\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"164\" cy=\"74\" r=\"13\" fill=\"#F2C9A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 146v-30q0-22 18-22t18 22v30Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 84q8 12 0 26M124 78q12 18 0 38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "ruler": "<g class=\"glide\"><path d=\"M20 44h34\" stroke=\"#F0562E\" stroke-width=\"8\" stroke-linecap=\"round\"/></g><path d=\"M132 30l30 14-30 14Z\" fill=\"#F0562E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 44h104\" stroke=\"#F5BE3D\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"16\" y=\"82\" width=\"168\" height=\"44\" rx=\"5\" fill=\"#F5D58A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M32 82v18M48 82v12M64 82v12M80 82v18M96 82v12M112 82v12M128 82v18M144 82v12M160 82v12\" stroke=\"#1B2A33\" stroke-width=\"3.500\" stroke-linecap=\"round\"/><text x=\"156\" y=\"119\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"#1B2A33\">30 cm</text>",
+  "circles": "<circle cx=\"69\" cy=\"58\" r=\"44\" fill=\"#F5BE3D\" fill-opacity=\".35\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"131\" cy=\"58\" r=\"44\" fill=\"#5FB3D4\" fill-opacity=\".4\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"112\" r=\"42\" fill=\"#4F9A6B\" fill-opacity=\".35\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><circle cx=\"100\" cy=\"75\" r=\"9\" fill=\"#C9342F\" stroke=\"#FFFBF2\" stroke-width=\"3.500\"/></g>",
+  "four": "<g transform=\"translate(38 34) rotate(-20) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(160 32) rotate(20) scale(0.5)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(76 18) rotate(-6) scale(0.42)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(124 60) rotate(8) scale(0.42)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"5 7\" stroke-linecap=\"round\"><path d=\"M46 52L92 104M150 50L108 104M80 34L97 100M120 76L105 100\"/></g><g transform=\"translate(100 128) scale(0.82)\"><rect x=\"-17\" y=\"-30\" width=\"34\" height=\"60\" rx=\"7\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-11\" y=\"-22\" width=\"22\" height=\"42\" rx=\"2\" fill=\"#DCEBF0\"/><path d=\"M0 11C-9 0-8-9 0-9s9 9 0 20Z\" fill=\"#C9342F\"/><circle cx=\"0\" cy=\"-2\" r=\"2.600\" fill=\"#fff\"/></g>",
+  "watch": "<path d=\"M72 12h32l5 28H67ZM67 118h42l-5 30H72Z\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"79\" r=\"41\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M88 79L88 54M88 79L107 88\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"79\" r=\"3\" fill=\"#C9342F\"/><path d=\"M132 76h9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M146 48q12 10 12 26M158 34q18 16 18 44\" fill=\"none\" stroke=\"#F0562E\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>",
+  "twoclocks": "<circle cx=\"52\" cy=\"118\" r=\"38\" fill=\"#5FB3D4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28.4 104.7q13.3-13.3 22.8-1.9t3.8 19.0q-15.2 13.3-22.8 0t-3.8-17.1ZM63.4 127.5q13.3-7.6 17.1 3.8q-3.8 13.3-15.2 11.4Z\" fill=\"#4F9A6B\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g class=\"bob\"><circle cx=\"52\" cy=\"46\" r=\"25\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M52 46L52 31M52 46L64 46\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"46\" r=\"3\" fill=\"#C9342F\"/></g><path d=\"M88 92Q120 50 140 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><g class=\"bob\"><g transform=\"translate(146 104) rotate(8) scale(0.58)\"><rect x=\"-58\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-13\" width=\"38\" height=\"26\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-39 -13v26M39 -13v26M-20 0h-4M20 0h4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-20\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 20l10 14 10-14Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"146\" cy=\"46\" r=\"29\" fill=\"#FFE9B0\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M146 46L146 28M146 46L158 55\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"46\" r=\"3\" fill=\"#C9342F\"/></g>",
+  "train": "<path d=\"M8 138h184\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"26\" y=\"34\" width=\"148\" height=\"88\" rx=\"14\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"42\" y=\"48\" width=\"116\" height=\"60\" rx=\"6\" fill=\"#DCEBF0\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M52 102L78 54l26 48 26-48 20 38\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"100\" r=\"7\" fill=\"#F5BE3D\" stroke=\"#1B2A33\" stroke-width=\"3.500\"/><circle cx=\"58\" cy=\"128\" r=\"12\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"142\" cy=\"128\" r=\"12\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "drift": "<path d=\"M14 40l50-16 60 18 62-18v102l-62 18-60-18-50 16Z\" fill=\"#CFE6C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 24v102M124 42v102\" stroke=\"currentColor\" stroke-width=\"3\" opacity=\".4\"/><path d=\"M58 92Q96 118 142 82\" fill=\"none\" stroke=\"#C9342F\" stroke-width=\"4.500\" stroke-dasharray=\"7 8\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"88\" r=\"8\" fill=\"#2C5AA0\" stroke=\"#FFFBF2\" stroke-width=\"3.500\"/><g class=\"bob\"><path d=\"M148 82c-18-22-15-40 0-40s18 18 0 40Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"57\" r=\"5.500\" fill=\"#FFFBF2\"/></g>",
+  "tune": "<circle cx=\"84\" cy=\"82\" r=\"48\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M84 82L84 52M84 82L106 90\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"84\" cy=\"82\" r=\"3\" fill=\"#C9342F\"/><g class=\"wig\"><path d=\"M186 22a19 19 0 0 0-26 21L124 82a9 9 0 0 0 13 13l37-39a19 19 0 0 0 20-26l-12 12-11-3-3-10Z\" fill=\"#8FA7B5\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M34 134l-9 14M134 134l9 14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+ }
+}

@@ -1,0 +1,2914 @@
+{
+ "id": "fermentation",
+ "world": "food-science",
+ "project": null,
+ "title": "Fermentacja",
+ "subtitle": "Jak mikroby dla nas gotują",
+ "promise": "Na tej ścieżce poznasz sekrety fermentacji: dlaczego chleb rośnie, zakwas jest kwaśny, jogurt gęstnieje, kiszonki się nie psują, a wino zatrzymuje się na około 15%. Tę samą sztuczkę rozpoznasz potem w zupełnie nowych potrawach.",
+ "rhythm": "One lesson a day: a week to understand fermentation.",
+ "concepts": [
+  {
+   "name": "Drożdże",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Fermentacja = energia bez powietrza",
+   "intro": 2,
+   "reused": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Gaz CO₂",
+   "intro": 1,
+   "reused": [
+    2,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Sieć glutenu",
+   "intro": 1,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Bakterie mlekowe",
+   "intro": 3,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Kwas i pH",
+   "intro": 3,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Żel z białka",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Sól wybiera zwycięzców",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Zmiana warty mikrobów",
+   "intro": 3,
+   "reused": [
+    5
+   ]
+  },
+  {
+   "name": "Odporność na alkohol",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Ocet (kwas octowy)",
+   "intro": 3,
+   "reused": [
+    6
+   ]
+  },
+  {
+   "name": "Pleśnie też fermentują",
+   "intro": 7,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "bread-rise",
+   "n": 1,
+   "title": "Dlaczego chleb rośnie?",
+   "hook": "Nawet 80% bochenka to powietrze. Kto je tam wpuścił?",
+   "explain": "Drożdże robią gaz, gluten go zatrzymuje, a piekarnik utrwala tę pianę.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bread-rise-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Dlaczego chleb rośnie?",
+     "body": "Nawet 80% bochenka może być pustym powietrzem. Skąd się ono bierze? 3 rozdziały, około 6 minut.",
+     "fields": {
+      "hook": "Twój chleb może być głównie powietrzem. Pomogło w tym coś żywego."
+     },
+     "art": "loaf",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bread-rise-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Nawet 80% chleba to powietrze",
+     "body": "Nawet 80% objętości gotowego bochenka może być pustą przestrzenią. Cała kryje się w bąbelkach. Prawdziwe pytanie brzmi więc: skąd się tam biorą bąbelki?",
+     "fields": {
+      "value": "80",
+      "unit": "%",
+      "context": "objętości gotowego chleba może zajmować powietrze"
+     },
+     "art": "crumb",
+     "role": "hook",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "bread-rise-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Przyjrzyj się: chleb to piana",
+     "body": "Miękki środek chleba, czyli miękisz, składa się z bąbelków o elastycznych ściankach. Naukowcy nazywają chleb pianą: to gaz zamknięty w ciele stałym, tak samo jak w styropianie.",
+     "fields": {
+      "image_desc": "Macro photo of a bread slice showing the crumb: many small and large bubbles separated by thin walls. Public-domain or licensed photo.",
+      "caption": "Miękisz: bąbelki o elastycznych ściankach"
+     },
+     "art": "crumb",
+     "source": "Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Chleb może urosnąć bez drożdży",
+     "body": "Wiele chlebów robi się na drożdżach, ale nie są one konieczne. Gaz może dać soda albo napowietrzanie pod wysokim ciśnieniem. Nawet zupełnie bez drożdży powietrze wgniecione w ciasto pomaga zrobić puszysty placek.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Bez drożdży chleb nie urośnie."
+       },
+       {
+        "label": "Fakt",
+        "value": "Chleb może też spulchnić soda albo napowietrzanie pod wysokim ciśnieniem."
+       }
+      ]
+     },
+     "art": "loaf",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Twoje ciasto żyje",
+     "body": "Drożdże to jednokomórkowy grzyb. Drożdże piekarskie, Saccharomyces cerevisiae, to ten sam gatunek, na którym warzy się piwo. Ludzie jedzą chleb na drożdżach od 6000 lat. Zarodniki drożdży unoszą się w powietrzu, więc pierwszy taki chleb był pewnie przypadkiem.",
+     "fields": {
+      "image_desc": "Microscope photograph of Saccharomyces cerevisiae (baker's yeast) cells, some budding. Public-domain or licensed image.",
+      "caption": "Drożdże piekarskie pod mikroskopem"
+     },
+     "art": "microscope",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Bez drożdży ani rusz?",
+     "body": "Pomyśl, skąd w cieście bierze się gaz.",
+     "fields": {
+      "question": "Czy chleb może urosnąć zupełnie bez drożdży?",
+      "options": [
+       "Tak",
+       "Nie"
+      ],
+      "correct": 0,
+      "explanation": "Tak. Spulchnić go może soda albo napowietrzanie pod wysokim ciśnieniem, a nawet bez drożdży bąbelki wgniecione w ciasto pomagają zrobić puszysty placek.",
+      "recall_of": "bread-rise-03"
+     },
+     "art": null,
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bread-rise-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dwa białka tworzą rozciągliwą sieć",
+     "body": "W mące pszennej są dwa ważne białka. Glutenina tworzy długie łańcuchy, które łączą się ze sobą. Gliadyna siedzi między nimi i pozwala im się przesuwać. Dodaj wodę, a razem stworzą gluten: elastyczną sieć.",
+     "fields": {
+      "base_diagram": "gluten-network",
+      "labels": [
+       {
+        "text": "Glutenina: długie łańcuchy",
+        "points_to": "długie, połączone nitki gluteniny"
+       },
+       {
+        "text": "Gliadyna: łańcuchy mogą się ślizgać",
+        "points_to": "cząsteczki gliadyny między nitkami"
+       },
+       {
+        "text": "Dodaj wodę",
+        "points_to": "woda wokół białek"
+       },
+       {
+        "text": "Sieć glutenu",
+        "points_to": "cała połączona sieć"
+       }
+      ]
+     },
+     "art": "gluten",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Gluten'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Glutenina działa jak maleńkie sprężynki",
+     "body": "Cząsteczki gluteniny są zwinięte i pogięte. Gdy rozciągasz ciasto, prostują się. Gdy puścisz, ciasto wraca do dawnego kształtu. To właśnie elastyczność.",
+     "fields": {
+      "familiar": "Zwinięta sprężyna",
+      "concept": "Dlaczego ciasto jest elastyczne",
+      "pairs": [
+       {
+        "familiar": "Zwinięta sprężyna",
+        "real": "Pogięta cząsteczka gluteniny"
+       },
+       {
+        "familiar": "Rozciąganie sprężyny",
+        "real": "Rozciąganie ciasta"
+       },
+       {
+        "familiar": "Sprężyna wraca",
+        "real": "Ciasto się kurczy"
+       }
+      ],
+      "where_it_breaks": "Sprężyny to osobne przedmioty. Cząsteczki gluteniny łączą się w długie łańcuchy i jedną wspólną sieć."
+     },
+     "art": "spring",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Wyrabianie robi dwie rzeczy",
+     "body": "Po pierwsze, rozciąga gluteninę i układa ją w elastyczną sieć. Po drugie, wgniata w ciasto maleńkie bąbelki powietrza. Później wypełni je gaz z drożdży.",
+     "fields": {
+      "image_desc": "Photo of hands kneading dough on a floured counter, the dough stretched out mid-push. Public-domain or licensed photo.",
+      "caption": "Wyrabianie: rozciągnij sieć, dodaj bąbelki"
+     },
+     "art": "dough",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Co naprawdę robią drożdże",
+     "body": "Dwutlenek węgla z drożdży trafia do maleńkich bąbelków powietrza powstałych przy wyrabianiu i je powiększa. Sieć glutenu zatrzymuje gaz, więc rośnie całe ciasto.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Skrobia się rozpada",
+        "text": "Enzymy z mąki rozkładają skrobię na cukry proste"
+       },
+       {
+        "label": "Drożdże jedzą",
+        "text": "Drożdże fermentują te cukry"
+       },
+       {
+        "label": "Powstaje gaz",
+        "text": "Wychodzą alkohol i dwutlenek węgla"
+       },
+       {
+        "label": "Bąbelki rosną",
+        "text": "CO2 wypełnia bąbelki, a gluten go trzyma"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "yeast",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Gluten'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Ciepłe ciasto może podwoić objętość w około godzinę",
+     "body": "Garowanie to odpoczynek ciasta, podczas którego drożdże fermentują i robią gaz. W ciepłym miejscu, powyżej 24 °C, ciasto potrzebuje około 45–60 minut, żeby urosnąć dwukrotnie.",
+     "fields": {
+      "value": "2x",
+      "unit": "większe",
+      "context": "w około 45–60 minut, w ciepłym miejscu"
+     },
+     "art": "clock",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-11",
+     "order": 11,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Cukier karmi drożdże, sól wzmacnia gluten",
+     "body": "Drożdże mogą jeść cukry z samej mąki, ale ich rozłożenie wymaga czasu. Dodany cukier to jedzenie od ręki. Mała ilość soli sprawia, że białka gluteniny przestają się odpychać i układają się ciaśniej.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Cukier",
+        "value": "Gotowe jedzenie dla drożdży: ciasto rośnie szybciej"
+       },
+       {
+        "label": "Sól",
+        "value": "Mała ilość wzmacnia sieć glutenu"
+       }
+      ]
+     },
+     "art": "sugarsalt",
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-11b",
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "fridge",
+     "draft": true,
+     "title": "Ciasto na noc do lodówki",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wieczorem robisz ciasto i zostawiasz je do rana w lodówce. Co się stanie?",
+      "options": [
+       "W ogóle nie urośnie",
+       "Urośnie powoli i będzie miało głębszy smak",
+       "Urośnie szybciej niż na blacie"
+      ],
+      "correct": 1,
+      "reveal": "Zimno spowalnia drożdże, ale ich nie zatrzymuje. Przez noc ciasto powoli rośnie, a długi odpoczynek daje czas na smak. Piekarze nazywają to garowaniem na zimno."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "bread-rise-12",
+     "order": 12,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co trzyma gaz?",
+     "body": "Drożdże robią gaz. Coś musi go zatrzymać.",
+     "fields": {
+      "question": "Co więzi gaz z drożdży, żeby ciasto mogło rosnąć?",
+      "options": [
+       "Skrobia",
+       "Gluten",
+       "Sól",
+       "Woda"
+      ],
+      "correct": 1,
+      "explanation": "Gluten. Glutenina i gliadyna tworzą elastyczną sieć, w której zostaje dwutlenek węgla z drożdży, więc ciasto rośnie.",
+      "recall_of": "bread-rise-09"
+     },
+     "art": null,
+     "source": "Iowa State University Extension and Outreach, AnswerLine, 'Yeast Bread Baking – A Kitchen Science Drama'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bread-rise-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Do piekarnika, 200 °C",
+     "body": "Powierzchnia ciasta od razu spotyka się z tym gorącem. Środek musi poczekać, aż ciepło do niego dotrze, więc z zewnątrz ciasto nagrzewa się dużo szybciej.",
+     "fields": {
+      "value": "200",
+      "unit": "°C",
+      "context": "typowe ustawienie piekarnika; z zewnątrz ciasto grzeje się dużo szybciej"
+     },
+     "art": "oven",
+     "role": "hook",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II'",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "bread-rise-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "W piekarniku pcha głównie para",
+     "body": "Dwutlenek węgla z drożdży pomaga, ale sam nie wystarczy. Po krótkim zrywie ciepło zabija drożdże i gazu już nie przybywa. Główną pracę wykonuje woda, która zamienia się w rozprężającą się parę.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "W piekarniku chleb rośnie tylko dzięki gazowi z drożdży."
+       },
+       {
+        "label": "Fakt",
+        "value": "Najważniejsza jest rozprężająca się para. Gaz z drożdży, który rośnie od ciepła, też pomaga."
+       }
+      ]
+     },
+     "art": "steam",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Wnętrze jednego bąbelka w piekarniku",
+     "body": "Ciepło zamienia wodę na wewnętrznej ściance bąbelka w rozprężającą się parę. Rośnie też dwutlenek węgla, bo ogrzane gazy się rozszerzają. Drożdże najpierw przyspieszają, najlepiej około 40 °C, a od 50 °C giną i nowego gazu już nie ma.",
+     "fields": {
+      "base_diagram": "bubble-cross-section",
+      "labels": [
+       {
+        "text": "Woda zamienia się w parę",
+        "points_to": "wewnętrzna powierzchnia ścianki"
+       },
+       {
+        "text": "Para się rozpręża",
+        "points_to": "strzałki pchają ściankę na zewnątrz"
+       },
+       {
+        "text": "Ciepły CO2 się rozszerza",
+        "points_to": "gaz w bąbelku"
+       },
+       {
+        "text": "Drożdże giną od 50 °C",
+        "points_to": "komórki drożdży w ściance"
+       }
+      ]
+     },
+     "art": "bubble",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Jak nadmuchiwanie maleńkich baloników",
+     "body": "Ścianka każdego bąbelka to bardzo cienka warstwa glutenu, jak gumowa skórka balonika. Najpierw nadmuchuje ją gaz z drożdży. W piekarniku jeszcze mocniej rozpycha ją para.",
+     "fields": {
+      "familiar": "Nadmuchiwanie balonika",
+      "concept": "Jak rosną bąbelki w chlebie",
+      "pairs": [
+       {
+        "familiar": "Gumowa skórka",
+        "real": "Cienkie warstwy glutenu"
+       },
+       {
+        "familiar": "Twój oddech",
+        "real": "CO2, potem para"
+       },
+       {
+        "familiar": "Balonik rośnie",
+        "real": "Rośnie każdy bąbelek"
+       }
+      ],
+      "where_it_breaks": "Guma pozostaje szczelna i rozciągliwa. W chlebie skrobia usztywnia ścianki, a potem bąbelki pękają i robi się gąbka."
+     },
+     "art": "balloon",
+     "source": "Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Około 70 °C skrobia usztywnia ścianki",
+     "body": "Mąka pszenna to w około 70% skrobia. Około 70 °C skrobia wchłania wodę, pęcznieje i sztywnieje. Ciasto nie może już rosnąć. Ciśnienie wciąż może je rozerwać, dlatego piekarze nacinają niektóre bochenki, żeby wybrać miejsce pęknięcia.",
+     "fields": {
+      "image_desc": "Photo of a baked loaf whose slashes have opened neatly along the cuts. Public-domain or licensed photo.",
+      "caption": "Nacięcia mówią bochenkowi, gdzie ma się otworzyć"
+     },
+     "art": "loaf",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Jak piana staje się bochenkiem",
+     "body": "Gdyby para wodna została uwięziona, przy stygnięciu chleba skropliłaby się i skurczyła, a bochenek by opadł. Skórka brązowieje dzięki reakcjom Maillarda między cukrami i aminokwasami.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Ścianki twardnieją",
+        "text": "Skrobia usztywnia ścianki bąbelków"
+       },
+       {
+        "label": "Bąbelki pękają",
+        "text": "Gaz się przebija i dziury łączą się jak w gąbce"
+       },
+       {
+        "label": "Para ucieka",
+        "text": "Wychodzi z chleba, więc bochenek nie opada"
+       },
+       {
+        "label": "Skórka brązowieje",
+        "text": "Sucha powierzchnia wyraźnie ciemnieje od około 130 °C"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "crumb",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bread-rise-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Zgadnij, kiedy twardnieje",
+     "body": "Przesuń suwak tam, gdzie podpowiada ci przeczucie.",
+     "fields": {
+      "question": "W jakiej mniej więcej temperaturze skrobia pszenna sztywnieje i ciasto przestaje rosnąć?",
+      "min": 30,
+      "max": 200,
+      "answer": 70,
+      "unit": "°C",
+      "explanation": "Około 70 °C. Skrobia pęcznieje i sztywnieje, więc od tej chwili ciasto nie może już rosnąć."
+     },
+     "art": "thermometer",
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bread-rise-20",
+     "order": 20,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już wiesz, dlaczego chleb rośnie",
+     "body": "Gdy kroisz bochenek, patrzysz na pianę: bąbelki nadmuchane gazem z drożdży w sieci glutenu, rozepchnięte parą i utrwalone skrobią. Na końcu pękają, robi się gąbka i para może uciec.",
+     "fields": {
+      "chain": [
+       "Drożdże zamieniają cukier w dwutlenek węgla",
+       "Gluten trzyma gaz w bąbelkach",
+       "Ciepło zamienia wodę w rozprężającą się parę",
+       "Około 70 °C skrobia usztywnia ścianki",
+       "Efekt: piana, która może mieć do 80% powietrza"
+      ]
+     },
+     "art": null,
+     "source": "Innograin research group (University of Valladolid), 'Baking I' and 'Baking II' · Science in the News (Harvard University), 'Materials Science in the Kitchen: Basic Bread Revisited' · Wikipedia, 'Bread' · Wikipedia, 'Gluten'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bread-rise-21",
+     "order": 21,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Dalej: co właściwie robią drożdże?",
+     "body": "Po co żywa istota miałaby celowo robić gaz i alkohol?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "yeast",
+   "n": 2,
+   "title": "Co właściwie robią drożdże?",
+   "hook": "Po co żywa istota miałaby celowo robić gaz i alkohol?",
+   "explain": "Fermentacja to sposób komórki na energię bez powietrza, a gaz i alkohol to jej resztki.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "yeast-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "yeast",
+     "title": "Co właściwie robią drożdże?",
+     "body": "Ostatnio drożdże zrobiły gaz, dzięki któremu urósł chleb. Dziś: po co żywej istocie w ogóle gaz i alkohol.",
+     "fields": {
+      "hook": "Drożdże nie robią bąbelków dla twojego chleba. Robią je dla siebie."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "yeast-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "art": "yeast",
+     "role": "hook",
+     "title": "Miliardy komórek w jednym gramie",
+     "body": "Świeże drożdże piekarskie to żywy tłum. Każda komórka jest o wiele za mała, żeby ją zobaczyć, ale razem potrafią unieść cały bochenek.",
+     "fields": {
+      "value": "~10",
+      "unit": "miliardów",
+      "context": "żywych komórek w jednym gramie świeżych drożdży"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yeast-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "art": "bubbles",
+     "title": "Pamiętasz bąbelki? To spaliny drożdży",
+     "body": "Dla drożdży ten gaz to odpad, jak spaliny z silnika. Na czym więc właściwie jadą drożdże?",
+     "fields": {
+      "from": "Lekcja 1 · Dlaczego chleb rośnie?",
+      "then": "CO₂ z drożdży wypełnił bąbelki i uniósł ciasto.",
+      "now": "Ten CO₂ to resztki. Dziś: silnik, który je wytwarza."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "yeast-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "microscope",
+     "title": "Drożdże to grzyb, kuzyn pieczarek",
+     "body": "Drożdże to grzyby zbudowane z jednej komórki. Rozmnażają się przez pączkowanie: na komórce rośnie mały guzek i odrywa się jako nowa.",
+     "fields": {
+      "caption": "Pączkujące drożdże w ogromnym powiększeniu"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "sugarsalt",
+     "title": "Wchodzi cukier, wychodzi energia i resztki",
+     "body": "Każda żywa komórka potrzebuje energii. Drożdże zdobywają ją, rozbijając cukier. Bez powietrza potrafią rozbić go tylko częściowo, a reszta wychodzi jako odpad.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Cukier",
+        "text": "Drożdże pobierają cukier z ciasta"
+       },
+       {
+        "label": "Rozbicie",
+        "text": "Każda cząsteczka cukru dzieli się na dwie części"
+       },
+       {
+        "label": "Energia",
+        "text": "Komórka przechwytuje trochę energii"
+       },
+       {
+        "label": "Resztki",
+        "text": "Komórkę opuszczają alkohol i CO₂"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "art": "factory",
+     "title": "Jak linia w fabryce, która opróżnia kosze",
+     "body": "Rozbijanie cukru zapełnia małe cząsteczki pomocnicze, jak kosze przy taśmie. Gdy kosze zostają pełne, taśma staje. Robienie alkoholu je opróżnia, więc taśma jedzie dalej.",
+     "fields": {
+      "familiar": "Linia w fabryce",
+      "concept": "Dlaczego drożdże robią alkohol",
+      "pairs": [
+       {
+        "familiar": "Linia produkcyjna",
+        "real": "Rozbijanie cukru"
+       },
+       {
+        "familiar": "Kosze się zapełniają",
+        "real": "Pełne cząsteczki pomocnicze"
+       },
+       {
+        "familiar": "Opróżnianie koszy",
+        "real": "Robienie alkoholu"
+       }
+      ],
+      "where_it_breaks": "Prawdziwych koszy nie ma. Pomocnicy to cząsteczki, które przenoszą elektrony, i nikt tą linią nie kieruje."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "art": "flame",
+     "title": "Z powietrzem i bez",
+     "body": "Z tlenem drożdże mogą rozłożyć cukier do końca i mają z niego dużo więcej energii. Fermentacja daje tylko ułamek, ale działa zupełnie bez powietrza.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Bez powietrza",
+        "value": "Około 2 jednostek energii z cukru. Resztki: alkohol + CO₂"
+       },
+       {
+        "label": "Z powietrzem",
+        "value": "Około 30 jednostek energii z cukru. Resztki: CO₂ + woda"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "draft",
+     "art": "microscope",
+     "title": "Kto odkrył, że drożdże żyją",
+     "body": "Przez tysiące lat ludzie piekli i warzyli piwo, nie wiedząc, dlaczego to działa. Odpowiedź dały mikroskopy, a potem staranne doświadczenia: to żywe komórki i ich enzymy.",
+     "fields": {
+      "events": [
+       {
+        "date": "1680",
+        "event": "Leeuwenhoek widzi komórki drożdży"
+       },
+       {
+        "date": "1857–60",
+        "event": "Pasteur: fermentują żywe mikroby"
+       },
+       {
+        "date": "1897",
+        "event": "Buchner: sok z drożdży też fermentuje"
+       },
+       {
+        "date": "1907",
+        "event": "Nagroda Nobla dla Buchnera"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "balloon",
+     "title": "Test balonika",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Trzy butelki, w każdej łyżka suchych drożdży, a na szyjce balonik. Który nadmucha się najbardziej?",
+      "options": [
+       "Sama ciepła woda",
+       "Ciepła woda z cukrem",
+       "Bardzo gorąca woda z cukrem"
+      ],
+      "correct": 1,
+      "reveal": "Ciepła woda z cukrem. Drożdże potrzebują jedzenia i muszą przeżyć, a bardzo gorąca woda je zabija. Sama woda da niewiele albo nic.",
+      "materials": [
+       "3 małe butelki",
+       "3 baloniki",
+       "Suche drożdże",
+       "Cukier",
+       "Ciepła i bardzo gorąca woda (gorącą nalewa ktoś dorosły)"
+      ],
+      "check_in": "Sprawdź baloniki po 30 minutach"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yeast-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "title": "Po co drożdżom alkohol?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego drożdże robią alkohol, gdy nie ma powietrza?",
+      "options": [
+       "Żeby chleb miał smak",
+       "Żeby dalej mieć energię",
+       "Bo tlen je zatruwa",
+       "Żeby odłożyć jedzenie na później"
+      ],
+      "correct": 1,
+      "explanation": "Robienie alkoholu opróżnia cząsteczki pomocnicze, więc rozbijanie cukru może dalej dawać energię bez powietrza."
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "yeast-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "art": "yeast",
+     "role": "hook",
+     "title": "Drożdże fermentują nawet przy powietrzu",
+     "body": "A teraz niespodzianka. Gdy cukru jest dużo, drożdże piekarskie fermentują nawet wtedy, gdy wokół jest pełno tlenu. Naukowcy nazywają to efektem Crabtree.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Drożdże fermentują tylko bez tlenu."
+       },
+       {
+        "label": "Fakt",
+        "value": "Gdy cukru jest dużo, drożdże piekarskie fermentują nawet przy powietrzu."
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yeast-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "race",
+     "title": "Po co marnować cukier? Dla szybkości i trucizny",
+     "body": "Fermentacja szybciej wyciąga energię z cukru, choć większość jej się marnuje. A alkohol, który zostaje, szkodzi wielu konkurentom. Naukowcy sądzą, że właśnie dlatego drożdże to robią.",
+     "fields": {
+      "caption": "Zgarnij cukier pierwszy, otruj sąsiadów"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yeast-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "art": "runner",
+     "title": "Twoje mięśnie w sprincie też fermentują",
+     "body": "W sprincie mięśnie zużywają cukier szybciej, niż dociera tlen, więc część fermentują, jak drożdże. Ale to, co po tym zostaje, to nie alkohol, tylko mleczan. Zapamiętaj to słowo.",
+     "fields": {
+      "from": "Ta lekcja · drożdże",
+      "then": "Drożdże: cukier → alkohol + CO₂",
+      "now": "Twoje mięśnie w sprincie: cukier → mleczan. Spotkasz go znowu w lekcji 3."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "yeast-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "jar",
+     "title": "Drożdże w zamkniętym słoiku",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Dodajesz drożdże do soku z winogron i mocno zakręcasz słoik. Co po kilku dniach zbierze się w środku?",
+      "options": [
+       "Tylko alkohol",
+       "Ciśnienie gazu i alkohol",
+       "Nic: drożdże potrzebują powietrza",
+       "Ocet"
+      ],
+      "correct": 1,
+      "reveal": "Ciśnienie gazu i alkohol. CO₂ nie ma dokąd uciec, więc ciśnienie rośnie. Nigdy nie zakręcaj szczelnie słoika, w którym coś fermentuje: może pęknąć. Więcej w lekcji 6."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yeast-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "role": "recall",
+     "title": "Co więzi gaz?",
+     "body": "",
+     "fields": {
+      "question": "Co w cieście zatrzymuje gaz z drożdży?",
+      "options": [
+       "Skrobia",
+       "Gluten",
+       "Cukier",
+       "Sól"
+      ],
+      "correct": 1,
+      "explanation": "Gluten: rozciągliwa sieć białek z lekcji 1.",
+      "recall_of": "bread-rise-12"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "yeast-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już wiesz, co robią drożdże",
+     "body": "Bąbelki w chlebie i alkohol w winie to jedno i to samo: odpady maleńkiego grzyba, który szybko zdobywa energię.",
+     "fields": {
+      "chain": [
+       "Drożdże potrzebują energii, jak każda komórka",
+       "Bez powietrza rozbijają cukier tylko częściowo",
+       "Robienie alkoholu podtrzymuje cały proces",
+       "CO₂ i alkohol wychodzą jako odpad",
+       "My go wykorzystujemy: chleb, wino, piwo"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "yeast-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Dalej: skąd kwaśny smak zakwasu?",
+     "body": "W niektórych słoikach drożdże mają wspólników. Oni zamiast alkoholu robią kwas.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "sourdough",
+   "n": 3,
+   "title": "Dlaczego chleb na zakwasie jest kwaśny?",
+   "hook": "Chleb z samej mąki i wody. Skąd biorą się drożdże?",
+   "explain": "Zakwas to zespół dzikich drożdży i bakterii mlekowych, a kwas to resztki po bakteriach.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "sourdough-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "starter",
+     "title": "Dlaczego chleb na zakwasie jest kwaśny?",
+     "body": "Jedne z najlepszych chlebów na świecie powstają bez kostki drożdży. Dziś: maleńkie zoo, dzięki któremu rosną, i skąd bierze się kwaśny smak.",
+     "fields": {
+      "hook": "Mąka z wodą, zostawione same sobie, potrafią unieść chleb. Skąd biorą się drożdże?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "sourdough-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "art": "starter",
+     "role": "hook",
+     "title": "Zakwas to zoo w słoiku",
+     "body": "Zakwas to mąka i woda, codziennie dokarmiane. Wprowadzają się dzikie drożdże i bakterie z mąki, powietrza i twoich rąk. Po kilku dniach słoik przejmuje zgrany zespół.",
+     "fields": {
+      "caption": "Mąka + woda + czas"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "sourdough-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "art": "bacteria",
+     "title": "Bakterii jest więcej niż drożdży",
+     "body": "W typowym zakwasie bakterii jest o wiele więcej niż komórek drożdży. Chleb na zakwasie to więc nie chleb drożdżowy z dodatkiem. To przede wszystkim chleb bakterii.",
+     "fields": {
+      "value": "100:1",
+      "unit": "",
+      "context": "mniej więcej tyle bakterii przypada na drożdże w zakwasie"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Resztki po drożdżach",
+     "body": "",
+     "fields": {
+      "question": "W co drożdże zamieniają cukier bez powietrza?",
+      "options": [
+       "W alkohol i CO₂",
+       "W kwas mlekowy",
+       "W tlen i wodę",
+       "W ocet"
+      ],
+      "correct": 0,
+      "explanation": "W alkohol i CO₂: to odpady ich szybkiego sposobu na energię.",
+      "recall_of": "yeast-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "sourdough-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "art": "bacteria",
+     "title": "Dwa zespoły w jednym słoiku",
+     "body": "Drożdże głównie unoszą, bakterie głównie zakwaszają. Część bakterii też robi trochę gazu, który pomaga rosnąć.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Dzikie drożdże",
+        "value": "Robią CO₂ i trochę alkoholu: chleb rośnie"
+       },
+       {
+        "label": "Bakterie mlekowe",
+        "value": "Robią kwas mlekowy i octowy: chleb jest kwaśny"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "art": "starter",
+     "title": "Jak zakwas rodzi się w tydzień",
+     "body": "Każde karmienie to świeże jedzenie. Z każdym dniem w słoiku jest trochę kwaśniej i nadążają tylko mikroby, które lubią kwas.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Dni 1–2",
+        "text": "Budzi się i mnoży wiele mikrobów"
+       },
+       {
+        "label": "Dni 3–4",
+        "text": "Kwasu przybywa, pierwsze mikroby giną"
+       },
+       {
+        "label": "Dni 5–7",
+        "text": "Rządzą drożdże i bakterie, które lubią kwas"
+       },
+       {
+        "label": "Potem",
+        "text": "Regularnie karmiony może żyć latami"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark",
+     "art": "door",
+     "title": "Kwas to bramkarz przy drzwiach",
+     "body": "Kwas od bakterii nie wpuszcza większości innych mikrobów. Dlatego zdrowy zakwas rzadko pleśnieje, choć całymi dniami stoi na blacie.",
+     "fields": {
+      "familiar": "Bramkarz w klubie",
+      "concept": "Dlaczego zakwas się nie psuje",
+      "pairs": [
+       {
+        "familiar": "Bramkarz",
+        "real": "Kwas w słoiku"
+       },
+       {
+        "familiar": "Goście z listy",
+        "real": "Drożdże i bakterie, które lubią kwas"
+       },
+       {
+        "familiar": "Odprawieni z kwitkiem",
+        "real": "Większość pleśni i szkodników"
+       }
+      ],
+      "where_it_breaks": "Bramkarz wybiera. Kwas nie: po prostu większość mikrobów nie wytrzymuje w takim słoiku."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "art": "handshake",
+     "title": "Układ: nie biją się o jedzenie",
+     "body": "W klasycznym zakwasie z San Francisco główna bakteria je maltozę, cukier ze skrobi. Główne drożdże nie potrafią z niej korzystać, więc jedzą inne cukry. Mniej konkurencji, więc żyją obok siebie.",
+     "fields": {
+      "caption": "Różne cukry, zero kłótni"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "starter",
+     "title": "Załóż własny zakwas",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Wyhoduj własne zoo w słoiku. Potrzeba około tygodnia i dziesięciu minut dziennie.",
+      "steps": [
+       "Dzień 1: wymieszaj w słoiku 50 g mąki pełnoziarnistej i 50 g wody",
+       "Codziennie: wyrzuć połowę, dodaj 50 g mąki i 50 g wody",
+       "Wypatruj bąbelków, rosnącego poziomu i kwaśnego zapachu",
+       "Dzień 7: kilka godzin po karmieniu powinien urosnąć dwukrotnie"
+      ],
+      "check_in": "Zajrzymy do ciebie siódmego dnia"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "sourdough-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "title": "Skąd ten kwas?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego chleb na zakwasie jest kwaśny?",
+      "options": [
+       "Przez dzikie drożdże",
+       "Przez kwas od bakterii",
+       "Przez samą mąkę",
+       "Przez dodany ocet"
+      ],
+      "correct": 1,
+      "explanation": "Przez bakterie mlekowe. Zostaje po nich kwas mlekowy i octowy.",
+      "recall_of": "sourdough-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "sourdough-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "art": "thermometer",
+     "role": "hook",
+     "title": "Ciepło i rzadko czy chłodno i gęsto",
+     "body": "Piekarze sterują smakiem za pomocą temperatury i wody. Oba kwasy smakują inaczej: mlekowy jest łagodny jak jogurt, octowy ostry jak ocet.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Ciepły, rzadki zakwas",
+        "value": "Więcej kwasu mlekowego: łagodny, kremowy"
+       },
+       {
+        "label": "Chłodny, gęsty zakwas",
+        "value": "Więcej kwasu octowego: ostry, octowy"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "sourdough-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "art": "runner",
+     "title": "Ta sama cząsteczka co w mięśniach sprintera",
+     "body": "Bakterie mlekowe robią mleczan, tę samą cząsteczkę, którą w sprincie wytwarzają twoje mięśnie. Drożdże, bakterie i ty: ten sam sposób na energię, gdy brakuje powietrza.",
+     "fields": {
+      "from": "Lekcja 2 · Co właściwie robią drożdże?",
+      "then": "Twoje mięśnie w sprincie zamieniają cukier w mleczan.",
+      "now": "Bakterie w zakwasie robią to samo. Ten mleczan to kwaśny smak."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "sourdough-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "loaf",
+     "title": "Kwas pomaga chlebowi zachować świeżość",
+     "body": "Kwasy spowalniają pleśń, więc chleb na zakwasie często wytrzymuje dłużej niż zwykły drożdżowy. Zmieniają też miękisz i dają czas na głębszy smak.",
+     "fields": {
+      "caption": "Kwaśny, sprężysty i niełatwo pleśnieje"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "sourdough-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "nose",
+     "title": "Dziwny zapach",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Mój zakwas pachnie jak zmywacz do paznokci. Czy jest do wyrzucenia?”",
+      "options": [
+       "Tak, wyrzuć go",
+       "Nie, jest głodny: nakarm go",
+       "Potrzebuje więcej soli"
+      ],
+      "correct": 1,
+      "reveal": "Jest głodny. Gdy kończy się jedzenie, mikroby wytwarzają ostro pachnące substancje. Nakarm go, a zapach zwykle zniknie. Różowe lub pomarańczowe smugi to co innego: wtedy go wyrzuć."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "sourdough-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "art": "ph",
+     "title": "Jak kwaśny jest zakwas?",
+     "body": "",
+     "fields": {
+      "question": "pH 7 jest obojętne, niższe oznacza więcej kwasu. Jakie mniej więcej pH ma zdrowy zakwas?",
+      "min": 1,
+      "max": 7,
+      "step": 0.1,
+      "answer": 3.8,
+      "unit": "pH",
+      "explanation": "Około 3,5–4: mniej więcej tyle co sok pomarańczowy. Sok z cytryny ma około 2."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "sourdough-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już rozumiesz zakwas",
+     "body": "Chleb na zakwasie to praca zespołowa: dzikie drożdże unoszą, bakterie zakwaszają, a kwas nie wpuszcza nikogo innego.",
+     "fields": {
+      "chain": [
+       "Mąka z wodą przyciągają dzikie mikroby",
+       "Kwasu przybywa i wybiera on zespół",
+       "Drożdże unoszą, bakterie zakwaszają",
+       "Jedzą różne cukry, więc nie konkurują",
+       "Smak reguluje temperatura"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "sourdough-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Dalej: jak mleko staje się jogurtem?",
+     "body": "Te same bakterie od kwasu, tylko całkiem bez drożdży.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "yogurt",
+   "n": 4,
+   "title": "Jak mleko staje się jogurtem?",
+   "hook": "Tym razem bez drożdży. Jak więc płyn gęstnieje przez jedną noc?",
+   "explain": "Bakterie zamieniają cukier mleczny w kwas, a kwas skleja białka mleka w żel.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "yogurt-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "yogurt",
+     "title": "Jak mleko staje się jogurtem?",
+     "body": "Takie same bakterie od kwasu jak w zakwasie, ale bez drożdży i mąki. Dziś: jak płyn przez noc zmienia się w żel.",
+     "fields": {
+      "hook": "Tym razem bez drożdży. Jak więc płyn gęstnieje przez jedną noc?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "yogurt-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "art": "milk",
+     "role": "hook",
+     "title": "Jogurt to mleko nadjedzone przez bakterie",
+     "body": "Wmieszaj łyżkę jogurtu w ciepłe mleko i poczekaj. Bakterie zjedzą część cukru mlecznego, czyli laktozy. Po kilku godzinach mleko jest gęste, kwaskowate i trzyma się dużo dłużej.",
+     "fields": {
+      "caption": "Jedna łyżka na wejściu, cały słoik na wyjściu"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yogurt-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Kto robi kwas?",
+     "body": "",
+     "fields": {
+      "question": "Które mikroby robią kwas w zakwasie?",
+      "options": [
+       "Dzikie drożdże",
+       "Bakterie mlekowe",
+       "Pleśnie"
+      ],
+      "correct": 1,
+      "explanation": "Bakterie mlekowe. Dziś pracują same, w mleku.",
+      "recall_of": "sourdough-09"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "yogurt-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "yogurt",
+     "title": "Cukier, kwas, grudki, żel",
+     "body": "Cztery kroki, jeden po drugim, przez kilka ciepłych godzin. Każdy jest możliwy tylko dzięki poprzedniemu.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Jedzą",
+        "text": "Bakterie jedzą laktozę, cukier mleczny"
+       },
+       {
+        "label": "Kwas",
+        "text": "Wydzielają kwas mlekowy"
+       },
+       {
+        "label": "Sklejanie",
+        "text": "Kwas skleja białka mleka"
+       },
+       {
+        "label": "Żel",
+        "text": "Miękka sieć białek zatrzymuje płyn"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "art": "casein",
+     "title": "Kazeina: maleńkie kulki białka",
+     "body": "Większość białka w mleku to kazeina, upakowana w maleńkie kulki zwane micelami. Mają na powierzchni ładunek ujemny, więc się odpychają i pływają osobno.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Kulka kazeiny (micela)",
+        "points_to": "kulka"
+       },
+       {
+        "text": "Naładowana, włochata powierzchnia",
+        "points_to": "brzeg"
+       },
+       {
+        "text": "Kulki się odpychają",
+        "points_to": "odstęp"
+       },
+       {
+        "text": "Woda i laktoza",
+        "points_to": "dookoła"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark",
+     "art": "magnet",
+     "title": "Jak magnesy, które przestają odpychać",
+     "body": "Kwas znosi ładunek kulek kazeiny. Nic ich już nie rozpycha, więc się stykają, sklejają i łączą w sieć.",
+     "fields": {
+      "familiar": "Dwa magnesy tą samą stroną do siebie",
+      "concept": "Dlaczego mleko jest płynne, a potem gęstnieje",
+      "pairs": [
+       {
+        "familiar": "Te same bieguny naprzeciwko",
+        "real": "Naładowane kulki kazeiny"
+       },
+       {
+        "familiar": "Odpychają się",
+        "real": "Mleko pozostaje płynne"
+       },
+       {
+        "familiar": "Odpychanie wyłączone",
+        "real": "Kulki sklejają się w żel"
+       }
+      ],
+      "where_it_breaks": "To ładunek elektryczny, nie magnetyzm, a kulki przy łączeniu zmieniają kształt."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "kitchen",
+     "art": "ph",
+     "title": "Mleko gęstnieje przy pH około 4,6",
+     "body": "Świeże mleko ma pH około 6,7. Gdy kwasu przybywa, pH spada. Około 4,6 kazeina traci ładunek i najmocniej się skleja. Zapamiętaj tę liczbę.",
+     "fields": {
+      "value": "4.6",
+      "unit": "pH",
+      "context": "tu kazeina się skleja i mleko gęstnieje"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "art": "gluten",
+     "title": "Pamiętasz sieć glutenu? Jogurt też ma swoją",
+     "body": "Inne białka, ten sam pomysł: sieć, która coś zatrzymuje. W chlebie gaz. W jogurcie płyn.",
+     "fields": {
+      "from": "Lekcja 1 · Dlaczego chleb rośnie?",
+      "then": "Białka glutenu stworzyły rozciągliwą sieć, która zatrzymała gaz.",
+      "now": "Białka kazeiny tworzą miękką sieć, która zatrzymuje płyn."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "yogurt-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co zagęszcza mleko?",
+     "body": "",
+     "fields": {
+      "question": "Co naprawdę sprawia, że mleko gęstnieje w jogurt?",
+      "options": [
+       "Gotuje je ciepło",
+       "Kwas skleja białka",
+       "Miejsce zajmują bakterie",
+       "Twardnieje tłuszcz"
+      ],
+      "correct": 1,
+      "explanation": "Kwas. Znosi ładunek kazeiny, więc kulki białka sklejają się w sieć.",
+      "recall_of": "yogurt-05"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "yogurt-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "art": "thermometer",
+     "role": "hook",
+     "title": "43 °C: tak bakterie lubią najbardziej",
+     "body": "Dwie klasyczne bakterie jogurtowe lubią ciepło, mniej więcej 40–45 °C. W chłodzie pracują wolno. W dużo wyższej temperaturze giną. Dlatego jogurt trzyma się godzinami w cieple.",
+     "fields": {
+      "value": "43",
+      "unit": "°C",
+      "context": "typowa temperatura robienia jogurtu"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "yogurt-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "pot",
+     "title": "Wciąż samo mleko",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Jogurt trafił do mleka prosto z wrzątku. Rano to nadal było zwykłe mleko”. Co poszło nie tak?",
+      "options": [
+       "Za mało jogurtu",
+       "Gorąco zabiło bakterie",
+       "Do mleka trzeba dodać cukru"
+      ],
+      "correct": 1,
+      "reveal": "Wrzące mleko zabija bakterie, zanim zaczną. Podgrzanie mleka nie szkodzi, a nawet poprawia konsystencję, ale przed dodaniem jogurtu ostudź je do około 43 °C."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yogurt-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "kitchen",
+     "art": "milk",
+     "title": "Dlaczego jogurt bywa lżejszy dla brzucha",
+     "body": "Wiele osób, które źle znoszą mleko, lepiej znosi żywy jogurt. Bakterie zużyły już część laktozy, a ich enzymy pomagają rozłożyć resztę.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Mleko",
+        "value": "Jest w nim cała laktoza"
+       },
+       {
+        "label": "Żywy jogurt",
+        "value": "Mniej laktozy i bakterie, które pomagają ją strawić"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "yogurt-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "yogurt",
+     "title": "Jogurt z jednej łyżki",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Zrób cały słoik jogurtu z odrobiny starego. Większość czasu to samo czekanie.",
+      "steps": [
+       "Podgrzej 1 litr mleka, aż zacznie parować, i ostudź, żeby było ciepłe (około 43 °C)",
+       "Wmieszaj 2 łyżki jogurtu naturalnego z żywymi kulturami",
+       "Trzymaj w cieple 6–10 godzin: w ręczniku albo w piekarniku z samym włączonym światłem",
+       "Schłódź, spróbuj i zostaw łyżkę na następny raz"
+      ],
+      "check_in": "Jutro rano"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "yogurt-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "art": "thermometer",
+     "title": "Zgadnij najlepszą temperaturę",
+     "body": "",
+     "fields": {
+      "question": "Jaką mniej więcej temperaturę bakterie jogurtowe lubią najbardziej?",
+      "min": 10,
+      "max": 80,
+      "step": 1,
+      "answer": 43,
+      "unit": "°C",
+      "explanation": "Około 40–45 °C: ciepła kąpiel, nie gorąca herbata."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "yogurt-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już rozumiesz jogurt",
+     "body": "Gdy znów otworzysz kubek jogurtu, spójrz: to białko mleka połączone w sieć przez kwas miliardów bakterii.",
+     "fields": {
+      "chain": [
+       "Bakterie jedzą laktozę",
+       "Wydzielają kwas mlekowy",
+       "Kwas znosi ładunek kazeiny",
+       "Kulki kazeiny łączą się w żel",
+       "Efekt: gęsty, kwaskowaty jogurt"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "yogurt-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Dalej: dlaczego kiszonki się nie psują?",
+     "body": "Te same bakterie, tylko teraz miesiącami chronią jedzenie.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "pickles",
+   "n": 5,
+   "title": "Dlaczego kiszonki się nie psują?",
+   "hook": "Ogórki, sól i woda wytrzymują miesiące. Dlaczego się nie psują?",
+   "explain": "Sól wybiera mikroby, które wygrają, ich kwas nie wpuszcza reszty i tak ludzie od wieków przechowywali jedzenie.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "pickles-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "pickles",
+     "title": "Dlaczego kiszonki się nie psują?",
+     "body": "Na długo przed lodówkami ludzie przechowywali warzywa przez całą zimę. Dziś: jak bakterie stały się najstarszym sposobem na bezpieczne jedzenie.",
+     "fields": {
+      "hook": "Ogórki, sól i woda wytrzymują miesiące. Dlaczego się nie psują?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "pickles-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "art": "pickles",
+     "role": "hook",
+     "title": "Kiszone a konserwowe",
+     "body": "Jedne i drugie są kwaśne i wytrzymują miesiące. Jedne zakwaszają mikroby, drugie butelka octu.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Kiszone",
+        "value": "Słona zalewa. Kwas przez kilka dni robią bakterie"
+       },
+       {
+        "label": "Konserwowe",
+        "value": "Zalane octem. Kwaśne od pierwszego dnia, potem zamknięte"
+       }
+      ]
+     },
+     "scan": "W zeszłym tygodniu na targu trafiły ci się ogórki. Takie bakterie żyją na ich skórce.",
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "pickles-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Co zakwasiło mleko?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego mleko w jogurcie zrobiło się kwaśne i gęste?",
+      "options": [
+       "Przez kwas mlekowy od bakterii",
+       "Przez alkohol od drożdży",
+       "Przez ocet"
+      ],
+      "correct": 0,
+      "explanation": "Przez kwas mlekowy od bakterii. Ta sama rodzina bakterii jest w słoiku z ogórkami.",
+      "recall_of": "yogurt-03"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "pickles-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "art": "salt",
+     "title": "Sól wybiera zwycięzców",
+     "body": "Na świeżych ogórkach żyją najróżniejsze mikroby. W słonej zalewie większość szkodników ledwo sobie radzi, a bakterie mlekowe całkiem dobrze. Sól nie zabija wszystkiego. Daje fory właściwej drużynie.",
+     "fields": {
+      "caption": "Szczypta soli, wielka przewaga"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "draft",
+     "art": "pickles",
+     "title": "Słoik dzień po dniu",
+     "body": "Słoik z ogórkami to sztafeta bakterii. Każda drużyna coraz bardziej go zakwasza, a to pasuje następnej.",
+     "fields": {
+      "events": [
+       {
+        "date": "Dni 1–2",
+        "event": "Zalewa mętnieje, pierwsze bąbelki"
+       },
+       {
+        "date": "Dni 2–4",
+        "event": "Prowadzą bakterie, które robią gaz"
+       },
+       {
+        "date": "Od dnia 4",
+        "event": "Przejmują pałeczkę mocniej zakwaszające"
+       },
+       {
+        "date": "Po tygodniach",
+        "event": "Kwaśne, trwałe, gotowe"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "art": "relay",
+     "title": "Jak bieg sztafetowy",
+     "body": "Żaden mikrob sam nie ukisi ogórka. Każdy przygotowuje słoik dla następnego, aż zostają tylko ci, którzy najbardziej lubią kwas.",
+     "fields": {
+      "familiar": "Sztafeta",
+      "concept": "Jak kisi się ogórek",
+      "pairs": [
+       {
+        "familiar": "Pierwszy biegacz",
+        "real": "Bakterie, które robią gaz"
+       },
+       {
+        "familiar": "Pałeczka",
+        "real": "Coraz więcej kwasu"
+       },
+       {
+        "familiar": "Ostatni biegacz",
+        "real": "Bakterie, które lubią kwas"
+       }
+      ],
+      "where_it_breaks": "W sztafecie jeden kończy, gdy drugi zaczyna. W słoiku drużyny przez kilka dni działają razem."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "art": "bubbles",
+     "title": "Bąbelki to ten sam gaz co w chlebie",
+     "body": "Pierwsze bąbelki w zalewie to dwutlenek węgla. Inny mikrob, te same resztki.",
+     "fields": {
+      "from": "Lekcja 1 · Dlaczego chleb rośnie?",
+      "then": "CO₂ z drożdży nadmuchał bąbelki w cieście.",
+      "now": "CO₂ z bakterii burzy zalewę. Ten sam gaz, nowy słoik."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "pickles-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "pickles",
+     "title": "Ukiś ogórki",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Zobacz tę sztafetę we własnej kuchni. Do spróbowania po mniej więcej tygodniu.",
+      "steps": [
+       "Ułóż ciasno w słoiku małe, twarde ogórki z koprem, czosnkiem i chrzanem",
+       "Zalej solanką: około 1–2 łyżek soli na litr wody",
+       "Wszystko ma być pod zalewą, pokrywka luźno, temperatura pokojowa",
+       "Próbuj od 3. dnia. Gdy są dość kwaśne, przenieś w chłodne miejsce"
+      ],
+      "check_in": "Zajrzymy do ciebie trzeciego dnia"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "pickles-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "title": "Po co ta sól?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego do kiszenia potrzebna jest sól?",
+      "options": [
+       "Zabija wszystkie mikroby",
+       "Daje fory bakteriom, które robią kwas",
+       "To ona daje kwaśny smak"
+      ],
+      "correct": 1,
+      "explanation": "Sól hamuje większość szkodników, a bakterie mlekowe pracują dalej. To one zakwaszają.",
+      "recall_of": "pickles-03"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "pickles-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "dark",
+     "art": "ship",
+     "role": "hook",
+     "title": "Kapusta kiszona na statkach kapitana Cooka",
+     "body": "Kiszona kapusta wytrzymuje miesiące bez lodówki. Cook kazał ją jeść załodze i szkorbut, choroba, która zabiła wielu marynarzy, był na jego wyprawach rzadki. Kapusta nie była jedynym powodem.",
+     "fields": {
+      "events": [
+       {
+        "date": "1768",
+        "event": "Endeavour Cooka wypływa w morze"
+       },
+       {
+        "date": "Na pokładzie",
+        "event": "Beczki pełne kiszonej kapusty"
+       },
+       {
+        "date": "Na morzu",
+        "event": "Szkorbut zdarza się rzadko"
+       },
+       {
+        "date": "1771",
+        "event": "Powrót do domu po trzech latach"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "pickles-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "kitchen",
+     "art": "shield",
+     "title": "Poniżej pH 4,6 nie ma jadu kiełbasianego",
+     "body": "Bakteria, która wywołuje botulizm, wytwarza jedną z najgroźniejszych znanych trucizn. Nie rośnie w jedzeniu kwaśniejszym niż pH 4,6. Poznajesz? To ta sama liczba, przy której w lekcji 4 zgęstniało mleko.",
+     "fields": {
+      "value": "4.6",
+      "unit": "pH",
+      "context": "granica bezpieczeństwa dla botulizmu"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "pickles",
+     "title": "Biały nalot",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Na wierzchu zalewy z ogórkami pojawił się płaski biały nalot. Co teraz?",
+      "options": [
+       "Wyrzuć cały słoik",
+       "Zbierz go i sprawdź ogórki pod spodem",
+       "Wmieszaj go dla smaku"
+      ],
+      "correct": 1,
+      "reveal": "Płaski biały nalot to zwykle drożdże kożuchujące: niegroźne, ale psują smak, więc je zbierz. Puszysta lub kolorowa pleśń to co innego: wyrzuć. Jeśli masz wątpliwości, też wyrzuć."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "pickles-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "art": "cabbage",
+     "title": "Kimchi: ta sama nauka, inna kuchnia",
+     "body": "Koreańskie kimchi to solona kapusta z czosnkiem, chilli i sosem rybnym, którą zakwaszają te same rodzaje bakterii mlekowych. Kapusta kiszona, sauerkraut, kimchi: jedna sztuczka, wiele kuchni.",
+     "fields": {
+      "caption": "Jedna sztuczka, wiele kuchni"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "pickles-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Bąbelki",
+     "body": "",
+     "fields": {
+      "question": "Jaki gaz burzy zalewę ogórków i unosi chleb?",
+      "options": [
+       "Tlen",
+       "Dwutlenek węgla",
+       "Azot",
+       "Para wodna"
+      ],
+      "correct": 1,
+      "explanation": "W obu przypadkach dwutlenek węgla. Po drożdżach i po bakteriach zostaje to samo.",
+      "recall_of": "pickles-06"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "pickles-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już rozumiesz kiszonki",
+     "body": "Słoik ogórków kiszonych to mały sejf na jedzenie: sól wybiera zespół, zespół robi kwas, a kwas zamyka drzwi.",
+     "fields": {
+      "chain": [
+       "Sól daje fory bakteriom mlekowym",
+       "Drużyny bakterii się zmieniają",
+       "Kwasu przybywa, pH spada poniżej 4,6",
+       "Szkodniki i botulizm nie mają szans",
+       "Jedzenie trzyma się miesiącami bez lodówki"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "pickles-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Dalej: dlaczego wino zatrzymuje się na 15%?",
+     "body": "Wracamy do drożdży i do chwili, w której zatruwają same siebie.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "n": 6,
+   "title": "Dlaczego wino zatrzymuje się na około 15%?",
+   "hook": "Drożdże wciąż jedzą cukier. Dlaczego więc wino nie może być mocniejsze?",
+   "explain": "Drożdże truje ich własny alkohol, gaz można uwięzić celowo, a inne bakterie zamieniają wino w ocet.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "wine-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "art": "grapes",
+     "title": "Dlaczego wino zatrzymuje się na około 15%?",
+     "body": "Wracamy do drożdży. Dziś: skąd się biorą w winie, dlaczego się poddają i jak wino zamienia się w ocet.",
+     "fields": {
+      "hook": "Drożdże wciąż jedzą cukier. Dlaczego więc wino nie może być mocniejsze?"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "wine-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "art": "grapes",
+     "role": "hook",
+     "title": "W nalocie na winogronach żyją dzikie drożdże",
+     "body": "Ten biały nalot na winogronach to naturalny wosk. Żyją na nim dzikie drożdże. Zgniecione winogrona mogą zacząć fermentować same, choć większość winiarzy dodaje wybrane drożdże.",
+     "fields": {
+      "caption": "Nalot: wosk i dzikie drożdże"
+     },
+     "scan": "Pamiętasz winnicę ze skanu z września? Ten biały nalot na winogronach to częściowo były drożdże.",
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "wine-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Resztki po drożdżach",
+     "body": "",
+     "fields": {
+      "question": "Jakie dwie rzeczy zostają po drożdżach, gdy fermentują?",
+      "options": [
+       "Alkohol i CO₂",
+       "Kwas mlekowy i woda",
+       "Tlen i cukier"
+      ],
+      "correct": 0,
+      "explanation": "Alkohol i CO₂. Dziś główną rolę gra alkohol.",
+      "recall_of": "yeast-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "wine-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "art": "wine",
+     "title": "Od winogron do wina w czterech krokach",
+     "body": "Sok z winogron jest pełen cukru, czyli to uczta dla drożdży. Reszta to czekanie i wiedza, kiedy przestać.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Zgniatanie",
+        "text": "Zgniata się winogrona, a sok jest słodki"
+       },
+       {
+        "label": "Fermentacja",
+        "text": "Drożdże zamieniają cukier w alkohol + CO₂"
+       },
+       {
+        "label": "Stop",
+        "text": "Kończy się cukier albo drożdże się poddają"
+       },
+       {
+        "label": "Dojrzewanie",
+        "text": "Wino się klaruje i odpoczywa"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "art": "wine",
+     "title": "Około 15%: tu staje większość drożdży winnych",
+     "body": "Alkohol to odpad samych drożdży, i to trujący. Gdy go przybywa, drożdże zwalniają i giną. Większość drożdży winnych poddaje się gdzieś między 14 a 16% alkoholu.",
+     "fields": {
+      "value": "~15",
+      "unit": "%",
+      "context": "alkoholu, tu poddaje się większość drożdży winnych"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "kitchen",
+     "art": "party",
+     "title": "Jak impreza w zadymionym pokoju",
+     "body": "Goście sami robią dym, a im lepiej się bawią, tym jest gęstszy. W końcu nikt nie może wytrzymać.",
+     "fields": {
+      "familiar": "Impreza w zadymionym pokoju",
+      "concept": "Dlaczego drożdże się zatrzymują",
+      "pairs": [
+       {
+        "familiar": "Goście",
+        "real": "Komórki drożdży"
+       },
+       {
+        "familiar": "Dym",
+        "real": "Alkohol"
+       },
+       {
+        "familiar": "Wszyscy wychodzą",
+        "real": "Fermentacja staje"
+       }
+      ],
+      "where_it_breaks": "Dym widać. Alkohol działa po cichu, bo uszkadza błony komórek drożdży."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "art": "wine",
+     "title": "Wytrawne czy słodkie: co skończyło się pierwsze?",
+     "body": "Bardzo słodki sok, schłodzenie albo filtrowanie mogą wcześniej zatrzymać drożdże i zostawić słodycz.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Wino wytrawne",
+        "value": "Pierwszy skończył się cukier"
+       },
+       {
+        "label": "Wino słodkie",
+        "value": "Pierwsze stanęły drożdże, a cukier został"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "art": "champagne",
+     "title": "Szampan więzi gaz tak jak chleb",
+     "body": "Do szampana winiarze dodają trochę cukru i drożdży, a potem zamykają butelkę. CO₂ nie może uciec, więc rozpuszcza się w winie, aż wystrzeli korek.",
+     "fields": {
+      "from": "Lekcja 1 · Dlaczego chleb rośnie?",
+      "then": "Ciasto uwięziło gaz z drożdży w sieci glutenu.",
+      "now": "Szampan więzi ten sam gaz w zamkniętej butelce."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "wine-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dlaczego staje?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego kończy się fermentacja wina?",
+      "options": [
+       "Dostaje się tlen",
+       "Kończy się cukier albo alkoholu jest za dużo",
+       "CO₂ zamarza",
+       "Psują się winogrona"
+      ],
+      "correct": 1,
+      "explanation": "Albo drożdże zjedzą cały cukier, albo wcześniej zatrzyma je własny alkohol.",
+      "recall_of": "wine-04"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "wine-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "art": "still",
+     "role": "hook",
+     "title": "Mocniejsze trunki to destylacja, nie drożdże",
+     "body": "Drożdże nie zrobią trunku mocnego jak wódka. Zrobi to destylacja: alkohol wrze w około 78 °C, a woda w 100 °C, więc przy łagodnym grzaniu do pary trafia więcej alkoholu. Parę się schładza i zbiera.",
+     "fields": {
+      "caption": "Destylator: zagotuj, schłodź, zbierz"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "hook"
+    },
+    {
+     "id": "wine-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "dark",
+     "art": "vinegar",
+     "title": "Otwarte wino powoli staje się octem",
+     "body": "W przeciwieństwie do drożdży te bakterie potrzebują tlenu. Pamiętasz ostry smak zakwasu z lekcji 3? To też kwas octowy. Francuska nazwa mówi wszystko: vin aigre, kwaśne wino.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Otwarcie",
+        "text": "Do wina dostaje się powietrze"
+       },
+       {
+        "label": "Goście",
+        "text": "Zaczynają rosnąć bakterie octowe"
+       },
+       {
+        "label": "Zamiana",
+        "text": "Zmieniają alkohol w kwas octowy"
+       },
+       {
+        "label": "Ocet",
+        "text": "Wino jest już kwaśne"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "wine",
+     "title": "Otwarta butelka, dwa tygodnie później",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Zostawiasz na blacie otwartą butelkę z połową wina na dwa tygodnie. Co się stanie?",
+      "options": [
+       "Zrobi się mocniejsze",
+       "Skwaśnieje, w stronę octu",
+       "Nic się nie zmieni"
+      ],
+      "correct": 1,
+      "reveal": "Przy powietrzu bakterie octowe zamieniają alkohol w kwas octowy. Dlatego otwarte wino się psuje, a producenci octu celowo wpuszczają powietrze."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "wine-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "art": "microscope",
+     "title": "Pasteur miał uratować francuskie wino",
+     "body": "Wino, które psuło się w drodze na targ, kosztowało Francję fortunę. Pasteur wykazał, że winne są mikroby, a lekarstwem jest łagodne podgrzanie.",
+     "fields": {
+      "events": [
+       {
+        "date": "1863",
+        "event": "Cesarz pyta Pasteura o psujące się wino"
+       },
+       {
+        "date": "1864",
+        "event": "Pasteur: wino psują mikroby"
+       },
+       {
+        "date": "1865",
+        "event": "Patent na łagodne podgrzewanie: pasteryzacja"
+       },
+       {
+        "date": "Dziś",
+        "event": "Ten sam pomysł chroni mleko"
+       }
+      ]
+     },
+     "source": null,
+     "checked": false,
+     "kind": "explain"
+    },
+    {
+     "id": "wine-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "burst",
+     "title": "Wybuchające butelki",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Tydzień po zabutelkowaniu domowego wina dwie butelki wybuchły”. Co poszło nie tak?",
+      "options": [
+       "Za dużo owoców",
+       "W butelkach został cukier i żywe drożdże",
+       "Butelki były za zimne"
+      ],
+      "correct": 1,
+      "reveal": "Drożdże dalej fermentowały resztę cukru w zamkniętych butelkach. CO₂ przybywało, aż szkło nie wytrzymało. Butelkuj dopiero, gdy fermentacja się skończy."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "wine-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "art": "wine",
+     "title": "Zgadnij granicę alkoholu",
+     "body": "",
+     "fields": {
+      "question": "Ile mniej więcej alkoholu wytrzymuje większość drożdży winnych, zanim się zatrzymają?",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "answer": 15,
+      "unit": "%",
+      "explanation": "Około 15%. Mocniejsze trunki wymagają destylacji."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "quiz"
+    },
+    {
+     "id": "wine-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już rozumiesz wino",
+     "body": "Kieliszek wina to historia drożdży, które jadły, aż zatrzymał je własny odpad. A ocet powstaje, gdy resztki dostaną bakterie.",
+     "fields": {
+      "chain": [
+       "Dzikie lub dodane drożdże jedzą cukier z winogron",
+       "Alkoholu przybywa, aż drożdże staną, przy około 15%",
+       "Uwięziony CO₂ daje wino musujące",
+       "Przy powietrzu bakterie zmieniają alkohol w ocet",
+       "Mocniejsze trunki wymagają destylacji"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "wine-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Finał: umiesz wyjaśnić fermentację?",
+     "body": "Żadnych nowości. Tylko ty i potrawy, o których tu nie było.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "n": 7,
+   "title": "Umiesz wyjaśnić fermentację?",
+   "hook": "Żadnych nowości. Tylko ty i potrawy, o których tu nie było.",
+   "explain": "Użyj całej wiedzy na nowych potrawach: kombuczy, miso, sosie sojowym.",
+   "final": true,
+   "checked": false,
+   "slides": [
+    {
+     "id": "final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark",
+     "art": "medal",
+     "title": "Umiesz wyjaśnić fermentację?",
+     "body": "Siedem zadań, około 3 minut. Część z lekcji, część o potrawach, o których tu nie było. Dobry wynik daje najwyższy poziom.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i potrawy, o których tu nie było."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "cover"
+    },
+    {
+     "id": "final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Lekcja 1: pułapka na gaz",
+     "body": "",
+     "fields": {
+      "question": "Co zatrzymuje gaz, żeby chleb mógł rosnąć?",
+      "options": [
+       "Skrobia",
+       "Gluten",
+       "Sól",
+       "Cukier"
+      ],
+      "correct": 1,
+      "explanation": "Gluten, rozciągliwa sieć białek.",
+      "recall_of": "bread-rise-12"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "role": "recall",
+     "title": "Lekcja 2: alkohol",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego drożdże bez powietrza robią alkohol?",
+      "options": [
+       "Żeby jedzenie miało smak",
+       "Żeby dalej mieć energię",
+       "Żeby się zabić",
+       "Żeby zrobić gaz"
+      ],
+      "correct": 1,
+      "explanation": "Robienie alkoholu podtrzymuje rozbijanie cukru, więc drożdże wciąż mają energię.",
+      "recall_of": "yeast-09"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "kombucha",
+     "title": "Nowość: kombucza",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Kombucza to słodka herbata z gumowatym „grzybkiem”. Robi się musująca, kwaśna i lekko alkoholowa. Które mikroby tu pracują?",
+      "options": [
+       "Tylko drożdże",
+       "Tylko bakterie",
+       "Drożdże i bakterie razem",
+       "Pleśnie"
+      ],
+      "correct": 2,
+      "reveal": "Jedne i drugie. Drożdże robią alkohol i bąbelki, a bakterie octowe zmieniają część alkoholu w kwas, zupełnie jak wino w ocet. To wyjaśnienie potrawy, której tu nie było."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "kitchen",
+     "role": "recall",
+     "art": "ph",
+     "title": "Lekcje 4 i 5: magiczna liczba",
+     "body": "",
+     "fields": {
+      "question": "Przy jakim pH mleko gęstnieje, a botulizm nie ma szans?",
+      "min": 1,
+      "max": 7,
+      "step": 0.1,
+      "answer": 4.6,
+      "unit": "pH",
+      "explanation": "4,6. Jedna liczba, dwa zadania: zagęszcza jogurt i chroni kiszonki.",
+      "recall_of": "pickles-10"
+     },
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "koji",
+     "title": "Nowość: miso zaczyna się od pleśni",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Japońskie miso zaczyna się od koji, pleśni hodowanej na ryżu lub soi. Co robi najpierw ta pleśń?",
+      "options": [
+       "Robi alkohol",
+       "Rozkłada skrobię i białko na cukry i składniki smaku",
+       "Sprawia, że soja musuje"
+      ],
+      "correct": 1,
+      "reveal": "Enzymy koji rozkładają skrobię na cukry, a białko na składniki o głębokim, wytrawnym smaku. Potem wchodzą drożdże i bakterie mlekowe: to sztafeta z lekcji 5, tylko z pleśnią na pierwszej zmianie."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "kitchen",
+     "role": "recall",
+     "title": "Lekcja 5: bezpieczne jedzenie",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego ogórki kiszone wytrzymują miesiące?",
+      "options": [
+       "Szkodników nie wpuszczają sól i kwas mlekowy",
+       "Są gotowane",
+       "Dodaje się octu"
+      ],
+      "correct": 0,
+      "explanation": "Sól wybiera zespół, zespół robi kwas, kwas zamyka drzwi.",
+      "recall_of": "pickles-14"
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "recall"
+    },
+    {
+     "id": "final-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "speech",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Ktoś pyta: „Czym jest fermentacja?”. Która odpowiedź jest najlepsza?",
+      "options": [
+       "To powolne psucie się jedzenia.",
+       "Mikroby zdobywają energię z cukru bez powietrza i zostawiają gaz, alkohol lub kwas, które zmieniają jedzenie.",
+       "Drożdże sprawiają, że chleb rośnie."
+      ],
+      "correct": 1,
+      "reveal": "Druga pasuje do wszystkich sześciu potraw. „Drożdże sprawiają, że chleb rośnie” to prawda, ale tylko jeden przypadek. „Psucie się jedzenia” to mit: fermentacja jest kontrolowana, a jej kwas lub alkohol często chroni jedzenie."
+     },
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Jeden pomysł, sześć potraw",
+     "body": "Mikroby jedzą cukier bez powietrza. To, co po nich zostaje, czyli gaz, alkohol i kwas, spulchnia, zakwasza, zagęszcza, chroni i, owszem, upija.",
+     "fields": {
+      "chain": [
+       "Chleb: CO₂ z drożdży w sieci glutenu",
+       "Zakwas: kwas od bakterii daje kwaśny smak",
+       "Jogurt: kwas zagęszcza białko mleka",
+       "Kiszonki: kwas chroni jedzenie",
+       "Wino: alkohol, aż drożdże się poddadzą"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "capstone"
+    },
+    {
+     "id": "final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "signal",
+     "art": "medal",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "source": null,
+     "checked": false,
+     "kind": "reward"
+    },
+    {
+     "id": "final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Twoja mapa wiedzy",
+     "body": "Wszystkie poznane hasła i lekcje, w których wracały.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "reward"
+    },
+    {
+     "id": "final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "kitchen",
+     "title": "Co dalej?",
+     "body": "Ścieżki, które zaczynają się tam, gdzie kończy się ta.",
+     "fields": {
+      "next": [
+       {
+        "title": "Mikroby w twoich jelitach",
+        "why": "Bakterie z jogurtu i kimchi w twoim brzuchu"
+       },
+       {
+        "title": "Dlaczego zrumienione jedzenie tak smakuje?",
+        "why": "Skórka chleba, tosty i stek: reakcja Maillarda"
+       },
+       {
+        "title": "Jak powstaje ser?",
+        "why": "Kazeina z lekcji 4 w dużo większej skali"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": false,
+     "kind": "next"
+    }
+   ]
+  }
+ ]
+}

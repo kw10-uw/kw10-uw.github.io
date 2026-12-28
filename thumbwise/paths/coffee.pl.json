@@ -1,0 +1,2630 @@
+{
+ "id": "coffee",
+ "world": "food-science",
+ "project": null,
+ "title": "Kawa",
+ "subtitle": "Od czerwonego owocu do porannej filiżanki",
+ "promise": "Na tej ścieżce poznasz drogę kawy: skąd bierze się ziarno, co robi z nim palenie, dlaczego jedna kawa jest kwaśna, a inna gorzka, czym jest crema, jak kofeina nie daje ci zasnąć i jak się ją usuwa z kawy bezkofeinowej.",
+ "rhythm": "One lesson a day: a week from cherry to cup.",
+ "concepts": [
+  {
+   "name": "Nasiono owocu",
+   "intro": 1,
+   "reused": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Arabika i robusta",
+   "intro": 1,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Myta i naturalna",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Brązowienie w piecu",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Pierwszy trzask",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Gaz uwięziony w ziarnie",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Ekstrakcja",
+   "intro": 3,
+   "reused": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Grubość mielenia",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Ciśnienie",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Crema",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Adenozyna",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Okres półtrwania",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Usuwanie kofeiny",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "coffee-1",
+   "n": 1,
+   "title": "Czym właściwie jest ziarno kawy?",
+   "hook": "Twoja poranna kawa powstaje z nasion.",
+   "explain": "Ziarno kawy to nasiono owocu podobnego do wiśni, wysuszone i oczyszczone przed paleniem.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Czym właściwie jest ziarno kawy?",
+     "body": "Każde rośnie w owocu, który dojrzewa na czerwono.",
+     "fields": {
+      "hook": "Twoja poranna kawa powstaje z nasion."
+     },
+     "art": "cherry",
+     "source": "Wikipedia, Coffee · Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Przekrój przez owoc kawowca",
+     "body": "Owoc kawowca przypomina wiśnię. Zwykle są w nim dwa nasiona, przytulone płaskimi stronami. Pod miąższem osłania je warstwa zwana pergaminem.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Miąższ owocu",
+        "x": 45.9,
+        "y": 6.3
+       },
+       {
+        "text": "Pergamin",
+        "x": 32.5,
+        "y": 41.0
+       },
+       {
+        "text": "Nasiono, czyli ziarno kawy",
+        "x": 54.1,
+        "y": 45.4
+       }
+      ]
+     },
+     "art": "cherry-cut",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Wikipedia, Coffee bean · Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Zwykle dwa, czasem jedno",
+     "body": "Tylko w niewielkiej części owoców jest jedno nasiono.",
+     "fields": {
+      "value": "2",
+      "unit": "nasiona",
+      "context": "w większości owoców, płaskimi stronami do siebie"
+     },
+     "art": "cherry",
+     "source": "Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "Od zieleni do głębokiej czerwieni",
+     "body": "Dojrzewanie trwa długo. Arabika, jeden z głównych rodzajów kawy, potrzebuje od sześciu do ośmiu miesięcy. Robusta, ten drugi, od dziewięciu do jedenastu.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Zielony",
+        "text": "Jeszcze niedojrzały"
+       },
+       {
+        "label": "Żółty",
+        "text": "W drodze"
+       },
+       {
+        "label": "Ciemnoczerwony",
+        "text": "Dojrzały"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "branch",
+     "source": "Wikipedia, Coffee · Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co jest w środku?",
+     "body": "",
+     "fields": {
+      "question": "Co znajdziesz w większości owoców kawowca?",
+      "options": [
+       "Jedno nasiono",
+       "Dwa nasiona, płaskimi stronami do siebie",
+       "Żadnych nasion, sam miąższ"
+      ],
+      "correct": 1,
+      "explanation": "Zwykle są dwa. Jedno trafia się tylko w niewielkiej części owoców."
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Czy kawę odkryła koza?",
+     "body": "Słynna legenda mówi, że pasterz zobaczył, jak jego kozy po zjedzeniu czerwonych owoców dostają mnóstwo energii. Raczej nie jest prawdziwa.",
+     "fields": {
+      "image_desc": "A legend, not a record",
+      "caption": "Legenda, nie zapis w kronice"
+     },
+     "art": "goat",
+     "source": "Wikipedia, Kaldi",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "dark",
+     "title": "Co mówią źródła",
+     "body": "Najstarsze wzmianki o piciu kawy dotyczą sufich z Jemenu, wspólnoty religijnej. Kawa pomagała im czuwać podczas obrzędów.",
+     "fields": {
+      "events": [
+       {
+        "date": "850",
+        "event": "Historia o kozach, według legendy"
+       },
+       {
+        "date": "Do końca XV wieku",
+        "event": "Kawa jest już dobrze znana wśród sufich w Jemenie"
+       },
+       {
+        "date": "1671",
+        "event": "Ktoś po raz pierwszy opowiada historię o kozach"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee · Wikipedia, Kaldi",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Arabika i robusta",
+     "body": "Najważniejsze są dwa rodzaje. Arabika pochodzi z Etiopii i stanowi większość zbiorów: około 60% albo trzy czwarte, zależnie od źródła.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Arabika",
+        "value": "Więcej smaku, mniej kofeiny"
+       },
+       {
+        "label": "Robusta",
+        "value": "Często gorzka, pełniejsza, więcej kofeiny"
+       }
+      ]
+     },
+     "art": "two-kinds",
+     "source": "Wikipedia, Coffee · Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pomóż plantatorowi",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Plantator ma nisko położoną, ciepłą ziemię, na której arabika słabo rośnie. Martwią go też choroby roślin. Którą kawę warto posadzić?",
+      "options": [
+       "Arabikę",
+       "Robustę"
+      ],
+      "correct": 1,
+      "reveal": "Robustę. Rośnie niżej i w cieplejszych miejscach, w których arabika sobie nie radzi. Rzadziej też choruje."
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Witaj w pasie kawowym",
+     "body": "Kawa rośnie w pasie wokół Ziemi, między zwrotnikami Raka i Koziorożca. Najwięcej uprawia jej Brazylia.",
+     "fields": {
+      "value": "31",
+      "unit": "%",
+      "context": "światowej kawy pochodziło w 2023 roku z Brazylii"
+     },
+     "art": "branch",
+     "source": "Wikipedia, Coffee",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Myta: najpierw bez owocu",
+     "body": "Jak wydobyć nasiono? Jeden ze sposobów wykorzystuje wodę. Moczenie zmiękcza lepki miąższ, który wciąż trzyma się nasion.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Obierz",
+        "text": "Zdejmij owoc"
+       },
+       {
+        "label": "Namocz",
+        "text": "Od dwunastu godzin do około dwóch dni"
+       },
+       {
+        "label": "Umyj",
+        "text": "Spłucz lepkie resztki"
+       },
+       {
+        "label": "Wysusz",
+        "text": "Aż zostanie 10–12% wody"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "cherry-cut",
+     "source": "Wikipedia, Coffee bean · Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Naturalna: schnie cały owoc",
+     "body": "Najstarszy sposób to zostawić owoc na nasieniu. Całe owoce leżą na słońcu od dwóch do czterech tygodni i są regularnie przewracane.",
+     "fields": {
+      "image_desc": "Whole cherries drying in the sun",
+      "caption": "Całe owoce schną na słońcu"
+     },
+     "art": "drying",
+     "source": "Wikipedia, Coffee bean · Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-1-13",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Myta czy naturalna?",
+     "body": "",
+     "fields": {
+      "question": "Na opakowaniu jest napis „myta”. Co się stało, zanim ziarna wyschły?",
+      "options": [
+       "Zdjęto z nich owoc",
+       "Wypalono je",
+       "Nic, owoc na nich został"
+      ],
+      "correct": 0,
+      "explanation": "Kawa myta traci owoc przed suszeniem. Naturalna schnie razem z całym owocem."
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-1-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, czym jest ziarno",
+     "body": "Ziarno kawy to nasiono owocu, wysuszone i oczyszczone, zanim ktokolwiek je wypali.",
+     "fields": {
+      "chain": [
+       "Owoc dojrzewa od zieleni do czerwieni",
+       "W większości owoców są dwa nasiona",
+       "Główne rodzaje to arabika i robusta",
+       "Myta: bez owocu, potem suszenie",
+       "Naturalna: schnie z owocem"
+      ]
+     },
+     "art": "cup",
+     "source": "Wikipedia, Coffee · Wikipedia, Coffee bean · Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-1-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: co dzieje się w piecu?",
+     "body": "Co ciepło robi z zielonym nasionem?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "coffee-2",
+   "n": 2,
+   "title": "Co dzieje się w piecu?",
+   "hook": "Ciepło zmienia zielone nasiono w brązowe.",
+   "explain": "Ciepło suszy ziarno, brązowi je i wypełnia gazem, aż zaczyna trzaskać i puchnąć.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Co dzieje się w piecu?",
+     "body": "Ciepło suszy ziarno, brązowi je i wypełnia gazem. Jego skład robi się dużo bardziej złożony.",
+     "fields": {
+      "hook": "Wchodzi zielone. Potem trzaska."
+     },
+     "art": "roaster",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Nasiono gotowe na upał",
+     "body": "Zielona kawa przechowuje się lepiej niż palona. Dlatego często pali się ją blisko miejsca, w którym się ją pije.",
+     "fields": {
+      "from": "Lekcja 1: nasiono owocu",
+      "then": "Nasiono wyjęte z owocu.",
+      "now": "Wysuszone tak, że zostało w nim tylko 10–12% wody. Jest już trwałe i nazywa się zieloną kawą."
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee bean · Wikipedia, Coffee production · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "coffee-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Od zieleni do ciemnego brązu",
+     "body": "Najpierw ciepło wypędza wodę. Im więcej ciepła przyjmuje ziarno, tym bardziej zmienia kolor. Ciemnieje, dopóki się go nie wyjmie z ciepła.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Zielone",
+        "x": 27.4,
+        "y": 23.2
+       },
+       {
+        "text": "Żółte",
+        "x": 38.7,
+        "y": 21.4
+       },
+       {
+        "text": "Brązowe",
+        "x": 51.0,
+        "y": 19.6
+       },
+       {
+        "text": "Ciemnobrązowe",
+        "x": 63.8,
+        "y": 17.8
+       }
+      ]
+     },
+     "art": "colours",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Ziarno zaczyna pomagać",
+     "body": "Kiedy schnie, tylko pobiera ciepło. Później samo je oddaje. Inne źródło podaje, że oddaje je ponownie około 210 °C.",
+     "fields": {
+      "value": "175",
+      "unit": "°C",
+      "context": "Mniej więcej wtedy ziarna zaczynają ogrzewać się same"
+     },
+     "art": "thermometer",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co jest pierwsze?",
+     "body": "",
+     "fields": {
+      "question": "Co dzieje się na początku palenia zielonych ziaren?",
+      "options": [
+       "Ziarno pokrywa się olejem",
+       "Ziarno robi się ciemnobrązowe",
+       "Ziarno traci wodę"
+      ],
+      "correct": 2,
+      "explanation": "Palenie zaczyna się od suszenia. Ciemne kolory pojawiają się później, a olej na powierzchni dopiero w końcowych etapach."
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "Skąd bierze się brąz",
+     "body": "Jeden z rodzajów brązowienia to reakcja Maillarda. Podczas palenia karmelizują się też cukry.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Spotkanie",
+        "text": "Łączą się aminokwasy i cukry proste"
+       },
+       {
+        "label": "Reakcja",
+        "text": "Ciepło napędza chemię"
+       },
+       {
+        "label": "Brąz",
+        "text": "Powstają brązowe, gorzkosłodkie substancje"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "colours",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Open-access paper on coffee roasting defects and volatile compounds (PMC9737409) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "W każdej komórce rośnie ciśnienie",
+     "body": "Para wodna i dwutlenek węgla próbują wydostać się z każdej maleńkiej komórki. Ciśnienie w środku dochodzi do 20–25 atmosfer.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ściana komórki",
+        "x": 39.7,
+        "y": 32.1
+       },
+       {
+        "text": "Gaz, który próbuje uciec",
+        "x": 45.9,
+        "y": 20.5
+       }
+      ]
+     },
+     "art": "cells",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Trzask!",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Około 196 °C ziarna zaczynają trzaskać. To pierwszy trzask. Czego ziarno straciło do tej pory najwięcej?",
+      "options": [
+       "Brązowego koloru",
+       "Wody",
+       "Ciepła"
+      ],
+      "correct": 1,
+      "reveal": "Duża część wody wyparowała, a ziarno zaczyna rosnąć. Tu zaczyna się bardzo jasne palenie. Jeśli grzać dalej, do około 224 °C, ziarno robi się kruche i pęka."
+     },
+     "art": "crack",
+     "source": "Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Lżejsze, ale większe",
+     "body": "Ziarno traci na wadze, głównie wodę. Ciśnienie w środku sprawia, że puchnie. Źródła zgadzają się, że robi się lżejsze i większe, ale podają różne liczby.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Waga",
+        "value": "Spada o 15–18% albo o około jedną piątą"
+       },
+       {
+        "label": "Rozmiar",
+        "value": "Rośnie co najmniej o połowę albo mniej więcej dwukrotnie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Kawa myta",
+     "body": "",
+     "fields": {
+      "question": "Jak powstaje kawa myta, zanim trafi do pieca?",
+      "options": [
+       "Zdejmuje się owoc, a potem suszy ziarna",
+       "Cały owoc schnie na słońcu",
+       "Płucze się wypalone ziarna"
+      ],
+      "correct": 0,
+      "explanation": "W metodzie mytej owoc usuwa się przed suszeniem. W naturalnej cały owoc schnie na słońcu.",
+      "recall_of": "coffee-1-10"
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Gaz uwięziony i uwolniony",
+     "body": "Dwutlenek węgla zostaje uwięziony w wypalonym ziarnie. Całe ziarna wypuszczają go powoli. Zmielone bardzo szybko: według jednego badania w pięć minut uciekło 45%.",
+     "fields": {
+      "image_desc": "Grinding breaks the cells and frees gas",
+      "caption": "Mielenie rozrywa komórki i uwalnia gaz"
+     },
+     "art": "grind",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Setki związków, kilka gwiazd aromatu",
+     "body": "Skład zielonych ziaren jest dość prosty. Palenie bardzo go wzbogaca. A jednak dla aromatu kawy ważne okazało się mniej niż 20 z tych związków.",
+     "fields": {
+      "value": "900",
+      "unit": "związków lotnych",
+      "context": "Mniej więcej. Inna praca mówi o ponad 1000 w palonej kawie"
+     },
+     "art": "nose",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Open-access paper on coffee roasting defects and volatile compounds (PMC9737409) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Jasno czy ciemno palona?",
+     "body": "A kofeina? Źródła się różnią. Jedno podaje, że palenie prawie jej nie zmienia. Drugie, że w ciemniej palonej jest jej mniej.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Jasno",
+        "value": "Więcej kwasowości, bez wyraźnego smaku palenia"
+       },
+       {
+        "label": "Ciemno",
+        "value": "Pełna i gorzkosłodka, niewiele zostaje ze smaku miejsca uprawy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Open-access paper on coffee roasting defects and volatile compounds (PMC9737409) · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dwa opakowania kawy",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Otwierasz dwa opakowania tej samej kawy. Ziarna A są jasnobrązowe. Ziarna B są bardzo ciemne i błyszczą od oleju. Które pewnie palono w wyższej temperaturze i będą bardziej gorzkie?",
+      "options": [
+       "Ziarna A",
+       "Ziarna B",
+       "Nie ma różnicy"
+      ],
+      "correct": 1,
+      "reveal": "Ziarna B. Wyższa temperatura palenia daje ciemniejszą kawę i mocniejszą goryczkę. Olej na powierzchni też częściej widać na ciemno palonych."
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, co robi palenie",
+     "body": "Wchodzi zielone nasiono. Wychodzi brązowe, napęczniałe, pachnące ziarno.",
+     "fields": {
+      "chain": [
+       "Ciepło suszy zielone ziarno",
+       "Reakcje brązowienia zmieniają kolor i smak",
+       "Para i gaz podnoszą ciśnienie w komórkach",
+       "Ziarno trzaska i puchnie",
+       "Setki związków lotnych, kilka tworzy aromat"
+      ]
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: skąd kwas, skąd goryczka?",
+     "body": "Dlaczego dwie filiżanki tak się różnią?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "coffee-3",
+   "n": 3,
+   "title": "Dlaczego jedna kawa jest kwaśna, a inna gorzka?",
+   "hook": "Mielenie i czas potrafią zmienić całą filiżankę.",
+   "explain": "Woda rozpuszcza po kolei to, co kwaśne, słodkie i gorzkie, więc o smaku decydują mielenie i czas.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Dlaczego jedna kawa jest kwaśna, a inna gorzka?",
+     "body": "Grubość mielenia i czas parzenia decydują o tym, co woda wyciągnie z kawy.",
+     "fields": {
+      "hook": "Dwie kawy z tych samych ziaren mogą smakować zupełnie inaczej."
+     },
+     "art": "tastes",
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Odrobina kawy, mnóstwo wody",
+     "body": "To tylko trochę ponad gram na każde 100 gramów napoju.",
+     "fields": {
+      "value": "1.15–1.35",
+      "unit": "%",
+      "context": "rozpuszczonej kawy: do tego zwykle się dąży"
+     },
+     "art": "cup",
+     "source": "Scientific Reports (2020), study of brew temperature and the taste of drip coffee (PMC7536440) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Z pieca do wody",
+     "body": "Wypalone ziarno jest gotowe. Teraz woda musi wydobyć z niego smak.",
+     "fields": {
+      "from": "Lekcja 2: brązowienie w piecu",
+      "then": "Ciepło zabarwiło ziarno na brązowo i stworzyło nowe, gorzkosłodkie substancje.",
+      "now": "Tylko około jedna trzecia masy palonej kawy może rozpuścić się w wodzie."
+     },
+     "art": null,
+     "source": "Open-access paper on strength and extraction yield of full immersion brewed coffee (PMC7994670) · Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "coffee-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "kitchen",
+     "title": "Najpierw kwaśne, na końcu gorzkie",
+     "body": "Woda nie zabiera wszystkiego naraz. Kwasy wychodzą wcześnie. Większość gorzkich substancji dopiero po kwasach i cukrach.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Najpierw: kwasy",
+        "x": 35.6,
+        "y": 9.8
+       },
+       {
+        "text": "Potem: cukry",
+        "x": 48.4,
+        "y": 33.8
+       },
+       {
+        "text": "Na końcu: większość gorzkich substancji",
+        "x": 62.3,
+        "y": 48.1
+       }
+      ]
+     },
+     "art": "curves",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "Jak bieg z przyciskiem stop",
+     "body": "Zatrzymaj bieg za wcześnie, a na mecie będą tylko najszybsi. Z parzeniem jest podobnie.",
+     "fields": {
+      "familiar": "Biegacze dobiegają do mety",
+      "concept": "Smaki trafiają do filiżanki",
+      "pairs": [
+       {
+        "familiar": "Szybcy biegacze",
+        "real": "Kwasy"
+       },
+       {
+        "familiar": "Wolni biegacze",
+        "real": "Większość gorzkich substancji"
+       },
+       {
+        "familiar": "Zatrzymanie biegu",
+        "real": "Wyjęcie fusów"
+       }
+      ],
+      "where_it_breaks": "Biegacze kończą jeden po drugim. Smaki się nakładają, a gorzka kofeina wychodzi szybko."
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Scientific Reports (2020), study of brew temperature and the taste of drip coffee (PMC7536440) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Za wcześnie zatrzymana",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wyjmujesz fusy z wody o wiele za wcześnie. Jak pewnie będzie smakować kawa?",
+      "options": [
+       "Głównie gorzko",
+       "Głównie kwaśno",
+       "Będzie zrównoważona"
+      ],
+      "correct": 1,
+      "reveal": "Kwasy wychodzą wcześnie. Cukry i gorzkie substancje, które by je zrównoważyły, wychodzą później i miały za mało czasu."
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Złoty środek",
+     "body": "Tę część nazywa się stopniem ekstrakcji. Poniżej 18% kawa często smakuje głównie kwaśno. Powyżej 22% głównie gorzko.",
+     "fields": {
+      "value": "18–22",
+      "unit": "%",
+      "context": "masy zmielonej kawy powinno się zwykle rozpuścić"
+     },
+     "art": "dripper",
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "W piecu",
+     "body": "",
+     "fields": {
+      "question": "Co robią ziarna kawy w piecu około 196 °C?",
+      "options": [
+       "Trzaskają",
+       "Znowu robią się zielone",
+       "Wchłaniają wodę"
+      ],
+      "correct": 0,
+      "explanation": "To pierwszy trzask: naprawdę go słychać. Duża część wilgoci już zniknęła, a ziarna zaczynają rosnąć.",
+      "recall_of": "coffee-2-07"
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "title": "Mielenie i czas zmieniają wynik",
+     "body": "Drobniejsza kawa ma razem większą powierzchnię, więc ekstrakcja idzie szybciej. Dłuższe parzenie też ją zwiększa. Liczą się również temperatura i metoda.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Grubo: mniejsza powierzchnia, wolniej",
+        "x": 31.5,
+        "y": 14.3
+       },
+       {
+        "text": "Drobno: większa powierzchnia, szybciej",
+        "x": 59.7,
+        "y": 18.7
+       }
+      ]
+     },
+     "art": "grind",
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Uratuj kwaśną kawę",
+     "body": "",
+     "fields": {
+      "question": "Twoja kawa ma za małą ekstrakcję i jest kwaśna. Co może pomóc następnym razem?",
+      "options": [
+       "Grubsze mielenie",
+       "Krótsze parzenie",
+       "Drobniejsze mielenie"
+      ],
+      "correct": 2,
+      "explanation": "Drobniejsze mielenie zwiększa ekstrakcję. Dwa pozostałe sposoby ją zmniejszają, więc kawa nadal byłaby kwaśna."
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Moc to nie to samo co ekstrakcja",
+     "body": "To dwie różne miary. W badaniu smakowym obie wyraźnie zmieniały smak.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Moc",
+        "value": "Jaka część napoju to rozpuszczona kawa"
+       },
+       {
+        "label": "Ekstrakcja",
+        "value": "Jaka część zmielonej kawy się rozpuściła"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Open-access paper on strength and extraction yield of full immersion brewed coffee (PMC7994670) · Scientific Reports (2020), study of brew temperature and the taste of drip coffee (PMC7536440) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dolej wody",
+     "body": "",
+     "fields": {
+      "question": "Dolewasz wody do gotowej kawy. Co się zmienia?",
+      "options": [
+       "Tylko ekstrakcja",
+       "Tylko moc",
+       "Jedno i drugie"
+      ],
+      "correct": 1,
+      "explanation": "Napój robi się słabszy. Ale zmielona kawa oddała już to, co miała oddać, więc ekstrakcja zostaje taka sama."
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Czy sekretem jest temperatura wody?",
+     "body": "Poradniki często zalecają 91–94 °C. Ale w jednym z badań kawy przelewowej temperatura nie miała wyraźnego wpływu na smak, gdy moc i ekstrakcja były takie same.",
+     "fields": {
+      "image_desc": "It still changes how much dissolves",
+      "caption": "Wciąż wpływa na to, ile się rozpuści"
+     },
+     "art": "thermometer",
+     "source": "Scientific Reports (2020), study of brew temperature and the taste of drip coffee (PMC7536440) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Krótko czy długo?",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Zrób dwie małe kawy z tych samych ziaren. Zmień tylko czas. Ostrożnie z gorącą wodą.",
+      "materials": [
+       "Mielona kawa",
+       "Gorąca woda",
+       "Dwie filiżanki i dwie do przelania",
+       "Drobne sitko albo filtr",
+       "Minutnik"
+      ],
+      "steps": [
+       "Wsyp tyle samo kawy do dwóch filiżanek.",
+       "Do każdej wlej tyle samo gorącej wody.",
+       "Jedną przecedź po 1 minucie, drugą po 8.",
+       "Przed spróbowaniem poczekaj, aż obie ostygną.",
+       "Pij małymi łykami. Która jest bardziej kwaśna? Która bardziej gorzka?"
+      ],
+      "reveal": "Krótko parzona może być bardziej kwaśna albo po prostu słabsza i podobna do herbaty. Długo parzona miała więcej czasu, żeby oddać gorzkie substancje, i pewnie jest też mocniejsza.",
+      "check_in": "Która kawa bardziej ci smakowała?"
+     },
+     "art": "cup",
+     "source": "Open-access paper on strength and extraction yield of full immersion brewed coffee (PMC7994670) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Umiesz już czytać swoją kawę",
+     "body": "Za kwaśna albo za gorzka? Mielenie i czas pomagają zdecydować, który smak wygra.",
+     "fields": {
+      "chain": [
+       "Około jedna trzecia palonej kawy może się rozpuścić",
+       "Kwasy wychodzą pierwsze, większość goryczki na końcu",
+       "Drobniej albo dłużej to większa ekstrakcja",
+       "Za mała: często kwaśno. Za duża: często gorzko",
+       "Dolanie wody zmienia moc, nie ekstrakcję"
+      ]
+     },
+     "art": null,
+     "source": "Open-access paper on strength and extraction yield of full immersion brewed coffee (PMC7994670) · Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: skąd pianka na espresso?",
+     "body": "Skąd biorą się te wszystkie maleńkie bąbelki?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "coffee-4",
+   "n": 4,
+   "title": "Skąd pianka na espresso?",
+   "hook": "Warstwa maleńkich bąbelków z gazu, który był w ziarnie.",
+   "explain": "Gaz z palenia zostaje uwięziony w ziarnie, przechodzi do napoju i tworzy piankę zwaną cremą.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Skąd pianka na espresso?",
+     "body": "Tworzy ją gaz, który powstał jeszcze w piecu.",
+     "fields": {
+      "hook": "Pół minuty i ciśnienie około dziewięciu barów."
+     },
+     "art": "crema",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Pół minuty pod ciśnieniem",
+     "body": "Na espresso potrzeba niewiele wody. Ciśnienie szybko przepycha ją przez mocno ubitą kawę.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Grzanie",
+        "text": "Woda ma od 92 do 94 °C"
+       },
+       {
+        "label": "Ciśnienie",
+        "text": "Rośnie do około 9 barów"
+       },
+       {
+        "label": "Przepychanie",
+        "text": "Woda przechodzi przez ubitą, drobno zmieloną kawę"
+       },
+       {
+        "label": "Gotowe",
+        "text": "Około 30 ml w około 30 sekund"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Ta pianka to crema",
+     "body": "Powinna też utrzymać się co najmniej kilka minut, zanim zniknie.",
+     "fields": {
+      "value": "10",
+      "unit": "%",
+      "context": "objętości espresso powinna zajmować co najmniej crema"
+     },
+     "art": "espresso",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Najpierw zgadnij",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Pianka potrzebuje gazu. Skąd pochodzi większość gazu w cremie?",
+      "options": [
+       "Z powietrza w pokoju",
+       "Z samego ziarna kawy",
+       "Z butli z gazem w kawiarni"
+      ],
+      "correct": 1,
+      "reveal": "To głównie dwutlenek węgla. Powstał podczas palenia, a komórki ziarna go zatrzymały."
+     },
+     "art": null,
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "kitchen",
+     "title": "Znasz już ten gaz",
+     "body": "W piecu i w piance jest ten sam gaz.",
+     "fields": {
+      "from": "Lekcja 2: gaz uwięziony w ziarnie",
+      "then": "Podczas palenia powstaje dwutlenek węgla, a komórki ziarna go więżą.",
+      "now": "Ten sam dwutlenek węgla to główny gaz w cremie."
+     },
+     "art": "cells",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "coffee-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Czym jest piana?",
+     "body": "Piana to mnóstwo bąbelków gazu rozrzuconych w cieczy. Tutaj jeden bąbelek w ogromnym powiększeniu.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Gaz: głównie dwutlenek węgla",
+        "x": 45.9,
+        "y": 41.0
+       },
+       {
+        "text": "Ciecz wokół gazu",
+        "x": 31,
+        "y": 41
+       }
+      ]
+     },
+     "art": "bubble",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-07",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Jak może powstawać bąbelek",
+     "body": "Tak opisują to badacze. Bąbelki mogą się zaczynać na maleńkich drobinkach w napoju.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Nadmiar gazu",
+        "text": "W napoju jest go więcej, niż może się utrzymać"
+       },
+       {
+        "label": "Drobinki",
+        "text": "Bąbelki mogą powstawać na okruszkach kawy"
+       },
+       {
+        "label": "W górę",
+        "text": "Bąbelki się unoszą"
+       },
+       {
+        "label": "Pianka",
+        "text": "Crema przykrywa kawę"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "crema",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-08",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Skąd bąbelki?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego w świeżym espresso mogą powstawać bąbelki?",
+      "options": [
+       "Jest w nim więcej gazu, niż może utrzymać",
+       "Nie ma w nim wcale gazu",
+       "Cały gaz został w piecu"
+      ],
+      "correct": 0,
+      "explanation": "W napoju jest nadmiar gazu. Badacze sądzą, że bąbelki powstają, być może na drobinkach kawy, i unoszą się do góry."
+     },
+     "art": null,
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-4-09",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Od czego zależy pianka?",
+     "body": "Gaz to nie wszystko. Badacze znaleźli też związek między dużymi łańcuchami cukrów a tym, jak długo pianka się utrzymuje.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Kojarzone z większą pianką",
+        "value": "Białka"
+       },
+       {
+        "label": "Kojarzone z mniejszą pianką",
+        "value": "Tłuszcze"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-10",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Grubość mielenia",
+     "body": "",
+     "fields": {
+      "question": "Jak szybko rozpuszczają się substancje z drobniej zmielonej kawy?",
+      "options": [
+       "Wcale",
+       "Wolniej",
+       "Szybciej"
+      ],
+      "correct": 2,
+      "explanation": "Drobniejsza kawa ma większą powierzchnię, której dotyka woda, więc ekstrakcja idzie szybciej.",
+      "recall_of": "coffee-3-08"
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee extraction",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-4-11",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Zmielona kawa szybko traci gaz",
+     "body": "Całe ziarna oddają gaz powoli. Mielenie otwiera komórki i gaz, z którego powstaje crema, ucieka.",
+     "fields": {
+      "value": "45",
+      "unit": "%",
+      "context": "gazu uciekło w badaniu w 5 minut po zmieleniu"
+     },
+     "art": "grind",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-12",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Co zdradza kolor",
+     "body": "Jasna pianka wskazuje na zbyt małą ekstrakcję: woda zabrała za mało. Ale biała pianka z dużymi bąblami może znaczyć, że woda była za gorąca.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Jasna crema",
+        "value": "Pewnie: za grube mielenie, za chłodna woda albo za krótki czas"
+       },
+       {
+        "label": "Bardzo ciemna crema",
+        "value": "Pewnie: za drobne mielenie albo za dużo kawy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-4-13",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Coś tu się nie zgadza",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Udowodniono, że robusta daje więcej cremy niż arabika”. Co tu jest nie tak?",
+      "options": [
+       "Robusta w ogóle nie daje cremy",
+       "Nie jest to potwierdzone",
+       "Udowodniono, że więcej daje arabika"
+      ],
+      "correct": 1,
+      "reveal": "Porównanie arabiki i robusty nie wykazało istotnej różnicy w objętości pianki. Praca z 2011 roku podaje, że rola gatunku kawy nie jest ustalona."
+     },
+     "art": "two-kinds",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-4-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, czym jest crema",
+     "body": "To gaz z samego ziarna, złapany w bąbelki na twojej kawie.",
+     "fields": {
+      "chain": [
+       "Podczas palenia w ziarnie powstaje gaz",
+       "Gorąca woda pod ciśnieniem około 9 barów przechodzi przez kawę",
+       "W napoju jest więcej gazu, niż może się utrzymać",
+       "Bąbelki najpewniej powstają, unoszą się i tworzą cremę"
+      ]
+     },
+     "art": null,
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Scientific American, 'The Science of a Perfect Cup of Coffee'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-4-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: co robi kofeina?",
+     "body": "Kolejne pytanie o twoją kawę.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "coffee-5",
+   "n": 5,
+   "title": "Jak kofeina nie daje ci zasnąć?",
+   "hook": "Blokuje sygnał, który usypia.",
+   "explain": "Kofeina blokuje receptory adenozyny, cząsteczki, która gromadzi się z czasem i wywołuje senność.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Jak kofeina nie daje ci zasnąć?",
+     "body": "Kofeina to najpowszechniej spożywana na świecie substancja psychoaktywna. Działa, bo wchodzi w drogę.",
+     "fields": {
+      "hook": "Blokuje sygnał, który usypia."
+     },
+     "art": "cup",
+     "source": "Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Najpierw: co cię usypia?",
+     "body": "Jedna z ważnych cząsteczek to adenozyna. Zbiera się między komórkami nerwowymi, gdzie mogą ją złapać receptory, czyli coś w rodzaju doków.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Zbiera się",
+        "text": "Z czasem adenozyny przybywa"
+       },
+       {
+        "label": "Cumuje",
+        "text": "Uruchamia receptory na komórkach"
+       },
+       {
+        "label": "Senność",
+        "text": "Komórki reagują i rośnie senność"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "sleepy",
+     "source": "Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Kofeina zajmuje miejsce",
+     "body": "Kofeina łatwo przechodzi z krwi do mózgu. Kształtem przypomina adenozynę, więc pasuje do tego samego doku. Ale go nie włącza.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Adenozyna cumuje",
+        "x": 33.5,
+        "y": 49.8
+       },
+       {
+        "text": "Kofeina blokuje dok",
+        "x": 58.2,
+        "y": 49.8
+       },
+       {
+        "text": "Komórka nerwowa",
+        "x": 45.9,
+        "y": 71.2
+       }
+      ]
+     },
+     "art": "receptor",
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Klucz, który się nie przekręca",
+     "body": "Zły klucz może wejść do zamka i nic nie zrobić. Dopóki tam tkwi, właściwy się nie zmieści.",
+     "fields": {
+      "familiar": "Zły klucz w zamku",
+      "concept": "Kofeina w receptorze",
+      "pairs": [
+       {
+        "familiar": "Zamek",
+        "real": "Receptor"
+       },
+       {
+        "familiar": "Właściwy klucz",
+        "real": "Adenozyna"
+       },
+       {
+        "familiar": "Zły klucz",
+        "real": "Kofeina"
+       }
+      ],
+      "where_it_breaks": "To nie jeden zamek: receptory adenozyny są w całym ciele, a kofeina i adenozyna o nie konkurują."
+     },
+     "art": null,
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "W doku",
+     "body": "",
+     "fields": {
+      "question": "Co robi kofeina w receptorze adenozyny?",
+      "options": [
+       "Włącza go",
+       "Blokuje go, ale nie włącza",
+       "Nie pasuje do niego"
+      ],
+      "correct": 1,
+      "explanation": "Kofeina pasuje do doku, ale go nie uruchamia. Adenozyna nie może tam wtedy działać."
+     },
+     "art": null,
+     "source": "Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Od pierwszego łyku do szczytu",
+     "body": "Źródła różnie podają, kiedy we krwi jest jej najwięcej: po 30 minutach do 2 godzin albo po 1–2 godzinach. Jedzenie może to trochę opóźnić.",
+     "fields": {
+      "events": [
+       {
+        "date": "Start",
+        "event": "Pijesz kawę"
+       },
+       {
+        "date": "Około 1 godziny",
+        "event": "Pojawia się oczekiwane działanie"
+       },
+       {
+        "date": "Do 2 godzin",
+        "event": "Stężenie we krwi zwykle jest już po szczycie"
+       }
+      ]
+     },
+     "art": "clock",
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Potem znika połowami",
+     "body": "Okres półtrwania to czas, w którym ilość spada o połowę. U zdrowych dorosłych trwa od 3 do 7 godzin.",
+     "fields": {
+      "value": "5",
+      "unit": "godzin",
+      "context": "to okres półtrwania u przeciętnego dorosłego"
+     },
+     "art": "halves",
+     "source": "StatPearls, Caffeine · Wikipedia, Biological half-life · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Policz połówki",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "O 15:00 w organizmie jest 100 mg kofeiny. Okres półtrwania to 5 godzin. Ile mniej więcej zostanie o 20:00?",
+      "options": [
+       "Nic",
+       "Około 50 mg",
+       "Około 100 mg"
+      ],
+      "correct": 1,
+      "reveal": "Około 50 mg. Pięć godzin to jeden okres półtrwania, więc znika połowa. Po kolejnych pięciu, o 01:00, zostałoby około 25 mg. U różnych ludzi trwa to różnie, więc to tylko szacunek."
+     },
+     "art": null,
+     "source": "StatPearls, Caffeine · Wikipedia, Biological half-life · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "W każdym organizmie inaczej",
+     "body": "U osób palących okres półtrwania jest nawet o 50% krótszy. Pod koniec ciąży może sięgać 15 godzin. Dla pozostałych noworodków źródła bardzo się różnią.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Przeciętny dorosły",
+        "value": "Około 5 godzin"
+       },
+       {
+        "label": "Wcześniak",
+        "value": "Nawet 100 godzin"
+       }
+      ]
+     },
+     "art": null,
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwa rodzaje",
+     "body": "",
+     "fields": {
+      "question": "W których ziarnach jest więcej kofeiny?",
+      "options": [
+       "W arabice",
+       "W robuście",
+       "W obu tyle samo"
+      ],
+      "correct": 1,
+      "explanation": "Ziarna robusty zawierają 1,7–4,0% kofeiny. Ziarna arabiki 0,8–1,4%.",
+      "recall_of": "coffee-1-07"
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Organizm się przyzwyczaja",
+     "body": "Przy regularnym piciu kofeiny przybywa receptorów adenozyny. Gdy ktoś nagle przestaje, mogą pojawić się objawy odstawienia.",
+     "fields": {
+      "events": [
+       {
+        "date": "12–24 godziny",
+        "event": "Zwykle zaczynają się objawy"
+       },
+       {
+        "date": "1–2 dni",
+        "event": "Są najsilniejsze"
+       },
+       {
+        "date": "Do 1 tygodnia",
+        "event": "Tak długo mogą trwać"
+       }
+      ]
+     },
+     "art": null,
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "kitchen",
+     "title": "Po co roślinie kofeina?",
+     "body": "Znanych jest około trzydziestu gatunków roślin, które zawierają kofeinę.",
+     "fields": {
+      "from": "Lekcja 1: nasiono owocu",
+      "then": "Ziarno kawy to nasiono rośliny.",
+      "now": "W roślinach kofeina jest naturalnym pestycydem. Może paraliżować i zabijać owady, które się nimi żywią."
+     },
+     "art": "branch",
+     "source": "Wikipedia, Caffeine · Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "coffee-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Pszczoły dostają odrobinę",
+     "body": "W nektarze kawowca i cytrusów jest trochę kofeiny. W badaniach pszczoły miodne, które dostały tak małą dawkę, lepiej pamiętały zapach kwiatu niż te, które dostały sam cukier.",
+     "fields": {
+      "value": "3",
+      "unit": "razy",
+      "context": "więcej pszczół zapamiętało zapach"
+     },
+     "art": "bee",
+     "source": "Wright et al., 'Caffeine in Floral Nectar Enhances a Pollinator's Memory of Reward', Science (2013)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Jak mocne jest espresso?",
+     "body": "",
+     "fields": {
+      "question": "Zwykła kawa ma 40 mg kofeiny na 100 ml. A espresso?",
+      "min": 0,
+      "max": 300,
+      "answer": 212,
+      "unit": "mg na 100 ml",
+      "explanation": "Liczy się jednak wielkość porcji: przy tych wartościach 30 ml espresso ma około 64 mg, a 200 ml zwykłej kawy 80 mg."
+     },
+     "art": "espresso",
+     "source": "Wikipedia, Coffee",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, jak działa kofeina",
+     "body": "Zajmuje dok, więc wiadomość od adenozyny nie dochodzi.",
+     "fields": {
+      "chain": [
+       "Adenozyna się zbiera i usypia",
+       "Kofeina ma podobny kształt",
+       "Blokuje dok, ale go nie włącza",
+       "U przeciętnego dorosłego połowa znika w około 5 godzin",
+       "Przy regularnym piciu przybywa receptorów"
+      ]
+     },
+     "art": "receptor",
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: jak wyjąć kofeinę?",
+     "body": "I czy da się przy tym zachować smak kawy?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "coffee-6",
+   "n": 6,
+   "title": "Jak wyjąć z kawy kofeinę?",
+   "hook": "Znika, gdy ziarno jest jeszcze zielone.",
+   "explain": "Zielone ziarna się zwilża, a potem rozpuszczalnik, woda albo CO2 pod wysokim ciśnieniem zabiera kofeinę jeszcze przed paleniem.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Jak wyjąć z kawy kofeinę?",
+     "body": "Potrzebne są zielone ziarna, trochę wilgoci i sposób, żeby wyciągnąć kofeinę.",
+     "fields": {
+      "hook": "Znika, gdy ziarno jest jeszcze zielone."
+     },
+     "art": "decaf",
+     "source": "Scientific American, 'How is caffeine removed to produce decaffeinated coffee?'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Zaczęło się od poety",
+     "body": "Niemiecki poeta Goethe usłyszał o pracach chemika Rungego. Poprosił go, żeby zbadał ziarna kawy.",
+     "fields": {
+      "events": [
+       {
+        "date": "1820",
+        "event": "Runge wydobywa kofeinę z ziaren kawy"
+       },
+       {
+        "date": "1905",
+        "event": "Roselius patentuje metodę z użyciem benzenu"
+       },
+       {
+        "date": "1906",
+        "event": "Zakłada firmę Kaffee HAG"
+       },
+       {
+        "date": "1967",
+        "event": "Zosel: kofeina rozpuszcza się w CO2 pod ciśnieniem"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Max Planck Society, 'Coffee withdrawal' (decaffeination processes) · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Opowieść o morskiej wodzie",
+     "body": "Podobno ładunek kawy Roseliusa przez przypadek zamókł w morskiej wodzie. Zniknęła większość kofeiny, ale niewiele smaku.",
+     "fields": {
+      "image_desc": "Coffee beans, soaked by accident",
+      "caption": "Ziarna zamoczone przez przypadek"
+     },
+     "art": "ship",
+     "source": "Illumin (University of Southern California), 'Where does my decaf come from?' · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Coś tu się nie zgadza",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Pierwszą kawę bezkofeinową robiono z użyciem benzenu i używa się go do dziś”. Co tu jest nie tak?",
+      "options": [
+       "Benzenu nigdy nie używano",
+       "Dziś stosuje się inne rozpuszczalniki",
+       "Benzen nie usuwa kofeiny"
+      ],
+      "correct": 1,
+      "reveal": "Benzen usuwał kofeinę, ale jego ślady zostawały w pierwszej kawie bezkofeinowej. Dziś wiadomo, że jest rakotwórczy, i używa się innych rozpuszczalników."
+     },
+     "art": null,
+     "source": "Max Planck Society, 'Coffee withdrawal' (decaffeination processes) · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-6-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "kitchen",
+     "title": "Organizm usuwa kofeinę powoli",
+     "body": "W kawie bezkofeinowej większość tej pracy jest zrobiona, zanim ją wypijesz.",
+     "fields": {
+      "from": "Lekcja 5: okres półtrwania kofeiny",
+      "then": "U zdrowych dorosłych połowa kofeiny znika po 3–7 godzinach.",
+      "now": "W kawie bezkofeinowej większość kofeiny usuwa się z zielonego ziarna."
+     },
+     "art": null,
+     "source": "Scientific American, 'How is caffeine removed to produce decaffeinated coffee?' · Wikipedia, Biological half-life · Wikipedia, Caffeine · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "coffee-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Zwilż ziarna, a potem wybierz",
+     "body": "Najpierw zwilża się zielone ziarna, żeby kofeina mogła się rozpuścić. Potem wyciąga ją jedna z trzech rzeczy.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Rozpuszczalniki: dichlorometan albo octan etylu",
+        "x": 29.9,
+        "y": 41.0
+       },
+       {
+        "text": "Woda z ekstraktem z zielonej kawy",
+        "x": 46.4,
+        "y": 30.3
+       },
+       {
+        "text": "CO2 pod bardzo wysokim ciśnieniem",
+        "x": 62.3,
+        "y": 24.9
+       }
+      ]
+     },
+     "art": "three-ways",
+     "source": "Scientific American, 'How is caffeine removed to produce decaffeinated coffee?' · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "Sprytna sztuczka z wodą",
+     "body": "Weź wodę, w której jest już wszystko, co oddają zielone ziarna, oprócz kofeiny. To ekstrakt z zielonej kawy. Cały proces trwa od 8 do 10 godzin.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Przygotuj",
+        "text": "Namocz zielone ziarna i odfiltruj kofeinę"
+       },
+       {
+        "label": "Dodaj ziarna",
+        "text": "Włóż ziarna, które wciąż mają kofeinę"
+       },
+       {
+        "label": "Przenikanie",
+        "text": "Do ekstraktu przechodzi tylko kofeina"
+       },
+       {
+        "label": "Filtr",
+        "text": "Filtry węglowe znów ją wyłapują"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "beaker",
+     "source": "Scientific American, 'How is caffeine removed to produce decaffeinated coffee?' · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-08",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co przechodzi?",
+     "body": "",
+     "fields": {
+      "question": "Co w metodzie wodnej przechodzi z ziaren do ekstraktu?",
+      "options": [
+       "Kofeina i smak",
+       "Tylko kofeina",
+       "Wszystko, co jest w ziarnie"
+      ],
+      "correct": 1,
+      "explanation": "Ekstrakt powstaje z namoczonych zielonych ziaren, z których odfiltrowano kofeinę. Przechodzi do niego tylko kofeina."
+     },
+     "art": null,
+     "source": "Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-6-09",
+     "order": 8,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Gdy kofeinę wyciąga CO2",
+     "body": "Powyżej 30,1 °C i 73,8 bara CO2 przechodzi w stan nadkrytyczny i kofeina się w nim rozpuszcza. W zbiornikach ciśnienie jest dużo wyższe: źródła podają około 200–300 atmosfer.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Zielone ziarna w zbiorniku",
+        "x": 32.5,
+        "y": 41.0
+       },
+       {
+        "text": "CO2 i woda niosą kofeinę",
+        "x": 49.4,
+        "y": 14.3
+       },
+       {
+        "text": "Filtr węglowy wyłapuje kofeinę",
+        "x": 61.2,
+        "y": 41.0
+       }
+      ]
+     },
+     "art": "tank",
+     "source": "Illumin (University of Southern California), 'Where does my decaf come from?' · Max Planck Society, 'Coffee withdrawal' (decaffeination processes) · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-10",
+     "order": 9,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Bez spania",
+     "body": "",
+     "fields": {
+      "question": "Co robi kofeina w dokach dla adenozyny?",
+      "options": [
+       "Włącza je",
+       "Pomaga adenozynie się zmieścić",
+       "Blokuje je"
+      ],
+      "correct": 2,
+      "explanation": "Kofeina ma kształt podobny do adenozyny. Siedzi w doku, nie włącza go i nie wpuszcza adenozyny.",
+      "recall_of": "coffee-5-02"
+     },
+     "art": null,
+     "source": "Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-6-11",
+     "order": 10,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Ile trzeba usunąć?",
+     "body": "",
+     "fields": {
+      "question": "Ile kofeiny co najmniej musi stracić w USA kawa bezkofeinowa?",
+      "min": 50,
+      "max": 100,
+      "answer": 97,
+      "unit": "%",
+      "explanation": "Przepis w USA liczy, ile usunięto: co najmniej 97%. Norma w UE jest zapisana inaczej: 99,9% masy ma być bez kofeiny."
+     },
+     "art": null,
+     "source": "Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-6-12",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Trochę kofeiny i tak zostaje",
+     "body": "Spójrz też na wielkość kubków. Te z kawą bezkofeinową były w badaniu mniej więcej dwa razy większe, a kofeiny miały dużo mniej.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Bezkofeinowa, kubek 473 ml",
+        "value": "Od 8,6 do 13,9 mg"
+       },
+       {
+        "label": "Zwykła, kubek 237 ml",
+        "value": "Od 95 do 200 mg"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-13",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Kawowiec bez kofeiny",
+     "body": "Natura ma własną kawę bezkofeinową. Gatunek kawowca Coffea charrieriana z natury nie zawiera kofeiny.",
+     "fields": {
+      "image_desc": "Some coffee needs no decaf process",
+      "caption": "Niektórym kawom nie trzeba nic usuwać"
+     },
+     "art": "branch",
+     "source": "Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "coffee-6-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "Już wiesz, skąd kawa bezkofeinowa",
+     "body": "Kofeina znika, gdy ziarno jest jeszcze zielone.",
+     "fields": {
+      "chain": [
+       "Najpierw zwilża się zielone ziarna",
+       "Rozpuszczalnik, woda albo CO2 wyciąga kofeinę",
+       "W metodzie wodnej przechodzi tylko kofeina",
+       "Kofeinę może wyłapać filtr węglowy",
+       "Trochę kofeiny zostaje w filiżance"
+      ]
+     },
+     "art": null,
+     "source": "Max Planck Society, 'Coffee withdrawal' (decaffeination processes) · Scientific American, 'How is caffeine removed to produce decaffeinated coffee?' · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-6-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "kitchen",
+     "title": "Dalej: opowiedz o swojej kawie",
+     "body": "Żadnych nowości. Tylko ty i twoja kawa.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "coffee-final",
+   "n": 7,
+   "title": "Umiesz opowiedzieć o swojej kawie?",
+   "hook": "Żadnych nowości. Tylko ty i twoja kawa.",
+   "explain": "Użyj każdej z tych wiadomości w nowej sytuacji.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "coffee-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Umiesz opowiedzieć o swojej kawie?",
+     "body": "Kilka pytań, parę nowych sytuacji, a na koniec cały obraz.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i twoja kawa."
+     },
+     "art": "cup",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "coffee-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 1: napis „naturalna”",
+     "body": "",
+     "fields": {
+      "question": "Na opakowaniu kawy jest napis „naturalna”. Jak suszono ziarna?",
+      "options": [
+       "Bez owocu, po moczeniu",
+       "Wewnątrz całego owocu",
+       "W piecu, aż zbrązowiały"
+      ],
+      "correct": 1,
+      "explanation": "Naturalna kawa schnie na słońcu razem z owocem. W mytej owoc zdejmuje się najpierw.",
+      "recall_of": "coffee-1-11"
+     },
+     "art": null,
+     "source": "Wikipedia, Coffee production",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Kwaśna kawa w kawiarni",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Kawa z kawiarni jest kwaśna. Bariści mówią, że miała za małą ekstrakcję. Co może sprawić, że następna będzie bardziej zrównoważona?",
+      "options": [
+       "Dolanie gorącej wody do gotowej kawy",
+       "Krótsze parzenie",
+       "Drobniejsze mielenie albo dłuższe parzenie"
+      ],
+      "correct": 2,
+      "reveal": "Kwasy wychodzą wcześnie, a cukry i goryczka później, więc potrzeba większej ekstrakcji. Dolanie wody zmienia moc, nie ekstrakcję. To nie jedyna możliwa przyczyna: jaśniej palona kawa też jest bardziej kwaśna."
+     },
+     "art": "tastes",
+     "source": "Wikipedia, Coffee extraction · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 2: skąd ten brąz",
+     "body": "",
+     "fields": {
+      "question": "Skąd biorą się brązowe, gorzkosłodkie substancje w palonych ziarnach?",
+      "options": [
+       "Z reakcji aminokwasów i cukrów prostych",
+       "Z wody, która wsiąka w ziarno",
+       "Z barwnika dodanego po paleniu"
+      ],
+      "correct": 0,
+      "explanation": "To reakcja Maillarda, jeden z rodzajów brązowienia. Ziarno pobiera ciepło, robi się żółte, a potem coraz ciemniej brązowe.",
+      "recall_of": "coffee-2-05"
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Scientific American, 'The Science of a Perfect Cup of Coffee' · Wikipedia, Coffee roasting",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zaginiona pianka",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Robisz espresso z arabiki zmielonej wiele tygodni temu. Ciśnienie jest w normie, około 9 barów. Pianki prawie nie ma. Jaki jest najbardziej prawdopodobny powód?",
+      "options": [
+       "Arabika nie daje pianki",
+       "Uciekła duża część gazu",
+       "9 barów to o wiele za dużo"
+      ],
+      "correct": 1,
+      "reveal": "Gaz w cremie to głównie dwutlenek węgla z palenia. Po zmieleniu szybko ucieka: w badaniu 45% w pięć minut. Ta kawa miała na to całe tygodnie. A jedno porównanie z robustą nie wykazało istotnej różnicy w objętości pianki."
+     },
+     "art": "espresso",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 5: sygnał senności",
+     "body": "",
+     "fields": {
+      "question": "Która cząsteczka gromadzi się z czasem i usypia?",
+      "options": [
+       "Adenozyna",
+       "Kofeina",
+       "Dwutlenek węgla"
+      ],
+      "correct": 0,
+      "explanation": "Adenozyna uruchamia receptory i rośnie senność. Kofeina blokuje te receptory, ale ich nie włącza.",
+      "recall_of": "coffee-5-01"
+     },
+     "art": "sleepy",
+     "source": "Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lekcja 5: od 17:00 do 03:00",
+     "body": "",
+     "fields": {
+      "question": "80 mg kofeiny o 17:00, okres półtrwania 5 godzin. Ile zostanie o 03:00?",
+      "min": 0,
+      "max": 80,
+      "answer": 20,
+      "unit": "mg",
+      "explanation": "Dziesięć godzin to dwa okresy półtrwania: 80, potem 40 o 22:00, potem 20. W rzeczywistości bywa różnie: od 3 do 7 godzin u zdrowych dorosłych.",
+      "recall_of": "coffee-5-06"
+     },
+     "art": "clock",
+     "source": "StatPearls, Caffeine · Wikipedia, Caffeine",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "coffee-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Koleżanka pije tylko kawę bezkofeinową. Dziwi się, że i tak jest w niej trochę kofeiny. Które wyjaśnienie jest najlepsze?",
+      "options": [
+       "Nowa kofeina powstaje podczas palenia",
+       "Bezkofeinowa to po prostu słaba zwykła kawa",
+       "Usuwa się większość kofeiny, ale nie całą"
+      ],
+      "correct": 2,
+      "reveal": "Kofeinę wyciąga się z zielonych ziaren, ale trochę zostaje. W jednym badaniu kubki 473 ml kawy bezkofeinowej miały od 8,6 do 13,9 mg. Zwykły kubek 237 ml ma od 95 do 200 mg."
+     },
+     "art": "decaf",
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Scientific American, 'How is caffeine removed to produce decaffeinated coffee?' · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "coffee-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Cała kawa w pięciu krokach",
+     "body": "Umiesz już prześledzić drogę kawy od owocu do ostatniego łyku.",
+     "fields": {
+      "chain": [
+       "Z owocu kawowca wyjmuje się nasiono",
+       "Palenie je brązowi, rozsadza i wypełnia gazem",
+       "Mielenie i czas pomagają zdecydować: kwaśno czy gorzko",
+       "W espresso gaz z ziarna unosi się jako crema",
+       "Kofeina blokuje doki adenozyny. W bezkofeinowej jest jej niewiele"
+      ]
+     },
+     "art": "cup",
+     "source": "Illy & Navarini, 'Neglected Food Bubbles: The Espresso Coffee Foam', Food Biophysics (2011) · Wikipedia, Caffeine · Wikipedia, Coffee bean · Wikipedia, Coffee extraction · Wikipedia, Coffee roasting · Wikipedia, Decaffeination",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "coffee-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "draft",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "coffee-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każde hasło świeci się przy lekcjach, w których się pojawiło.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "coffee-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "kitchen",
+     "title": "Co dalej?",
+     "body": "Swoją kawę już znasz. W kuchni jest tego więcej.",
+     "fields": {
+      "next": [
+       {
+        "title": "Czekolada",
+        "why": "Kawę już umiesz wyjaśnić. Czas na kolejną codzienną przyjemność"
+       },
+       {
+        "title": "Herbata",
+        "why": "Kolejny gorący kubek. Jak wypada przy twojej kawie?"
+       },
+       {
+        "title": "Fermentacja",
+        "why": "Kawa myta fermentuje podczas moczenia. Sprawdź, czym jest fermentacja"
+       }
+      ]
+     },
+     "art": null,
+     "source": "'An overview of coffee flavor', Flavour and Fragrance Journal (2004) · Wikipedia, Coffee bean",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "cup": "<g class=\"pulse\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".6\"><path d=\"M66 46q-8-9 0-17t0-17M90 46q-8-9 0-17t0-17M114 46q-8-9 0-17t0-17\"/></g><ellipse cx=\"90\" cy=\"140\" rx=\"76\" ry=\"12\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M144 72h14a20 20 0 0 1 0 42h-20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"16\"/><path d=\"M144 72h14a20 20 0 0 1 0 42h-20\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"8\"/><path d=\"M32 60h116q0 76-40 76H72Q32 136 32 60Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"90\" cy=\"61\" rx=\"58\" ry=\"13\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 62q30 9 60 0\" fill=\"none\" stroke=\"#D9A066\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "cherry": "<path d=\"M66 78Q74 36 104 22M134 78Q128 40 104 22\" fill=\"none\" stroke=\"#3E9B5F\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M104 24q36-22 70 2-34 26-70-2Z\" fill=\"#3E9B5F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 24q26-6 50 2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><circle cx=\"62\" cy=\"106\" r=\"38\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 100q4-16 18-20\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M58 140h10\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"142\" cy=\"108\" r=\"38\" fill=\"#B02A1C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 102q4-16 18-20\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M138 142h10\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "cherry-cut": "<ellipse cx=\"100\" cy=\"82\" rx=\"88\" ry=\"70\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"82\" rx=\"76\" ry=\"59\" fill=\"#FFB59E\"/><g fill=\"#FFF1D6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M95 34v96Q42 124 42 82T95 34Z\"/><path d=\"M105 34v96q53-6 53-48t-53-48Z\"/></g><g fill=\"#9CC46A\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M89 44v76Q52 114 52 82T89 44Z\"/><path d=\"M111 44v76q37-6 37-38t-37-38Z\"/></g><path d=\"M89 82q-10-7-18 0M111 82q10-7 18 0\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "branch": "<path d=\"M8 128Q90 96 192 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M8 128Q90 96 192 34\" fill=\"none\" stroke=\"#8A5230\" stroke-width=\"6\" stroke-linecap=\"round\"/><g fill=\"#3E9B5F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M56 106Q18 78 22 34q44 18 34 72Z\"/><path d=\"M122 74Q92 48 100 8q38 20 22 66Z\"/><path d=\"M150 60q32 14 30 60-40-12-30-60Z\"/></g><path d=\"M52 98Q34 74 28 46M119 66q-14-22-14-46M155 70q16 16 20 40\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"116\" r=\"16\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"106\" cy=\"104\" r=\"16\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"96\" cy=\"132\" r=\"16\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"122\" r=\"15\" fill=\"#9CC46A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "two-kinds": "<g class=\"bob\"><g transform=\"translate(56 80) rotate(-90)\"><ellipse cx=\"0\" cy=\"0\" rx=\"54\" ry=\"34\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 2C-30-18-14 16 4 0S36-10 50-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><circle cx=\"146\" cy=\"88\" r=\"42\" fill=\"#6B3F24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 49v78\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "drying": "<circle class=\"pulse\" cx=\"164\" cy=\"32\" r=\"20\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 90h156l14 28H8Z\" fill=\"#FFF1D6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28 120v32M172 120v32M100 120v32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"100\" r=\"8\" fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"64\" cy=\"96\" r=\"8\" fill=\"#B02A1C\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"102\" r=\"8\" fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"112\" cy=\"96\" r=\"8\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"136\" cy=\"102\" r=\"8\" fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"98\" r=\"8\" fill=\"#B02A1C\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"111\" r=\"8\" fill=\"#B02A1C\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"111\" r=\"8\" fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"112\" r=\"8\" fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"111\" r=\"8\" fill=\"#B02A1C\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"111\" r=\"8\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M98 88L52 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M78 92l36-16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\"/>",
+  "goat": "<path d=\"M120 122Q128 70 176 66\" fill=\"none\" stroke=\"#8A5230\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M150 72q8-30 36-30 0 28-36 30ZM138 88q28-6 40 14-26 10-40-14Z\" fill=\"#3E9B5F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"56\" r=\"9\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"82\" r=\"9\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 112v36M52 116v32M88 116v32M104 112v36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M24 84q-14-8-10-20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 78q42-14 74-2l12-26q20-10 32 10l8 16q-10 10-26 6l-8 34q-46 22-88 8-14-20-4-46Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 48Q98 34 104 16M122 46q-6-14 4-28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"62\" r=\"3.500\" fill=\"#3A1E10\"/><path d=\"M128 84q0 10-6 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "roaster": "<g transform=\"translate(8 0) scale(.95)\"><path d=\"M52 10h60l-18 34H70Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 60v80M150 60v80M14 146h156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"86\" r=\"50\" fill=\"#B9AFA6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"86\" r=\"36\" fill=\"#4A2A18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"spin\" style=\"transform-origin:90px 86px\"><g transform=\"translate(78 96) rotate(-20) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(102 98) rotate(30) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A8683C\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(90 76) rotate(60) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"flick\"><path d=\"M66 158q-4-14 8-20 0 8 6 10 4-6 2-12 14 8 10 22Z\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 158q-4-12 6-18 8 8 6 18Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M150 72h20v-52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"12\"/><path d=\"M150 72h20v-52\" fill=\"none\" stroke=\"#B9AFA6\" stroke-width=\"5\"/></g>",
+  "colours": "<g transform=\"translate(28 84) rotate(-90) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(72 82) rotate(-90) scale(0.88)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#E3C36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(119 80) rotate(-90) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A8683C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(169 78) rotate(-90) scale(1.1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#4A2A18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M16 136h160M164 126l14 10-14 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "crack": "<g transform=\"rotate(-14 100 82)\"><ellipse cx=\"100\" cy=\"82\" rx=\"66\" ry=\"46\" fill=\"#A8683C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 84l24-10 14 16 18-18 18 18 18-16 16 14 20-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\"/><path d=\"M36 84l24-10 14 16 18-18 18 18 18-16 16 14 20-8\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"pulse\" fill=\"none\" stroke=\"#E8442E\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M98 24V6M44 38L30 24M154 34l12-16M50 134l-14 14M150 130l16 14M104 140v14\"/></g>",
+  "cells": "<path d=\"M52 17l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"44\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 17l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"44\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M148 17l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"44\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28 59l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"86\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 59l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"86\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M124 59l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124\" cy=\"86\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M172 59l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"172\" cy=\"86\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 101l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"128\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 101l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"128\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M148 101l24 13v28l-24 13-24-13v-28Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"128\" r=\"13\" fill=\"#7FB7E6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"rise\" fill=\"#7FB7E6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"184\" cy=\"26\" r=\"8\"/><circle cx=\"16\" cy=\"30\" r=\"6\"/></g>",
+  "grind": "<g transform=\"translate(-2 -34) scale(1.02 1.3)\"><path d=\"M6 132h88M106 132h88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 114l10-15 19 2 8 15-12 13-19-2Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M49 115l10-15 19 2 8 15-12 13-19-2Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28 88l10-15 19 2 8 15-12 13-19-2Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"114\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"138\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"174\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"186\" cy=\"125\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"115\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"115\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"115\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"156\" cy=\"115\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"115\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"115\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"105\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"138\" cy=\"105\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"105\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"105\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"174\" cy=\"105\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"95\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"95\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"156\" cy=\"95\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"95\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"144\" cy=\"85\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"156\" cy=\"85\" r=\"5.500\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"2\"/></g>",
+  "dripper": "<path d=\"M150 14q26 0 26 26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 8l34 0-6 20h-20Z\" fill=\"#B9AFA6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 18Q104 14 100 32\" fill=\"none\" stroke=\"#7FB7E6\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M48 32h104l-36 52H84Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 46h76l-24 34H86Z\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 88h68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M76 94h48l18 46q0 12-12 12H70q-12 0-12-12Z\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 124h68l6 16q0 8-10 8H70q-10 0-10-8Z\" fill=\"#4A2A18\"/><g class=\"up\"><path d=\"M100 98v14\" stroke=\"#4A2A18\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>",
+  "curves": "<path d=\"M20 12v128h168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 136Q34 34 70 30T184 24\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M22 138C74 136 80 58 184 46\" fill=\"none\" stroke=\"#E8442E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M22 138Q104 136 134 108T184 72\" fill=\"none\" stroke=\"#B9703E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M174 132l14 8-14 8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "espresso": "<rect x=\"22\" y=\"14\" width=\"156\" height=\"50\" rx=\"10\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"22\" y=\"64\" width=\"34\" height=\"76\" fill=\"#B02A1C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"138\" width=\"172\" height=\"14\" rx=\"5\" fill=\"#B9AFA6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"152\" cy=\"39\" r=\"15\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M152 39l7-8\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"39\" r=\"6\" fill=\"#FFC94A\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"39\" r=\"6\" fill=\"#9CC46A\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M88 64h44v14H88Z\" fill=\"#B9AFA6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M132 72h50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M102 80v24M118 80v24\" stroke=\"#A8683C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M88 102h44l-5 34H93Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M92 112h36l-3 20H95Z\" fill=\"#8A5230\"/>",
+  "crema": "<path d=\"M42 14h116l-14 132q-1 8-10 8H66q-9 0-10-8Z\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M49 74h102l-7 70q-1 4-8 4H64q-7 0-8-4Z\" fill=\"#4A2A18\"/><path d=\"M46 46h108l-3 30H49Z\" fill=\"#D9A066\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#FFC94A\" stroke=\"#8A5230\" stroke-width=\"2\"><circle cx=\"62\" cy=\"58\" r=\"5\"/><circle cx=\"78\" cy=\"65\" r=\"6\"/><circle cx=\"96\" cy=\"56\" r=\"5\"/><circle cx=\"112\" cy=\"66\" r=\"6\"/><circle cx=\"128\" cy=\"57\" r=\"6\"/><circle cx=\"142\" cy=\"66\" r=\"4\"/></g><g class=\"up\" fill=\"#D9A066\"><circle cx=\"82\" cy=\"120\" r=\"4\"/><circle cx=\"108\" cy=\"104\" r=\"4\"/><circle cx=\"122\" cy=\"130\" r=\"4\"/></g>",
+  "bubble": "<rect x=\"8\" y=\"10\" width=\"184\" height=\"140\" rx=\"16\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"50\" fill=\"#F2C27B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"38\" fill=\"#FFF1D6\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M78 68q6-16 22-16\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"7\" stroke-linecap=\"round\"/><g fill=\"#FFC94A\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"30\" cy=\"34\" r=\"9\"/><circle cx=\"168\" cy=\"40\" r=\"8\"/><circle cx=\"34\" cy=\"126\" r=\"8\"/><circle cx=\"170\" cy=\"122\" r=\"10\"/></g><text x=\"100\" y=\"90\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#3A1E10\">CO2</text>",
+  "receptor": "<path d=\"M4 124h192v22H4Z\" fill=\"#F2C27B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 96h14q0 18 12 18t12-18h14v40H26Z\" fill=\"#7FB7E6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 96h14q0 18 12 18t12-18h14v40H122Z\" fill=\"#7FB7E6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><circle cx=\"52\" cy=\"98\" r=\"12\" fill=\"#6B3FA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"148\" cy=\"98\" r=\"12\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"116\" cy=\"48\" r=\"12\" fill=\"#6B3FA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"178\" cy=\"40\" r=\"12\" fill=\"#6B3FA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M128 62l10 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"5 7\" stroke-linecap=\"round\"/><path d=\"M42 48q10-16 20 0t20 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0\"/><text x=\"28\" y=\"60\" font-family=\"sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"currentColor\">z</text><text x=\"50\" y=\"40\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">z</text>",
+  "sleepy": "<path d=\"M150 18a26 26 0 1 0 22 44 30 30 0 0 1-22-44Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"86\" r=\"54\" fill=\"#F2C27B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 78Q26 28 82 28t54 50Q110 74 98 50 74 76 30 78Z\" fill=\"#4A2A18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 92q9 8 18 0M94 92q9 8 18 0\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse class=\"pulse\" cx=\"82\" cy=\"116\" rx=\"9\" ry=\"11\" fill=\"#B02A1C\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#6B3FA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"156\" cy=\"100\" r=\"8\"/><circle cx=\"176\" cy=\"122\" r=\"8\"/><circle cx=\"150\" cy=\"136\" r=\"8\"/></g>",
+  "halves": "<path d=\"M10 144h182\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 40h34l-4 100h-26Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14.5 52h33.0l-3.5 86h-26Z\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 40h34l-4 100h-26Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64.2 96h29.5l-1.8 42h-26Z\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 40h34l-4 100h-26Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M113.1 118h27.8l-0.9 20h-26Z\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M158 40h34l-4 100h-26Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M161.6 129h26.9l-0.4 9h-26Z\" fill=\"#8A5230\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 22q20-14 40 2M82 22q20-14 40 2M130 22q20-14 40 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 24l10 2 1-10M114 24l10 2 1-10M162 24l10 2 1-10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bee": "<g fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"60\" cy=\"84\" rx=\"16\" ry=\"32\"/><ellipse cx=\"60\" cy=\"84\" rx=\"16\" ry=\"32\" transform=\"rotate(72 60 100)\"/><ellipse cx=\"60\" cy=\"84\" rx=\"16\" ry=\"32\" transform=\"rotate(144 60 100)\"/><ellipse cx=\"60\" cy=\"84\" rx=\"16\" ry=\"32\" transform=\"rotate(216 60 100)\"/><ellipse cx=\"60\" cy=\"84\" rx=\"16\" ry=\"32\" transform=\"rotate(288 60 100)\"/></g><circle cx=\"60\" cy=\"100\" r=\"13\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><ellipse cx=\"128\" cy=\"24\" rx=\"13\" ry=\"21\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(-18 128 24)\"/><ellipse cx=\"152\" cy=\"26\" rx=\"12\" ry=\"20\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(16 152 26)\"/><ellipse cx=\"144\" cy=\"60\" rx=\"36\" ry=\"24\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 38v44M154 38v44\" stroke=\"#3A1E10\" stroke-width=\"8\"/><circle cx=\"118\" cy=\"62\" r=\"4\" fill=\"#3A1E10\"/><path d=\"M112 44q-10-10-18-6M116 40q-6-12-14-14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 60l10 2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "beaker": "<path d=\"M50 12h100M60 12v112q0 26 40 26t40-26V12\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 52h76v72q0 23-38 23t-38-23Z\" fill=\"#7FB7E6\"/><g transform=\"translate(84 126) rotate(-20) scale(0.6)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(116 122) rotate(30) scale(0.6)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 102) rotate(0) scale(0.6)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"up\" fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"76\" r=\"6\"/><circle cx=\"104\" cy=\"66\" r=\"6\"/><circle cx=\"120\" cy=\"82\" r=\"6\"/></g>",
+  "tank": "<rect x=\"16\" y=\"20\" width=\"66\" height=\"124\" rx=\"28\" fill=\"#B9AFA6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"42\" width=\"38\" height=\"80\" rx=\"14\" fill=\"#4A2A18\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(49 106) rotate(-20) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(49 86) rotate(20) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(49 66) rotate(-10) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"136\" y=\"44\" width=\"48\" height=\"76\" rx=\"8\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#4A2A18\"><circle cx=\"148\" cy=\"58\" r=\"5\"/><circle cx=\"148\" cy=\"72\" r=\"5\"/><circle cx=\"148\" cy=\"86\" r=\"5\"/><circle cx=\"148\" cy=\"100\" r=\"5\"/><circle cx=\"160\" cy=\"58\" r=\"5\"/><circle cx=\"160\" cy=\"72\" r=\"5\"/><circle cx=\"160\" cy=\"86\" r=\"5\"/><circle cx=\"160\" cy=\"100\" r=\"5\"/><circle cx=\"172\" cy=\"58\" r=\"5\"/><circle cx=\"172\" cy=\"72\" r=\"5\"/><circle cx=\"172\" cy=\"86\" r=\"5\"/><circle cx=\"172\" cy=\"100\" r=\"5\"/></g><path d=\"M82 34h78v6M160 124v14H84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M150 32l10 10 10-10M96 128l-12 10 12 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#E8442E\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"102\" cy=\"34\" r=\"6\"/><circle cx=\"126\" cy=\"34\" r=\"6\"/></g>",
+  "ship": "<path d=\"M66 82V20M66 24l46 50H66Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 32L26 76h32Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 86h172l-22 46H40Z\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#FFF1D6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M112 86q-4-26 14-28 18 2 14 28ZM140 86q-4-24 13-26 17 2 13 26Z\"/></g><path d=\"M4 126q16-14 32 0t32 0 32 0 32 0 32 0 32 0v30H4Z\" fill=\"#7FB7E6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "decaf": "<g class=\"pulse\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".6\"><path d=\"M70 42q-8-9 0-17t0-17M94 42q-8-9 0-17t0-17M118 42q-8-9 0-17t0-17\"/></g><path d=\"M144 72h14a20 20 0 0 1 0 42h-20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"16\"/><path d=\"M144 72h14a20 20 0 0 1 0 42h-20\" fill=\"none\" stroke=\"#9CC46A\" stroke-width=\"8\"/><path d=\"M32 58h116q0 82-40 82H72Q32 140 32 58Z\" fill=\"#9CC46A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"90\" cy=\"59\" rx=\"58\" ry=\"13\" fill=\"#8A5230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 84a24 24 0 1 0 8 34 28 28 0 0 1-8-34Z\" fill=\"#FFFBF2\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tastes": "<path d=\"M8 96h184M100 96v50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 150h48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"58\" r=\"34\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"42\" cy=\"58\" r=\"25\" fill=\"#FFFBF2\"/><path d=\"M42 34v48M18 58h48M25 41l34 34M59 41L25 75\" stroke=\"#FFC94A\" stroke-width=\"4\"/><path d=\"M130 88V34h52v54Z\" fill=\"#4A2A18\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 61h52M156 34v54\" fill=\"none\" stroke=\"#A8683C\" stroke-width=\"4\"/>",
+  "three-ways": "<path d=\"M24 26h28M30 26v40L8 128q-3 14 10 14h42q12 0 9-14L46 66V26\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 100h38l9 26q2 12-7 12H18q-9 0-7-12Z\" fill=\"#FFC94A\"/><path d=\"M80 48h44M84 48v80q0 16 18 16t18-16V48\" fill=\"#CFEAF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 74h32v54q0 14-16 14t-16-14Z\" fill=\"#7FB7E6\"/><g transform=\"translate(102 122) rotate(-20) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(38 126) rotate(10) scale(0.42)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"140\" y=\"38\" width=\"48\" height=\"106\" rx=\"22\" fill=\"#B9AFA6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"151\" y=\"66\" width=\"26\" height=\"60\" rx=\"11\" fill=\"#4A2A18\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M164 38V24M152 24h24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(164 108) rotate(-20) scale(0.36)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(164 86) rotate(20) scale(0.36)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"21\" fill=\"#A9BF86\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28 2q14-12 28-2t28-2\" fill=\"none\" stroke=\"#3A1E10\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>"
+ }
+}
