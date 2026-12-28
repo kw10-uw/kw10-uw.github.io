@@ -1,0 +1,2630 @@
+{
+ "id": "octopus-and-friends",
+ "world": "animals",
+ "project": null,
+ "title": "Ośmiornice",
+ "subtitle": "Osiem ramion, trzy serca, jedno krótkie życie",
+ "promise": "Po tej ścieżce wyjaśnisz, jak ośmiornica zmienia kolor, dlaczego większość jej komórek nerwowych nie leży w mózgu, jak poluje i ucieka oraz czym różnią się od niej kałamarnice.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Głowonóg",
+   "intro": 1,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Trzy serca, niebieska krew",
+   "intro": 1,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Chromatofory",
+   "intro": 2,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Skóra, która kopiuje fakturę",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Kamuflaż bez widzenia barw",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Neurony w ramionach",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Przyssawki, które czują smak",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Napęd odrzutowy",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Atrament",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Jedna szansa na potomstwo",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Olbrzymy z głębin",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "octopus-and-friends-1",
+   "n": 1,
+   "title": "Czym właściwie jest ośmiornica?",
+   "hook": "Trzy serca, niebieska krew, ani jednej kości.",
+   "explain": "Miękka krewna ślimaka: osiem ramion, trzy serca, niebieska krew z miedzią i twardy dziób.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Czym właściwie jest ośmiornica?",
+     "body": "Miękka, sprytna i trochę nie z tej ziemi. Poznaj zwierzę, które kryje się za tymi ramionami.",
+     "fields": {
+      "hook": "Trzy serca, niebieska krew, ani jednej kości."
+     },
+     "art": "octopus",
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Bliżej jej do ślimaka",
+     "body": "Ośmiornica to mięczak. Ślimaki i małże też. Zupełnie nie są do siebie podobne, ale należą do tej samej wielkiej grupy.",
+     "fields": {
+      "image_desc": "Molluscs, all three",
+      "caption": "Same mięczaki"
+     },
+     "art": "family",
+     "source": "University of Hawaii, Phylum Mollusca · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "Nie jedna ośmiornica, lecz setki",
+     "body": "Gatunek Octopus wolfi ma tylko około 2,5 centymetra długości. Ośmiornica olbrzymia z Pacyfiku dorasta do 9 metrów.",
+     "fields": {
+      "value": "300",
+      "unit": "gatunków",
+      "context": "tyle mniej więcej żyje dziś w oceanach"
+     },
+     "art": "octopus",
+     "source": "Smithsonian Ocean, Cephalopods · US National Park Service, Giant Pacific Octopus · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Rodzina głowonogów",
+     "body": "Należą do niej także kałamarnice i mątwy. Wszystkie to głowonogi.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Ośmiornica",
+        "value": "Osiem ramion i miękkie ciało"
+       },
+       {
+        "label": "Łodzik",
+        "value": "Ma muszlę na zewnątrz"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Hawaii, Phylum Mollusca · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Zaskakujący krewni",
+     "body": "",
+     "fields": {
+      "question": "Które z tych zwierząt jest bliskim krewnym ośmiornicy?",
+      "options": [
+       "Meduza",
+       "Kałamarnica",
+       "Rozgwiazda"
+      ],
+      "correct": 1,
+      "explanation": "Kałamarnice, mątwy i łodziki to głowonogi, tak samo jak ośmiornica."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Jedno serce to za mało",
+     "body": "Dwa serca tłoczą krew przez skrzela. Trzecie rozprowadza ją po reszcie ciała.",
+     "fields": {
+      "value": "3",
+      "unit": "serca",
+      "context": "jedno główne i dwa skrzelowe"
+     },
+     "art": "hearts",
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Które serce co robi?",
+     "body": "Kiedy ośmiornica płynie, jej główne serce przestaje bić. Pływanie to dla niej mało wydajny sposób podróżowania.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Serce główne: całe ciało",
+        "x": 50,
+        "y": 38
+       },
+       {
+        "text": "Serce skrzelowe",
+        "x": 22,
+        "y": 70
+       },
+       {
+        "text": "Serce skrzelowe",
+        "x": 78,
+        "y": 70
+       }
+      ]
+     },
+     "art": "hearts",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Skąd ta niebieska krew",
+     "body": "Tlen we krwi ośmiornicy przenosi białko bogate w miedź. To właśnie miedź nadaje jej niebieski kolor.",
+     "fields": {
+      "image_desc": "Cu is the sign for copper",
+      "caption": "Cu to symbol miedzi"
+     },
+     "art": "blueblood",
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Iść czy płynąć?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Ośmiornica chce pokonać kawałek skalistego dna i się nie zmęczyć. Co ma więcej sensu?",
+      "options": [
+       "Przepłynąć jednym zrywem",
+       "Przejść na ramionach"
+      ],
+      "correct": 1,
+      "reveal": "Przejść. Pływanie jest mało wydajne: wymaga takiego ciśnienia, że główne serce się zatrzymuje."
+     },
+     "art": "octopus",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Niebieska krew",
+     "body": "",
+     "fields": {
+      "question": "Co nadaje krwi ośmiornicy niebieski kolor?",
+      "options": [
+       "Miedź",
+       "Słona woda",
+       "Atrament"
+      ],
+      "correct": 0,
+      "explanation": "Białko, które przenosi tlen w jej krwi, zawiera miedź."
+     },
+     "art": null,
+     "source": "Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "Prawie same mięśnie",
+     "body": "Szkielet nie przeszkadza, więc każde ramię może się zginać, skręcać, a nawet zmieniać długość i grubość.",
+     "fields": {
+      "value": "90",
+      "unit": "procent mięśni",
+      "context": "i ani jednej kości"
+     },
+     "art": "arm",
+     "source": "National Wildlife Federation, Octopuses · Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Miękkie ciało, twardy dziób",
+     "body": "Pośrodku, między ramionami, kryje się ostry i twardy dziób. Tnie jedzenie na małe kęsy.",
+     "fields": {
+      "image_desc": "Hidden where the arms meet",
+      "caption": "Ukryty tam, gdzie schodzą się ramiona"
+     },
+     "art": "beak",
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "Ramię działa jak twój język",
+     "body": "Wystaw język, zwiń go, zrób z niego cienki szpic. Nie pomaga ci w tym żadna kość.",
+     "fields": {
+      "familiar": "Twój język",
+      "concept": "Mięsień bez kości",
+      "pairs": [
+       {
+        "familiar": "Twój język",
+        "real": "Ramię ośmiornicy"
+       },
+       {
+        "familiar": "W środku nie ma kości",
+        "real": "W środku nie ma kości"
+       },
+       {
+        "familiar": "Zgina się i wydłuża",
+        "real": "Zgina się i wydłuża"
+       }
+      ],
+      "where_it_breaks": "Twój język nie ma przyssawek. Ramię ośmiornicy ma ich około 300."
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Scientific American, 3-D camouflage on octopus skin",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Serca plus ramiona",
+     "body": "",
+     "fields": {
+      "question": "Dodaj serca ośmiornicy do jej ramion. Ile wychodzi?",
+      "min": 5,
+      "max": 15,
+      "answer": 11,
+      "unit": "razem",
+      "explanation": "Trzy serca i osiem ramion to razem jedenaście."
+     },
+     "art": null,
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, czym jest ośmiornica",
+     "body": "Z zewnątrz miękka, w środku pełna niespodzianek.",
+     "fields": {
+      "chain": [
+       "Mięczak, jak ślimaki i małże",
+       "Trzy serca, z tego dwa tylko dla skrzeli",
+       "Miedź barwi jej krew na niebiesko",
+       "Zero kości, około 90 procent mięśni",
+       "Twardy dziób tam, gdzie schodzą się ramiona"
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses · Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: jak zmienia kolor",
+     "body": "Potrafi ukryć się na widoku, i to w niecałą sekundę.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-2",
+   "n": 2,
+   "title": "Jak tak szybko zmienia kolor?",
+   "hook": "Potrafi zniknąć w niecałą sekundę.",
+   "explain": "Mięśnie otwierają maleńkie woreczki z barwnikiem, komórki pod nimi odbijają światło jak lustra, a wypustki skóry kopiują fakturę tła. A wszystko to prawdopodobnie bez widzenia kolorów.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Jak tak szybko zmienia kolor?",
+     "body": "W jej skórze są tysiące maleńkich przełączników koloru, a mózg steruje nimi bezpośrednio.",
+     "fields": {
+      "hook": "Potrafi zniknąć w niecałą sekundę."
+     },
+     "art": "hide",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Była i nie ma",
+     "body": "Kamuflaż przydaje się ośmiornicy do dwóch rzeczy: żeby nie dać się zjeść i żeby zaskoczyć własny obiad.",
+     "fields": {
+      "image_desc": "Look for the eyes",
+      "caption": "Poszukaj oczu"
+     },
+     "art": "hide",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Miękka skóra umie więcej",
+     "body": "Ta sama sztuczka, tylko w bardzo małej skali.",
+     "fields": {
+      "from": "Lekcja 1: ciało z miękkich mięśni",
+      "then": "Żadnych kości, prawie same mięśnie.",
+      "now": "Kolor i kształt tworzą maleńkie mięśnie w samej skórze."
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · National Wildlife Federation, Octopuses",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "octopus-and-friends-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Maleńkie woreczki koloru",
+     "body": "Każda taka komórka to woreczek z barwnikiem, otoczony mięśniami. Kiedy mięśnie ciągną, kolor się rozlewa.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mięśnie luźne: małe kropki",
+        "x": 27,
+        "y": 24
+       },
+       {
+        "text": "Mięśnie ciągną: duże plamy",
+        "x": 63,
+        "y": 46
+       }
+      ]
+     },
+     "art": "skin",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Jak rozciąganie balonika",
+     "body": "Tysiące takich komórek działają razem, trochę jak punkty na ekranie.",
+     "fields": {
+      "familiar": "Balonik z farbą w środku",
+      "concept": "Komórka z barwnikiem się otwiera",
+      "pairs": [
+       {
+        "familiar": "Mały balonik",
+        "real": "Ciemna kropeczka"
+       },
+       {
+        "familiar": "Rozciągasz go",
+        "real": "Ciągną mięśnie"
+       },
+       {
+        "familiar": "Kolor się rozlewa",
+        "real": "Jaskrawa plama"
+       }
+      ],
+      "where_it_breaks": "Balonik rozciągasz rękami. Tutaj sygnał wysyła mózg."
+     },
+     "art": "skin",
+     "source": "Smithsonian Ocean, How Octopuses and Squids Change Color",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Otwarta czy zamknięta?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego komórka z barwnikiem robi się duża?",
+      "options": [
+       "Napływa do niej nowy atrament",
+       "Rozciągają ją mięśnie",
+       "Przesuwa się na powierzchnię"
+      ],
+      "correct": 1,
+      "explanation": "Mięśnie wokół woreczka szeroko go rozciągają, więc kolor zajmuje więcej skóry."
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Trzy rodzaje komórek skóry",
+     "body": "Pod woreczkami z barwnikiem leżą komórki lustrzane. Trzeci rodzaj odbija każde światło, jakie akurat jest dookoła.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Woreczki: barwnik",
+        "x": 40,
+        "y": 26
+       },
+       {
+        "text": "Komórki lustrzane: odbijają światło",
+        "x": 60,
+        "y": 55
+       },
+       {
+        "text": "Komórki odblaskowe",
+        "x": 60,
+        "y": 82
+       }
+      ]
+     },
+     "art": "layers",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Szybkie i wolne kolory",
+     "body": "Nerwy biegną z mózgu prosto do mięśni przy woreczkach z barwnikiem.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Woreczki z barwnikiem",
+        "value": "Zmieniają się w ułamku sekundy"
+       },
+       {
+        "label": "Komórki lustrzane",
+        "value": "Potrzebują od kilku sekund do paru minut"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Kopiuje też fakturę",
+     "body": "Inne mięśnie wypychają skórę w guzki, fałdy albo kolce, żeby pasowała do skały lub wodorostów.",
+     "fields": {
+      "image_desc": "Same skin, two shapes",
+      "caption": "Ta sama skóra, dwa kształty"
+     },
+     "art": "bumps",
+     "source": "Scientific American, 3-D camouflage on octopus skin · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Coś tu się nie zgadza",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Ośmiornica ukrywa się, bo wpompowuje niebieską krew w skórę, a ta powoli zmienia kolor”. Co tu jest nie tak?",
+      "options": [
+       "Krew nie jest niebieska",
+       "Robią to mięśnie, i to szybko",
+       "Ośmiornice nie umieją się ukrywać"
+      ],
+      "correct": 1,
+      "reveal": "Krew naprawdę jest niebieska, ale kolor skóry bierze się z woreczków z barwnikiem. Mięśnie otwierają je w ułamku sekundy."
+     },
+     "art": "hide",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Kto należy do rodziny?",
+     "body": "",
+     "fields": {
+      "question": "Które z tych zwierząt to mięczak, tak jak ośmiornica?",
+      "options": [
+       "Krab",
+       "Ślimak",
+       "Ryba"
+      ],
+      "correct": 1,
+      "explanation": "Ślimaki, małże, kałamarnice i ośmiornice to mięczaki.",
+      "recall_of": "octopus-and-friends-1-01"
+     },
+     "art": null,
+     "source": "University of Hawaii, Phylum Mollusca",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "A teraz najdziwniejsze",
+     "body": "Większość zbadanych do tej pory krewnych prawdopodobnie nie rozróżnia kolorów. W oku mają tylko jeden rodzaj czujników światła.",
+     "fields": {
+      "image_desc": "One kind of light sensor",
+      "caption": "Jeden rodzaj czujników światła"
+     },
+     "art": "colourblind",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "To jak dobiera kolory?",
+     "body": "Skąd więc wie, który kolor wybrać? To bardzo dobre pytanie.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Widzi kolor i go kopiuje."
+       },
+       {
+        "label": "Fakt",
+        "value": "Prawdopodobnie w ogóle nie widzi kolorów, a i tak świetnie się ukrywa."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Widzenie kolorów",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego kamuflaż ośmiornicy jest taką zagadką?",
+      "options": [
+       "Działa tylko w nocy",
+       "Ona sama raczej nie widzi kolorów",
+       "Zajmuje wiele godzin"
+      ],
+      "correct": 1,
+      "explanation": "Większość zbadanych krewnych najwyraźniej nie widzi kolorów, a jednak ośmiornice ukrywają się właśnie dzięki zmianie koloru."
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, jak się ukrywa",
+     "body": "Jedna miękka skóra, tysiące maleńkich mięśni.",
+     "fields": {
+      "chain": [
+       "Mięśnie otwierają woreczki z barwnikiem",
+       "Mózg steruje tymi mięśniami bezpośrednio",
+       "Komórki lustrzane odbijają światło",
+       "Wypustki skóry kopiują fakturę",
+       "A to wszystko raczej bez widzenia kolorów"
+      ]
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: myślenie ramionami",
+     "body": "Większość jej komórek nerwowych nie leży w głowie.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-3",
+   "n": 3,
+   "title": "Czy ośmiornica myśli ramionami?",
+   "hook": "Większość jej komórek nerwowych nie leży w głowie.",
+   "explain": "Około dwóch trzecich neuronów mieści się w ramionach, które same czują smak i dotyk i o wielu rzeczach same decydują.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Czy ośmiornica myśli ramionami?",
+     "body": "Gdzie więc odbywa się myślenie? W większej liczbie miejsc, niż można się spodziewać.",
+     "fields": {
+      "hook": "Większość jej komórek nerwowych nie leży w głowie."
+     },
+     "art": "nerves",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Sporo nerwów jak na mięczaka",
+     "body": "Krewna ślimaka gra w jednej lidze z futrzanymi pupilami.",
+     "fields": {
+      "value": "500",
+      "unit": "milionów komórek nerwowych",
+      "context": "czyli mniej więcej tyle co królik, a nawet pies"
+     },
+     "art": "nerves",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Gdzie są komórki nerwowe",
+     "body": "Dwie trzecie jej komórek nerwowych mieści się w ramionach. Reszta jest gdzie indziej, między innymi w mózgu.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mózg",
+        "x": 50,
+        "y": 20
+       },
+       {
+        "text": "Ramiona: dwie trzecie",
+        "x": 22,
+        "y": 78
+       }
+      ]
+     },
+     "art": "nerves",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Jak szefowa z dobrym zespołem",
+     "body": "Mózg mówi, czego chce. Jak to zrobić, w dużej mierze wymyśla samo ramię.",
+     "fields": {
+      "familiar": "Firma",
+      "concept": "Jak porusza się ośmiornica",
+      "pairs": [
+       {
+        "familiar": "Szefowa",
+        "real": "Mózg"
+       },
+       {
+        "familiar": "Osiem zespołów",
+        "real": "Osiem ramion"
+       },
+       {
+        "familiar": "„Przynieście mi tego kraba”",
+        "real": "Jeden krótki sygnał"
+       }
+      ],
+      "where_it_breaks": "Zespół może odmówić. Ramię wykonuje ruchy, które ma wbudowane."
+     },
+     "art": "octopus",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Policz komórki",
+     "body": "",
+     "fields": {
+      "question": "Jaka część komórek nerwowych ośmiornicy mieści się w ramionach?",
+      "options": [
+       "Jedna dziesiąta",
+       "Jedna trzecia",
+       "Dwie trzecie"
+      ],
+      "correct": 2,
+      "explanation": "Dwie trzecie leżą w pniach nerwowych ośmiu ramion."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Jak po coś sięga",
+     "body": "Mózg nie musi planować każdego zgięcia. Ramię samo wie, jak się wyprostować.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Mózg",
+        "text": "Ustala kierunek i prędkość"
+       },
+       {
+        "label": "Sygnał",
+        "text": "Do ramienia idzie jedno polecenie"
+       },
+       {
+        "label": "Fala",
+        "text": "Mięśnie napinają się po kolei wzdłuż ramienia"
+       },
+       {
+        "label": "Chwyt",
+        "text": "Przyssawki dotykają i trzymają"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Język w każdej przyssawce",
+     "body": "Miliony czujników, głównie na brzegach przyssawek, wyczuwają fakturę i smak wszystkiego, czego dotknie ramię.",
+     "fields": {
+      "value": "300",
+      "unit": "przyssawek na ramię, mniej więcej",
+      "context": "każda i trzyma, i smakuje"
+     },
+     "art": "sucker",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Smakowanie dotykiem",
+     "body": "Komórki w przyssawkach reagują na niektóre substancje, które nie rozpuszczają się w wodzie. Dzięki temu ramię czuje smak przez dotyk.",
+     "fields": {
+      "image_desc": "Touch it, taste it",
+      "caption": "Dotyka i już czuje smak"
+     },
+     "art": "sucker",
+     "source": "Science News, How octopuses 'taste' things by touching",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zostań ramieniem ośmiornicy",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Ramię ośmiornicy czuje i dotyk, i smak. Wypróbuj sam dotyk, używając jednej ręki.",
+      "steps": [
+       "Zamknij oczy",
+       "Poproś kogoś o podanie ci trzech małych, bezpiecznych przedmiotów",
+       "Rozpoznaj każdy samym dotykiem"
+      ],
+      "check_in": "Ośmiornica poczułaby jeszcze ich smak."
+     },
+     "art": "sucker",
+     "source": "Science News, How octopuses 'taste' things by touching",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Woreczki z kolorem",
+     "body": "",
+     "fields": {
+      "question": "Co otwiera woreczki z barwnikiem w skórze ośmiornicy?",
+      "options": [
+       "Krew",
+       "Mięśnie",
+       "Światło słoneczne"
+      ],
+      "correct": 1,
+      "explanation": "Maleńkie mięśnie wokół każdego woreczka, połączone nerwami prosto z mózgiem.",
+      "recall_of": "octopus-and-friends-2-03"
+     },
+     "art": null,
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Ramię samo na świecie",
+     "body": "Odcięte ramię jeszcze przez wiele godzin się rusza i reaguje. Potrafi nawet zdecydować, jak mocno chwycić.",
+     "fields": {
+      "value": "Kilka",
+      "unit": "godzin",
+      "context": "tyle żyje odcięte ramię"
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Przyssawki omijają własną skórę",
+     "body": "W badaniach przyssawki odciętego ramienia ani razu nie chwyciły niczego, co było pokryte skórą ośmiornicy. Jakaś substancja w skórze blokuje chwyt.",
+     "fields": {
+      "image_desc": "Not this one",
+      "caption": "Tego nie łapiemy"
+     },
+     "art": "octopus",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Rękawiczka ze skóry",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Badacze pokrywają przedmiot skórą ośmiornicy i podają go odciętemu ramieniu. Co robią przyssawki?",
+      "options": [
+       "Chwytają mocniej",
+       "Zostawiają go w spokoju",
+       "Zmieniają jego kolor"
+      ],
+      "correct": 1,
+      "reveal": "Zostawiają go w spokoju. Sama skóra niesie sygnał: tego nie trzymaj."
+     },
+     "art": "arm",
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Dziewięć mózgów?",
+     "body": "Ramiona same sterują wieloma rutynowymi ruchami. Mózg głównie je uruchamia.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Ośmiornica ma dziewięć mózgów: jeden w głowie i po jednym w każdym ramieniu."
+       },
+       {
+        "label": "Fakt",
+        "value": "Ma jeden mózg i mnóstwo komórek nerwowych w ramionach."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Kto tu rządzi?",
+     "body": "",
+     "fields": {
+      "question": "Mózg chce kraba. Co wysyła do ramienia?",
+      "options": [
+       "Plan każdego zgięcia",
+       "Jedno krótkie polecenie",
+       "Zupełnie nic"
+      ],
+      "correct": 1,
+      "explanation": "Jedno polecenie wywołuje falę napięcia mięśni, która dalej sama biegnie wzdłuż ramienia."
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, jak myśli",
+     "body": "Tutaj myślenie to gra zespołowa.",
+     "fields": {
+      "chain": [
+       "Pół miliarda komórek nerwowych",
+       "Dwie trzecie z nich w ramionach",
+       "Mózg mówi co, ramię wie jak",
+       "Przyssawki czują dotyk i smak",
+       "Skóra ośmiornicy powstrzymuje przyssawki"
+      ]
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: polowanie i ucieczka",
+     "body": "Przeciśnie się przez szparę niewiele szerszą od własnego dzioba.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-4",
+   "n": 4,
+   "title": "Jak poluje i ucieka?",
+   "hook": "Przeciśnie się przez szparę niewiele szerszą od własnego dzioba.",
+   "explain": "Przyssawki, dziób i jad pomagają zdobyć ofiarę, a strumień wody, atrament i miękkie ciało pomagają uciec.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Jak poluje i ucieka?",
+     "body": "Miękkie ciało łatwo zjeść. Dlatego ośmiornica ma cały zestaw sztuczek.",
+     "fields": {
+      "hook": "Przeciśnie się przez szparę niewiele szerszą od własnego dzioba."
+     },
+     "art": "squeeze",
+     "source": "US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Dom w szczelinie",
+     "body": "Ośmiornice spędzają mnóstwo czasu w kryjówkach: małych dziurach w skale lub rafie. Żyją przeważnie samotnie.",
+     "fields": {
+      "image_desc": "Small, dark and safe",
+      "caption": "Ciasno, ciemno i bezpiecznie"
+     },
+     "art": "den",
+     "source": "National Wildlife Federation, Octopuses",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Co na obiad?",
+     "body": "Ośmiornica zwyczajna rusza na łowy o zmierzchu. Nawet twarda skorupa może jej nie powstrzymać, o czym zaraz się przekonasz.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "W skorupie",
+        "value": "Kraby, małże i ślimaki"
+       },
+       {
+        "label": "Bez skorupy",
+        "value": "Ryby"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Common octopus · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Jak otworzyć małża",
+     "body": "Wiercenie może trwać godzinami. Ale gdy otwór jest gotowy, obiad jest niemal od razu.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Chwyt",
+        "text": "Przyssawki mocno trzymają muszlę"
+       },
+       {
+        "label": "Wiercenie",
+        "text": "Drąży otwór, a ślina rozpuszcza muszlę"
+       },
+       {
+        "label": "Przebicie",
+        "text": "Zwierzę w środku ginie niemal od razu"
+       },
+       {
+        "label": "Jedzenie",
+        "text": "Dziób tnie je na kęsy"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "beak",
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Twarde muszle",
+     "body": "",
+     "fields": {
+      "question": "Jak ośmiornica może dostać się przez grubą muszlę?",
+      "options": [
+       "Rozbija ją o skałę",
+       "Wierci w niej otwór",
+       "Czeka, aż sama się otworzy"
+      ],
+      "correct": 1,
+      "explanation": "Wierci, a ślina pomaga rozpuścić muszlę."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Czy ośmiornice są groźne?",
+     "body": "Ten jad jest przeznaczony dla krabów i innych ofiar, nie dla ciebie.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Tylko nieliczne ośmiornice są jadowite."
+       },
+       {
+        "label": "Fakt",
+        "value": "Wszystkie są jadowite, ale wiadomo tylko o niebieskopierścieniowych, że zabijały ludzi."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Mała, jaskrawa, zabójcza",
+     "body": "Jad tej ośmiornicy z niebieskimi liniami paraliżuje. Jaskrawe wzory to ostrzeżenie: nie dotykać.",
+     "fields": {
+      "value": "4.5",
+      "unit": "centymetrów",
+      "context": "taką długość podaje muzeum"
+     },
+     "art": "bluering",
+     "source": "Australian Museum, Blue-lined Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Smakowanie",
+     "body": "",
+     "fields": {
+      "question": "Skąd ramię wie, że w ciemnej szczelinie trafiło na jedzenie?",
+      "options": [
+       "Przyssawki czują smak",
+       "Oczy to widzą",
+       "Dziób czuje zapach"
+      ],
+      "correct": 0,
+      "explanation": "Komórki w przyssawkach czują dotyk i smak jednocześnie.",
+      "recall_of": "octopus-and-friends-3-07"
+     },
+     "art": null,
+     "source": "Science News, How octopuses 'taste' things by touching",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Sztuczka pierwsza: odrzut",
+     "body": "Silne mięśnie wyciskają wodę z ciała przez rurkę. Ten strumień wypycha ośmiornicę w drugą stronę.",
+     "fields": {
+      "image_desc": "Water out, octopus away",
+      "caption": "Woda w jedną stronę, ośmiornica w drugą"
+     },
+     "art": "jet",
+     "source": "Smithsonian Ocean, Cephalopods · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Jak wypuszczony balonik",
+     "body": "Popchnij coś w jedną stronę, a polecisz w drugą.",
+     "fields": {
+      "familiar": "Niezawiązany balonik",
+      "concept": "Jak działa odrzut",
+      "pairs": [
+       {
+        "familiar": "Balonik pełen powietrza",
+        "real": "Ciało pełne wody"
+       },
+       {
+        "familiar": "Powietrze ucieka",
+        "real": "Woda tryska na zewnątrz"
+       },
+       {
+        "familiar": "Balonik odlatuje",
+        "real": "Ośmiornica śmiga dalej"
+       }
+      ],
+      "where_it_breaks": "W baloniku ściska rozciągnięta guma. U ośmiornicy robią to silne mięśnie."
+     },
+     "art": "jet",
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Sztuczka druga: atrament",
+     "body": "Z worka czernidłowego wystrzela ciemna chmura. Atrament też drażni, więc napastnik nie tylko gorzej widzi.",
+     "fields": {
+      "image_desc": "A cloud, and it's gone",
+      "caption": "Chmura i już jej nie ma"
+     },
+     "art": "ink",
+     "source": "Smithsonian Ocean, Cephalopods",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Sztuczka trzecia: przeciskanie",
+     "body": "Jej ciało jest prawie całe miękkie, więc przechodzi przez wąskie szpary.",
+     "fields": {
+      "from": "Lekcja 1: brak kości, jeden dziób",
+      "then": "Żadnych kości, za to twardy dziób.",
+      "now": "Jeśli szpara jest odrobinę większa od dzioba, przejdzie przez nią całe zwierzę."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses · US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "octopus-and-friends-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Najmniejsza szpara",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wyobraź sobie ośmiornicę z dziobem szerokości monety. Przez którą szparę się przeciśnie?",
+      "options": [
+       "Tylko przez taką jak jej głowa",
+       "Przez trochę szerszą niż moneta",
+       "Przez żadną, jest za duża"
+      ],
+      "correct": 1,
+      "reveal": "Dziób jest twardy, a prawie cała reszta ciała miękka. Granicę wyznacza więc dziób."
+     },
+     "art": "jar",
+     "source": "National Wildlife Federation, Octopuses · US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "sea",
+     "title": "Kamuflaż działa w obie strony",
+     "body": "Pomaga przeżyć i pomaga się najeść.",
+     "fields": {
+      "from": "Lekcja 2: skóra, która się zmienia",
+      "then": "Kolor i wypustki kopiują dno morza.",
+      "now": "Ta sama skóra potrafi ukryć ją też przed ofiarą."
+     },
+     "art": null,
+     "source": "Scientific American, 3-D camouflage on octopus skin · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "octopus-and-friends-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co wyznacza granicę?",
+     "body": "",
+     "fields": {
+      "question": "Od czego zależy, przez jak małą szparę przejdzie ośmiornica?",
+      "options": [
+       "Od głowy",
+       "Od dzioba",
+       "Od najdłuższego ramienia"
+      ],
+      "correct": 1,
+      "explanation": "Prawie całe ciało jest miękkie. Dziób jest twardy."
+     },
+     "art": null,
+     "source": "US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "Już znasz jej sztuczki",
+     "body": "Miękka nie znaczy bezbronna.",
+     "fields": {
+      "chain": [
+       "Przyssawki trzymają, dziób i jad kończą",
+       "Wierci otwory w twardych muszlach",
+       "Porusza się dzięki strumieniowi wody",
+       "Atrament zasłania widok napastnikowi",
+       "Miękkie ciało przechodzi przez wąskie szpary"
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sea",
+     "title": "Dalej: krótkie życie",
+     "body": "Tyle talentów i tak mało czasu, żeby ich użyć.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-5",
+   "n": 5,
+   "title": "Dlaczego żyje tak krótko?",
+   "hook": "Bystre zwierzę, które ma bardzo mało czasu.",
+   "explain": "Ośmiornice rozmnażają się raz. Matka pilnuje jaj, nic nie je i umiera.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Dlaczego żyje tak krótko?",
+     "body": "Ośmiornica zwyczajna ma rok, może dwa. Koniec jest wpisany w jej ciało.",
+     "fields": {
+      "hook": "Bystre zwierzę, które ma bardzo mało czasu."
+     },
+     "art": "hourglass",
+     "source": "Wikipedia, Common octopus",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Dwa lata to już starość",
+     "body": "Niektóre gatunki nie dożywają nawet pół roku. Nawet ośmiornica olbrzymia żyje tylko cztery albo pięć lat.",
+     "fields": {
+      "value": "1–2",
+      "unit": "lata",
+      "context": "tyle żyje ośmiornica zwyczajna"
+     },
+     "art": "hourglass",
+     "source": "US National Park Service, Giant Pacific Octopus · Wikipedia, Common octopus · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Jedna szansa na potomstwo",
+     "body": "Większość ośmiornic rozmnaża się tylko w jednym okresie życia. Potem umierają.",
+     "fields": {
+      "image_desc": "Once, and only once",
+      "caption": "Raz i nigdy więcej"
+     },
+     "art": "octopus",
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Wyjątkowe ramię samca",
+     "body": "To jedno ramię jest zbudowane inaczej. Przekazuje małe pakieciki z plemnikami.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Siedem ramion",
+        "value": "Do chodzenia, trzymania i smakowania"
+       },
+       {
+        "label": "Jedno ramię",
+        "value": "Przekazuje też plemniki samicy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Ile razy?",
+     "body": "",
+     "fields": {
+      "question": "Ile razy w życiu rozmnaża się typowa ośmiornica?",
+      "options": [
+       "Każdej wiosny",
+       "Raz w życiu",
+       "Co miesiąc"
+      ],
+      "correct": 1,
+      "explanation": "Jeden okres rozrodu, a potem życie się kończy."
+     },
+     "art": null,
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Pół miliona maleńkich jaj",
+     "body": "Tyle potrafi złożyć ośmiornica zwyczajna. Potem zostaje przy nich.",
+     "fields": {
+      "value": "500,000",
+      "unit": "jaj",
+      "context": "składa naraz ośmiornica zwyczajna"
+     },
+     "art": "eggs",
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Co robi matka",
+     "body": "U większości gatunków z płytkich wód może to trwać od jednego do trzech miesięcy. Gdy młode się wykluwają, matka już nie żyje albo umiera.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Składa",
+        "text": "Składa jaja"
+       },
+       {
+        "label": "Pilnuje",
+        "text": "Zostaje przy nich i ich broni"
+       },
+       {
+        "label": "Wachluje",
+        "text": "Porusza wodą, żeby jaja były czyste"
+       },
+       {
+        "label": "Nie je",
+        "text": "Przestaje jeść"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "eggs",
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE · Smithsonian Ocean, Cephalopods · University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Bezpieczne miejsce",
+     "body": "",
+     "fields": {
+      "question": "Gdzie ośmiornice spędzają dużo czasu?",
+      "options": [
+       "Na otwartej wodzie",
+       "W małych kryjówkach",
+       "Na plaży"
+      ],
+      "correct": 1,
+      "explanation": "Mieszkają w dziurach i szczelinach skał lub rafy, najczęściej samotnie.",
+      "recall_of": "octopus-and-friends-4-01"
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Najdłuższe czekanie",
+     "body": "Pewna głębinowa ośmiornica u wybrzeży Kalifornii pilnowała jaj przez prawie cztery i pół roku. Żadne inne znane zwierzę nie opiekuje się jajami tak długo.",
+     "fields": {
+      "value": "53",
+      "unit": "miesiące",
+      "context": "na tej samej skale, z tymi samymi jajami"
+     },
+     "art": "deep",
+     "source": "National Geographic, Octopus cares for her eggs for 53 months · Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Dwoje bardzo cierpliwych rodziców",
+     "body": "Woda ma tam około 3 °C. Bezruch w takim zimnie pomógł jej tyle wytrzymać.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Pingwin cesarski",
+        "value": "Około 2 miesięcy z jajem"
+       },
+       {
+        "label": "Ośmiornica głębinowa",
+        "value": "53 miesiące z jajami"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Geographic, Octopus cares for her eggs for 53 months · Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Czy coś jadła?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Była przy jajach przez 53 miesiące. Czy mogła przez cały ten czas nic nie zjeść?",
+      "options": [
+       "Nie, to niemożliwe",
+       "Tak, to możliwe",
+       "Tylko gdyby ryby same wpływały jej do dzioba"
+      ],
+      "correct": 1,
+      "reveal": "Ani razu nie zostawiła jaj i możliwe, że przez cały czas nic nie jadła."
+     },
+     "art": "deep",
+     "source": "National Geographic, Octopus cares for her eggs for 53 months",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Przełącznik w jej ciele",
+     "body": "Dlaczego przestaje jeść? Wszystko wskazuje na narząd zwany gruczołem wzrokowym. Po rozmnażaniu zmienia się to, co wytwarza.",
+     "fields": {
+      "image_desc": "The optic gland",
+      "caption": "Gruczoł wzrokowy"
+     },
+     "art": "nerves",
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "dark",
+     "title": "Jak znaleziono ten przełącznik",
+     "body": "Matki bez gruczołu zostawiały jaja i zaczynały jeść. Wygląda więc na to, że to on odpowiada za ich koniec.",
+     "fields": {
+      "events": [
+       {
+        "date": "1977",
+        "event": "Po usunięciu gruczołu matki znów jedzą"
+       },
+       {
+        "date": "Potem",
+        "event": "Żyją o kilka miesięcy dłużej"
+       },
+       {
+        "date": "Dziś",
+        "event": "Badacze sprawdzają, co wytwarza gruczoł"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Gruczoł",
+     "body": "",
+     "fields": {
+      "question": "Co się działo po usunięciu gruczołu wzrokowego?",
+      "options": [
+       "Matki jadły i żyły dłużej",
+       "Młode od razu się wykluwały",
+       "Nic się nie zmieniało"
+      ],
+      "correct": 0,
+      "explanation": "Zostawiały jaja, znów jadły i żyły o kilka miesięcy dłużej."
+     },
+     "art": null,
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, dlaczego żyje krótko",
+     "body": "Jedno życie, jedna próba, a czasem pół miliona jaj.",
+     "fields": {
+      "chain": [
+       "Rozmnaża się tylko raz",
+       "Matka pilnuje jaj",
+       "Przestaje jeść",
+       "Odpowiada za to chyba pewien gruczoł",
+       "Młode zaczynają życie same"
+      ]
+     },
+     "art": null,
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE · University of Chicago News, What causes the octopus death spiral? · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: kałamarnice i olbrzymy",
+     "body": "W dole, w ciemności, coś ma oczy wielkie jak piłka nożna.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-6",
+   "n": 6,
+   "title": "Czym różnią się kałamarnice?",
+   "hook": "Tam w dole oczy bywają wielkie jak piłka nożna.",
+   "explain": "Kałamarnice to szybcy łowcy z dwiema dodatkowymi mackami, a kałamarnica kolosalna jest najcięższym zwierzęciem bez kręgosłupa.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Czym różnią się kałamarnice?",
+     "body": "Krewne ośmiornicy, stworzone do szybkiego pływania i polowania. Niektóre są naprawdę ogromne.",
+     "fields": {
+      "hook": "Tam w dole oczy bywają wielkie jak piłka nożna."
+     },
+     "art": "squid",
+     "source": "Te Papa, Colossal squid exhibition",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Policz ramiona",
+     "body": "Dwie macki są dużo dłuższe od ramion i można je wciągnąć z powrotem.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Ośmiornica",
+        "value": "Osiem ramion"
+       },
+       {
+        "label": "Kałamarnica",
+        "value": "Osiem ramion i dwie długie macki"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus · Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Jedna chodzi, druga pływa",
+     "body": "Kałamarnice to aktywni łowcy i szybcy pływacy. Ośmiornica dużo czasu spędza w kryjówce.",
+     "fields": {
+      "image_desc": "Relatives, two lives",
+      "caption": "Krewne, a żyją zupełnie inaczej"
+     },
+     "art": "versus",
+     "source": "National Wildlife Federation, Octopuses · Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Budowa kałamarnicy",
+     "body": "Na zewnątrz nie ma muszli. W środku została po niej tylko cienka płytka, zwana piórem.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Płetwy",
+        "x": 28,
+        "y": 22
+       },
+       {
+        "text": "Ciało z piórem w środku",
+        "x": 66,
+        "y": 36
+       },
+       {
+        "text": "Osiem ramion",
+        "x": 50,
+        "y": 72
+       },
+       {
+        "text": "Dwie długie macki",
+        "x": 80,
+        "y": 86
+       }
+      ]
+     },
+     "art": "squid",
+     "source": "Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Niektóre kałamarnice latają",
+     "body": "Wyskakują z morza na strumieniu wody i szybują. To ten sam odrzut, którego używa ośmiornica.",
+     "fields": {
+      "value": "50",
+      "unit": "metrów",
+      "context": "tyle najwyżej szybują w powietrzu"
+     },
+     "art": "jet",
+     "source": "Wikipedia, Octopus · Wikipedia, Squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Znajdź kałamarnicę",
+     "body": "",
+     "fields": {
+      "question": "Widzisz osiem ramion i dwie dużo dłuższe macki. Co to jest?",
+      "options": [
+       "Ośmiornica",
+       "Kałamarnica",
+       "Łodzik"
+      ],
+      "correct": 1,
+      "explanation": "Ośmiornice mają osiem ramion i nie mają długich macek."
+     },
+     "art": null,
+     "source": "Wikipedia, Squid",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "W ciemność",
+     "body": "Kałamarnice olbrzymie żyją prawdopodobnie na głębokości od około 300 do 1000 metrów. Pierwsze zdjęcia żywej w jej naturalnym środowisku powstały dopiero w 2004 roku.",
+     "fields": {
+      "image_desc": "Where giants live",
+      "caption": "Tu mieszkają olbrzymy"
+     },
+     "art": "deep",
+     "source": "Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Kałamarnica olbrzymia",
+     "body": "Na tyle szacuje się największe samice. Bez długich macek mają najwyżej około 5 metrów.",
+     "fields": {
+      "value": "13",
+      "unit": "metrów",
+      "context": "z rozciągniętymi mackami"
+     },
+     "art": "giant",
+     "source": "Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dwudziestometrowe potwory?",
+     "body": "Macki można rozciągnąć jak gumkę. Pewnie stąd wzięły się opowieści o olbrzymach.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Kałamarnice olbrzymie dorastają do 20 metrów albo i więcej."
+       },
+       {
+        "label": "Fakt",
+        "value": "Nauka nie udokumentowała żadnego takiego zwierzęcia."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Krótkie życie",
+     "body": "",
+     "fields": {
+      "question": "Co dzieje się z większością ośmiornic po rozmnażaniu?",
+      "options": [
+       "Za rok rozmnażają się znowu",
+       "Umierają",
+       "Przenoszą się głębiej"
+      ],
+      "correct": 1,
+      "explanation": "Rozmnażają się raz, a potem ich życie się kończy.",
+      "recall_of": "octopus-and-friends-5-02"
+     },
+     "art": null,
+     "source": "Robison, Seibel & Drazen 2014, PLOS ONE",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Najdłuższa czy najcięższa?",
+     "body": "Kałamarnica kolosalna to najcięższe znane zwierzę bez kręgosłupa. Żyje w morzach wokół Antarktydy.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Kałamarnica olbrzymia",
+        "value": "Dłuższa: do około 13 metrów"
+       },
+       {
+        "label": "Kałamarnica kolosalna",
+        "value": "Cięższa: co najmniej 495 kilogramów"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Te Papa, Colossal squid exhibition · Wikipedia, Colossal squid · Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Oko jak piłka nożna",
+     "body": "Kałamarnica kolosalna ma największe oczy ze wszystkich znanych zwierząt. Pomagają jej wypatrzyć ofiarę w głębinach.",
+     "fields": {
+      "value": "27",
+      "unit": "centymetrów",
+      "context": "średnicy ma jedno oko"
+     },
+     "art": "bigeye",
+     "source": "Te Papa, Colossal squid exhibition · Wikipedia, Colossal squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Zgadnij, ile waży",
+     "body": "",
+     "fields": {
+      "question": "Ile waży kałamarnica kolosalna z muzeum Te Papa w Nowej Zelandii?",
+      "min": 50,
+      "max": 1000,
+      "answer": 495,
+      "unit": "kilogramów",
+      "explanation": "495 kilogramów. Złowił ją kuter rybacki na Oceanie Południowym w 2007 roku."
+     },
+     "art": null,
+     "source": "Te Papa, How big is the colossal squid? · Wikipedia, Colossal squid",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "forest",
+     "title": "Wreszcie nagrana",
+     "body": "Najcięższego bezkręgowca na Ziemi po raz pierwszy sfilmowano w jego środowisku dopiero w marcu 2025 roku.",
+     "fields": {
+      "events": [
+       {
+        "date": "2004",
+        "event": "Zdjęcia żywej kałamarnicy olbrzymiej w głębinach"
+       },
+       {
+        "date": "2007",
+        "event": "Rybacy łowią kałamarnicę kolosalną o wadze 495 kilogramów"
+       },
+       {
+        "date": "2025",
+        "event": "Film z żywą kałamarnicą kolosalną w głębinach"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Te Papa, Colossal squid exhibition · Wikipedia, Colossal squid · Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "octopus-and-friends-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwie wielkie",
+     "body": "",
+     "fields": {
+      "question": "Które z tych zwierząt jest najcięższe?",
+      "options": [
+       "Kałamarnica olbrzymia",
+       "Ośmiornica olbrzymia",
+       "Kałamarnica kolosalna"
+      ],
+      "correct": 2,
+      "explanation": "Kałamarnica kolosalna: co najmniej 495 kilogramów. Olbrzymia jest dłuższa, ale lżejsza."
+     },
+     "art": null,
+     "source": "Wikipedia, Colossal squid · Wikipedia, Giant squid",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już znasz kałamarnice",
+     "body": "W morzu wciąż kryją się zwierzęta, których prawie nie znamy.",
+     "fields": {
+      "chain": [
+       "Krewne ośmiornicy, ale żyją szybciej",
+       "Dwie dodatkowe długie macki",
+       "Ten sam napęd strumieniem wody",
+       "Kałamarnica olbrzymia: do około 13 metrów",
+       "Kałamarnica kolosalna: najcięższa i z największymi oczami"
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Colossal squid · Wikipedia, Giant squid · Wikipedia, Squid",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: finał",
+     "body": "Żadnych nowych faktów. Tylko ty i wszystko, co już wiesz.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "octopus-and-friends-final",
+   "n": 7,
+   "title": "Umiesz opowiedzieć o ośmiornicy?",
+   "hook": "Żadnych nowości. Tylko ty i wszystko, co już wiesz.",
+   "explain": "Użyj każdej z tych wiadomości w nowej sytuacji.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "octopus-and-friends-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "sea",
+     "title": "Umiesz opowiedzieć o ośmiornicy?",
+     "body": "Kilka pytań, parę nowych sytuacji, a na koniec cały obraz.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i wszystko, co już wiesz."
+     },
+     "art": "octopus",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "octopus-and-friends-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 1: serce",
+     "body": "",
+     "fields": {
+      "question": "Które serce zatrzymuje się, kiedy ośmiornica płynie?",
+      "options": [
+       "Główne",
+       "Jedno ze skrzelowych",
+       "Żadne"
+      ],
+      "correct": 0,
+      "explanation": "Pływanie wymaga takiego ciśnienia, że główne serce staje. Dlatego to mało wydajny sposób podróżowania.",
+      "recall_of": "octopus-and-friends-1-06"
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Uśpiona plamka",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Blada ośmiornica ma mały kawałek skóry, w którym nie działają nerwy. Reszta zwierzęcia ciemnieje. Co najpewniej stanie się z tym kawałkiem?",
+      "options": [
+       "Też ściemnieje",
+       "Zostanie blady",
+       "Zrobi się niebieski"
+      ],
+      "correct": 1,
+      "reveal": "Bez sygnału mięśnie nie ciągną, więc woreczki z barwnikiem zostają tam małe."
+     },
+     "art": "skin",
+     "source": "Mäthger et al. 2008, Structural coloration in cephalopods, J R Soc Interface · Smithsonian Ocean, How Octopuses and Squids Change Color",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 3: kto decyduje?",
+     "body": "",
+     "fields": {
+      "question": "Ramię sięga po kraba. Czym steruje przede wszystkim mózg?",
+      "options": [
+       "Każdą przyssawką",
+       "Prędkością i kierunkiem",
+       "Niczym"
+      ],
+      "correct": 1,
+      "explanation": "Szczegółami prostowania zajmuje się samo ramię.",
+      "recall_of": "octopus-and-friends-3-05"
+     },
+     "art": null,
+     "source": "Nesher & Shomrat 2021, Frontiers for Young Minds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pokrywa akwarium",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Budujesz akwarium dla ośmiornicy. W pokrywie jest szpara. Po czym poznasz, że jest bezpieczna?",
+      "options": [
+       "Jest mniejsza od jej głowy",
+       "Jest mniejsza od jej dzioba",
+       "Jest mniejsza od jednego ramienia"
+      ],
+      "correct": 1,
+      "reveal": "Prawie całe jej ciało jest miękkie, ale dziób jest twardy. Przejdzie przez szpary tylko odrobinę większe od dzioba."
+     },
+     "art": "squeeze",
+     "source": "National Wildlife Federation, Octopuses · US National Park Service, Giant Pacific Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lekcja 3: ile w ramionach?",
+     "body": "",
+     "fields": {
+      "question": "Ile mniej więcej na każde 100 komórek nerwowych mieści się w ramionach?",
+      "min": 0,
+      "max": 100,
+      "answer": 67,
+      "unit": "na 100",
+      "explanation": "Około dwóch trzecich. Tylko jedna trzecia jest w innych częściach ciała."
+     },
+     "art": null,
+     "source": "Wikipedia, Octopus",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 5: ostatnie zadanie",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego matka ośmiornicy przestaje jeść?",
+      "options": [
+       "Nie ma jedzenia",
+       "Pewien gruczoł zmienia jej ciało",
+       "Odpada jej dziób"
+      ],
+      "correct": 1,
+      "explanation": "Po złożeniu jaj zmienia się to, co wytwarza gruczoł wzrokowy.",
+      "recall_of": "octopus-and-friends-5-11"
+     },
+     "art": null,
+     "source": "University of Chicago News, What causes the octopus death spiral?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "octopus-and-friends-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Ktoś pyta: „Czy kałamarnica to nie jest po prostu długa ośmiornica?”. Która odpowiedź jest najlepsza?",
+      "options": [
+       "Tak, różni się tylko kształtem",
+       "Nie: kałamarnica ma dwie dodatkowe długie macki i szybko pływa",
+       "Nie: kałamarnica to ryba"
+      ],
+      "correct": 1,
+      "reveal": "Obie są głowonogami, ale kałamarnica ma osiem ramion i dwie macki, pióro w środku i prowadzi życie szybkiego pływaka."
+     },
+     "art": "versus",
+     "source": "Wikipedia, Squid",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "octopus-and-friends-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Cała ośmiornica w pięciu krokach",
+     "body": "Całkiem sporo jak na tak krótkie życie.",
+     "fields": {
+      "chain": [
+       "Miękki mięczak bez kości",
+       "Skóra, którą przemalowują mięśnie",
+       "Ramiona, które same sterują większością ruchów",
+       "Odrzut, atrament i wąskie szpary na ucieczkę",
+       "Jedna szansa na potomstwo i koniec"
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Octopuses · Robison, Seibel & Drazen 2014, PLOS ONE · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "octopus-and-friends-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "forest",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "octopus-and-friends-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każde hasło świeci się przy lekcjach, w których się pojawiło.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "octopus-and-friends-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "sea",
+     "title": "Co dalej?",
+     "body": "Ośmiornicę już znasz. W morzu jest tego więcej.",
+     "fields": {
+      "next": [
+       {
+        "title": "Wieloryby i delfiny",
+        "why": "Poznaj kaszalota, który poluje na kałamarnice olbrzymie"
+       },
+       {
+        "title": "Rekiny",
+        "why": "Kolejny łowca, o którym krąży sporo mitów"
+       },
+       {
+        "title": "Pszczoły",
+        "why": "Od jednej sprytnej samotniczki do całego ula"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "octopus": "<g class=\"bob\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+  "hide": "<path d=\"M6 150C10 112 40 96 62 104C78 74 118 72 134 100C160 90 190 112 194 150Z\" fill=\"#7C8F6B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#5E7352\"><circle cx=\"40\" cy=\"128\" r=\"8\"/><circle cx=\"164\" cy=\"126\" r=\"9\"/><circle cx=\"60\" cy=\"118\" r=\"4\"/></g><path d=\"M66 150C62 118 74 88 100 88C126 88 138 118 134 150Z\" fill=\"#8FA07A\" stroke=\"#5E7352\" stroke-width=\"4\" stroke-dasharray=\"7 7\"/><g fill=\"#5E7352\"><circle cx=\"86\" cy=\"104\" r=\"4\"/><circle cx=\"116\" cy=\"106\" r=\"6\"/><circle cx=\"100\" cy=\"140\" r=\"6\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"88\" cy=\"122\" r=\"9\"/><circle cx=\"112\" cy=\"122\" r=\"9\"/></g><g fill=\"#1B2A33\"><rect x=\"82\" y=\"120\" width=\"12\" height=\"5\" rx=\"2.500\"/><rect x=\"106\" y=\"120\" width=\"12\" height=\"5\" rx=\"2.500\"/></g><path d=\"M20 70C10 50 30 40 20 20M34 78C26 58 46 46 38 26M176 84C188 62 166 50 178 28\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"9\" stroke-linecap=\"round\"/>",
+  "hearts": "<g class=\"pulse\"><path transform=\"translate(100 56) scale(1.35)\" d=\"M0 26C-40-2-24-30 0-12C24-30 40-2 0 26Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path transform=\"translate(44 112) scale(0.85)\" d=\"M0 26C-40-2-24-30 0-12C24-30 40-2 0 26Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"translate(156 112) scale(0.85)\" d=\"M0 26C-40-2-24-30 0-12C24-30 40-2 0 26Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 82L56 92M130 82L144 92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "skin": "<rect x=\"10\" y=\"14\" width=\"180\" height=\"132\" rx=\"16\" fill=\"#F7D9C2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 16V144\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><g fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"><circle cx=\"38\" cy=\"46\" r=\"6\"/><circle cx=\"70\" cy=\"60\" r=\"6\"/><circle cx=\"44\" cy=\"94\" r=\"6\"/><circle cx=\"74\" cy=\"116\" r=\"6\"/></g><g class=\"pulse\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"><circle cx=\"126\" cy=\"46\" r=\"17\"/><circle cx=\"164\" cy=\"64\" r=\"17\"/><circle cx=\"128\" cy=\"98\" r=\"17\"/><circle cx=\"164\" cy=\"116\" r=\"17\"/></g><g stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M126 24v-4M126 68v4M104 46h-1M148 46h3M128 76v-3M128 120v5M106 98h-3\"/></g>",
+  "family": "<g transform=\"translate(50 46) rotate(0) scale(0.9)\"><path d=\"M-40 22H44c8-14-4-24-10-16l-8 8H-30Z\" fill=\"#E8C08A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-8\" cy=\"-6\" r=\"27\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8-6m-15 0a15 15 0 1 1 15 15a9 9 0 1 1 8-9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 6l-4-14M44 8l4-14\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(148 46) rotate(0) scale(1)\"><path d=\"M-36 0C-30-34 30-34 36 0L8 18H-8Z\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-36 4C-30 34 30 34 36 4L8 18H-8Z\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-24V10M-18-20l10 30M18-20l-10 30\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(58 78) rotate(0) scale(0.5)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+  "beak": "<path d=\"M20 24C70 0 130 0 180 24C190 80 160 140 100 152C40 140 10 80 20 24Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"44\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"44\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"84\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"84\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"118\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"118\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"72\" r=\"36\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M76 60C84 42 116 42 124 60C124 74 110 88 100 96C98 84 88 72 76 60Z\" fill=\"#2B2B33\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 84C84 98 116 98 120 84L108 90L100 82L92 90Z\" fill=\"#45454F\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "blueblood": "<g class=\"bob\"><path d=\"M66 14C40 54 28 72 28 94a38 38 0 0 0 76 0C104 72 92 54 66 14Z\" fill=\"#3F83C4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 96a20 20 0 0 0 16 20\" fill=\"none\" stroke=\"#BFE0F5\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"66\" y=\"102\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"26\" fill=\"#fff\">Cu</text><path d=\"M152 52C136 78 128 90 128 104a24 24 0 0 0 48 0C176 90 168 78 152 52Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140 108a13 13 0 0 0 11 12\" fill=\"none\" stroke=\"#F0A79A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "layers": "<rect x=\"14\" y=\"16\" width=\"172\" height=\"128\" rx=\"12\" fill=\"#F7D9C2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"42\" r=\"13\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"42\" r=\"9\" fill=\"#F0A81E\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"42\" r=\"14\" fill=\"#5A2A20\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"146\" cy=\"42\" r=\"10\" fill=\"#F0A81E\" stroke=\"#1B2A33\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"42\" r=\"8\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"3\"/><path d=\"M14 66H186\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M160 78l18 6v10l-18-6Z\" fill=\"#8FD8E0\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 104H186\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"104\" width=\"172\" height=\"40\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"34\" cy=\"118\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"60\" cy=\"130\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"90\" cy=\"116\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"120\" cy=\"130\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"150\" cy=\"118\" r=\"3\" fill=\"#C9C3B4\"/><circle cx=\"172\" cy=\"130\" r=\"3\" fill=\"#C9C3B4\"/><g class=\"up\"><path d=\"M96 2v24M88 18l8 9 8-9\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bumps": "<path d=\"M10 118H92V70C84 50 20 50 10 70Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 118H190V74l-6-16-8 10-6-20-10 16-6-24-10 22-8-14-8 18-10-8Z\" fill=\"#A8602F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"50\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">gładka</text><text x=\"150\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">kolczasta</text><path d=\"M20 74q30-14 58-6\" fill=\"none\" stroke=\"#FFB38F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "colourblind": "<path d=\"M8 78C40 28 116 28 148 78C116 128 40 128 8 78Z\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"78\" cy=\"78\" r=\"34\" fill=\"#E5A93A\" stroke=\"#1B2A33\" stroke-width=\"4\"/><rect x=\"52\" y=\"70\" width=\"52\" height=\"16\" rx=\"8\" fill=\"#1B2A33\"/><rect x=\"158\" y=\"24\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"52\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"80\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#8A8A8A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"108\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#6E6E6E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/>",
+  "nerves": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F6B79A\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F6B79A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F6B79A\"/><g fill=\"#EFA07E\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g><g fill=\"none\" stroke=\"#2C5AA0\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M92 82C68 110 38 92 18 100M95 90C70 116 44 116 32 140M97 94C78 122 66 126 66 146M99 96C98 120 97 132 98 148M108 82C132 110 162 92 182 100M105 90C130 116 156 116 168 140M103 94C122 122 134 126 134 146M101 96C102 120 103 132 102 148\"/></g><ellipse cx=\"100\" cy=\"54\" rx=\"15\" ry=\"9\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "arm": "<path d=\"M4 122C60 132 96 104 110 70C122 40 156 22 178 44C194 64 176 90 158 78C150 70 160 60 166 64C150 52 138 66 132 84C116 126 66 160 4 154Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"140\" r=\"10\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"136\" r=\"10\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"75\" cy=\"125\" r=\"9\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"108\" r=\"8\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"111\" cy=\"88\" r=\"7\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"123\" cy=\"68\" r=\"6\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"139\" cy=\"52\" r=\"5\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "sucker": "<circle cx=\"76\" cy=\"82\" r=\"58\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"76\" cy=\"82\" r=\"42\" fill=\"#FFD9BF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M94 82L112 82\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 82L40 82\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 100L76 118\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 64L76 46\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M89 95L101 107\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M63 95L51 107\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M89 69L101 57\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M63 69L51 57\" fill=\"none\" stroke=\"#C94F24\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"82\" r=\"14\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><circle cx=\"158\" cy=\"46\" r=\"8\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"176\" cy=\"74\" r=\"6\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"154\" cy=\"96\" r=\"7\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"178\" cy=\"112\" r=\"8\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\"/></g>",
+  "jar": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"112\" rx=\"16\" fill=\"#D8EEF3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g transform=\"translate(64 66) rotate(0) scale(0.36)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><rect x=\"56\" y=\"10\" width=\"88\" height=\"22\" rx=\"6\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M70 12v18M86 12v18M102 12v18M118 12v18M132 12v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 90C170 86 176 50 158 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M138 90C170 86 176 50 158 28\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 56v50\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "crab": "<g transform=\"translate(100 92) rotate(0) scale(1.9)\"><path d=\"M-26 6l-14 8M-24 12l-10 12M26 6l14 8M24 12l10 12M-22-6C-38-10-40-26-30-30M22-6C38-10 40-26 30-30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-36-38a10 10 0 1 1 6 16l4-9ZM36-38a10 10 0 1 0-6 16l-4-9Z\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"4\" rx=\"28\" ry=\"17\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8-12v-8M8-12v-8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-8\" cy=\"-22\" r=\"4\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"8\" cy=\"-22\" r=\"4\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "jet": "<g transform=\"translate(94 58) rotate(0) scale(1)\"><path d=\"M-6-4C30-22 52-14 78-24M-4 2C32-6 54 4 82-4M-4 8C30 10 54 20 80 16M-6 14C26 28 46 34 72 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-6-4C30-22 52-14 78-24M-4 2C32-6 54 4 82-4M-4 8C30 10 54 20 80 16M-6 14C26 28 46 34 72 34\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M6-24C-30-40-74-26-76 6C-74 36-30 46 6 32Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-6\" r=\"10\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12.0\" y=\"-8.2\" width=\"12.0\" height=\"4.5\" rx=\"2.0\" fill=\"#1B2A33\"/><path d=\"M-2 28l16 16-10 8-16-20Z\" fill=\"#C94F24\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"glide\" fill=\"none\" stroke=\"#7CC4D8\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M118 116h30M126 128h44M116 140h26\"/></g>",
+  "ink": "<g transform=\"translate(4 20) rotate(0) scale(0.62)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><g class=\"pulse\"><path d=\"M128 40C118 20 146 8 158 24C176 14 196 32 184 50C200 66 188 90 170 86C164 104 138 102 134 86C114 88 106 66 120 56C118 48 122 42 128 40Z\" fill=\"#2B2B40\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M136 50q10-10 18 0t18-2M134 70q12 8 24 0\" fill=\"none\" stroke=\"#5D5D7A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 116c8 8-4 14 4 22M166 110c8 8-4 14 4 22\" fill=\"none\" stroke=\"#2B2B40\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bluering": "<g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F2C24E\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F2C24E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F2C24E\"/><g fill=\"#E0A52E\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g><circle cx=\"82\" cy=\"32\" r=\"8\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"114\" cy=\"28\" r=\"9\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"98\" cy=\"48\" r=\"6\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"128\" cy=\"56\" r=\"5\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"74\" cy=\"54\" r=\"5\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"40\" cy=\"96\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"160\" cy=\"96\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"62\" cy=\"122\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/><circle cx=\"138\" cy=\"122\" r=\"4\" fill=\"none\" stroke=\"#1E63C9\" stroke-width=\"4.5\"/>",
+  "squeeze": "<rect x=\"86\" y=\"4\" width=\"28\" height=\"152\" rx=\"4\" fill=\"#9AA3A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"84\" y=\"66\" width=\"32\" height=\"26\" fill=\"#1B2A33\"/><g transform=\"translate(-4 32) rotate(0) scale(0.5)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><path d=\"M60 84C84 70 112 76 134 78C160 80 166 104 148 106M60 92C84 84 112 84 136 92C158 104 150 128 134 122\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 84C84 70 112 76 134 78C160 80 166 104 148 106M60 92C84 84 112 84 136 92C158 104 150 128 134 122\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "den": "<path d=\"M6 150C6 70 56 26 104 26C156 26 194 74 194 150Z\" fill=\"#8C7B6B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 150C46 104 70 80 100 80C130 80 154 104 154 150Z\" fill=\"#2A2230\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(54 86) rotate(0) scale(0.46)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><circle cx=\"54\" cy=\"66\" r=\"8\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"140\" cy=\"56\" r=\"10\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"100\" cy=\"46\" r=\"6\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"170\" cy=\"110\" r=\"7\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"28\" cy=\"118\" r=\"7\" fill=\"#75665A\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "eggs": "<path d=\"M6 12H194V34C160 40 130 28 100 36C70 42 40 28 6 36Z\" fill=\"#8C7B6B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 34V116M58 34V130M142 34V130M174 34V116\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 46v5M32 60v5M20 74v5M32 88v5M20 102v5M52 46v5M64 60v5M52 74v5M64 88v5M52 102v5M64 116v5M136 46v5M148 60v5M136 74v5M148 88v5M136 102v5M148 116v5M168 46v5M180 60v5M168 74v5M180 88v5M168 102v5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 46v5M32 60v5M20 74v5M32 88v5M20 102v5M52 46v5M64 60v5M52 74v5M64 88v5M52 102v5M64 116v5M136 46v5M148 60v5M136 74v5M148 88v5M136 102v5M148 116v5M168 46v5M180 60v5M168 74v5M180 88v5M168 102v5\" fill=\"none\" stroke=\"#FFF3DC\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(64 74) rotate(0) scale(0.38)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+  "hatch": "<ellipse cx=\"56\" cy=\"84\" rx=\"34\" ry=\"52\" fill=\"#FFF3DC\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M56 32V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"78\" r=\"6\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"66\" cy=\"78\" r=\"6\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M40 96v14M50 98v16M62 98v16M72 96v14\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(106 54) rotate(8) scale(0.42)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g></g><text x=\"148\" y=\"142\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"currentColor\">młode</text>",
+  "hourglass": "<rect x=\"46\" y=\"8\" width=\"108\" height=\"16\" rx=\"6\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"46\" y=\"136\" width=\"108\" height=\"16\" rx=\"6\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M58 24H142C142 60 110 66 110 80C110 94 142 100 142 136H58C58 100 90 94 90 80C90 66 58 60 58 24Z\" fill=\"#EAF5F7\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 44H130C124 62 104 66 100 78C96 66 76 62 70 44Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 134C68 112 90 112 100 100C110 112 132 112 134 134Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 78V100\" fill=\"none\" stroke=\"#F0703F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "squid": "<g class=\"bob\"><g transform=\"translate(100 56) rotate(0) scale(0.92)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#E88AA0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#E88AA0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#E88AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g></g>",
+  "versus": "<g transform=\"translate(-4 34) rotate(0) scale(0.52)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g><path d=\"M102 16V146\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(152 60) rotate(0) scale(0.74)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#E88AA0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#E88AA0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#E88AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g>",
+  "giant": "<g transform=\"translate(52 118) rotate(-90) scale(0.92)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#C9485B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#C9485B\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#9C3243\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#9C3243\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#9C3243\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#C9485B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g><g transform=\"translate(168 134) scale(.52)\"><circle cx=\"0\" cy=\"-18\" r=\"7\" fill=\"#F2C9A0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 24V-2q0-8 8-8t8 8V24Z\" fill=\"#2C5AA0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M4 148H194\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bigeye": "<circle cx=\"62\" cy=\"80\" r=\"52\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"80\" r=\"36\" fill=\"#7CC4D8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"80\" r=\"20\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"54\" cy=\"70\" r=\"6\" fill=\"#fff\"/><circle cx=\"154\" cy=\"92\" r=\"34\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 78l13 9-5 15h-16l-5-15Z\" fill=\"#1B2A33\" stroke=\"#1B2A33\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M154 78V60M167 87l18-5M162 102l10 18M146 102l-10 18M141 87l-18-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "nautilus": "<path d=\"M118 116C60 160 6 110 20 62C34 12 104 4 130 44C150 78 128 92 118 116Z\" fill=\"#FFF3DC\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#C9602B\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M34 44l22 14M58 24l12 24M88 20l-2 24M24 78l24-2M32 108l22-14\"/></g><circle cx=\"80\" cy=\"78\" r=\"9\" fill=\"#C9602B\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M118 112C146 112 148 78 132 62\" fill=\"#E8A87C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 76C160 70 170 84 188 78M136 88C160 88 170 100 188 98M132 100C152 106 160 118 178 118\" fill=\"none\" stroke=\"#E8A87C\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"92\" r=\"8\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"121.2\" y=\"90.2\" width=\"9.6\" height=\"3.6\" rx=\"1.6\" fill=\"#1B2A33\"/>",
+  "deep": "<rect x=\"20\" y=\"8\" width=\"160\" height=\"144\" rx=\"10\" fill=\"#8FD3E6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"48\" width=\"156\" height=\"36\" fill=\"#3F8FB8\"/><rect x=\"22\" y=\"84\" width=\"156\" height=\"66\" rx=\"8\" fill=\"#14304F\"/><g transform=\"translate(140 108) rotate(-70) scale(0.42)\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 34C-18 50-12 60-20 74M-6 36C-8 54-4 64-8 78M6 36C8 54 4 64 8 78M14 34C18 50 12 60 20 74\" stroke=\"#E88AA0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 34C-34 60-26 84-36 100M10 34C34 60 26 84 36 100\" stroke=\"#E88AA0\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"-37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"37\" cy=\"102\" rx=\"5\" ry=\"9\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-58C-36-40-36-16-20-8M0-58C36-40 36-16 20-8\" fill=\"#C4607A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0-60C-20-36-22 0-16 38Q0 46 16 38C22 0 20-36 0-60Z\" fill=\"#E88AA0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-13.2\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/><circle cx=\"9\" cy=\"26\" r=\"7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"4.8\" y=\"24.5\" width=\"8.4\" height=\"3.1\" rx=\"1.4\" fill=\"#1B2A33\"/></g><path d=\"M40 22h20l6 10H34ZM48 22V12\" fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"64\" y=\"72\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#fff\">200 m</text><text x=\"66\" y=\"112\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"14\" fill=\"#fff\">1 000 m</text><g class=\"flick\" fill=\"#B8F28A\"><circle cx=\"50\" cy=\"132\" r=\"3\"/><circle cx=\"90\" cy=\"138\" r=\"2.500\"/><circle cx=\"76\" cy=\"126\" r=\"2\"/></g>"
+ }
+}

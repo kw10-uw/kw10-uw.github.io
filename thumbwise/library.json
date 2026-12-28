@@ -4,43 +4,71 @@
       "id": "work",
       "title": "My work",
       "tagline": "Go deeper into what you're building",
-      "art": "laptop"
+      "art": "laptop",
+      "pl": {
+        "title": "Moja praca",
+        "tagline": "Głębiej w to, nad czym pracujesz"
+      }
     },
     {
       "id": "food-science",
       "title": "Food science",
       "tagline": "The chemistry in your kitchen",
-      "art": "loaf"
+      "art": "loaf",
+      "pl": {
+        "title": "Nauka o jedzeniu",
+        "tagline": "Chemia w twojej kuchni"
+      }
     },
     {
       "id": "how-things-work",
       "title": "How things work",
       "tagline": "The machines around you, opened up",
-      "art": "gears"
+      "art": "gears",
+      "pl": {
+        "title": "Jak to działa",
+        "tagline": "Zajrzyj do środka maszyn wokół ciebie"
+      }
     },
     {
       "id": "space",
       "title": "Space",
       "tagline": "Scale, light and the far away",
-      "art": "planet"
+      "art": "planet",
+      "pl": {
+        "title": "Kosmos",
+        "tagline": "Wielkie skale, światło i to, co najdalej"
+      }
     },
     {
       "id": "history",
       "title": "History",
       "tagline": "The events that shaped today",
-      "art": "scroll"
+      "art": "scroll",
+      "pl": {
+        "title": "Historia",
+        "tagline": "Wydarzenia, które ukształtowały dzisiejszy świat"
+      }
     },
     {
       "id": "countries",
       "title": "Geography",
       "tagline": "Get to know a country before you go",
-      "art": "globe"
+      "art": "globe",
+      "pl": {
+        "title": "Geografia",
+        "tagline": "Poznaj kraj, zanim pojedziesz"
+      }
     },
     {
       "id": "animals",
       "title": "Animals",
       "tagline": "Superpowers, minds and everyday animals",
-      "art": "paw"
+      "art": "paw",
+      "pl": {
+        "title": "Zwierzęta",
+        "tagline": "Supermoce, umysły i zwierzęta z sąsiedztwa"
+      }
     }
   ],
   "paths": [
@@ -148,7 +176,12 @@
       "checked": true,
       "updated": "2026-12-28",
       "art": "octopus",
-      "svg": "<g class=\"bob\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>"
+      "svg": "<g class=\"bob\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>",
+      "pl": {
+        "title": "Ośmiornice",
+        "subtitle": "Osiem ramion, trzy serca, jedno krótkie życie",
+        "svg": "<g class=\"bob\"><g fill=\"none\" stroke-linecap=\"round\"><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M72 84C48 96 30 84 14 92C0 100 6 118 20 112M78 92C58 112 38 108 26 124C18 138 32 150 42 140M86 98C74 118 62 122 60 138C60 150 72 154 78 146M94 100C92 118 90 132 92 150M128 84C152 96 170 84 186 92C200 100 194 118 180 112M122 92C142 112 162 108 174 124C182 138 168 150 158 140M114 98C126 118 138 122 140 138C140 150 128 154 122 146M106 100C108 118 110 132 108 150\" stroke=\"#F0703F\" stroke-width=\"10\"/></g><path d=\"M100 8C64 8 54 40 62 64C66 78 62 88 70 98Q100 112 130 98C138 88 134 78 138 64C146 40 136 8 100 8Z\" fill=\"#F0703F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M73 96Q100 107 127 96L122 104Q100 112 78 104Z\" fill=\"#F0703F\"/><g fill=\"#C94F24\"><circle cx=\"84\" cy=\"30\" r=\"6\"/><circle cx=\"104\" cy=\"22\" r=\"4\"/><circle cx=\"118\" cy=\"38\" r=\"7\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/></g><g fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"82\" cy=\"72\" r=\"12\"/><circle cx=\"118\" cy=\"72\" r=\"12\"/></g><g fill=\"#1B2A33\"><rect x=\"75\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/><rect x=\"111\" y=\"69\" width=\"14\" height=\"6\" rx=\"3\"/></g></g>"
+      }
     },
     {
       "id": "solar-system",

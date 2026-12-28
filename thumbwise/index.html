@@ -19,6 +19,9 @@
 @font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-opsz-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-ext-wght-italic.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-wght-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fraunces Display";font-weight:400;font-display:swap;src:url(fonts/fraunces-display-pl.woff2) format("woff2");unicode-range:U+0100-02BA}
+@font-face{font-family:"Fraunces Display";font-weight:400;font-display:swap;src:url(fonts/fraunces-display-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2191,U+2193,U+2212}
+/* Caprasimo has no Polish letters, so Polish headings use the heaviest cut of Fraunces. */
 @font-face{font-family:"Caprasimo";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/caprasimo-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Caprasimo";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/caprasimo-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Anton";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -500,6 +503,7 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 #tabs{position:absolute;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:repeat(3,1fr);background:#FFFBF2F5;border-top:2px solid #1E1B3A1F;padding:4px 10px calc(4px + env(safe-area-inset-bottom,0px));backdrop-filter:blur(8px);color:#1E1B3A}
 #tabs button{border:0;background:none;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:600;color:#1E1B3AB8;border-radius:14px}
 #tabs button[aria-current]{color:#1E1B3A;font-weight:800}
+#tabs button b{font-weight:inherit}
 #tabs button span{display:grid;place-items:center;width:54px;height:28px;border-radius:14px;transition:background .2s}
 #tabs button[aria-current] span{background:#FF7A1A}
 .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
@@ -560,6 +564,7 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .tl-b b{display:block;font-size:16px;font-weight:600;line-height:1.25}.now .tl-b b{font-weight:800}
 .tl-b small{font-size:13px;opacity:.78}.tl-b em{font-style:normal;font-size:13px;font-weight:700;opacity:.8}
 
+html[lang=pl] #phone,html[lang=pl] #journey{--display:"Fraunces Display",Georgia,serif}
 /* me */
 .print{background:#16163F;color:#F7F7FB;border-radius:26px;padding:20px 16px 18px;display:flex;flex-direction:column;gap:12px}
 .print h1{font-family:var(--display);font-weight:400;font-size:27px;line-height:1.12;margin:0;text-wrap:balance}
@@ -586,6 +591,9 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .box summary span,.box .row span{margin-left:auto;font-weight:500;font-size:14px;color:#1E1B3AC0}
 .box .in{padding:2px 14px 14px;display:flex;flex-direction:column;gap:10px;font-size:14.5px;line-height:1.4}
 .box .in ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}.box .in li small{display:block;font-size:13px;color:#1E1B3AC0}
+.box .row.lang{cursor:default}.box .row.lang span{display:flex;background:#1E1B3A12;border-radius:12px;padding:3px}
+.lang button{border:0;background:none;min-height:38px;padding:0 14px;border-radius:9px;font-size:15px;font-weight:600;color:#1E1B3A}.lang button[aria-pressed=true]{background:#1E1B3A;color:#fff;font-weight:700}
+.entag{display:inline-block;vertical-align:middle;margin-left:7px;padding:1px 6px;border:1.5px solid currentColor;border-radius:6px;font:700 11px/1.35 var(--body);font-style:normal;letter-spacing:.03em;opacity:.8}
 .ghost{min-height:44px;font-size:14.5px}.small-note{font-size:13px}
 @media (prefers-reduced-motion:reduce){.home-in,#journey.open,.fb.up,.opt.ok,.opt.bad,.rg.draw{animation:none!important}}
 @media (max-height:700px){.inner{padding-top:calc(62px + env(safe-area-inset-top,0px));padding-bottom:12px;gap:9px}.hero .hart{height:80px}}
@@ -594,9 +602,9 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 <div id="phone">
   <div id="home" class="view home-bg"></div>
   <nav id="tabs" aria-label="Main">
-    <button type="button" data-tab="today"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg></span>Today</button>
-    <button type="button" data-tab="library"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h4v15H4zM10 4.5h4v15h-4zM16.3 5.6l3.6-.9 3 14-3.7 1z" transform="translate(-1.4 0)"/></svg></span>Library</button>
-    <button type="button" data-tab="me"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19v-7a7 7 0 0 1 14 0v5M8.7 20v-8a3.3 3.3 0 0 1 6.6 0v8M12 12v8.5"/></svg></span>Me</button>
+    <button type="button" data-tab="today"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg></span><b>Today</b></button>
+    <button type="button" data-tab="library"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h4v15H4zM10 4.5h4v15h-4zM16.3 5.6l3.6-.9 3 14-3.7 1z" transform="translate(-1.4 0)"/></svg></span><b>Library</b></button>
+    <button type="button" data-tab="me"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19v-7a7 7 0 0 1 14 0v5M8.7 20v-8a3.3 3.3 0 0 1 6.6 0v8M12 12v8.5"/></svg></span><b>Me</b></button>
   </nav>
   <div id="journey" class="view" hidden>
     <div class="jhead">
@@ -613,6 +621,221 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 </div>
 
 <script>
+/* ================= languages =================
+   Every built-in text is written in English in the code and goes through tr(); PL holds the Polish.
+   Paths come translated as paths/<id>.pl.json. Progress is shared: ids are the same in both. */
+const LKEY="thumbwise-lang";
+let LANG="en";
+try{LANG=localStorage.getItem(LKEY)||(!localStorage.getItem("thumbwise-fermentation-v1")&&/^pl\b/i.test(navigator.language||"")?"pl":"en");}catch(e){}
+const PL={
+"Today":"Dziś",
+"Library":"Biblioteka",
+"Me":"Ja",
+"Main":"Menu",
+"Progress can't be saved here":"Tu nie da się zapisać postępów",
+"Source:":"Źródło:",
+"Draft · facts not checked yet":"Szkic · fakty jeszcze niesprawdzone",
+"Spotted in the wild · scanner app (future)":"Znalezione w terenie · skaner (w przyszłości)",
+"Final":"Finał",
+"One lesson":"Jedna lekcja",
+"Lesson {0}":"Lekcja {0}",
+"Lesson {0} of {1}":"Lekcja {0} z {1}",
+"3 chapters":"3 rozdziały",
+"Swipe up to start":"Przesuń w górę, żeby zacząć",
+"Here's a number":"Jedna liczba",
+"Big number":"Ważna liczba",
+"Myth or fact?":"Mit czy fakt?",
+"Myth":"Mit",
+"Fact":"Fakt",
+"Side by side":"Porównanie",
+"Fig.":"Rys.",
+"Analogy":"Porównaj to sobie",
+"Think of":"Wyobraź sobie",
+"In reality":"Naprawdę",
+"is like":"to jak",
+"Next match → {0} of {1}":"Następna para → {0} z {1}",
+"Where the analogy breaks":"Gdzie to porównanie zawodzi",
+"Step by step":"Krok po kroku",
+"Timeline":"Oś czasu",
+"From an earlier lesson":"Z wcześniejszej lekcji",
+"Now":"Teraz",
+"Recall":"Powtórka",
+"Quick check":"Szybkie pytanie",
+"Guess the number":"Zgadnij liczbę",
+"Your guess":"Twój typ",
+"Lock in my guess":"Zatwierdź",
+"Predict":"Przewidź",
+"Spot the mistake":"Znajdź błąd",
+"Try it yourself":"Zrób to w domu",
+"New situation":"Nowa sytuacja",
+"Explain it":"Wyjaśnij",
+"What would you do?":"Co zrobisz?",
+"Try it":"Spróbuj",
+"I'll try this":"Spróbuję",
+"The whole chain":"Całość po kolei",
+"Path complete":"Ścieżka ukończona",
+"Lesson {0} done":"Lekcja {0} za tobą",
+"Up next":"Dalej",
+"Start the final":"Zacznij finał",
+"Start lesson {0}":"Zacznij lekcję {0}",
+"Back to the path":"Wróć do ścieżki",
+"Mastery":"Poziom",
+"Your mastery level":"Twój poziom",
+"{0}, mapped":"{0}: mapa wiedzy",
+"You finished the path":"Koniec ścieżki",
+"Path · coming later":"Ścieżka · wkrótce",
+"Path · in the Library":"Ścieżka · już w Bibliotece",
+"On the map":"Na mapie",
+"Next":"Dalej",
+"Again":"Od nowa",
+"Country card":"Karta kraju",
+"Say it like a local":"Powiedz to jak miejscowi",
+"Say:":"Wymowa:",
+"Travel tip:":"W podróży:",
+"Do":"Warto",
+"Don't":"Lepiej nie",
+"Checked":"Sprawdzono",
+"Looked up":"Stan na",
+"Earlier":"Wcześniej",
+"Continue":"Kontynuuj",
+"You called it!":"Dobre przeczucie!",
+"Right!":"Dobrze!",
+"Not quite":"Niezupełnie",
+"Not this time":"Nie tym razem",
+"+1 remembered":"+1 zapamiętane",
+"You":"Ty",
+"Real:":"Naprawdę:",
+"Spot on!":"W punkt!",
+"Very close!":"Bardzo blisko!",
+"Close-ish":"Dość blisko",
+"Saved to your experiments ✓":"Zapisane do wypróbowania ✓",
+"Saved: we'll remind you":"Zapisane. Znajdziesz to w zakładce Ja",
+"You skipped the questions. Tap one to try it.":"Pytania zostały pominięte. Dotknij któregoś, żeby spróbować.",
+"Tap one to answer.":"Dotknij któregoś, żeby odpowiedzieć.",
+"Tap it to answer.":"Dotknij, żeby odpowiedzieć.",
+"Every question right. That's yours now.":"Wszystko dobrze. To już zostaje z tobą.",
+"Most of it stuck. Tap a red one to see why.":"Większość siedzi w głowie. Dotknij czerwonego, żeby zobaczyć dlaczego.",
+"A tricky one. Tap a red one to see why, or run the lesson again.":"Niełatwa lekcja. Dotknij czerwonego, żeby zobaczyć dlaczego, albo przejdź ją jeszcze raz.",
+"Question {0}:":"Pytanie {0}:",
+"right":"dobrze",
+"wrong":"źle",
+"not answered":"bez odpowiedzi",
+"What you can use now":"To już znasz",
+", after {0} min":" po {0} min",
+"Heard of it":"Coś o tym wiem",
+"You finished lessons in the path":"Pierwsze lekcje za tobą",
+"Understand it":"Rozumiem to",
+"{0}+ lessons and 60% of quizzes right":"Co najmniej {0} lekcje i 60% dobrych odpowiedzi",
+"Can explain it":"Umiem to wyjaśnić",
+"All lessons, 60%+ overall, and 5 right in the final":"Wszystkie lekcje, co najmniej 60% dobrych odpowiedzi i 5 w finale",
+"You got {0}% of your answers right, and {1} of {2} in the final.":"Dobre odpowiedzi: {0}%, a w finale {1} z {2}.",
+"Slide {0} of {1}: {2}":"Slajd {0} z {1}: {2}",
+"Put Thumbwise on your Home Screen":"Dodaj Thumbwise do ekranu głównego",
+"Opens full screen and works offline.":"Otwiera się na pełnym ekranie i działa bez internetu.",
+"Install app":"Zainstaluj",
+"Tap Share, then \"Add to Home Screen\". Do it before you start: the app keeps its own progress, separate from this browser tab.":"Dotknij Udostępnij, a potem „Do ekranu początkowego”. Zrób to na początku: aplikacja zapisuje postępy osobno, niezależnie od tej karty przeglądarki.",
+"Back up progress":"Kopia postępów",
+"Progress is saved on this device. Save a copy now and then, or use one to move to a new phone.":"Postępy są zapisane na tym urządzeniu. Od czasu do czasu zapisz kopię. Przyda się też przy zmianie telefonu.",
+"Save a copy":"Zapisz kopię",
+"Restore a copy":"Wczytaj kopię",
+"Couldn't save the copy":"Nie udało się zapisać kopii",
+"Progress restored":"Postępy przywrócone",
+"That file isn't a Thumbwise backup":"To nie jest kopia z Thumbwise",
+"You have the latest version":"Masz najnowszą wersję",
+"Update is on its way. Try in a minute.":"Aktualizacja jest w drodze. Spróbuj za minutę.",
+"Couldn't check. Are you online?":"Nie udało się sprawdzić. Masz internet?",
+"Notes copied":"Notatki skopiowane",
+"That path didn't load. Try again.":"Ta ścieżka się nie wczytała. Spróbuj jeszcze raz.",
+"Path progress erased":"Postępy usunięte",
+"Thumbwise is up to date":"Thumbwise jest aktualny",
+"Note saved":"Notatka zapisana",
+"Note removed":"Notatka usunięta",
+"Check for updates":"Sprawdź aktualizacje",
+"Version":"Wersja",
+"Note on this slide":"Notatka do tego slajdu",
+"Boring? Confusing? Loved it? Anything goes.":"Nudne? Niejasne? Świetne? Pisz, co chcesz.",
+"Cancel":"Anuluj",
+"Save note":"Zapisz",
+"Add a note about this slide":"Dodaj notatkę do tego slajdu",
+"Slides. Swipe up or press the down arrow for the next slide.":"Slajdy. Przesuń w górę albo naciśnij strzałkę w dół, żeby przejść dalej.",
+"In English for now":"Na razie po angielsku",
+"Start something new":"Zacznij coś nowego",
+"Start here":"Zacznij tutaj",
+"{0} of {1} lessons done":"Lekcje: {0} z {1}",
+"Start":"Zacznij",
+"{0} min left":"zostało {0} min",
+"See the path":"Zobacz ścieżkę",
+"Still up?":"Jeszcze nie śpisz?",
+"Good morning":"Dzień dobry",
+"Good afternoon":"Dzień dobry",
+"Good evening":"Dobry wieczór",
+"What do you want to learn today?":"Czego chcesz się dziś dowiedzieć?",
+"Fresh topics":"Nowe tematy",
+"That's every question for today.":"To wszystkie pytania na dziś.",
+"New ones come back tomorrow.":"Kolejne wrócą jutro.",
+"Do you still know this?":"Pamiętasz to jeszcze?",
+"Still there!":"Wciąż to wiesz!",
+"It slipped":"Uciekło",
+"You'll see this one again tomorrow.":"To pytanie wróci jutro.",
+"Another one":"Następne",
+"Coming later":"Wkrótce",
+"Great":"Świetnie",
+"Strong":"Mocno",
+"Getting there":"Coraz lepiej",
+"Just started":"Początek",
+"and":"i",
+"slide":"slajd",
+"Your thumbprint.":"Twój odcisk palca.",
+"An empty thumbprint":"Pusty odcisk palca",
+"You're great at {0}":"Świetnie ci idzie: {0}",
+"You're strong at {0}":"Twoja mocna strona: {0}",
+"{0} is taking shape":"Nabiera kształtu: {0}",
+"Your thumbprint starts here":"Tu zaczyna się twój odcisk palca",
+"{0} is worth another look: {1} of {2} right.":"Warto wrócić do działu {0}. Dobre odpowiedzi: {1} z {2}.",
+"Every right answer fills in a ridge.":"Każda dobra odpowiedź wypełnia kolejną linię.",
+"Each topic is a ridge. Answer questions right and it fills in, until the print is yours alone.":"Każdy dział to jedna linia. Dobre odpowiedzi ją wypełniają, aż odcisk będzie tylko twój.",
+"{0} of {1} questions right":"dobre odpowiedzi: {0} z {1}",
+"lessons done: {0}":"lekcje: {0}",
+"Not started yet:":"Jeszcze przed tobą:",
+"Last 7 days":"Ostatnie 7 dni",
+"Learned on {0} of the last 7 days":"Nauka: {0} z ostatnich 7 dni",
+"Saved":"Zapisane",
+"Things to try":"Do wypróbowania",
+"Tap \"I'll try this\" on a Try it slide and it lands here.":"Dotknij „Spróbuję” na slajdzie z zadaniem, a trafi tutaj.",
+"Notes":"Notatki",
+"Copy all notes":"Skopiuj notatki",
+"Tap the pencil on any slide to leave a note.":"Dotknij ołówka na dowolnym slajdzie, żeby dodać notatkę.",
+"Settings":"Ustawienia",
+"Language":"Język",
+"Thumbwise notes":"Notatki z Thumbwise",
+"fact-checked":"fakty sprawdzone",
+"draft":"szkic",
+"{0} of {1} done":"gotowe: {0} z {1}",
+"<b>No work paths yet.</b> In any Claude Code session, type <code>/thumbwise-learn</code>. Claude picks the topics behind what you're working on, researches them and builds a path here.":"<b>Nie ma tu jeszcze ścieżek.</b> W dowolnej sesji Claude Code wpisz <code>/thumbwise-learn</code>. Claude wybierze tematy związane z twoją pracą, zbierze źródła i zbuduje tu ścieżkę.",
+"<b>Nothing here yet.</b> Paths for {0} are coming.":"<b>Jeszcze nic tu nie ma.</b> Ścieżki w dziale {0} są w drodze.",
+"{0} of {1} answers right":"dobre odpowiedzi: {0} z {1}",
+"You finished it":"Ścieżka za tobą",
+"You've heard of it":"Coś już o tym wiesz",
+"You understand it":"Rozumiesz to",
+"You can explain it":"Umiesz to wyjaśnić",
+"Run a lesson again to raise your level. Questions also come back in Today.":"Powtórz lekcję, żeby podnieść poziom. Pytania wracają też w zakładce Dziś.",
+"That's the top level. Questions still come back in Today, so it stays with you.":"To najwyższy poziom. Pytania nadal wracają w zakładce Dziś, żeby nic nie uciekło.",
+"{0} of {1} right":"dobrze: {0} z {1}",
+"These lessons are still drafts.":"Te lekcje to jeszcze szkice.",
+"Slides marked \"Draft\" haven't been fact-checked yet.":"Slajdy z napisem „Szkic” czekają na sprawdzenie faktów.",
+"Reset this path":"Wyzeruj tę ścieżkę",
+"Erase progress, answers and notes for this path?":"Usunąć postępy, odpowiedzi i notatki z tej ścieżki?",
+"Erase":"Usuń",
+"Keep":"Zostaw",
+"The library didn't load. Reload the page to try again.":"Biblioteka się nie wczytała. Odśwież stronę, żeby spróbować jeszcze raz."};
+const FORMS={lesson:["lesson","lessons","lekcja","lekcje","lekcji"],path:["path","paths","ścieżka","ścieżki","ścieżek"],slide:["slide","slides","slajd","slajdy","slajdów"],right:["right answer","right answers","dobra odpowiedź","dobre odpowiedzi","dobrych odpowiedzi"],minute:["minute well spent","minutes well spent","dobrze spędzona minuta","dobrze spędzone minuty","dobrze spędzonych minut"],left:["question left","questions left","pytanie zostało","pytania zostały","pytań zostało"],draft:["lesson is still a draft.","lessons are still drafts.","lekcja to jeszcze szkic.","lekcje to jeszcze szkice.","lekcji to jeszcze szkice."]};
+/* The word alone, in the form that fits the number. */
+const plur=(n,k)=>{const w=FORMS[k];if(LANG!=="pl")return w[n===1?0:1];const a=n%10,b=n%100;return w[n===1?2:a>1&&a<5&&!(b>11&&b<15)?3:4];};
+const tr=(t,...a)=>{const x=LANG==="pl"&&PL[t]?PL[t].replace(/(^|[ („])([aiouwz]) /gi,"$1$2\u00a0"):t;return a.length?x.replace(/\{(\d)\}/g,(_,i)=>a[i]):x;};
+/* 1,234.5 in English is 1 234,5 in Polish. Only touches plain numbers. */
+const num=v=>{const t=String(v??"");return LANG==="pl"&&/^[~+−-]?[\d.,]+$/.test(t)?t.replace(/,/g,"\u00a0").replace(".",","):t;};
+const LOC=()=>LANG==="pl"?"pl-PL":"en-GB";
+
 /* ================= art library (viewBox 200x160) ================= */
 const C={crust:"#D9893A",crumb:"#F2C27B",tom:"#E8442E",basil:"#3E9B5F",blue:"#4C5FD5",butter:"#FFC94A",cream:"#FFF6E4",glass:"#CFEAF3",grape:"#6B3FA0",wine:"#8E1F3B",green:"#7DB84A",grey:"#B9AFA6"};
 const st='stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"';
@@ -739,7 +962,8 @@ quilt:()=>svg(`${["#B21F33","#E3B23C","#1F5F7A","#4F9A6B","#C9772B","#8CC7DB","#
 });
 ART.espresso="#2A1810";
 /* A path can bring its own drawings (path.art), named by key like the shared ones. */
-const art=(k)=>!k?"":D&&D.art&&D.art[k]?svg(D.art[k]):ART[k]?ART[k]():"";
+const ARTPL={MILK:"MLEKO",ACID:"KWAS"};
+const art=(k)=>{const a=!k?"":D&&D.art&&D.art[k]?svg(D.art[k]):ART[k]?ART[k]():"";return LANG==="pl"?a.replace(/>(MILK|ACID)</g,(_,w)=>`>${ARTPL[w]}<`):a;};
 const flagImg=c=>`<img class="flagimg" src="flags/${encodeURIComponent(c)}.svg" alt="">`;
 
 /* ================= data + state ================= */
@@ -750,7 +974,7 @@ for(const k of ["an","rec","days","prog"])S[k]=S[k]||{}; /* rec: recall answers,
 const dayKey=(d=new Date())=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const logDay=k=>{const d=S.days[dayKey()]=S.days[dayKey()]||{};d[k]=(d[k]||0)+1;};
 let saveWarned=false;
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){if(!saveWarned){saveWarned=true;setTimeout(()=>toast("Progress can't be saved here"),0);}}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){if(!saveWarned){saveWarned=true;setTimeout(()=>toast(tr("Progress can't be saved here")),0);}}};
 const cap=t=>t?t[0].toUpperCase()+t.slice(1):t;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const isQuiz=x=>["choice_quiz","guess_number"].includes(x.template)||(x.template==="try_it"&&!!x.fields.options);
@@ -764,64 +988,66 @@ function confetti(x,y){const cols=[C.tom,C.basil,C.blue,C.butter];for(let i=0;i<
 
 /* ================= slide templates ================= */
 const LES=()=>D.lessons;
-const srcLine=s=>s.checked&&s.source?`<div class="src">Source: ${esc(s.source)}</div>`:s.checked?"":`<div class="src draft">Draft · facts not checked yet</div>`;
-const scanBox=s=>s.scan?`<div class="scan"><small>Spotted in the wild · scanner app (future)</small>${esc(s.scan)}</div>`:"";
+const srcLine=s=>s.checked&&s.source?`<div class="src">${tr("Source:")} ${esc(s.source)}</div>`:s.checked?"":`<div class="src draft">${tr("Draft · facts not checked yet")}</div>`;
+const scanBox=s=>s.scan?`<div class="scan"><small>${tr("Spotted in the wild · scanner app (future)")}</small>${esc(s.scan)}</div>`:"";
 const optsHTML=(s,opts)=>`<div class="opts">${opts.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><i>${"ABCD"[i]}</i><span>${esc(o)}</span></button>`).join("")}</div><div class="rv"></div>`;
 
 const T={
-series_cover(s,L){const N=LES().filter(l=>!l.final).length,n=L.final?"Final":N<2?"One lesson":`Lesson ${L.n} of ${N}`;const m=Math.round(L.slides.length*15/60);
-  return `<div class="inner cover"><span class="chip qz">${n} · ${esc(D.title)}</span><h1 class="cover-title">${esc(s.title)}</h1><p class="cover-hook">${esc(s.fields.hook)}</p><p class="body">${esc(s.body)}</p><div class="artbox">${art(s.art)}</div><div class="metas"><span>${L.slides.length} slides</span><span>~${m} min</span><span>3 chapters</span></div><div class="swipe"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>Swipe up to start</div></div>`;},
+series_cover(s,L){const N=LES().filter(l=>!l.final).length,n=L.final?tr("Final"):N<2?tr("One lesson"):tr("Lesson {0} of {1}",L.n,N);const m=Math.round(L.slides.length*15/60);
+  return `<div class="inner cover"><span class="chip qz">${n} · ${esc(D.title)}</span><h1 class="cover-title">${esc(s.title)}</h1><p class="cover-hook">${esc(s.fields.hook)}</p><p class="body">${esc(s.body)}</p><div class="artbox">${art(s.art)}</div><div class="metas"><span>${L.slides.length} ${plur(L.slides.length,"slide")}</span><span>~${m} min</span><span>${tr("3 chapters")}</span></div><div class="swipe"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>${tr("Swipe up to start")}</div></div>`;},
 big_number(s){const f=s.fields;
-  return `<div class="inner"><div class="eyebrow">${s.role==="hook"?"Here's a number":"Big number"}</div>${s.art?`<div class="flexart">${art(s.art)}</div>`:""}<div class="bign"><b data-count="${esc(f.value)}">${esc(f.value)}</b><span>${esc(f.unit)}</span></div><div class="ctx">${esc(f.context)}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr(s.role==="hook"?"Here's a number":"Big number")}</div>${s.art?`<div class="flexart">${art(s.art)}</div>`:""}<div class="bign"><b data-count="${esc(f.value)}">${esc(num(f.value))}</b><span>${esc(f.unit)}</span></div><div class="ctx">${esc(f.context)}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
 picture(s){return `<div class="inner"><h2 class="t">${esc(s.title)}</h2><div class="polaroid"><div class="ph">${art(s.art)}</div><div class="cap">${esc(s.fields.caption||"")}</div></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
 compare(s){const f=s.fields,r=f.rows||[];
-  if(f.mode==="myth_vs_fact")return `<div class="inner"><div class="eyebrow">Myth or fact?</div><h2 class="t">${esc(s.title)}</h2><div class="myth"><div class="mcard m"><span class="stamp">Myth</span>${esc(r[0].value)}</div><div class="mcard f"><span class="stamp">Fact</span>${esc(r[1].value)}</div></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;
-  return `<div class="inner"><div class="eyebrow">Side by side</div><h2 class="t">${esc(s.title)}</h2><div class="vs"><div class="side a"><div class="lab">${esc(r[0].label)}</div><div class="val">${esc(r[0].value)}</div></div><div class="side b"><div class="lab">${esc(r[1].label)}</div><div class="val">${esc(r[1].value)}</div></div><span class="ball">vs</span></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
+  if(f.mode==="myth_vs_fact")return `<div class="inner"><div class="eyebrow">${tr("Myth or fact?")}</div><h2 class="t">${esc(s.title)}</h2><div class="myth"><div class="mcard m"><span class="stamp">${tr("Myth")}</span>${esc(r[0].value)}</div><div class="mcard f"><span class="stamp">${tr("Fact")}</span>${esc(r[1].value)}</div></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;
+  return `<div class="inner"><div class="eyebrow">${tr("Side by side")}</div><h2 class="t">${esc(s.title)}</h2><div class="vs"><div class="side a"><div class="lab">${esc(r[0].label)}</div><div class="val">${esc(r[0].value)}</div></div><div class="side b"><div class="lab">${esc(r[1].label)}</div><div class="val">${esc(r[1].value)}</div></div><span class="ball">vs</span></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
 diagram(s){const L=s.fields.labels||[];const P=[[14,18],[78,14],[80,70],[16,72]];
-  return `<div class="inner"><div class="eyebrow">Fig. ${s.order}</div><h2 class="t">${esc(s.title)}</h2><div class="diag">${art(s.art)}${L.map((l,i)=>`<span class="pin" style="left:${+(l.x??P[i%4][0])}%;top:${+(l.y??P[i%4][1])}%">${i+1}</span>`).join("")}</div><ul class="labels">${L.map((l,i)=>`<li><b>${i+1}</b><div>${esc(l.text)}</div></li>`).join("")}</ul><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr("Fig.")} ${s.order}</div><h2 class="t">${esc(s.title)}</h2><div class="diag">${art(s.art)}${L.map((l,i)=>`<span class="pin" style="left:${+(l.x??P[i%4][0])}%;top:${+(l.y??P[i%4][1])}%">${i+1}</span>`).join("")}</div><ul class="labels">${L.map((l,i)=>`<li><b>${i+1}</b><div>${esc(l.text)}</div></li>`).join("")}</ul><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 analogy(s){const f=s.fields,P=f.pairs||[],all=!!S.an[s.id];
-  return `<div class="inner" data-an><div class="an-top"><div><div class="eyebrow">Analogy</div><h2 class="t">${esc(s.title)}</h2></div><div class="an-art">${art(s.art)}<span>${esc(f.familiar)}</span></div></div><p class="body">${esc(s.body)}</p><ol class="matches">${P.map((p,i)=>`<li class="m c${i%3}"${i&&!all?" hidden":""}><div class="fam"><small>Think of</small>${esc(p.familiar)}</div><span class="eq" aria-label="is like">=</span><div class="real"><small>In reality</small>${esc(p.real)}</div></li>`).join("")}</ol>${P.length>1&&!all?`<button class="an-next" type="button" data-an-next>Next match → 2 of ${P.length}</button>`:""}<div class="breaks"${all?"":" hidden"}><b>Where the analogy breaks</b>${esc(f.where_it_breaks)}</div>${srcLine(s)}</div>`;},
+  return `<div class="inner" data-an><div class="an-top"><div><div class="eyebrow">${tr("Analogy")}</div><h2 class="t">${esc(s.title)}</h2></div><div class="an-art">${art(s.art)}<span>${esc(f.familiar)}</span></div></div><p class="body">${esc(s.body)}</p><ol class="matches">${P.map((p,i)=>`<li class="m c${i%3}"${i&&!all?" hidden":""}><div class="fam"><small>${tr("Think of")}</small>${esc(p.familiar)}</div><span class="eq" aria-label="${tr("is like")}">=</span><div class="real"><small>${tr("In reality")}</small>${esc(p.real)}</div></li>`).join("")}</ol>${P.length>1&&!all?`<button class="an-next" type="button" data-an-next>${tr("Next match → {0} of {1}",2,P.length)}</button>`:""}<div class="breaks"${all?"":" hidden"}><b>${tr("Where the analogy breaks")}</b>${esc(f.where_it_breaks)}</div>${srcLine(s)}</div>`;},
 steps(s){const st=s.fields.steps||[];
-  return `<div class="inner"><div class="eyebrow">Step by step</div>${s.art?`<div class="flexart sm">${art(s.art)}</div>`:""}<h2 class="t">${esc(s.title)}</h2><ol class="steps">${st.map((x,i)=>`<li><span class="n">${i+1}</span><div><b>${esc(x.label)}</b><span>${esc(x.text)}</span></div></li>`).join("")}</ol><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr("Step by step")}</div>${s.art?`<div class="flexart sm">${art(s.art)}</div>`:""}<h2 class="t">${esc(s.title)}</h2><ol class="steps">${st.map((x,i)=>`<li><span class="n">${i+1}</span><div><b>${esc(x.label)}</b><span>${esc(x.text)}</span></div></li>`).join("")}</ol><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 timeline(s){const ev=s.fields.events||[];
-  return `<div class="inner"><div class="eyebrow">Timeline</div><h2 class="t">${esc(s.title)}</h2><div class="tl">${ev.map(e=>`<div class="tcard"><b>${esc(e.date)}</b><span>${esc(e.event)}</span></div>`).join("")}</div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr("Timeline")}</div><h2 class="t">${esc(s.title)}</h2><div class="tl">${ev.map(e=>`<div class="tcard"><b>${esc(e.date)}</b><span>${esc(e.event)}</span></div>`).join("")}</div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 callback(s){const f=s.fields;
-  return `<div class="inner"><span class="chip cb">From an earlier lesson</span>${s.art?`<div class="flexart sm">${art(s.art)}</div>`:""}<h2 class="t">${esc(s.title)}</h2><div class="cbwrap"><div class="cbcard then"><small>${esc(f.from)}</small>${esc(f.then)}</div><span class="cbarrow">↓</span><div class="cbcard now"><small>Now</small>${esc(f.now)}</div></div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+  return `<div class="inner"><span class="chip cb">${tr("From an earlier lesson")}</span>${s.art?`<div class="flexart sm">${art(s.art)}</div>`:""}<h2 class="t">${esc(s.title)}</h2><div class="cbwrap"><div class="cbcard then"><small>${esc(f.from)}</small>${esc(f.then)}</div><span class="cbarrow">↓</span><div class="cbcard now"><small>${tr("Now")}</small>${esc(f.now)}</div></div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 choice_quiz(s,L){const f=s.fields;const rc=s.role==="recall";
-  const lab=rc?(f.recall_of?`Recall · ${lessonOf(f.recall_of)}`:"Recall"):"Quick check";
+  const lab=rc?(f.recall_of?`${tr("Recall")} · ${lessonOf(f.recall_of)}`:tr("Recall")):tr("Quick check");
   return `<div class="inner"><span class="chip ${rc?"rc":"qz"}">${lab}</span><h2 class="t">${esc(cap(s.title.replace(/^(Quick check|From lesson \d|Lesson \d( and \d)?|Mixed recall): ?/,"")))||esc(s.title)}</h2><div class="qbox" data-quiz><p class="q">${esc(f.question)}</p>${optsHTML(s,f.options)}</div>${srcLine(s)}</div>`;},
 guess_number(s){const f=s.fields;const rc=s.role==="recall";const mid=+((f.min+f.max)/2).toFixed(f.step<1?1:0);
-  return `<div class="inner"><span class="chip ${rc?"rc":"qz"}">${rc?"Recall":"Guess the number"}</span><h2 class="t">${esc(s.title)}</h2><div class="qbox" data-guess><p class="q">${esc(f.question)}</p><div class="readout"><span class="gv">${mid}</span> <small>${esc(f.unit)}</small></div><input type="range" id="g-${s.id}" min="${f.min}" max="${f.max}" step="${f.step||1}" value="${mid}" aria-label="Your guess"><div class="rng-l"><span>${f.min}</span><span>${f.max}</span></div><button class="lock" type="button">Lock in my guess</button><div class="rv"></div></div>${srcLine(s)}</div>`;},
+  return `<div class="inner"><span class="chip ${rc?"rc":"qz"}">${tr(rc?"Recall":"Guess the number")}</span><h2 class="t">${esc(s.title)}</h2><div class="qbox" data-guess><p class="q">${esc(f.question)}</p><div class="readout"><span class="gv">${num(mid)}</span> <small>${esc(f.unit)}</small></div><input type="range" id="g-${s.id}" min="${f.min}" max="${f.max}" step="${f.step||1}" value="${mid}" aria-label="${tr("Your guess")}"><div class="rng-l"><span>${num(f.min)}</span><span>${num(f.max)}</span></div><button class="lock" type="button">${tr("Lock in my guess")}</button><div class="rv"></div></div>${srcLine(s)}</div>`;},
 try_it(s){const f=s.fields;const M={predict:"Predict",spot_the_mistake:"Spot the mistake",try_yourself:"Try it yourself",transfer:"New situation",explain:"Explain it",what_would_you_do:"What would you do?"};
   const body=f.mode==="try_yourself"
-   ?`<div class="qbox"><span class="mini-art">${art(s.art)}</span><p class="prompt">${esc(f.prompt)}</p>${f.options?`<div data-quiz>${optsHTML(s,f.options)}</div>`:""}${f.materials?`<ul class="mat">${f.materials.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>`:""}${f.steps?`<ol class="tsteps">${f.steps.map(m=>`<li>${esc(m)}</li>`).join("")}</ol>`:""}${f.check_in?`<div class="checkin">${esc(f.check_in)}</div>`:""}<button class="try-btn" type="button" data-try>I'll try this</button></div>`
+   ?`<div class="qbox"><span class="mini-art">${art(s.art)}</span><p class="prompt">${esc(f.prompt)}</p>${f.options?`<div data-quiz>${optsHTML(s,f.options)}</div>`:""}${f.materials?`<ul class="mat">${f.materials.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>`:""}${f.steps?`<ol class="tsteps">${f.steps.map(m=>`<li>${esc(m)}</li>`).join("")}</ol>`:""}${f.check_in?`<div class="checkin">${esc(f.check_in)}</div>`:""}<button class="try-btn" type="button" data-try>${tr("I'll try this")}</button></div>`
    :`<div class="qbox" data-quiz><span class="mini-art">${art(s.art)}</span><p class="prompt">${esc(f.prompt)}</p>${optsHTML(s,f.options)}</div>`;
-  return `<div class="inner"><span class="chip try">Try it · ${M[f.mode]||"Try it"}</span><h2 class="t">${esc(cap(s.title.replace(/^(Try it yourself|Spot the (mistake|problem)|New food): ?/,"")))||esc(s.title)}</h2>${body}${srcLine(s)}</div>`;},
-capstone(s){return `<div class="inner"><div class="cap-eyebrow">The whole chain</div><h2 class="t">${esc(s.title)}</h2><ol class="chain">${(s.fields.chain||[]).map(c=>`<li>${esc(c)}</li>`).join("")}</ol><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
-next_lesson(s,L){const nx=LES()[LES().indexOf(L)+1];return `<div class="inner" data-end><div class="done-stamp">${L.final?"Path complete":"Lesson "+L.n+" done"}</div><div class="score" data-score></div><div class="learned" data-learned></div>${nx?`<div class="nextcard"><small>Up next</small><b>${esc(nx.title)}</b><span class="body" style="font-size:14px">${esc(s.body||nx.hook||"")}</span></div><button class="big-btn" type="button" data-next>${nx.final?"Start the final":"Start lesson "+nx.n}</button><button class="ghost" type="button" data-home style="border-color:currentColor">Back to the path</button>`:`<button class="big-btn" type="button" data-home>Back to the path</button>`}</div>`;},
+  return `<div class="inner"><span class="chip try">${tr("Try it")} · ${tr(M[f.mode]||"Try it")}</span><h2 class="t">${esc(cap(s.title.replace(/^(Try it yourself|Spot the (mistake|problem)|New food): ?/,"")))||esc(s.title)}</h2>${body}${srcLine(s)}</div>`;},
+capstone(s){return `<div class="inner"><div class="cap-eyebrow">${tr("The whole chain")}</div><h2 class="t">${esc(s.title)}</h2><ol class="chain">${(s.fields.chain||[]).map(c=>`<li>${esc(c)}</li>`).join("")}</ol><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+next_lesson(s,L){const nx=LES()[LES().indexOf(L)+1];return `<div class="inner" data-end><div class="done-stamp">${L.final?tr("Path complete"):tr("Lesson {0} done",L.n)}</div><div class="score" data-score></div><div class="learned" data-learned></div>${nx?`<div class="nextcard"><small>${tr("Up next")}</small><b>${esc(nx.title)}</b><span class="body" style="font-size:14px">${esc(s.body||nx.hook||"")}</span></div><button class="big-btn" type="button" data-next>${nx.final?tr("Start the final"):tr("Start lesson {0}",nx.n)}</button><button class="ghost" type="button" data-home style="border-color:currentColor">${tr("Back to the path")}</button>`:`<button class="big-btn" type="button" data-home>${tr("Back to the path")}</button>`}</div>`;},
 whats_next(s,L){return T.next_lesson(s,L);},
-reward(s){return `<div class="inner" data-reward><span class="chip qz">Mastery</span><h2 class="t">Your mastery level</h2><div class="levels" data-levels></div><p class="body" data-rtext></p></div>`;},
-knowledge_map(s){return `<div class="inner" data-map><div class="eyebrow">${esc(D.title)}, mapped</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="cmap" data-nodes></div></div>`;},
-next_paths(s){return `<div class="inner"><div class="eyebrow">You finished the path</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="npaths">${(s.fields.next||[]).map(n=>`<div class="npath"><small>Path · coming later</small><b>${esc(n.title)}</b><span>${esc(n.why)}</span></div>`).join("")}</div><div class="compliment" data-total></div><button class="big-btn" type="button" data-home>Back to the path</button></div>`;},
+reward(s){return `<div class="inner" data-reward><span class="chip qz">${tr("Mastery")}</span><h2 class="t">${tr("Your mastery level")}</h2><div class="levels" data-levels></div><p class="body" data-rtext></p></div>`;},
+knowledge_map(s){return `<div class="inner" data-map><div class="eyebrow">${esc(tr("{0}, mapped",D.title))}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="cmap" data-nodes></div></div>`;},
+next_paths(s){return `<div class="inner"><div class="eyebrow">${tr("You finished the path")}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="npaths">${(s.fields.next||[]).map(n=>`<div class="npath"><small>${tr(liveTitle(n.title)?"Path · in the Library":"Path · coming later")}</small><b>${esc(n.title)}</b><span>${esc(n.why)}</span></div>`).join("")}</div><div class="compliment" data-total></div><button class="big-btn" type="button" data-home>${tr("Back to the path")}</button></div>`;},
 /* --- geography templates --- */
 map(s){const m=D.map,f=s.fields,P=f.pins||[],W=m.w,H=m.h,xy=(lon,lat)=>[(lon-m.lon0)*m.kx,(m.lat1-lat)*m.ky];
   const ranges=(f.ranges||[]).map(r=>{const q=r.pts.map(p=>xy(p[0],p[1]).map(n=>n.toFixed(1)));let o="";
     for(let i=0;i<q.length-1;i++){const[a,b]=[q[i].map(Number),q[i+1].map(Number)],n=Math.max(1,Math.round(Math.hypot(b[0]-a[0],b[1]-a[1])/13));for(let j=0;j<n;j++){const x=a[0]+(b[0]-a[0])*j/n,y=a[1]+(b[1]-a[1])*j/n;o+=`<path d="M${(x-7).toFixed(1)} ${(y+5).toFixed(1)}l7-12 7 12Z"/>`;}}return o;}).join("");
-  return `<div class="inner" data-map-t><div class="eyebrow">${esc(f.eyebrow||"On the map")}</div><h2 class="t">${esc(s.title)}</h2><div class="map" style="--ar:${W}/${H}"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${esc(m.around)}" fill="#EFE6D3" stroke="#1B2A3359" stroke-width="1"/><path d="${esc(m.country)}" fill="#F5BE3D" stroke="#1B2A33" stroke-width="2.5" stroke-linejoin="round"/><path d="${esc(m.lakes||"")}" fill="#BFDDE7" stroke="#2E86AB" stroke-width="1"/><path d="${esc(m.rivers||"")}" fill="none" stroke="#2E86AB" stroke-width="2" stroke-linecap="round"/><g fill="#8A5A2B" stroke="#1B2A33" stroke-width="1" stroke-linejoin="round">${ranges}</g>${(m.labels||[]).map(l=>{const c=xy(l.lon,l.lat);return `<text x="${c[0].toFixed(1)}" y="${c[1].toFixed(1)}" text-anchor="middle" font-family="Fraunces,serif" font-size="${l.sea?13:12}" font-weight="600" ${l.sea?'font-style="italic" fill="#1F5F7A"':'fill="#1B2A33A6"'}>${esc(l.t)}</text>`;}).join("")}</svg>${P.map((p,i)=>{const c=xy(p.lon,p.lat);return `<button class="mpin" type="button" data-pin="${i}" style="left:${(c[0]/W*100).toFixed(2)}%;top:${(c[1]/H*100).toFixed(2)}%" aria-label="${esc(p.name)}"><i>${i+1}</i></button>`;}).join("")}</div>${f.note?`<p class="mnote">${esc(f.note)}</p>`:""}<div class="mcardx" aria-live="polite"><b></b><p></p><button class="mnext" type="button">Next</button></div>${s.body?`<p class="body">${esc(s.body)}</p>`:""}${srcLine(s)}</div>`;},
+  return `<div class="inner" data-map-t><div class="eyebrow">${esc(f.eyebrow||tr("On the map"))}</div><h2 class="t">${esc(s.title)}</h2><div class="map" style="--ar:${W}/${H}"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${esc(m.around)}" fill="#EFE6D3" stroke="#1B2A3359" stroke-width="1"/><path d="${esc(m.country)}" fill="#F5BE3D" stroke="#1B2A33" stroke-width="2.5" stroke-linejoin="round"/><path d="${esc(m.lakes||"")}" fill="#BFDDE7" stroke="#2E86AB" stroke-width="1"/><path d="${esc(m.rivers||"")}" fill="none" stroke="#2E86AB" stroke-width="2" stroke-linecap="round"/><g fill="#8A5A2B" stroke="#1B2A33" stroke-width="1" stroke-linejoin="round">${ranges}</g>${(m.labels||[]).map(l=>{const c=xy(l.lon,l.lat);return `<text x="${c[0].toFixed(1)}" y="${c[1].toFixed(1)}" text-anchor="middle" font-family="Fraunces,serif" font-size="${l.sea?13:12}" font-weight="600" ${l.sea?'font-style="italic" fill="#1F5F7A"':'fill="#1B2A33A6"'}>${esc(l.t)}</text>`;}).join("")}</svg>${P.map((p,i)=>{const c=xy(p.lon,p.lat);return `<button class="mpin" type="button" data-pin="${i}" style="left:${(c[0]/W*100).toFixed(2)}%;top:${(c[1]/H*100).toFixed(2)}%" aria-label="${esc(p.name)}"><i>${i+1}</i></button>`;}).join("")}</div>${f.note?`<p class="mnote">${esc(f.note)}</p>`:""}<div class="mcardx" aria-live="polite"><b></b><p></p><button class="mnext" type="button">${tr("Next")}</button></div>${s.body?`<p class="body">${esc(s.body)}</p>`:""}${srcLine(s)}</div>`;},
 country_card(s){const f=s.fields;
-  return `<div class="inner"><div class="eyebrow">Country card</div><h2 class="t">${esc(s.title)}</h2><div class="ccard"><div class="flag${f.flag?"":" img"}" role="img" aria-label="${esc(f.flag_alt||"Flag")}">${!f.flag&&D.flag?flagImg(D.flag):""}${(f.flag||[]).map(x=>`<span style="flex:${+x.size||1};background:${/^#[0-9a-f]{6}$/i.test(x.color)?x.color:"#ccc"}"></span>`).join("")}</div><dl class="cfacts">${(f.facts||[]).map(x=>`<div><dt>${esc(x.label)}</dt><dd>${esc(x.value)}</dd></div>`).join("")}</dl></div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
-phrases(s){return `<div class="inner"><div class="eyebrow">Say it like a local</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="phr">${(s.fields.cards||[]).map(c=>`<button class="ph-c" type="button" aria-expanded="false" data-ph><b lang="${esc(s.fields.lang||"es")}">${esc(c.phrase)}</b><em>Say: ${esc(c.say)}</em><span class="mean" hidden>${esc(c.meaning)}</span></button>`).join("")}</div>${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr("Country card")}</div><h2 class="t">${esc(s.title)}</h2><div class="ccard"><div class="flag${f.flag?"":" img"}" role="img" aria-label="${esc(f.flag_alt||"Flag")}">${!f.flag&&D.flag?flagImg(D.flag):""}${(f.flag||[]).map(x=>`<span style="flex:${+x.size||1};background:${/^#[0-9a-f]{6}$/i.test(x.color)?x.color:"#ccc"}"></span>`).join("")}</div><dl class="cfacts">${(f.facts||[]).map(x=>`<div><dt>${esc(x.label)}</dt><dd>${esc(x.value)}</dd></div>`).join("")}</dl></div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+phrases(s){return `<div class="inner"><div class="eyebrow">${tr("Say it like a local")}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="phr">${(s.fields.cards||[]).map(c=>`<button class="ph-c" type="button" aria-expanded="false" data-ph><b lang="${esc(s.fields.lang||"es")}">${esc(c.phrase)}</b><em>${tr("Say:")} ${esc(c.say)}</em><span class="mean" hidden>${esc(c.meaning)}</span></button>`).join("")}</div>${srcLine(s)}</div>`;},
 travel_tip(s){const f=s.fields,li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
-  return `<div class="inner"><div class="eyebrow">Travel tip: ${esc(f.topic)}</div><h2 class="t">${esc(s.title)}</h2>${s.body?`<p class="body">${esc(s.body)}</p>`:""}<div class="tip"><div class="tipb do"><h3>Do</h3><ul>${li(f.dos)}</ul></div><div class="tipb dont"><h3>Don't</h3><ul>${li(f.donts)}</ul></div></div><div class="tipmeta"><span class="dt">${s.checked?"Checked":"Looked up"} ${esc(f.checked_on)}</span>${(f.links||[]).filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div>${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr("Travel tip:")} ${esc(f.topic)}</div><h2 class="t">${esc(s.title)}</h2>${s.body?`<p class="body">${esc(s.body)}</p>`:""}<div class="tip"><div class="tipb do"><h3>${tr("Do")}</h3><ul>${li(f.dos)}</ul></div><div class="tipb dont"><h3>${tr("Don't")}</h3><ul>${li(f.donts)}</ul></div></div><div class="tipmeta"><span class="dt">${tr(s.checked?"Checked":"Looked up")} ${esc(f.checked_on)}</span>${(f.links||[]).filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div>${srcLine(s)}</div>`;},
 };
-function lessonOf(id){const L=LES().find(l=>l.slides.some(x=>x.id===id));return L?(L.final?"Final":"Lesson "+L.n):"Earlier";}
+const lname=l=>l.final?tr("Final"):tr("Lesson {0}",l.n);
+const liveTitle=t=>LIB.paths.some(p=>p.title.toLowerCase()===String(t).toLowerCase());
+function lessonOf(id){const L=LES().find(l=>l.slides.some(x=>x.id===id));return L?lname(L):tr("Earlier");}
 
 /* ================= interactions ================= */
 const TICK='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>',CROSS='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 /* Answer panel: slides up from the bottom, so the explanation and the next step are under the thumb. */
 function feedback(sec,ok,title,text,anim){
   const f=document.createElement("div");f.className="fb"+(ok?"":" no")+(anim?" up":"");if(anim)f.setAttribute("role","status");
-  f.innerHTML=`<b>${ok?TICK:CROSS}${esc(title)}</b>${text?`<p>${esc(text)}</p>`:""}<button class="go" type="button">Continue</button>`;
+  f.innerHTML=`<b>${ok?TICK:CROSS}${esc(title)}</b>${text?`<p>${esc(text)}</p>`:""}<button class="go" type="button">${LANG==="pl"?"Dalej":"Continue"}</button>`;
   f.querySelector(".go").addEventListener("click",()=>goSlide(+sec.dataset.i+1));
   sec.appendChild(f);requestAnimationFrame(()=>{sec.style.setProperty("--fb",f.offsetHeight+"px");fitSlide(sec);});}
 function goSlide(i){const sc=$("scroller");sc.scrollTo({top:i*sc.clientHeight,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});}
@@ -830,33 +1056,36 @@ const FIT=[1.24,1.16,1.08,1,.94,.88,.83];
 function fitSlide(sec){const n=sec.querySelector(".inner");if(!n||!n.clientHeight)return;
   const max=sec.querySelector("[data-map-t],[data-guess]")?1:9;n.classList.add("measuring");sec.classList.remove("tight");
   const fits=()=>n.scrollHeight<=n.clientHeight+1&&n.scrollWidth<=n.clientWidth+1;
-  for(const k of FIT){if(k>max)continue;sec.style.setProperty("--k",k);if(fits())break;}
+  /* One very long word or number shrinks alone, not the whole slide. */
+  const cs=getComputedStyle(n),room=n.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),big=[...n.querySelectorAll("h1,h2,.bign b")];
+  const trim=()=>big.forEach(h=>{h.style.fontSize="";const w=h.tagName==="B"?h.offsetWidth:h.scrollWidth,max=h.tagName==="B"?room:h.clientWidth;if(w>max+1)h.style.fontSize=parseFloat(getComputedStyle(h).fontSize)*max/w*.99+"px";});
+  for(const k of FIT){if(k>max)continue;sec.style.setProperty("--k",k);trim();if(fits())break;}
   if(!fits())sec.classList.add("tight");
   n.classList.remove("measuring");}
 const fitAll=()=>{if(!$("journey").hidden)document.querySelectorAll(".slide").forEach(fitSlide);};
 let fitT=null;addEventListener("resize",()=>{clearTimeout(fitT);fitT=setTimeout(()=>{fitAll();if(!$("journey").hidden)$("scroller").scrollTop=curIdx*$("scroller").clientHeight;},120);});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fitAll);document.fonts.addEventListener("loadingdone",fitAll);}
 function wireSlide(sec,s,L){
   const q=sec.querySelector("[data-quiz]");
   if(q){const f=s.fields;const done=S.ans[s.id];
     const show=(i,anim,ev)=>{const ok=i===f.correct;q.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;b.classList.toggle("ok",j===f.correct);if(j===i&&!ok)b.classList.add("bad");if(j!==i&&j!==f.correct)b.classList.add("dim");});
       const txt=f.explanation||f.reveal||"";const isPredict=["predict","try_yourself","spot_the_mistake","transfer","explain","what_would_you_do"].includes(f.mode);
-      feedback(sec,ok,ok?(isPredict?"You called it!":"Right!"):(isPredict?"Not quite":"Not this time"),txt,anim);
-      if(anim&&ok){const r=ev.target.getBoundingClientRect(),p=$("phone").getBoundingClientRect();if(!L.quiet)confetti(r.left-p.left+r.width/2,r.top-p.top);if(s.role==="recall"){const pl=document.createElement("div");pl.className="plus";pl.textContent="+1 remembered";sec.appendChild(pl);setTimeout(()=>pl.remove(),1500);}}};
+      feedback(sec,ok,tr(ok?(isPredict?"You called it!":"Right!"):(isPredict?"Not quite":"Not this time")),txt,anim);
+      if(anim&&ok){const r=ev.target.getBoundingClientRect(),p=$("phone").getBoundingClientRect();if(!L.quiet)confetti(r.left-p.left+r.width/2,r.top-p.top);if(s.role==="recall"){const pl=document.createElement("div");pl.className="plus";pl.textContent=tr("+1 remembered");sec.appendChild(pl);setTimeout(()=>pl.remove(),1500);}}};
     if(done)show(done.i,false);
     q.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",ev=>{if(S.ans[s.id])return;const i=+b.dataset.i;S.ans[s.id]={i,ok:i===s.fields.correct};logDay("q");save();show(i,true,ev);}));
   }
   const mt=sec.querySelector("[data-map-t]");
   if(mt){const P=s.fields.pins||[],pins=[...mt.querySelectorAll("[data-pin]")],card=mt.querySelector(".mcardx"),nx=card.querySelector(".mnext");let at=0;
-    const go=i=>{at=i;pins.forEach((b,j)=>{b.classList.toggle("on",j===i);if(j===i)b.classList.add("seen");b.setAttribute("aria-pressed",j===i);});card.querySelector("b").textContent=(i+1)+". "+P[i].name;card.querySelector("p").textContent=P[i].text;nx.textContent=i<P.length-1?"Next":"Again";};
+    const go=i=>{at=i;pins.forEach((b,j)=>{b.classList.toggle("on",j===i);if(j===i)b.classList.add("seen");b.setAttribute("aria-pressed",j===i);});card.querySelector("b").textContent=(i+1)+". "+P[i].name;card.querySelector("p").textContent=P[i].text;nx.textContent=tr(i<P.length-1?"Next":"Again");};
     pins.forEach((b,i)=>b.addEventListener("click",()=>go(i)));nx.addEventListener("click",()=>go((at+1)%P.length));if(P.length)go(0);}
   sec.querySelectorAll("[data-ph]").forEach(b=>b.addEventListener("click",()=>{const o=b.classList.toggle("open");b.setAttribute("aria-expanded",o);b.querySelector(".mean").hidden=!o;}));
   const g=sec.querySelector("[data-guess]");
   if(g){const f=s.fields,r=g.querySelector("input"),v=g.querySelector(".gv"),dec=f.step&&f.step<1?1:0;
-    r.addEventListener("input",()=>{v.textContent=(+r.value).toFixed(dec);});
-    const show=(val,anim,ev)=>{r.value=val;r.disabled=true;v.textContent=(+val).toFixed(dec);g.querySelector(".lock").hidden=true;const span=f.max-f.min,diff=Math.abs(val-f.answer)/span,ok=diff<=.08;
+    r.addEventListener("input",()=>{v.textContent=num((+r.value).toFixed(dec));});
+    const show=(val,anim,ev)=>{r.value=val;r.disabled=true;v.textContent=num((+val).toFixed(dec));g.querySelector(".lock").hidden=true;const span=f.max-f.min,diff=Math.abs(val-f.answer)/span,ok=diff<=.08;
       const pct=x=>((x-f.min)/span*100).toFixed(1)+"%";
-      g.querySelector(".rv").innerHTML=`<div class="track"><span class="mk you" style="left:${pct(val)}">You<i></i></span><span class="mk real" style="left:${pct(f.answer)}">Real: ${f.answer}<i></i></span></div>`;feedback(sec,ok,diff<=.03?"Spot on!":ok?"Very close!":diff<=.18?"Close-ish":"Not quite",f.explanation,anim);
+      g.querySelector(".rv").innerHTML=`<div class="track"><span class="mk you" style="left:${pct(val)}">${tr("You")}<i></i></span><span class="mk real" style="left:${pct(f.answer)}">${tr("Real:")} ${num(f.answer)}<i></i></span></div>`;feedback(sec,ok,tr(diff<=.03?"Spot on!":ok?"Very close!":diff<=.18?"Close-ish":"Not quite"),f.explanation,anim);
       if(anim&&ok){const rr=ev.target.getBoundingClientRect(),p=$("phone").getBoundingClientRect();confetti(rr.left-p.left+rr.width/2,rr.top-p.top);}return ok;};
     if(S.ans[s.id])show(S.ans[s.id].v,false);
     g.querySelector(".lock").addEventListener("click",ev=>{const val=+r.value;const ok=show(val,true,ev);S.ans[s.id]={v:val,ok};logDay("q");save();});
@@ -864,11 +1093,11 @@ function wireSlide(sec,s,L){
   const an=sec.querySelector("[data-an-next]");
   if(an){an.addEventListener("click",()=>{const hid=[...sec.querySelectorAll(".m[hidden]")];const nx=hid[0];if(nx){nx.hidden=false;nx.classList.add("new");}
     const left=hid.length-1,total=sec.querySelectorAll(".m").length;
-    if(left>0){an.textContent=`Next match → ${total-left+1} of ${total}`;}else{an.remove();const b=sec.querySelector(".breaks");b.hidden=false;b.classList.add("new");S.an[s.id]=true;save();}
+    if(left>0){an.textContent=tr("Next match → {0} of {1}",total-left+1,total);}else{an.remove();const b=sec.querySelector(".breaks");b.hidden=false;b.classList.add("new");S.an[s.id]=true;save();}
     const inn=sec.querySelector(".inner");setTimeout(()=>inn.scrollTo({top:inn.scrollHeight,behavior:"smooth"}),80);});}
   const t=sec.querySelector("[data-try]");
-  if(t){const set=()=>{t.classList.add("saved");t.textContent="Saved to your experiments ✓";};if(S.tries[s.id])set();
-    t.addEventListener("click",()=>{S.tries[s.id]=!S.tries[s.id];save();if(S.tries[s.id]){set();toast("Saved: we'll remind you");}else{t.classList.remove("saved");t.textContent="I'll try this";}});}
+  if(t){const set=()=>{t.classList.add("saved");t.textContent=tr("Saved to your experiments ✓");};if(S.tries[s.id])set();
+    t.addEventListener("click",()=>{S.tries[s.id]=!S.tries[s.id];save();if(S.tries[s.id]){set();toast(tr("Saved: we'll remind you"));}else{t.classList.remove("saved");t.textContent=tr("I'll try this");}});}
   sec.querySelectorAll("[data-home]").forEach(b=>b.addEventListener("click",()=>navBack(goHome)));
   const nx=sec.querySelector("[data-next]");
   if(nx)nx.addEventListener("click",()=>{const i=LES().indexOf(L);if(LES()[i+1])openLesson(LES()[i+1].id,0);});
@@ -882,22 +1111,22 @@ function mastery(){const all=LES().flatMap(l=>l.slides).filter(x=>S.ans[x.id]);c
 function refreshDynamic(sec,L){
   const e=sec.querySelector("[data-end]");
   if(e){const sc=lessonScore(L),qs=L.slides.map((x,i)=>[x,i]).filter(x=>isQuiz(x[0])),left=sc.total-sc.answered,miss=sc.answered-sc.right,m=mins(S.time[L.id]);
-    const say=!sc.answered?"You skipped the questions. Tap one to try it.":left?`${left} question${left>1?"s":""} left. Tap ${left>1?"one":"it"} to answer.`:!miss?"Every question right. That's yours now.":sc.right/sc.total>=.6?`Most of it stuck. Tap a red one to see why.`:"A tricky one. Tap a red one to see why, or run the lesson again.";
+    const say=!sc.answered?tr("You skipped the questions. Tap one to try it."):left?`${left} ${plur(left,"left")}. ${tr(left>1?"Tap one to answer.":"Tap it to answer.")}`:tr(!miss?"Every question right. That's yours now.":sc.right/sc.total>=.6?"Most of it stuck. Tap a red one to see why.":"A tricky one. Tap a red one to see why, or run the lesson again.");
     const sEl=e.querySelector("[data-score]");sEl.hidden=!sc.total;
-    sEl.innerHTML=`<b>${sc.right}<small> / ${sc.total}</small></b><div><p>${say}</p><div class="qdots">${qs.map(([x,i],k)=>{const a=S.ans[x.id];return `<button type="button" class="${a?(a.ok?"y":"n"):""}" data-j="${i}" aria-label="Question ${k+1}: ${a?(a.ok?"right":"wrong"):"not answered"}">${a?(a.ok?"✓":"✕"):k+1}</button>`;}).join("")}</div></div>`;
+    sEl.innerHTML=`<b>${sc.right}<small> / ${sc.total}</small></b><div><p>${say}</p><div class="qdots">${qs.map(([x,i],k)=>{const a=S.ans[x.id];return `<button type="button" class="${a?(a.ok?"y":"n"):""}" data-j="${i}" aria-label="${tr("Question {0}:",k+1)} ${tr(a?(a.ok?"right":"wrong"):"not answered")}">${a?(a.ok?"✓":"✕"):k+1}</button>`;}).join("")}</div></div>`;
     sEl.querySelectorAll("[data-j]").forEach(b=>b.addEventListener("click",()=>goSlide(+b.dataset.j)));
     const ideas=(D.concepts||[]).filter(c=>c.intro===L.n).map(c=>c.name),le=e.querySelector("[data-learned]");
-    le.innerHTML=ideas.length?`<h3>What you can use now${m?`, after ${m} min`:""}</h3><ul>${ideas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";fitSlide(sec);}
+    le.innerHTML=ideas.length?`<h3>${tr("What you can use now")}${m?tr(", after {0} min",m):""}</h3><ul>${ideas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";fitSlide(sec);}
   const r=sec.querySelector("[data-reward]");
-  if(r){const m=mastery();const lv=[["Heard of it","You finished lessons in the path"],["Understand it",m.most+"+ lessons and 60% of quizzes right"],["Can explain it","All lessons, 60%+ overall, and 5 right in the final"]];
+  if(r){const m=mastery();const lv=[[tr("Heard of it"),tr("You finished lessons in the path")],[tr("Understand it"),tr("{0}+ lessons and 60% of quizzes right",m.most)],[tr("Can explain it"),tr("All lessons, 60%+ overall, and 5 right in the final")]];
     r.querySelector("[data-levels]").innerHTML=lv.map((x,i)=>`<div class="lvl ${i<m.lvl?"on":""} ${i===m.lvl-1&&m.lvl===3?"top":""}"><em>${i<m.lvl?"★":"☆"}</em><div><b>${x[0]}</b><span>${x[1]}</span></div></div>`).join("");
-    r.querySelector("[data-rtext]").textContent=`You got ${Math.round(m.pct*100)}% of your answers right, and ${m.fs.right} of ${m.fs.total} in the final.`;}
+    r.querySelector("[data-rtext]").textContent=tr("You got {0}% of your answers right, and {1} of {2} in the final.",Math.round(m.pct*100),m.fs.right,m.fs.total);}
   const mp=sec.querySelector("[data-map]");
   if(mp){const doneN=new Set(LES().filter(l=>S.done[l.id]||l.final).map(l=>l.n));
     mp.querySelector("[data-nodes]").innerHTML=D.concepts.map(c=>{const lit=doneN.has(c.intro);const n=[c.intro,...c.reused].map(x=>(LES().find(l=>l.final)||{}).n===x?"F":"L"+x).join(" ");return `<span class="node ${lit?"lit":""}">${esc(c.name)}<small>${n}</small></span>`;}).join("");}
-  const tt=sec.querySelector("[data-total]");if(tt)tt.textContent=`You learned ${D.world==="countries"?"about "+D.title:D.title.toLowerCase()} in ${mins(totalTime())} minutes.`;
+  const tt=sec.querySelector("[data-total]");if(tt)tt.textContent=LANG==="pl"?`„${D.title}”: cała ścieżka w ${mins(totalTime())} min.`:`You learned ${D.world==="countries"?"about "+D.title:D.title.toLowerCase()} in ${mins(totalTime())} minutes.`;
   const cnt=sec.querySelector("[data-count]");
-  if(cnt&&!cnt.dataset.ran){cnt.dataset.ran=1;const raw=cnt.dataset.count,m=raw.match(/^(~?)([\d.,]+)(.*)$/);if(m&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const target=parseFloat(m[2].replace(/,/g,""));const dec=(m[2].split(".")[1]||"").length;const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/900);{const v=target*(1-Math.pow(1-k,3));cnt.textContent=m[1]+(m[2].includes(",")?Math.round(v).toLocaleString("en-US"):v.toFixed(dec))+m[3];}if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}}
+  if(cnt&&!cnt.dataset.ran){cnt.dataset.ran=1;const raw=cnt.dataset.count,m=raw.match(/^(~?)([\d.,]+)(.*)$/);if(m&&!(LANG==="pl"&&/[^~\d.,]/.test(raw))&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const target=parseFloat(m[2].replace(/,/g,""));const dec=(m[2].split(".")[1]||"").length;const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/900);{const v=target*(1-Math.pow(1-k,3));cnt.textContent=m[1]+num(m[2].includes(",")?Math.round(v).toLocaleString("en-US"):v.toFixed(dec))+m[3];}if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}}
 }
 
 /* ================= journey ================= */
@@ -910,12 +1139,12 @@ function paint(el){if(innerWidth>=600)return;const c=getComputedStyle(el).backgr
 const SURF={passport:"passport geo",atlas:"atlas geo",marigold:"marigold geo",navy:"dark s-navy geo"};
 let io=null;
 function openLesson(id,start){
-  const L=LES().find(l=>l.id===id);cur=L;S.last={path:D.id,lesson:id,n:L.slides.length,label:(L.final?"Final":"Lesson "+L.n)+" · "+L.title};$("home").hidden=true;$("tabs").hidden=true;const J=$("journey");if(J.hidden){J.hidden=false;J.classList.add("open");setTimeout(()=>J.classList.remove("open"),350);}navTo(3);
-  $("jtitle").textContent=(L.final?"Final · ":"Lesson "+L.n+" · ")+L.title;
+  const L=LES().find(l=>l.id===id);cur=L;S.last={path:D.id,lesson:id,n:L.slides.length,label:lname(L)+" · "+L.title,lang:LANG};$("home").hidden=true;$("tabs").hidden=true;const J=$("journey");if(J.hidden){J.hidden=false;J.classList.add("open");setTimeout(()=>J.classList.remove("open"),350);}navTo(3);
+  $("jtitle").textContent=lname(L)+" · "+L.title;
   const counts=[1,2,3].map(c=>L.slides.filter(x=>x.chapter===c).length);
   const bar=$("chbar");bar.style.gridTemplateColumns=counts.map(c=>c+"fr").join(" ");bar.innerHTML=counts.map(()=>"<span><i style='width:0'></i></span>").join("");
   const sc=$("scroller");sc.innerHTML="";
-  L.slides.forEach((s,i)=>{const sec=document.createElement("section");sec.className="slide s-"+surfOf(s);if(isQuiz(s))sec.classList.add("ask");sec.dataset.i=i;sec.setAttribute("aria-label",`Slide ${i+1} of ${L.slides.length}: ${s.title}`);
+  L.slides.forEach((s,i)=>{const sec=document.createElement("section");sec.className="slide s-"+surfOf(s);if(isQuiz(s))sec.classList.add("ask");sec.dataset.i=i;sec.setAttribute("aria-label",tr("Slide {0} of {1}: {2}",i+1,L.slides.length,s.title));
     sec.innerHTML=(T[s.template]||T.picture)(s,L);sc.appendChild(sec);wireSlide(sec,s,L);});
   sc.querySelectorAll(".slide").forEach(fitSlide);
   if(io)io.disconnect();
@@ -931,7 +1160,7 @@ function setIdx(i){if(!cur)return;curIdx=i;const sEl=$("scroller").children[i];i
   if(["next_lesson","whats_next"].includes(s.template)||(L.final&&i>=n-3)){if(!S.done[L.id]){S.done[L.id]=true;S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};logDay("l");const r=$("phone").getBoundingClientRect();confetti(r.width/2,r.height*.3);}nextUp();}
   $("note-btn").style.color=S.notes[s.id]?C.tom:"";save();}
 /* "Continue" always points at something unfinished. */
-function nextUp(d=D){const l=d.lessons.find(x=>!S.done[x.id]);S.last=l?{path:d.id,lesson:l.id,n:l.slides.length,label:(l.final?"Final":"Lesson "+l.n)+" · "+l.title}:null;}
+function nextUp(d=D){const l=d.lessons.find(x=>!S.done[x.id]);S.last=l?{path:d.id,lesson:l.id,n:l.slides.length,label:lname(l)+" · "+l.title,lang:LANG}:null;}
 function goHome(){if(ticker)clearInterval(ticker);if(D){S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};VIEW={screen:"path",world:D.world};}save();$("journey").hidden=true;$("tabs").hidden=false;$("home").hidden=false;renderHome();navTo(2);applyUpdate();}
 
 $("exit").addEventListener("click",()=>navBack(goHome));
@@ -957,13 +1186,13 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;if(LI
 addEventListener("appinstalled",()=>{installEvt=null;});
 const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 function installCard(){if(INSTALLED||/claude/.test(location.hostname)||window.top!==window)return "";
-  if(installEvt)return `<div class="install"><b>Put Thumbwise on your Home Screen</b><span>Opens full screen and works offline.</span><button class="big-btn" type="button" id="install">Install app</button></div>`;
-  if(IOS)return `<div class="install"><b>Put Thumbwise on your Home Screen</b><span>Tap Share, then "Add to Home Screen". Do it before you start: the app keeps its own progress, separate from this browser tab.</span></div>`;
+  if(installEvt)return `<div class="install"><b>${tr("Put Thumbwise on your Home Screen")}</b><span>${tr("Opens full screen and works offline.")}</span><button class="big-btn" type="button" id="install">${tr("Install app")}</button></div>`;
+  if(IOS)return `<div class="install"><b>${tr("Put Thumbwise on your Home Screen")}</b><span>${tr('Tap Share, then "Add to Home Screen". Do it before you start: the app keeps its own progress, separate from this browser tab.')}</span></div>`;
   return "";}
 function wireInstall(){const b=$("install");if(b)b.addEventListener("click",()=>{const e=installEvt;installEvt=null;e.prompt();e.userChoice.finally(renderHome);});}
 
 /* ================= backup: progress lives on this device, so let people keep a copy ================= */
-function backupBox(){return `<details><summary>Back up progress</summary><div class="in">Progress is saved on this device. Save a copy now and then, or use one to move to a new phone.<div class="row-btns"><button class="ghost" type="button" id="bk-save">Save a copy</button><button class="ghost" type="button" id="bk-load">Restore a copy</button><input type="file" id="bk-file" accept=".json,application/json" hidden></div></div></details>`;}
+function backupBox(){return `<details><summary>${tr("Back up progress")}</summary><div class="in">${tr("Progress is saved on this device. Save a copy now and then, or use one to move to a new phone.")}<div class="row-btns"><button class="ghost" type="button" id="bk-save">${tr("Save a copy")}</button><button class="ghost" type="button" id="bk-load">${tr("Restore a copy")}</button><input type="file" id="bk-file" accept=".json,application/json" hidden></div></div></details>`;}
 const isObj=x=>!!x&&typeof x==="object"&&!Array.isArray(x);
 /* Restoring only adds: finished lessons, answers and notes already here are kept, and the longer time wins. */
 function mergeProgress(b){
@@ -976,50 +1205,64 @@ function mergeProgress(b){
 function wireBackup(){
   $("bk-save").addEventListener("click",async()=>{save();
     const f=new File([JSON.stringify({app:"thumbwise",saved:new Date().toISOString(),progress:S})],"thumbwise-progress.json",{type:"application/json"});
-    if(IOS&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});}catch(e){if(e.name!=="AbortError")toast("Couldn't save the copy");}return;}
+    if(IOS&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});}catch(e){if(e.name!=="AbortError")toast(tr("Couldn't save the copy"));}return;}
     const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);});
   $("bk-load").addEventListener("click",()=>$("bk-file").click());
   $("bk-file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;
-    try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast("Progress restored");}catch(err){toast("That file isn't a Thumbwise backup");}});}
+    try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.28-f87400cd"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.28-706be23c"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
   if(BUILD==="dev"||updating||(!manual&&Date.now()-lastCheck<30000))return;updating=true;lastCheck=Date.now();
   try{const v=(await (await freshFile("version.json")).json()).version;
-    if(v===BUILD){if(manual)toast("You have the latest version");}
+    if(v===BUILD){if(manual)toast(tr("You have the latest version"));}
     else{const page=await (await freshFile("./")).text();
-      if(!page.includes(`BUILD="${v}"`)){if(manual)toast("Update is on its way. Try in a minute.");}
+      if(!page.includes(`BUILD="${v}"`)){if(manual)toast(tr("Update is on its way. Try in a minute."));}
       else{const lib=await (await freshFile("library.json")).json();
-        await Promise.allSettled(lib.paths.flatMap(p=>[freshFile("paths/"+encodeURIComponent(p.id)+".json"),...(p.flag?[freshFile("flags/"+p.flag+".svg")]:[])]));
+        await Promise.allSettled(lib.paths.flatMap(p=>[freshFile(pathFile(p)),...(p.flag?[freshFile("flags/"+p.flag+".svg")]:[])]));
         updateReady=true;applyUpdate();}}
-  }catch(e){if(manual)toast("Couldn't check. Are you online?");}
+  }catch(e){if(manual)toast(tr("Couldn't check. Are you online?"));}
   updating=false;}
 function applyUpdate(){if(!updateReady||!$("journey").hidden||document.hidden)return;save();try{sessionStorage.setItem("tw-updated","1");}catch(e){}location.reload();}
-function updateBox(){return BUILD==="dev"?"":`<button class="row" type="button" id="upd">Check for updates<span>Version ${esc(BUILD)}</span></button>`;}
+function updateBox(){return BUILD==="dev"?"":`<button class="row" type="button" id="upd">${tr("Check for updates")}<span>${tr("Version")} ${esc(BUILD)}</span></button>`;}
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){applyUpdate();checkUpdate();}});
 addEventListener("pageshow",e=>{if(e.persisted)checkUpdate();});
 
 /* ================= notes ================= */
 $("note-btn").addEventListener("click",()=>{const s=cur.slides[curIdx];const bg=document.createElement("div");bg.className="sheet-bg";
-  bg.innerHTML=`<div class="sheet" role="dialog" aria-label="Note on this slide"><h3>Note on this slide</h3><p>${esc((cur.final?"Final":"Lesson "+cur.n)+" · "+(curIdx+1)+" · "+s.title)}</p><textarea id="note-text" placeholder="Boring? Confusing? Loved it? Anything goes.">${esc(S.notes[s.id]||"")}</textarea><div class="row-btns"><button class="ghost" type="button" data-c>Cancel</button><button class="big-btn" type="button" data-s style="font-size:15px;padding:11px">Save note</button></div></div>`;
+  bg.innerHTML=`<div class="sheet" role="dialog" aria-label="${tr("Note on this slide")}"><h3>${tr("Note on this slide")}</h3><p>${esc(lname(cur)+" · "+(curIdx+1)+" · "+s.title)}</p><textarea id="note-text" placeholder="${tr("Boring? Confusing? Loved it? Anything goes.")}">${esc(S.notes[s.id]||"")}</textarea><div class="row-btns"><button class="ghost" type="button" data-c>${tr("Cancel")}</button><button class="big-btn" type="button" data-s style="font-size:15px;padding:11px">${tr("Save note")}</button></div></div>`;
   $("phone").appendChild(bg);const ta=bg.querySelector("textarea");setTimeout(()=>ta.focus(),50);
   const close=()=>{bg.remove();$("scroller").focus({preventScroll:true});};
   bg.addEventListener("click",e=>{if(e.target===bg)close();});bg.querySelector("[data-c]").addEventListener("click",close);
-  bg.querySelector("[data-s]").addEventListener("click",()=>{const v=ta.value.trim();if(v)S.notes[s.id]=v;else delete S.notes[s.id];save();setIdx(curIdx);close();toast(v?"Note saved":"Note removed");});});
+  bg.querySelector("[data-s]").addEventListener("click",()=>{const v=ta.value.trim();if(v)S.notes[s.id]=v;else delete S.notes[s.id];save();setIdx(curIdx);close();toast(tr(v?"Note saved":"Note removed"));});});
 
 /* ================= home: categories → world → path ================= */
-let LIB=null, VIEW={screen:"today",world:null},TAB="today";
-const PATHS={};
+let RAW=null, LIB=null, VIEW={screen:"today",world:null},TAB="today";
+let PATHS={};
+const pathFile=p=>"paths/"+encodeURIComponent(p.id)+(LANG==="pl"&&p.pl?".pl":"")+".json";
+/* The library in the chosen language; "en" marks a path that has no Polish yet. */
+const localLib=()=>{const o=x=>LANG==="pl"?{...x,...(x.pl||{en:!!x.lessons})}:x;LIB={...RAW,worlds:RAW.worlds.map(o),paths:RAW.paths.map(o)};};
+const enTag=p=>p.en?`<i class="entag" title="${tr("In English for now")}">EN</i>`:"";
+/* Built-in texts outside the screens that redraw themselves. */
+function applyLang(){document.documentElement.lang=LANG;
+  for(const [k,v] of [["today","Today"],["library","Library"],["me","Me"]])$("tabs").querySelector(`[data-tab=${k}] b`).textContent=tr(v);
+  $("exit").setAttribute("aria-label",tr("Back to the path"));$("note-btn").setAttribute("aria-label",tr("Add a note about this slide"));
+  $("scroller").setAttribute("aria-label",tr("Slides. Swipe up or press the down arrow for the next slide."));$("tabs").setAttribute("aria-label",tr("Main"));}
+function setLang(l){if(l===LANG)return;LANG=l;try{localStorage.setItem(LKEY,l);}catch(e){}
+  PATHS={};D=null;cur=null;localLib();applyLang();renderHome();keepOffline();}
+/* Polish files are fetched once per version, so they also work offline. */
+function keepOffline(){if(LANG!=="pl"||BUILD==="dev")return;try{if(localStorage.getItem("thumbwise-pl")===BUILD)return;}catch(e){}
+  Promise.all(LIB.paths.filter(p=>p.pl).map(p=>fetch(pathFile(p)))).then(()=>{try{localStorage.setItem("thumbwise-pl",BUILD);}catch(e){}}).catch(()=>{});}
 const artOf=p=>p.flag?flagImg(p.flag):p.svg?svg(p.svg):(ART[p.art]||ART[worldOf(p.world).art]||(()=>""))();
 const worldOf=id=>(LIB.worlds.find(w=>w.id===id)||{title:id});
 function pathProgress(p){const pr=S.prog&&S.prog[p.id];return pr?pr:{done:0,total:p.lessons};}
 function loadPath(id){if(PATHS[id])return Promise.resolve(PATHS[id]);
-  return fetch("paths/"+encodeURIComponent(id)+".json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>(PATHS[id]=d));}
+  const l=LANG,p=LIB.paths.find(x=>x.id===id)||{id};return fetch(pathFile(p)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>l===LANG?(PATHS[id]=d):loadPath(id));}
 function showPath(id,thenLesson){loadPath(id).then(d=>{D=d;$("journey").dataset.world=d.world||"food-science";VIEW={screen:"path",world:d.world};
-  if(thenLesson)openLesson(thenLesson);else{goHome();}}).catch(()=>toast("That path didn't load. Try again."));}
+  if(thenLesson)openLesson(thenLesson);else{goHome();}}).catch(()=>toast(tr("That path didn't load. Try again.")));}
 const DEPTH={today:0,library:0,me:0,world:1,path:2};
 let shown=null;const scrolls={};
 function renderHome(){if(!LIB)return;
@@ -1050,21 +1293,22 @@ function renderToday(){
   const pick=last||fresh.find(p=>p.world!=="work")||fresh[0];
   let hero="";
   if(pick){const w=worldOf(pick.world),pr=pathProgress(pick);const left=last&&S.last.n?minOf(S.last.n-(S.pos[S.last.lesson]||0)):0;
-    hero=`<section class="hero wt-${pick.world}"><div class="hart">${artOf(pick)}</div><span class="hk">${last?"Continue":started?"Start something new":"Start here"} · ${esc(w.title)}</span><h2>${esc(pick.title)}</h2><p>${esc(last?S.last.label||"":pick.subtitle)}</p>${last?`<span class="segs" role="img" aria-label="${pr.done} of ${pr.total} lessons done">${Array.from({length:pr.total||1},(_,i)=>`<i class="${i<pr.done?"on":""}"></i>`).join("")}</span>`:""}<button class="big-btn" type="button" id="cont">${last?(S.pos[S.last.lesson]?"Continue":"Start")+(left?` · ${left} min${S.pos[S.last.lesson]?" left":""}`:""):`See the path · ${pick.lessons} lesson${pick.lessons===1?"":"s"}`}</button></section>`;}
+    hero=`<section class="hero wt-${pick.world}"><div class="hart">${artOf(pick)}</div><span class="hk">${tr(last?"Continue":started?"Start something new":"Start here")} · ${esc(w.title)}</span><h2>${esc(pick.title)}${enTag(pick)}</h2><p>${esc(last?S.last.label||"":pick.subtitle)}</p>${last?`<span class="segs" role="img" aria-label="${tr("{0} of {1} lessons done",pr.done,pr.total)}">${Array.from({length:pr.total||1},(_,i)=>`<i class="${i<pr.done?"on":""}"></i>`).join("")}</span>`:""}<button class="big-btn" type="button" id="cont">${last?tr(S.pos[S.last.lesson]?"Continue":"Start")+(left?" · "+(S.pos[S.last.lesson]?tr("{0} min left",left):left+" min"):""):`${tr("See the path")} · ${pick.lessons} ${plur(pick.lessons,"lesson")}`}</button></section>`;}
   const more=fresh.filter(p=>p!==pick).slice(0,8);
   $("home").className="view home-bg";
   $("home").innerHTML=`<div class="home-in">
-   <div class="tophead"><div class="brand"><i></i>Thumbwise</div><time>${new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"short"})}</time></div>
-   <h1 class="h1">${started?(h<5?"Still up?":h<12?"Good morning":h<18?"Good afternoon":"Good evening"):"What do you want to learn today?"}</h1>
+   <div class="tophead"><div class="brand"><i></i>Thumbwise</div><time>${new Date().toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"short"})}</time></div>
+   <h1 class="h1">${tr(started?(h<5?"Still up?":h<12?"Good morning":h<18?"Good afternoon":"Good evening"):"What do you want to learn today?")}</h1>
    ${installCard()}${hero}<div id="recall" hidden></div>
-   ${more.length?`<h2 class="h2">Fresh topics</h2><div class="fresh">${more.map(p=>`<button class="fcard wt-${p.world}" type="button" data-p="${p.id}"><span class="wt-art">${artOf(p)}</span><b>${esc(p.title)}</b><span>${esc(p.subtitle)}</span><span class="fmeta">${p.lessons} lesson${p.lessons>1?"s":""} · ${p.minutes} min</span></button>`).join("")}</div>`:""}
+   ${more.length?`<h2 class="h2">${tr("Fresh topics")}</h2><div class="fresh">${more.map(p=>`<button class="fcard wt-${p.world}" type="button" data-p="${p.id}"><span class="wt-art">${artOf(p)}</span><b>${esc(p.title)}${enTag(p)}</b><span>${esc(p.subtitle)}</span><span class="fmeta">${p.lessons} ${plur(p.lessons,"lesson")} · ${p.minutes} min</span></button>`).join("")}</div>`:""}
   </div>`;
   wireInstall();
   const c=$("cont");if(c)c.addEventListener("click",()=>last?showPath(S.last.path,S.last.lesson):showPath(pick.id));
   $("home").querySelectorAll("[data-p]").forEach(b=>b.addEventListener("click",()=>showPath(b.dataset.p)));
   renderRecall();
   /* saves from before 2.0 can point at a finished lesson */
-  if(last&&S.done[S.last.lesson])loadPath(last.id).then(d=>{nextUp(d);save();if(VIEW.screen==="today"&&!$("home").hidden)renderToday();}).catch(()=>{});
+  if(last&&S.last.lang!==LANG&&(S.last.lang||LANG!=="en"))loadPath(last.id).then(d=>{const l=d.lessons.find(x=>x.id===S.last.lesson);S.last.lang=LANG;if(l)S.last.label=lname(l)+" · "+l.title;save();if(VIEW.screen==="today"&&!$("home").hidden)renderToday();}).catch(()=>{});
+  else if(last&&S.done[S.last.lesson])loadPath(last.id).then(d=>{nextUp(d);save();if(VIEW.screen==="today"&&!$("home").hidden)renderToday();}).catch(()=>{});
 }
 /* One question from a finished lesson. Missed ones first, then the ones not seen for longest. */
 function renderRecall(){const box=$("recall");
@@ -1072,23 +1316,23 @@ function renderRecall(){const box=$("recall");
     ds.forEach(d=>d.lessons.forEach(l=>{if(S.done[l.id])l.slides.forEach(s=>{if(s.template==="choice_quiz"&&s.fields.options)pool.push({s,d,l,r:S.rec[s.id]});});}));
     const doneToday=pool.filter(x=>x.r&&x.r.d===today).length,okNow=x=>x.r?x.r.ok:S.ans[x.s.id]?S.ans[x.s.id].ok:false;
     const next=pool.filter(x=>!(x.r&&x.r.d===today)).sort((a,b)=>okNow(a)-okNow(b)||String(a.r?a.r.d:"").localeCompare(String(b.r?b.r.d:"")))[0];
-    if(!next){box.hidden=!doneToday;box.innerHTML=doneToday?`<div class="recall"><p class="rq">That's every question for today.</p><p class="ans">New ones come back tomorrow.</p></div>`:"";return;}
+    if(!next){box.hidden=!doneToday;box.innerHTML=doneToday?`<div class="recall"><p class="rq">${tr("That's every question for today.")}</p><p class="ans">${tr("New ones come back tomorrow.")}</p></div>`:"";return;}
     const f=next.s.fields;box.hidden=false;
-    box.innerHTML=`<div class="recall"><div><h2 class="h2" style="margin:0">Do you still know this?</h2><span class="from">${esc(next.d.title)} · ${next.l.final?"Final":"Lesson "+next.l.n}</span></div><p class="rq">${esc(f.question)}</p>${optsHTML(next.s,f.options)}</div>`;
+    box.innerHTML=`<div class="recall"><div><h2 class="h2" style="margin:0">${tr("Do you still know this?")}</h2><span class="from">${esc(next.d.title)} · ${lname(next.l)}</span></div><p class="rq">${esc(f.question)}</p>${optsHTML(next.s,f.options)}</div>`;
     box.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{const i=+b.dataset.i,ok=i===f.correct;if(b.disabled)return;
       S.rec[next.s.id]={d:today,ok};logDay("r");save();
       box.querySelectorAll(".opt").forEach((o,j)=>{o.disabled=true;o.classList.toggle("ok",j===f.correct);if(j===i&&!ok)o.classList.add("bad");if(j!==i&&j!==f.correct)o.classList.add("dim");});
-      box.querySelector(".rv").outerHTML=`<p class="ans ${ok?"y":"n"}" role="status"><b>${ok?"Still there!":"It slipped"}</b>${esc(f.explanation||"")}${ok?"":" You'll see this one again tomorrow."}</p><button class="ghost" type="button" data-more>Another one</button>`;
+      box.querySelector(".rv").outerHTML=`<p class="ans ${ok?"y":"n"}" role="status"><b>${tr(ok?"Still there!":"It slipped")}</b>${esc(f.explanation||"")}${ok?"":" "+tr("You'll see this one again tomorrow.")}</p><button class="ghost" type="button" data-more>${tr("Another one")}</button>`;
       box.querySelector("[data-more]").addEventListener("click",renderRecall);}));});}
 
 /* ================= library ================= */
 function renderLibrary(){
   const has=w=>LIB.paths.some(p=>p.world===w.id),on=LIB.worlds.filter(has),off=LIB.worlds.filter(w=>!has(w));
   $("home").className="view home-bg";
-  $("home").innerHTML=`<div class="home-in"><h1 class="h1">Library</h1>
+  $("home").innerHTML=`<div class="home-in"><h1 class="h1">${tr("Library")}</h1>
    <div class="worlds">${on.map(w=>{const ps=LIB.paths.filter(p=>p.world===w.id),t=ps.reduce((a,p)=>a+p.lessons,0),d=ps.reduce((a,p)=>a+Math.min(p.lessons,pathProgress(p).done),0);
-     return `<button class="wt wt-${w.id}" type="button" data-w="${w.id}"><span class="wt-art">${art(w.art)}</span><span class="wt-txt"><b>${esc(w.title)}</b><span>${esc(w.tagline)}</span>${w.id==="work"?`<span class="pbar"><i style="width:${d/t*100}%"></i></span>`:""}</span>${w.id==="work"?"":`<span class="pbar"><i style="width:${d/t*100}%"></i></span>`}<span class="wt-n">${ps.length} path${ps.length>1?"s":""}</span></button>`;}).join("")}</div>
-   ${off.length?`<h2 class="h2">Coming later</h2><div class="later">${off.map(w=>`<span>${art(w.art)}${esc(w.title)}</span>`).join("")}</div>`:""}
+     return `<button class="wt wt-${w.id}" type="button" data-w="${w.id}"><span class="wt-art">${art(w.art)}</span><span class="wt-txt"><b>${esc(w.title)}</b><span>${esc(w.tagline)}</span>${w.id==="work"?`<span class="pbar"><i style="width:${d/t*100}%"></i></span>`:""}</span>${w.id==="work"?"":`<span class="pbar"><i style="width:${d/t*100}%"></i></span>`}<span class="wt-n">${ps.length} ${plur(ps.length,"path")}</span></button>`;}).join("")}</div>
+   ${off.length?`<h2 class="h2">${tr("Coming later")}</h2><div class="later">${off.map(w=>`<span>${art(w.art)}${esc(w.title)}</span>`).join("")}</div>`:""}
   </div>`;
   $("home").querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{TAB="library";VIEW={screen:"world",world:b.dataset.w};renderHome();navTo(1);}));
 }
@@ -1097,37 +1341,37 @@ function renderLibrary(){
 const RIDGE={work:"#FFF6E4","food-science":"#FF7466","how-things-work":"#5AA9FF",space:"#C9B6FF",history:"#F5BE3D",countries:"#5FD0C5",animals:"#9BD86C"};
 /* Strength grows with right answers and with how many there are, so one lucky answer isn't mastery. New topics never lower it. */
 const strength=c=>c.answered?c.right/(c.answered+5):0;
-const levelOf=c=>{const x=strength(c);return x>=.75?"Great":x>=.55?"Strong":x>=.25?"Getting there":"Just started";};
-const listOf=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
+const levelOf=c=>{const x=strength(c);return tr(x>=.75?"Great":x>=.55?"Strong":x>=.25?"Getting there":"Just started");};
+const listOf=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" "+tr("and")+" "+a[a.length-1];
 function renderMe(){
   $("home").className="view home-bg";$("home").innerHTML='<div class="home-in"></div>';const root=$("home").firstElementChild;
   loadStarted().then(ds=>{if(!root.isConnected)return;
     const cats=LIB.worlds.map(w=>({w,right:0,answered:0,lessons:0})),by=Object.fromEntries(cats.map(c=>[c.w.id,c])),notes=[],tries=[];
     ds.forEach(d=>{const c=by[d.world];d.lessons.forEach(l=>{if(S.done[l.id]&&c)c.lessons++;l.slides.forEach((s,i)=>{const a=S.ans[s.id];
       if(c&&a&&isQuiz(s)){c.answered++;if(S.rec[s.id]?S.rec[s.id].ok:a.ok)c.right++;}
-      const at=`${d.title} · ${l.final?"Final":"Lesson "+l.n} · slide ${i+1}`;if(S.notes[s.id])notes.push({t:S.notes[s.id],at,title:s.title,id:s.id});if(S.tries[s.id])tries.push({t:s.fields.prompt||s.title,at});});});});
+      const at=`${d.title} · ${lname(l)} · ${tr("slide")} ${i+1}`;if(S.notes[s.id])notes.push({t:S.notes[s.id],at,title:s.title,id:s.id});if(S.tries[s.id])tries.push({t:s.fields.prompt||s.title,at});});});});
     const act=cats.filter(c=>c.answered).sort((a,b)=>strength(b)-strength(a)),best=act[0],weak=act.filter(c=>c!==best&&c.answered>=5&&c.right/c.answered<.6).pop();
     const right=act.reduce((a,c)=>a+c.right,0),lessons=Object.keys(S.done).length,time=Object.values(S.time).reduce((a,b)=>a+b,0);
     const N=cats.length,sw=Math.min(12,84/N),step=(122-26)/Math.max(1,N-1);
     const ridge=(c,i)=>{const r=122-i*step,b=[262,284,270,290,276,286,268][i%7]-i*2;return `M${140-r} ${b}V142a${r} ${r} 0 0 1 ${2*r} 0V${b-((i*13)%22)}`;};
-    const print=`<svg class="tp" viewBox="0 0 280 300" role="img" aria-label="${esc(act.length?"Your thumbprint. "+act.map(c=>c.w.title+": "+levelOf(c)).join(", "):"An empty thumbprint")}" stroke-width="${sw}">${cats.map((c,i)=>`<path class="tr" d="${ridge(c,i)}"/>${c.answered?`<path class="rg draw" data-r="${c.w.id}" d="${ridge(c,i)}" pathLength="100" stroke="${RIDGE[c.w.id]||"#fff"}" stroke-dasharray="${Math.max(2,strength(c)*100).toFixed(1)} 200" style="animation-delay:${i*70}ms"/>`:""}`).join("")}<path d="M140 126q3 15 18 18-15 3-18 18-3-15-18-18 15-3 18-18Z" fill="#FF6B35"/></svg>`;
+    const print=`<svg class="tp" viewBox="0 0 280 300" role="img" aria-label="${esc(act.length?tr("Your thumbprint.")+" "+act.map(c=>c.w.title+": "+levelOf(c)).join(", "):tr("An empty thumbprint"))}" stroke-width="${sw}">${cats.map((c,i)=>`<path class="tr" d="${ridge(c,i)}"/>${c.answered?`<path class="rg draw" data-r="${c.w.id}" d="${ridge(c,i)}" pathLength="100" stroke="${RIDGE[c.w.id]||"#fff"}" stroke-dasharray="${Math.max(2,strength(c)*100).toFixed(1)} 200" style="animation-delay:${i*70}ms"/>`:""}`).join("")}<path d="M140 126q3 15 18 18-15 3-18 18-3-15-18-18 15-3 18-18Z" fill="#FF6B35"/></svg>`;
     const cold=LIB.worlds.filter(w=>LIB.paths.some(p=>p.world===w.id)&&!by[w.id].answered).map(w=>w.title);
-    const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);const k=dayKey(d),x=S.days[k];return {l:d.toLocaleDateString("en-GB",{weekday:"short"}).slice(0,2),on:!!x,t:i===6,full:d.toLocaleDateString("en-GB",{weekday:"long"})};}),onN=wk.filter(x=>x.on).length;
-    root.innerHTML=`<section class="print"><h1>${best?(strength(best)>=.55?`You're ${strength(best)>=.75?"great":"strong"} at ${esc(best.w.title)}`:`${esc(best.w.title)} is taking shape`):"Your thumbprint starts here"}</h1>
-      <p>${best?(weak?`${esc(weak.w.title)} is worth another look: ${weak.right} of ${weak.answered} right.`:"Every right answer fills in a ridge."):"Each topic is a ridge. Answer questions right and it fills in, until the print is yours alone."}</p>${print}
-      ${act.length?`<ul class="cats">${act.map(c=>`<li><button class="cat" type="button" aria-pressed="false" data-c="${c.w.id}"><b>${esc(c.w.title)}</b><em style="color:${RIDGE[c.w.id]||"#fff"}">${levelOf(c)}</em><span class="bar"><i style="width:${Math.max(3,strength(c)*100)}%;background:${RIDGE[c.w.id]||"#fff"}"></i></span><small>${c.right} of ${c.answered} questions right · ${c.lessons} lesson${c.lessons===1?"":"s"} done</small></button></li>`).join("")}</ul>`:""}
-      ${act.length&&cold.length?`<p>Not started yet: ${esc(listOf(cold))}.</p>`:""}</section>
-     <div class="stats"><div><b>${lessons}</b><span>lesson${lessons===1?"":"s"} done</span></div><div><b>${right}</b><span>right answers</span></div><div><b>${mins(time)}</b><span>minutes well spent</span></div></div>
-     <h2 class="h2">Last 7 days</h2><div class="week" role="img" aria-label="Learned on ${onN} of the last 7 days">${wk.map(x=>`<div class="${x.t?"td":""}"><i class="${x.on?"on":""}">${x.on?TICK:""}</i>${x.l}</div>`).join("")}</div>
-     <h2 class="h2">Saved</h2><div class="box"><details><summary>Things to try<span>${tries.length}</span></summary><div class="in">${tries.length?`<ul>${tries.map(x=>`<li>${esc(x.t)}<small>${esc(x.at)}</small></li>`).join("")}</ul>`:`Tap "I'll try this" on a Try it slide and it lands here.`}</div></details>
-      <details><summary>Notes<span>${notes.length}</span></summary><div class="in">${notes.length?`<ul>${notes.map(x=>`<li>${esc(x.t)}<small>${esc(x.at)} · ${esc(x.title)}</small></li>`).join("")}</ul><button class="ghost" type="button" id="copy">Copy all notes</button><div id="copy-out"></div>`:"Tap the pencil on any slide to leave a note."}</div></details></div>
-     <h2 class="h2">Settings</h2><div class="box">${backupBox()}${updateBox()}</div>`;
-    wireBackup();if($("upd"))$("upd").addEventListener("click",()=>checkUpdate(true));
+    const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);const k=dayKey(d),x=S.days[k];return {l:d.toLocaleDateString(LOC(),{weekday:"short"}).slice(0,2),on:!!x,t:i===6,full:d.toLocaleDateString(LOC(),{weekday:"long"})};}),onN=wk.filter(x=>x.on).length;
+    root.innerHTML=`<section class="print"><h1>${best?(strength(best)>=.55?tr(strength(best)>=.75?"You're great at {0}":"You're strong at {0}",esc(best.w.title)):tr("{0} is taking shape",esc(best.w.title))):tr("Your thumbprint starts here")}</h1>
+      <p>${best?(weak?tr("{0} is worth another look: {1} of {2} right.",esc(weak.w.title),weak.right,weak.answered):tr("Every right answer fills in a ridge.")):tr("Each topic is a ridge. Answer questions right and it fills in, until the print is yours alone.")}</p>${print}
+      ${act.length?`<ul class="cats">${act.map(c=>`<li><button class="cat" type="button" aria-pressed="false" data-c="${c.w.id}"><b>${esc(c.w.title)}</b><em style="color:${RIDGE[c.w.id]||"#fff"}">${levelOf(c)}</em><span class="bar"><i style="width:${Math.max(3,strength(c)*100)}%;background:${RIDGE[c.w.id]||"#fff"}"></i></span><small>${tr("{0} of {1} questions right",c.right,c.answered)} · ${tr("lessons done: {0}",c.lessons)}</small></button></li>`).join("")}</ul>`:""}
+      ${act.length&&cold.length?`<p>${tr("Not started yet:")} ${esc(listOf(cold))}.</p>`:""}</section>
+     <div class="stats"><div><b>${lessons}</b><span>${plur(lessons,"lesson")}${LANG==="pl"?"":" done"}</span></div><div><b>${right}</b><span>${plur(right,"right")}</span></div><div><b>${mins(time)}</b><span>${plur(mins(time),"minute")}</span></div></div>
+     <h2 class="h2">${tr("Last 7 days")}</h2><div class="week" role="img" aria-label="${tr("Learned on {0} of the last 7 days",onN)}">${wk.map(x=>`<div class="${x.t?"td":""}"><i class="${x.on?"on":""}">${x.on?TICK:""}</i>${x.l}</div>`).join("")}</div>
+     <h2 class="h2">${tr("Saved")}</h2><div class="box"><details><summary>${tr("Things to try")}<span>${tries.length}</span></summary><div class="in">${tries.length?`<ul>${tries.map(x=>`<li>${esc(x.t)}<small>${esc(x.at)}</small></li>`).join("")}</ul>`:tr(`Tap "I'll try this" on a Try it slide and it lands here.`)}</div></details>
+      <details><summary>${tr("Notes")}<span>${notes.length}</span></summary><div class="in">${notes.length?`<ul>${notes.map(x=>`<li>${esc(x.t)}<small>${esc(x.at)} · ${esc(x.title)}</small></li>`).join("")}</ul><button class="ghost" type="button" id="copy">${tr("Copy all notes")}</button><div id="copy-out"></div>`:tr("Tap the pencil on any slide to leave a note.")}</div></details></div>
+     <h2 class="h2">${tr("Settings")}</h2><div class="box"><div class="row lang" role="group" aria-label="${tr("Language")}">${tr("Language")}<span>${[["en","English"],["pl","Polski"]].map(([k,v])=>`<button type="button" lang="${k}" data-lang="${k}" aria-pressed="${k===LANG}">${v}</button>`).join("")}</span></div>${backupBox()}${updateBox()}</div>`;
+    wireBackup();root.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));if($("upd"))$("upd").addEventListener("click",()=>checkUpdate(true));
     root.querySelectorAll("[data-c]").forEach(b=>b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")!=="true",tp=root.querySelector(".tp");
       root.querySelectorAll("[data-c]").forEach(x=>x.setAttribute("aria-pressed",x===b&&on));tp.classList.toggle("pick",on);tp.querySelectorAll(".rg").forEach(r=>r.classList.toggle("sel",on&&r.dataset.r===b.dataset.c));}));
-    if($("copy"))$("copy").addEventListener("click",()=>{const txt="Thumbwise notes ("+notes.length+")\n\n"+notes.map(x=>`${x.at} · ${x.title} [${x.id}]\n  ${x.t}`).join("\n");
+    if($("copy"))$("copy").addEventListener("click",()=>{const txt=tr("Thumbwise notes")+" ("+notes.length+")\n\n"+notes.map(x=>`${x.at} · ${x.title} [${x.id}]\n  ${x.t}`).join("\n");
       const fallback=()=>{$("copy-out").innerHTML=`<textarea style="width:100%;min-height:140px;border-radius:12px;padding:8px;font:14px/1.4 var(--body)" readonly>${esc(txt)}</textarea>`;const ta=$("copy-out").firstElementChild;ta.focus();ta.select();};
-      try{navigator.clipboard.writeText(txt).then(()=>toast("Notes copied"),fallback);}catch(e){fallback();}});
+      try{navigator.clipboard.writeText(txt).then(()=>toast(tr("Notes copied")),fallback);}catch(e){fallback();}});
   });
 }
 
@@ -1136,11 +1380,11 @@ function renderWorld(wid){
   const groups={};ps.forEach(p=>{const g=p.project||"";(groups[g]=groups[g]||[]).push(p);});
   $("home").className="view home-bg wh-"+wid;
   $("home").innerHTML=`<div class="home-in">
-   ${backBtn("Library")}
+   ${backBtn(tr("Library"))}
    <div class="whead wt-${wid}"><span class="wt-art">${art(w.art)}</span><div><h1>${esc(w.title)}</h1><p>${esc(w.tagline)}</p></div></div>
    ${ps.length?Object.entries(groups).map(([g,list])=>`${g?`<div class="mono grp">${esc(g)}</div>`:""}<div class="plist">${list.map(p=>{const pr=pathProgress(p);
-     return `<button class="pcard" type="button" data-p="${p.id}"><span class="pa">${artOf(p)}</span><b>${esc(p.title)}</b><span>${esc(p.subtitle)}</span><span class="pmeta">${p.lessons} lesson${p.lessons>1?"s":""} · ~${p.minutes} min${p.checked?" · fact-checked":" · draft"}${pr.done?` · ${pr.done} of ${pr.total} done`:""}</span><span class="pbar"><i style="width:${Math.round(pr.done/Math.max(1,pr.total)*100)}%"></i></span></button>`;}).join("")}</div>`).join("")
-   :`<div class="empty">${wid==="work"?`<b>No work paths yet.</b> In any Claude Code session, type <code>/thumbwise-learn</code>. Claude picks the topics behind what you're working on, researches them and builds a path here.`:`<b>Nothing here yet.</b> Paths for ${esc(w.title)} are coming.`}</div>`}
+     return `<button class="pcard" type="button" data-p="${p.id}"><span class="pa">${artOf(p)}</span><b>${esc(p.title)}${enTag(p)}</b><span>${esc(p.subtitle)}</span><span class="pmeta">${p.lessons} ${plur(p.lessons,"lesson")} · ~${p.minutes} min · ${tr(p.checked?"fact-checked":"draft")}${pr.done?" · "+tr("{0} of {1} done",pr.done,pr.total):""}</span><span class="pbar"><i style="width:${Math.round(pr.done/Math.max(1,pr.total)*100)}%"></i></span></button>`;}).join("")}</div>`).join("")
+   :`<div class="empty">${wid==="work"?tr("<b>No work paths yet.</b> In any Claude Code session, type <code>/thumbwise-learn</code>. Claude picks the topics behind what you're working on, researches them and builds a path here."):tr("<b>Nothing here yet.</b> Paths for {0} are coming.",esc(w.title))}</div>`}
   </div>`;
   $("home").querySelector("[data-back]").addEventListener("click",()=>navBack(()=>{TAB="library";VIEW={screen:TAB};renderHome();navTo(0);}));
   $("home").querySelectorAll("[data-p]").forEach(b=>b.addEventListener("click",()=>showPath(b.dataset.p)));
@@ -1157,18 +1401,18 @@ function renderPath(){
   $("home").innerHTML=`<div class="home-in">
    ${backBtn(worldOf(D.world).title)}
    <div class="phead"><div>${D.project?`<div class="mono">${esc(D.project)}</div>`:""}<h1 class="home-title">${esc(D.title)}</h1><p class="home-sub">${esc(D.subtitle||"")}</p></div>${D.flag?`<div class="pflag">${flagImg(D.flag)}</div>`:""}</div>
-   ${doneN||at?`<div class="pprog"><span class="segs" aria-hidden="true">${ls.map(l=>`<i class="${S.done[l.id]?"on":""}"></i>`).join("")}</span><span>${doneN} of ${ls.length} lessons done${sc.answered?` · ${sc.right} of ${sc.answered} answers right`:""}</span></div>`:`<p class="promise">${esc(D.promise||"")}</p>`}
-   ${nextL?`<section class="next"><span class="nk">${at?"Continue":doneN?"Up next":"Start here"} · ${nextL.final?"Final":"Lesson "+nextL.n}</span><h2>${esc(nextL.title)}</h2>${nextL.hook?`<p>${esc(nextL.hook)}</p>`:""}<button class="big-btn" type="button" id="go">${at?`Continue · ${minOf(nextL.slides.length-at)} min left`:`Start · ${minOf(nextL.slides.length)} min`}</button></section>`
-    :`<section class="next"><span class="nk">Path complete</span><h2>${["You finished it","You've heard of it","You understand it","You can explain it"][m.lvl]}</h2><p>${m.lvl<3?"Run a lesson again to raise your level. Questions also come back in Today.":"That's the top level. Questions still come back in Today, so it stays with you."}</p></section>`}
-   <ol class="trail">${ls.map(l=>{const st=S.done[l.id]?"done":l===nextL?"now":"",x=lessonScore(l);return `<li class="${st}"><button class="tl-b" type="button" data-l="${l.id}"><span class="n">${S.done[l.id]?TICK:l.final?"★":l.n}</span><span><b>${esc(l.title)}</b><small>${S.done[l.id]&&x.total?`${x.right} of ${x.total} right`:`${minOf(l.slides.length)} min`}</small></span>${st==="now"?"<em>Next</em>":""}</button></li>`;}).join("")}</ol>
-   ${drafts?`<p class="small-note">${drafts===ls.length?"These lessons are still drafts.":drafts===1?"One lesson is still a draft.":drafts+" lessons are still drafts."} Slides marked "Draft" haven't been fact-checked yet.</p>`:""}
-   ${doneN||at||sc.answered?`<div class="confirm" id="reset-row"><button class="ghost" type="button" id="reset">Reset this path</button></div>`:""}
+   ${doneN||at?`<div class="pprog"><span class="segs" aria-hidden="true">${ls.map(l=>`<i class="${S.done[l.id]?"on":""}"></i>`).join("")}</span><span>${tr("{0} of {1} lessons done",doneN,ls.length)}${sc.answered?" · "+tr("{0} of {1} answers right",sc.right,sc.answered):""}</span></div>`:`<p class="promise">${esc(D.promise||"")}</p>`}
+   ${nextL?`<section class="next"><span class="nk">${tr(at?"Continue":doneN?"Up next":"Start here")} · ${lname(nextL)}</span><h2>${esc(nextL.title)}</h2>${nextL.hook?`<p>${esc(nextL.hook)}</p>`:""}<button class="big-btn" type="button" id="go">${at?tr("Continue")+" · "+tr("{0} min left",minOf(nextL.slides.length-at)):tr("Start")+" · "+minOf(nextL.slides.length)+" min"}</button></section>`
+    :`<section class="next"><span class="nk">${tr("Path complete")}</span><h2>${tr(["You finished it","You've heard of it","You understand it","You can explain it"][m.lvl])}</h2><p>${tr(m.lvl<3?"Run a lesson again to raise your level. Questions also come back in Today.":"That's the top level. Questions still come back in Today, so it stays with you.")}</p></section>`}
+   <ol class="trail">${ls.map(l=>{const st=S.done[l.id]?"done":l===nextL?"now":"",x=lessonScore(l);return `<li class="${st}"><button class="tl-b" type="button" data-l="${l.id}"><span class="n">${S.done[l.id]?TICK:l.final?"★":l.n}</span><span><b>${esc(l.title)}</b><small>${S.done[l.id]&&x.total?tr("{0} of {1} right",x.right,x.total):`${minOf(l.slides.length)} min`}</small></span>${st==="now"?`<em>${tr("Next")}</em>`:""}</button></li>`;}).join("")}</ol>
+   ${drafts?`<p class="small-note">${drafts===ls.length?tr("These lessons are still drafts."):drafts+" "+plur(drafts,"draft")} ${tr(`Slides marked "Draft" haven't been fact-checked yet.`)}</p>`:""}
+   ${doneN||at||sc.answered?`<div class="confirm" id="reset-row"><button class="ghost" type="button" id="reset">${tr("Reset this path")}</button></div>`:""}
   </div>`;
   $("home").querySelector("[data-back]").addEventListener("click",()=>navBack(()=>{VIEW={screen:"world",world:D.world};renderHome();navTo(1);}));
   if($("go"))$("go").addEventListener("click",()=>openLesson(nextL.id));
   $("home").querySelectorAll("[data-l]").forEach(b=>b.addEventListener("click",()=>openLesson(b.dataset.l,S.done[b.dataset.l]?0:null)));
-  if($("reset"))$("reset").addEventListener("click",()=>{const row=$("reset-row");row.innerHTML=`<span>Erase progress, answers and notes for this path?</span><button class="ghost" type="button" id="r-yes" style="background:#C2361F;color:#fff;border-color:#C2361F">Erase</button><button class="ghost" type="button" id="r-no">Keep</button>`;
-    $("r-yes").addEventListener("click",()=>{ls.forEach(l=>{delete S.done[l.id];delete S.time[l.id];delete S.pos[l.id];l.slides.forEach(s=>{for(const k of ["ans","notes","tries","an","rec"])delete S[k][s.id];});});if(S.last&&S.last.path===D.id)S.last=null;save();renderHome();toast("Path progress erased");});$("r-no").addEventListener("click",renderHome);});
+  if($("reset"))$("reset").addEventListener("click",()=>{const row=$("reset-row");row.innerHTML=`<span>${tr("Erase progress, answers and notes for this path?")}</span><button class="ghost" type="button" id="r-yes" style="background:#C2361F;color:#fff;border-color:#C2361F">${tr("Erase")}</button><button class="ghost" type="button" id="r-no">${tr("Keep")}</button>`;
+    $("r-yes").addEventListener("click",()=>{ls.forEach(l=>{delete S.done[l.id];delete S.time[l.id];delete S.pos[l.id];l.slides.forEach(s=>{for(const k of ["ans","notes","tries","an","rec"])delete S[k][s.id];});});if(S.last&&S.last.path===D.id)S.last=null;save();renderHome();toast(tr("Path progress erased"));});$("r-no").addEventListener("click",renderHome);});
 }
 
 /* ================= installed app ================= */
@@ -1178,6 +1422,6 @@ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catc
 if("serviceWorker" in navigator&&!/claude/.test(location.hostname)&&/^(https:|http:\/\/localhost)/.test(location.href)){
   navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
-fetch("library.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(l=>{LIB=l;if(S.last&&!S.prog[S.last.path]&&l.paths.some(p=>p.id===S.last.path))S.prog[S.last.path]={done:0,total:l.paths.find(p=>p.id===S.last.path).lessons};renderHome();checkUpdate();try{if(sessionStorage.getItem("tw-updated")){sessionStorage.removeItem("tw-updated");toast("Thumbwise is up to date");}}catch(e){}}).catch(()=>{$("home").innerHTML='<div class="home-in"><div class="brand"><i></i>Thumbwise</div><p class="promise">The library didn\'t load. Reload the page to try again.</p></div>';});
+fetch("library.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(l=>{RAW=l;localLib();applyLang();keepOffline();if(S.last&&!S.prog[S.last.path]&&l.paths.some(p=>p.id===S.last.path))S.prog[S.last.path]={done:0,total:l.paths.find(p=>p.id===S.last.path).lessons};renderHome();checkUpdate();try{if(sessionStorage.getItem("tw-updated")){sessionStorage.removeItem("tw-updated");toast(tr("Thumbwise is up to date"));}}catch(e){}}).catch(()=>{$("home").innerHTML='<div class="home-in"><div class="brand"><i></i>Thumbwise</div><p class="promise">'+tr("The library didn't load. Reload the page to try again.")+'</p></div>';});
 </script>
 </html>
