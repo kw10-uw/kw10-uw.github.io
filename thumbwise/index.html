@@ -210,7 +210,7 @@ h2.t{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(25px,3.
 /* steps */
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;position:relative}
 .steps li{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start;padding-bottom:12px;position:relative}
-.steps li:not(:last-child)::after{content:"";position:absolute;left:18px;top:38px;bottom:0;border-left:3px dotted var(--mut)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:17.5px;top:38px;bottom:0;width:3px;background:var(--fg)}
 .steps .n{width:38px;height:38px;border-radius:50%;border:3px solid var(--fg);display:grid;place-items:center;font-family:var(--display);font-size:17px;background:var(--bg);transition:background .3s,color .3s}
 .steps b{display:block;font-size:15px}
 .steps span{font-size:14px;line-height:1.3;color:var(--mut)}
@@ -630,7 +630,9 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 .hang>div{position:absolute;inset:0;margin:auto;--u:min(calc(100cqw/var(--w)),calc(100cqh/var(--h)));width:calc(var(--u)*var(--w));height:calc(var(--u)*var(--h))}
 .hang img{position:absolute;box-sizing:content-box;border:calc(var(--u)*2.3) solid #191512;box-shadow:0 0 0 1px #B99A5599,0 8px 12px -4px #0007}
 .plabel{align-self:flex-start;background:#EFEBDF;color:#1D1C1A;padding:9px 13px;font-size:13.5px;line-height:1.38;box-shadow:0 2px 6px #0006;max-width:100%}
-.plabel b,.plabel span{display:block}.plabel b{font-weight:650}
+.plabel b,.plabel span{display:block}.lt{font-size:18px;line-height:1.2;font-weight:700;font-style:italic}.la{font-size:15.5px;line-height:1.35;font-weight:600;margin-top:2px}.ld{font-size:13px;line-height:1.35;margin-top:3px;opacity:.8}
+.pw>.plabel{align-self:stretch;max-width:none;margin:-16px -22px 4px;padding:11px 22px 12px;box-shadow:none}
+.zlab{display:none}.zoomin .zlab{display:block;position:absolute;z-index:3;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:calc(100% - 28px);pointer-events:none}
 .dark .plabel{box-shadow:none}
 /* the painting, and look closer: picture and text share the height, so they can never overlap */
 .inner.full{padding:0;gap:0}.inner.full::before,.inner.full::after{display:none}
@@ -652,14 +654,16 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 .w-arts-wall .go2,.w-arts-signal .go2{background:#1F3C8C;color:#fff}
 .lnote{display:flex;flex-direction:column;gap:7px}
 /* price, pair, spot it */
-.prow{display:flex;gap:14px;align-items:flex-end}.prow .pimg{box-sizing:content-box;width:auto;height:auto;max-height:clamp(110px,24vh,215px);max-width:48%;flex:none}
-.prow .ptxt{font-size:13.5px;line-height:1.38}.ptxt b,.ptxt span{display:block}.ptxt b{font-weight:650}
+.prow{display:flex;gap:14px;align-items:flex-end}.prow .pimg{box-sizing:content-box;width:auto;height:auto;max-height:clamp(96px,21vh,205px);max-width:48%;flex:none}
+.prow .ptxt{font-size:13.5px;line-height:1.38}.prow .lt{font-size:15px;overflow-wrap:anywhere}.prow .la{font-size:14px}.prow .ld{font-size:12.5px}
+@media (max-height:780px){.prow .pimg{max-height:17vh}}
+@media (max-height:680px){.prow .pimg{max-height:84px}.past li{padding:5px 0;font-size:13.5px}}.ptxt b,.ptxt span{display:block}
 .pbid{font-family:var(--display);font-size:clamp(38px,6.6vh,56px);font-weight:400;line-height:1;letter-spacing:-.02em}.pbid small{font-size:17px;letter-spacing:0}
 .prange{width:100%;height:44px;margin:0;accent-color:#1F3C8C}
-.past{list-style:none;margin:0;padding:0;border-top:1px solid var(--fg)}
-.past li{display:grid;grid-template-columns:66px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--mut);font-size:14.5px;line-height:1.35}.past b{font-weight:650}
+.past{list-style:none;margin:0;padding:0;border-top:1px solid var(--fg);display:grid;grid-template-columns:auto 1fr;column-gap:14px}
+.past li{display:grid;grid-column:1/-1;grid-template-columns:92px 1fr;grid-template-columns:subgrid;padding:8px 0;border-bottom:1px solid var(--mut);font-size:14.5px;line-height:1.35}.past b{font-weight:650;max-width:min-content;min-width:3em}
 .ppair{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
-.ppair figure{margin:0;display:flex;flex-direction:column;gap:8px}.ppair .pimg{max-height:34vh;margin:0 auto}
+.ppair figure{margin:0;display:flex;flex-direction:column;gap:8px}.ppair .pimg{max-height:34vh;margin:0 auto}@media (max-height:680px){.ppair .pimg{max-height:22vh}}
 .ppair figcaption{font-size:13.5px;line-height:1.38}.ppair figcaption b{display:block;font-weight:650}
 .opts.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .opt.pic{flex-direction:column;align-items:stretch;padding:7px;gap:6px}.opt.pic img{display:block;width:100%;height:clamp(120px,27vh,235px);object-fit:cover;border-radius:4px}
@@ -916,7 +920,7 @@ const FORMS={lesson:["lesson","lessons","lekcja","lekcje","lekcji"],path:["path"
 const plur=(n,k)=>{const w=FORMS[k];if(LANG!=="pl")return w[n===1?0:1];const a=n%10,b=n%100;return w[n===1?2:a>1&&a<5&&!(b>11&&b<15)?3:4];};
 const tr=(t,...a)=>{const x=LANG==="pl"&&PL[t]?PL[t].replace(/(^|[ („])([aiouwz]) /gi,"$1$2\u00a0"):t;return a.length?x.replace(/\{(\d)\}/g,(_,i)=>a[i]):x;};
 /* 1,234.5 in English is 1 234,5 in Polish. Only touches plain numbers. */
-const num=v=>{const t=String(v??"");return LANG==="pl"&&/^[~+−-]?[\d.,–-]+\+?$/.test(t)?t.replace(/,/g,"\u00a0").replace(/\.(?=\d)/g,","):t;};
+const num=v=>{const t=String(v??"");return LANG==="pl"&&/^[~+−-]?[\d.,–-]+\+?$/.test(t)?t.replace(/(^|[^\d,])(\d),(\d{3})(?![\d,])/g,"$1$2$3").replace(/,/g,"\u00a0").replace(/\.(?=\d)/g,","):t;};
 const LOC=()=>LANG==="pl"?"pl-PL":"en-GB";
 
 /* ================= art library (viewBox 200x160) ================= */
@@ -1050,7 +1054,7 @@ const ARTPL={MILK:"MLEKO",ACID:"KWAS"};
 const IM=k=>D&&D.images&&D.images[k];
 const psrc=f=>"paintings/"+f;
 const pimg=(k,c="pimg")=>{const m=IM(k);return m?`<img class="${c}" src="${psrc(m.file)}" width="${m.px[0]}" height="${m.px[1]}" alt="${esc(m.artist+", "+m.title+". "+m.alt)}">`:"";};
-const plabel=(k,where=true)=>{const m=IM(k);return m?`<b>${esc(m.artist)}</b><span><i>${esc(m.title)}</i>, ${esc(m.year)}</span>${where?`<span>${esc(m.medium)}</span>`:""}<span>${esc(m.where)}</span>`:"";};
+const plabel=(k,where=true)=>{const m=IM(k);return m?`<b class="lt">${esc(m.title)}</b><span class="la">${esc(m.artist)}, ${esc(m.year)}</span>${where==="short"?"":`<span class="ld">${where?esc(m.medium)+"<br>":""}${esc(m.where)}</span>`}`:"";};
 const hang=h=>{const b=h.map(o=>{const m=IM(o.image);return [o,m,o.x+m.w+4.6,o.y+m.h+4.6];}),W=Math.max(...b.map(x=>x[2])),H=Math.max(...b.map(x=>x[3]));
   return `<div class="hang"><div style="--w:${W};--h:${H}">${b.map(([o,m])=>`<img src="${psrc(m.file)}" alt="${esc(m.artist+", "+m.title)}" style="left:calc(var(--u)*${o.x});top:calc(var(--u)*${o.y});width:calc(var(--u)*${m.w});height:calc(var(--u)*${m.h})">`).join("")}</div></div>`;};
 const art=(k)=>{if(IM(k))return pimg(k);const a=!k?"":D&&D.art&&D.art[k]?svg(D.art[k]):ART[k]?ART[k]():"";return LANG==="pl"?a.replace(/>(MILK|ACID)</g,(_,w)=>`>${ARTPL[w]}<`):a;};
@@ -1118,9 +1122,9 @@ reward(s){return `<div class="inner" data-reward><span class="chip qz">${tr("Mas
 knowledge_map(s){return `<div class="inner" data-map><div class="eyebrow">${esc(tr("{0}, mapped",D.title))}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="cmap" data-nodes></div></div>`;},
 next_paths(s){return `<div class="inner"><div class="eyebrow">${tr("You finished the path")}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="npaths">${(s.fields.next||[]).map(n=>`<div class="npath"><small>${tr(liveTitle(n.title)?"Path · in the Library":"Path · coming later")}</small><b>${esc(n.title)}</b><span>${esc(n.why)}</span></div>`).join("")}</div><div class="compliment" data-total></div><button class="big-btn" type="button" data-home>${tr("Back to the path")}</button></div>`;},
 /* --- art templates --- */
-painting(s){return `<div class="inner full" data-pv><div class="pv" role="button" tabindex="0" aria-label="${tr("Fill the screen with the painting")}">${pimg(s.fields.image,"")}<span class="px" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></span></div><div class="pw"><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="plabel">${plabel(s.fields.image)}</div>${srcLine(s)}</div></div>`;},
+painting(s){return `<div class="inner full" data-pv><div class="pv" role="button" tabindex="0" aria-label="${tr("Fill the screen with the painting")}">${pimg(s.fields.image,"")}<span class="px" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></span></div><div class="plabel zlab" aria-hidden="true">${plabel(s.fields.image,"short")}</div><div class="pw"><div class="plabel">${plabel(s.fields.image)}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p>${srcLine(s)}</div></div>`;},
 look_closer(s){const f=s.fields,m=IM(f.image)||{px:[1,1]};
-  return `<div class="inner full" data-lc><div class="lstage"><div class="lpic" style="aspect-ratio:${m.px[0]}/${m.px[1]}">${pimg(f.image,"")}${(m.hi||[]).map(h=>`<img src="${psrc(h.file)}" alt="" style="left:${h.x}%;top:${h.y}%;width:${h.w}%;height:${h.h}%">`).join("")}${f.spots.map((p,i)=>`<button class="ldot" type="button" data-n="${i+1}" style="left:${p.x}%;top:${p.y}%" aria-label="${esc(p.title)}"></button>`).join("")}</div></div><div class="pw"><div class="lnote" aria-live="polite"><h2 class="t"></h2><p class="body"></p></div><button class="go2" type="button"></button>${srcLine(s)}</div></div>`;},
+  return `<div class="inner full" data-lc><div class="lstage"><div class="lpic" style="aspect-ratio:${m.px[0]}/${m.px[1]}">${pimg(f.image,"")}${(m.hi||[]).map(h=>`<img src="${psrc(h.file)}" alt="" style="left:${h.x}%;top:${h.y}%;width:${h.w}%;height:${h.h}%">`).join("")}${f.spots.map((p,i)=>`<button class="ldot" type="button" data-n="${i+1}" style="left:${p.x}%;top:${p.y}%" aria-label="${esc(p.title)}"></button>`).join("")}</div></div><div class="pw"><div class="plabel">${plabel(f.image,"short")}</div><div class="lnote" aria-live="polite"><h2 class="t"></h2><p class="body"></p></div><button class="go2" type="button"></button>${srcLine(s)}</div></div>`;},
 pair(s){return `<div class="inner"><div class="eyebrow">${tr("Side by side")}</div><h2 class="t">${esc(s.title)}</h2><div class="ppair">${s.fields.sides.map(x=>`<figure>${pimg(x.image)}<figcaption><b>${esc(x.label)}</b>${esc(x.text)}</figcaption></figure>`).join("")}</div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 spot_it(s){const f=s.fields;return `<div class="inner"><span class="chip qz">${tr("Look and choose")}</span><h2 class="t">${esc(s.title)}</h2><div class="qbox" data-quiz><p class="q">${esc(f.question)}</p><div class="opts pics${f.options.some(o=>IM(o.image).px[0]>IM(o.image).px[1])?" rows":""}">${f.options.map((o,i)=>`<button class="opt pic" type="button" data-i="${i}" aria-label="${tr("Picture {0}",i+1)}"><img src="${psrc(IM(o.image).file)}" alt="${esc(IM(o.image).alt)}"><small>${esc(o.label)}</small></button>`).join("")}</div></div>${srcLine(s)}</div>`;},
 price_guess(s){const f=s.fields,h=Math.floor(f.values.length/2),mid=h===f.answer?h-1:h;
@@ -1331,7 +1335,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.28-38b6b416"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.28-9394c1ec"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
