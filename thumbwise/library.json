@@ -314,6 +314,23 @@
         "title": "Złoty wiek malarstwa holenderskiego",
         "subtitle": "Malarze, kupcy i ceny"
       }
+    },
+    {
+      "id": "young-poland",
+      "world": "arts",
+      "project": null,
+      "title": "Young Poland",
+      "subtitle": "Painters of a country without a state",
+      "lessons": 7,
+      "slides": 95,
+      "minutes": 24,
+      "checked": true,
+      "updated": "2026-12-28",
+      "img": "yp-chrysanthemums.jpg",
+      "pl": {
+        "title": "Młoda Polska",
+        "subtitle": "Malarze kraju bez państwa"
+      }
     }
   ]
 }

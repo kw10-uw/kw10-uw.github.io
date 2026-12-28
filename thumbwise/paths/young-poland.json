@@ -1,0 +1,2715 @@
+{
+ "id": "young-poland",
+ "world": "arts",
+ "project": null,
+ "title": "Young Poland",
+ "subtitle": "Painters of a country without a state",
+ "promise": "After this path you can tell a Wyspiański from a Boznańska, read Malczewski's crowded pictures, and explain how Polish art bloomed without a Polish state.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Art without a state",
+   "intro": 1,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Kraków as the centre",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Against the academy",
+   "intro": 1,
+   "reused": [
+    2,
+    6
+   ]
+  },
+  {
+   "name": "Impressionism in Poland",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Art as a scandal",
+   "intro": 2,
+   "reused": [
+    3
+   ]
+  },
+  {
+   "name": "Symbols without a key",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "The jester Stańczyk",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Pastel and outline",
+   "intro": 4,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Life becomes theatre",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Women shut out of schools",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "Portraits without flattery",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "The Zakopane style",
+   "intro": 6,
+   "reused": []
+  },
+  {
+   "name": "Price records",
+   "intro": 6,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "young-poland-1",
+   "n": 1,
+   "title": "Why paint for a country without a state?",
+   "hook": "No state, no king. But plenty of paint.",
+   "explain": "Russia, Prussia and Austria divided Poland. In Kraków, where Polish culture had more freedom, young artists dropped the old history pictures and formed a group of their own.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Why paint for a country without a state?",
+     "body": "Around 1900 Poland did not exist as a state. Its artists answered with new pictures.",
+     "fields": {
+      "hook": "No state, no king. But plenty of paint."
+     },
+     "art": "garden",
+     "source": "History Files, Habsburg Cracow · William Morris Gallery, Young Poland",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "What happened to Poland?",
+     "body": "Russia, Prussia and Austria divided Poland between them. It came back only in 1918.",
+     "fields": {
+      "value": "123",
+      "unit": "years",
+      "context": "off the map, from 1795 to 1918"
+     },
+     "art": null,
+     "source": "History Files, Habsburg Cracow · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Not the same everywhere",
+     "body": "Kraków lay in the Austrian part. It became the strongest centre of Polish art.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Under Russia",
+        "value": "Repression of Polish life"
+       },
+       {
+        "label": "Under Austria",
+        "value": "Polish in offices, schools and at the university"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Polish Art of the 20th Century · The World of the Habsburgs, Polish autonomy in Galicia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "What came before",
+     "body": "Jan Matejko painted scenes from history. His jester sits alone with bad news from a war, while the court dances next door.",
+     "fields": {
+      "image": "stanczyk",
+      "focus": 50
+     },
+     "art": null,
+     "source": "Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: why Kraków?",
+     "body": "",
+     "fields": {
+      "question": "Why could Polish art grow more easily in Kraków?",
+      "options": [
+       "Polish culture had more freedom there",
+       "The Polish king lived there",
+       "It was in the Russian part"
+      ],
+      "correct": 0,
+      "explanation": "Kraków was under Austria. From 1870 even the university taught in Polish."
+     },
+     "art": null,
+     "source": "The World of the Habsburgs, Polish autonomy in Galicia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "So what did the new art look like?",
+     "body": "This is Józef Mehoffer's family on a summer holiday near Kraków. Something is very wrong with the scale.",
+     "fields": {
+      "image": "garden",
+      "spots": [
+       {
+        "x": 33.5,
+        "y": 30,
+        "zoom": 2.6,
+        "title": "Sapphire",
+        "text": "His wife Jadwiga. In letters Mehoffer wrote that she was almost a synonym for this colour."
+       },
+       {
+        "x": 71,
+        "y": 72,
+        "zoom": 2.5,
+        "title": "A child made of light",
+        "text": "Their small son Zbigniew, with tall mallow flowers. His nanny walks behind, among the trees."
+       },
+       {
+        "x": 53,
+        "y": 14,
+        "zoom": 2.1,
+        "title": "The intruder",
+        "text": "A huge, flat, golden dragonfly. Nobody in the garden notices it. It may stand for the painter himself, or remind us that this is only a picture."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "The new artists get organised",
+     "body": "In May 1897 visitors to the Cloth Hall in Kraków were in for a surprise.",
+     "fields": {
+      "events": [
+       {
+        "date": "1897",
+        "event": "New art in the Cloth Hall"
+       },
+       {
+        "date": "1897",
+        "event": "Its artists set up “Sztuka”"
+       },
+       {
+        "date": "1898",
+        "event": "The name Young Poland appears"
+       },
+       {
+        "date": "1900",
+        "event": "The art school becomes an academy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Polish Art of the 20th Century · RESTARTmag, Come Together · Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: the usual sight",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Kraków, before 1897. You go to an art exhibition. What fills the walls?",
+      "options": [
+       "Landscapes",
+       "Big scenes from history",
+       "Portraits"
+      ],
+      "correct": 1,
+      "reveal": "History paintings ruled the exhibitions. The show of 1897 proved that art could look different."
+     },
+     "art": "stanczyk",
+     "source": "RESTARTmag, Come Together",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-1-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Where does the name come from?",
+     "body": "The word “young” meant something quite simple: a new art, against the one they had found.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Abroad",
+        "value": "There was already a Young Belgium and a Young Scandinavia"
+       },
+       {
+        "label": "In Kraków",
+        "value": "Artur Górski gave his articles a similar name in 1898"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: how new was it?",
+     "body": "",
+     "fields": {
+      "question": "Was Young Poland cut off from the rest of Europe?",
+      "options": [
+       "Yes, nobody else knew it",
+       "Yes, foreign art was banned",
+       "No, its artists worked with groups in other cities"
+      ],
+      "correct": 2,
+      "explanation": "Sztuka worked with the Vienna Secession and the Czech group Mánes. Mehoffer's garden travelled to Vienna, St Louis, Chicago and Munich."
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · Toruń, Młoda Polska w ratuszu",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "pair",
+     "surface": "room",
+     "title": "Forty years apart",
+     "body": "Two Polish paintings from the same museum collection. Look at the light first, then at the subject.",
+     "fields": {
+      "sides": [
+       {
+        "image": "stanczyk",
+        "label": "Matejko, 1862",
+        "text": "A dark room and a scene from history."
+       },
+       {
+        "image": "garden",
+        "label": "Mehoffer, 1902–1903",
+        "text": "A sunlit garden and a family on holiday."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know where it began",
+     "body": "A movement without a state, but with a city, a society and a name.",
+     "fields": {
+      "chain": [
+       "Russia, Prussia and Austria divide Poland",
+       "Polish culture has more freedom in Kraków",
+       "Artists set up the society Sztuka",
+       "The movement gets a name"
+      ]
+     },
+     "art": null,
+     "source": "History Files, Habsburg Cracow · RESTARTmag, Come Together · The World of the Habsburgs, Polish autonomy in Galicia · Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: colour comes from Paris",
+     "body": "Two friends, one year and a knife.",
+     "fields": {},
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-2",
+   "n": 2,
+   "title": "How did colour arrive from Paris?",
+   "hook": "Two friends, one year and a knife.",
+   "explain": "Podkowiński and Pankiewicz brought Impressionism from Paris to Warsaw. It didn't last long, and Podkowiński ended with a scandal.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "How did colour arrive from Paris?",
+     "body": "In 1889 two Polish school friends went to Paris. They came back painting differently.",
+     "fields": {
+      "hook": "Two friends, one year and a knife."
+     },
+     "art": "market",
+     "source": "Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "A picture in new colours",
+     "body": "Józef Pankiewicz had just started this picture when he saw Monet's work in Paris. He painted it over in new colours, and later called it the first Impressionist picture in Poland.",
+     "fields": {
+      "image": "market",
+      "focus": 30
+     },
+     "art": null,
+     "source": "Adam Mickiewicz University Press, on Józef Pankiewicz",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Paris light over Warsaw",
+     "body": "Władysław Podkowiński took the new method home. This is a Warsaw street on a summer day.",
+     "fields": {
+      "image": "street",
+      "spots": [
+       {
+        "x": 33,
+        "y": 58,
+        "zoom": 2.6,
+        "title": "Blue shadow",
+        "text": "The shade on the street is blue and violet, not black."
+       },
+       {
+        "x": 68,
+        "y": 73,
+        "zoom": 3.2,
+        "title": "One orange dot",
+        "text": "A parasol. The people are only small touches of paint."
+       },
+       {
+        "x": 48,
+        "y": 18,
+        "zoom": 2.6,
+        "title": "Far away",
+        "text": "A tower melts into pale blue."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Władysław Podkowiński · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Old way, new way",
+     "body": "",
+     "fields": {
+      "question": "Which picture was painted with the new method from Paris?",
+      "options": [
+       {
+        "image": "stanczyk",
+        "label": "Jan Matejko, 1862"
+       },
+       {
+        "image": "market",
+        "label": "Józef Pankiewicz, 1890"
+       }
+      ],
+      "correct": 1,
+      "explanation": "Bright light, strong colours and blue in the shadows. Matejko's scene is mostly dark."
+     },
+     "art": null,
+     "source": "Adam Mickiewicz University Press, on Józef Pankiewicz · Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-2-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Did Warsaw love it?",
+     "body": "The Polish experiment with Impressionism was very short.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Everyone was delighted at once"
+       },
+       {
+        "label": "Fact",
+        "value": "In 1890 critics wrote mostly with irony, and often blamed the painter's eyesight"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Władysław Podkowiński · National Library of Poland, Polish Impressionism",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "Then he painted this",
+     "body": "In 1894 Podkowiński showed something quite different. This canvas is more than three metres high.",
+     "fields": {
+      "image": "frenzy"
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "Everyone wanted to see it",
+     "body": "The show in Warsaw was a sensation and a scandal. On the first day alone about 1,000 people came.",
+     "fields": {
+      "value": "12,000",
+      "unit": "visitors",
+      "context": "roughly, in just over a month"
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a morning in April",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "It is the morning of 24 April 1894, just before the show closes. Podkowiński comes in. What does he do?",
+      "options": [
+       "He sells the picture",
+       "He cuts it with a knife",
+       "He signs copies"
+      ],
+      "correct": 1,
+      "reveal": "His reasons are not clear. The painter died less than a year later, aged 28."
+     },
+     "art": "frenzy",
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-2-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "wall",
+     "title": "What happened to the picture?",
+     "body": "The painting you see today was cut and then put back together.",
+     "fields": {
+      "steps": [
+       {
+        "label": "1894",
+        "text": "The painter cuts it"
+       },
+       {
+        "label": "Repair",
+        "text": "After his death it is restored"
+       },
+       {
+        "label": "1901",
+        "text": "Feliks Jasieński buys it for 1,000 roubles"
+       },
+       {
+        "label": "1904",
+        "text": "He gives it to the museum in Kraków"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: why the knife?",
+     "body": "",
+     "fields": {
+      "question": "Why did Podkowiński cut his painting?",
+      "options": [
+       "The police told him to",
+       "Nobody came to see it",
+       "We don't know for certain"
+      ],
+      "correct": 2,
+      "explanation": "His reasons are not clear. And it was not a flop: about 12,000 people came."
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 1: against the old",
+     "body": "Three years before the Kraków show of 1897, Warsaw had its own shock.",
+     "fields": {
+      "from": "Lesson 1: what ruled the exhibitions",
+      "then": "Big scenes from history, in the academic style.",
+      "now": "In 1894 Podkowiński shows a naked woman on a wild horse, with no scene from history."
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · RESTARTmag, Come Together · The paintings themselves",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the name",
+     "body": "",
+     "fields": {
+      "question": "Where does the name Young Poland come from?",
+      "options": [
+       "From a law",
+       "From Artur Górski's articles",
+       "From a painting by Matejko"
+      ],
+      "correct": 1,
+      "explanation": "He published them in the Kraków magazine Życie in 1898.",
+      "recall_of": "young-poland-1-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know the colour story",
+     "body": "From sunlight to darkness in five years.",
+     "fields": {
+      "chain": [
+       "1889: two friends go to Paris",
+       "1890: Warsaw sees the new colours",
+       "1894: Frenzy becomes a sensation",
+       "The painter cuts it",
+       "Today it is in Kraków"
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: Malczewski's crowded studio",
+     "body": "Three generations in one room.",
+     "fields": {},
+     "art": null,
+     "source": "National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-3",
+   "n": 3,
+   "title": "What is Melancholia about?",
+   "hook": "Three generations in one room.",
+   "explain": "Malczewski painted the lost century of Poland as a whirl of people in his studio. No single reading explains everything, and his jester goes back to Matejko.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "What is Melancholia about?",
+     "body": "Jacek Malczewski worked on it from 1890 to 1894, and called it his manifesto.",
+     "fields": {
+      "hook": "Three generations in one room."
+     },
+     "art": "melancholia",
+     "source": "Culture.pl, Malczewski, Melancholia · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Start on the left",
+     "body": "Read it like a sentence, from the easel to the window. It is a painter's studio, and it is full.",
+     "fields": {
+      "image": "melancholia",
+      "spots": [
+       {
+        "x": 5,
+        "y": 31,
+        "zoom": 3,
+        "title": "The painter",
+        "text": "He sits at his easel with his back to us. He seems not to notice what comes out of his picture."
+       },
+       {
+        "x": 20,
+        "y": 32,
+        "zoom": 2.6,
+        "title": "The boys",
+        "text": "Children and young men burst out of the picture, some with scythes."
+       },
+       {
+        "x": 72,
+        "y": 23,
+        "zoom": 2.8,
+        "title": "The old men",
+        "text": "By the window the same crowd has grown old. Exiles to Siberia are part of this crowd."
+       },
+       {
+        "x": 89,
+        "y": 28,
+        "zoom": 3.4,
+        "title": "The woman in black",
+        "text": "She is by the window and looks at the garden, not at us. She is probably Melancholy."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Dla Kultury, Jacek Malczewski · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "wall",
+     "title": "Who is in the crowd?",
+     "body": "The museum in Poznań reads them as three generations of Poles without freedom.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Scythes",
+        "text": "Kościuszko's men with scythes"
+       },
+       {
+        "label": "Uniforms",
+        "text": "Napoleon's soldiers"
+       },
+       {
+        "label": "1863",
+        "text": "The insurgents of that year"
+       },
+       {
+        "label": "Also",
+        "text": "Exiles to Siberia"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: which way?",
+     "body": "",
+     "fields": {
+      "question": "Where is the crowd heading?",
+      "options": [
+       "Towards the window",
+       "Towards the easel",
+       "Towards us"
+      ],
+      "correct": 0,
+      "explanation": "From the easel on the left to the open window on the right. On the way boys become old men."
+     },
+     "art": null,
+     "source": "Dla Kultury, Jacek Malczewski · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Freedom, or the end?",
+     "body": "Both readings have supporters. The picture does not say which is right.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The window as a promise",
+        "value": "Outside is freedom"
+       },
+       {
+        "label": "The window as a border",
+        "value": "Inside is struggle, outside is eternity"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Malczewski, Melancholia · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Try it yourself: your reading",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Look at the picture once more, and answer for yourself. There is no right answer.",
+      "steps": [
+       "Is the woman keeping them in, or waiting for them?",
+       "Would you open the window wider, or close it?"
+      ],
+      "check_in": "What in the picture made you think so?"
+     },
+     "art": "melancholia",
+     "source": "Culture.pl, Malczewski, Melancholia",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "Another crowd by Malczewski",
+     "body": "In Vicious Circle a boy sits at the top of a painter's ladder. Around him whirl joy on one side and suffering on the other. He is read as a symbol of the artist.",
+     "fields": {
+      "image": "circle",
+      "focus": 45
+     },
+     "art": null,
+     "source": "National Museum in Poznań, Vicious Circle · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: one right answer?",
+     "body": "",
+     "fields": {
+      "question": "What do art historians say about Melancholia?",
+      "options": [
+       "It has one secret code",
+       "It still isn't fully explained",
+       "It is only about colour"
+      ],
+      "correct": 1,
+      "explanation": "After many interpretations they agree on one thing: the picture is not yet explained in full."
+     },
+     "art": null,
+     "source": "Culture.pl, Malczewski, Melancholia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-3-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Fourteen years later: Reality",
+     "body": "It is a Nativity scene, with Mary and the Child small at the top. In front Malczewski puts himself, old exiles, angels and a jester you know.",
+     "fields": {
+      "image": "reality",
+      "spots": [
+       {
+        "x": 15,
+        "y": 17,
+        "zoom": 2.4,
+        "title": "The present",
+        "text": "The painter himself, in a black hat."
+       },
+       {
+        "x": 36,
+        "y": 15,
+        "zoom": 2.5,
+        "title": "The old men",
+        "text": "Three men in greatcoats. They stand for insurgents and exiles to Siberia."
+       },
+       {
+        "x": 41,
+        "y": 38,
+        "zoom": 2.2,
+        "title": "The angels",
+        "text": "They have the face of his daughter Julia. One has broken chains, a sign of hope for a free Poland."
+       },
+       {
+        "x": 81,
+        "y": 14,
+        "zoom": 2.3,
+        "title": "The jester",
+        "text": "Stańczyk, in red. He echoes the jester of Malczewski's teacher, Matejko."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · DESA Unicum, Reality · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "pair",
+     "surface": "room",
+     "title": "Two jesters, 46 years apart",
+     "body": "Both are Stańczyk, both wear red, and neither is laughing.",
+     "fields": {
+      "sides": [
+       {
+        "image": "stanczyk",
+        "label": "Matejko, 1862",
+        "text": "Alone, while the court dances."
+       },
+       {
+        "image": "reality",
+        "label": "Malczewski, 1908",
+        "text": "On the right, close beside the others."
+       }
+      ]
+     },
+     "art": null,
+     "source": "DESA Unicum, Reality · Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 1: history stayed",
+     "body": "Not every new artist turned away from it.",
+     "fields": {
+      "from": "Lesson 1: what came before",
+      "then": "Matejko painted scenes from history.",
+      "now": "His pupil Malczewski painted history as a vision inside a studio."
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · National Museum in Poznań, Melancholia · Polish Academy of Sciences, Historyka, on Stańczyk",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the visitors",
+     "body": "",
+     "fields": {
+      "question": "How many people came to see Podkowiński's Frenzy?",
+      "options": [
+       "About 120",
+       "About 1,200",
+       "About 12,000"
+      ],
+      "correct": 2,
+      "explanation": "In just over a month.",
+      "recall_of": "young-poland-2-06"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know Malczewski",
+     "body": "No secret key opens his pictures. A painter and exiles to Siberia appear in both Melancholia and Reality.",
+     "fields": {
+      "chain": [
+       "A studio fills with history",
+       "Children grow old on the way to the window",
+       "The meaning stays open",
+       "A jester links him to Matejko"
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · Culture.pl, Malczewski, Melancholia · DESA Unicum, Reality · Dla Kultury, Jacek Malczewski · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: Wyspiański does everything",
+     "body": "Pastels, windows and one famous wedding.",
+     "fields": {},
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · Encyclopedia of Polish Theatre, on The Wedding",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-4",
+   "n": 4,
+   "title": "How did one man do all this?",
+   "hook": "Pastels, windows and one famous wedding.",
+   "explain": "Wyspiański drew his family in pastel, designed church windows and turned a real wedding into a play. He died at 38.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "How did one man do all this?",
+     "body": "Stanisław Wyspiański was a painter, a designer and a playwright. He lived to be 38.",
+     "fields": {
+      "hook": "Pastels, windows and one famous wedding."
+     },
+     "art": "wyspianski",
+     "source": "Culture.pl, Stanisław Wyspiański",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: why pastel?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wyspiański drew his family in pastel instead of painting in oil. Why?",
+      "options": [
+       "Oil was too expensive",
+       "Matejko forbade oil",
+       "He was allergic to oil paint"
+      ],
+      "correct": 2,
+      "reveal": "Oil paint made him ill, so he used pastel instead."
+     },
+     "art": "motherhood",
+     "source": "America Magazine, on Wyspiański",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "wall",
+     "title": "One girl, twice",
+     "body": "A family picture from 1905. Two girls look on, but both are the same daughter.",
+     "fields": {
+      "image": "motherhood",
+      "spots": [
+       {
+        "x": 37,
+        "y": 61,
+        "zoom": 2.6,
+        "title": "Staś",
+        "text": "The baby son, at his mother's breast. The mother is Teodora, the artist's wife."
+       },
+       {
+        "x": 24,
+        "y": 56,
+        "zoom": 2.4,
+        "title": "Helenka from the side",
+        "text": "The daughter looks on from close by."
+       },
+       {
+        "x": 32,
+        "y": 19,
+        "zoom": 2.4,
+        "title": "Helenka from the front",
+        "text": "The same girl again, in the same picture."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Look who is beside him",
+     "body": "Teodora came from a peasant family and worked as his aunt's servant. In 1900 he married her. Here she wears a red headscarf and beads.",
+     "fields": {
+      "image": "wyspianski",
+      "focus": 35
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Culture.pl, Stanisław Wyspiański · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: count the children",
+     "body": "",
+     "fields": {
+      "question": "How many different children are in Motherhood?",
+      "options": [
+       "Two",
+       "Three",
+       "Four"
+      ],
+      "correct": 0,
+      "explanation": "The baby Staś, and Helenka, who appears twice."
+     },
+     "art": null,
+     "source": "Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "A window full of movement",
+     "body": "In 1897 he designed windows for the Franciscan church in Kraków. God raises his hand and says: let there be. In 1904 he made this copy of the design, almost nine metres high.",
+     "fields": {
+      "image": "father"
+     },
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · National Museum in Kraków, God the Father · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "They are dancing",
+     "body": "A winter night in a Kraków park. “Look, they are dancing,” said Wyspiański. But who?",
+     "fields": {
+      "image": "mulches",
+      "spots": [
+       {
+        "x": 43,
+        "y": 47,
+        "zoom": 2.2,
+        "title": "The ring",
+        "text": "A dozen dark figures stand in a circle, as if caught in a dance."
+       },
+       {
+        "x": 55,
+        "y": 80,
+        "zoom": 2.6,
+        "title": "Straw",
+        "text": "Now you see it: a rose bush, wrapped in straw for the winter."
+       },
+       {
+        "x": 51,
+        "y": 31,
+        "zoom": 3,
+        "title": "The lamp",
+        "text": "A park lamp. Its light falls on the frozen puddle."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Warsaw, Chochoły",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what are they?",
+     "body": "",
+     "fields": {
+      "question": "What are the dark figures in the park?",
+      "options": [
+       "Monks in the snow",
+       "Soldiers on guard",
+       "Rose bushes in straw"
+      ],
+      "correct": 2,
+      "explanation": "In Polish such a wrapped bush is a chochoł. You will meet it again soon."
+     },
+     "art": null,
+     "source": "National Museum in Warsaw, Chochoły",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-4-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "A wedding becomes a play",
+     "body": "A poet married a peasant girl, and thousands came to look. Wyspiański, who had just done the same, was a witness.",
+     "fields": {
+      "events": [
+       {
+        "date": "1900",
+        "event": "September: Wyspiański marries Teodora"
+       },
+       {
+        "date": "1900",
+        "event": "November: the poet marries in Kraków"
+       },
+       {
+        "date": "1901",
+        "event": "March: The Wedding opens in Kraków"
+       }
+      ]
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Culture.pl, Stanisław Wyspiański · Encyclopedia of Polish Theatre, on The Wedding",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: something comes to life",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "In the play an unlikely character comes to life. You have already met one like him. Who is he?",
+      "options": [
+       "A policeman",
+       "A straw-wrapped bush",
+       "A dragonfly"
+      ],
+      "correct": 1,
+      "reveal": "The Chochoł. He is an ambiguous figure."
+     },
+     "art": "mulches",
+     "source": "Encyclopedia of Polish Theatre, on The Wedding",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 3: close to Matejko",
+     "body": "Two artists of the new movement started out close to the old master.",
+     "fields": {
+      "from": "Lesson 3: Malczewski's teacher",
+      "then": "Malczewski studied under Matejko.",
+      "now": "Wyspiański painted walls from Matejko's designs at St Mary's church in Kraków."
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · Culture.pl, Stanisław Wyspiański",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the jester",
+     "body": "",
+     "fields": {
+      "question": "Who is the jester in Malczewski's Reality?",
+      "options": [
+       "Stańczyk",
+       "The painter himself",
+       "Kościuszko"
+      ],
+      "correct": 0,
+      "explanation": "In red, as in Matejko's picture. The painter stands on the other side, in a black hat.",
+      "recall_of": "young-poland-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "DESA Unicum, Reality",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know Wyspiański",
+     "body": "He used what was near: his children, a park, a wedding he went to.",
+     "fields": {
+      "chain": [
+       "Oil makes him ill, so he uses pastel",
+       "1897: he designs windows for a church",
+       "1901: a real wedding becomes a play",
+       "1905: he draws his family in Motherhood"
+      ]
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Culture.pl, Stanisław Wyspiański · Encyclopedia of Polish Theatre, on The Wedding · Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: Boznańska says no",
+     "body": "A gold medal, a job offer and a firm no.",
+     "fields": {},
+     "art": null,
+     "source": "Polish History Museum, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-5",
+   "n": 5,
+   "title": "What did Boznańska say no to?",
+   "hook": "A gold medal, a job offer and a firm no.",
+   "explain": "Art schools in Kraków and Munich were closed to women. Boznańska learned in a private studio and settled in Paris. She painted slowly and did not flatter.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "What did Boznańska say no to?",
+     "body": "Olga Boznańska was born in Kraków, and made her name far from it.",
+     "fields": {
+      "hook": "A gold medal, a job offer and a firm no."
+     },
+     "art": "boznanska",
+     "source": "Culture.pl, Olga Boznańska · Polish History Museum, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Closed doors",
+     "body": "In 1886 she went to Munich and learned in the studio of a private teacher.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "A talented student could simply apply"
+       },
+       {
+        "label": "Fact",
+        "value": "Neither the Kraków school nor the Munich academy took women"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska · Zintegrowana Platforma Edukacyjna, Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "wall",
+     "title": "The portrait that won gold",
+     "body": "Her friend, the painter Paul Nauen, in black on a flowery sofa. Find the small blue cup on a red tray. The portrait won a gold medal in Vienna in 1894.",
+     "fields": {
+      "image": "nauen"
+     },
+     "art": null,
+     "source": "Porta Polonica, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the closed school",
+     "body": "",
+     "fields": {
+      "question": "Why didn't Boznańska study at the academy in Munich?",
+      "options": [
+       "She failed the exam",
+       "It did not admit women",
+       "It was too expensive"
+      ],
+      "correct": 1,
+      "explanation": "Private courses were the only way. The Kraków school did not take women either."
+     },
+     "art": null,
+     "source": "Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "The girl who looks back",
+     "body": "A year after the medal portrait. No toys and no smile. It is painted on cardboard.",
+     "fields": {
+      "image": "chrysanthemums",
+      "spots": [
+       {
+        "x": 50,
+        "y": 25,
+        "zoom": 2.7,
+        "title": "The eyes",
+        "text": "Very dark in a very pale face."
+       },
+       {
+        "x": 31,
+        "y": 64,
+        "zoom": 2.7,
+        "title": "The flowers",
+        "text": "White chrysanthemums. Up close they are just strokes of paint."
+       },
+       {
+        "x": 89,
+        "y": 32,
+        "zoom": 3.2,
+        "title": "The edge",
+        "text": "At the edge the brown ground shows. Boznańska did not cover it up."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "Please sit still",
+     "body": "She painted very slowly. Sitters had to come back again and again.",
+     "fields": {
+      "value": "Dozens",
+      "unit": "of sittings",
+      "context": "for a single portrait"
+     },
+     "art": null,
+     "source": "Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a bad angle",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You pay Boznańska for a portrait. What will she not do for you?",
+      "options": [
+       "Finish the face",
+       "Use dark colours",
+       "Make you look better than you are"
+      ],
+      "correct": 2,
+      "reveal": "She had one rule from the start: no flattery."
+     },
+     "art": "nauen",
+     "source": "Arkady and Onet, on Boznańska's portraits",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Whose girl is whose?",
+     "body": "",
+     "fields": {
+      "question": "Which picture is by Olga Boznańska?",
+      "options": [
+       {
+        "image": "chrysanthemums",
+        "label": "Olga Boznańska, 1894"
+       },
+       {
+        "image": "motherhood",
+        "label": "Stanisław Wyspiański, 1905"
+       }
+      ],
+      "correct": 0,
+      "explanation": "Soft greys and loose strokes. In Wyspiański's picture the outlines are strong and the clothes are full of pattern."
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Historia: poszukaj, Teodora Wyspiańska · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-5-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Come home, professor",
+     "body": "Kraków had once closed its door to her. Later it offered her a professor's post.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The offer",
+        "value": "Julian Fałat offers her a professorship in the women's department in Kraków"
+       },
+       {
+        "label": "The answer",
+        "value": "A firm no. Our sources do not say why"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "A life abroad",
+     "body": "In a letter she once wrote that in Kraków one must always be sad and worried.",
+     "fields": {
+      "events": [
+       {
+        "date": "1886",
+        "event": "Munich"
+       },
+       {
+        "date": "1898",
+        "event": "She settles in Paris for good"
+       },
+       {
+        "date": "1912",
+        "event": "The French Legion of Honour"
+       },
+       {
+        "date": "1940",
+        "event": "She dies in Paris"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Dziennik Polski, on Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the refusal",
+     "body": "",
+     "fields": {
+      "question": "What did Boznańska turn down?",
+      "options": [
+       "The Legion of Honour",
+       "A teaching post in Kraków",
+       "A studio in Paris"
+      ],
+      "correct": 1,
+      "explanation": "A professorship at the academy. She lived in Munich and, from 1898, in Paris."
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: the allergy",
+     "body": "",
+     "fields": {
+      "question": "Why did Wyspiański draw in pastel?",
+      "options": [
+       "Oil paint made him ill",
+       "Pastel lasted longer",
+       "Boznańska taught him"
+      ],
+      "correct": 0,
+      "explanation": "He was allergic to oil paint. Boznańska painted in oil.",
+      "recall_of": "young-poland-4-01"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know Boznańska",
+     "body": "A painter from Kraków who made her career in Munich and Paris.",
+     "fields": {
+      "chain": [
+       "The Kraków art school is closed to women",
+       "She learns in a private studio in Munich",
+       "She paints slowly and without flattery",
+       "Kraków calls, and she says no"
+      ]
+     },
+     "art": null,
+     "source": "Arkady and Onet, on Boznańska's portraits · Culture.pl, Olga Boznańska · Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska · Zintegrowana Platforma Edukacyjna, Boznańska",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: mountains and millions",
+     "body": "A house, some thistles and a record price.",
+     "fields": {},
+     "art": null,
+     "source": "Deon24, record sale of Reality · Niezła sztuka, Jan Stanisławski · Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-6",
+   "n": 6,
+   "title": "What is left of Young Poland?",
+   "hook": "A house, some thistles and a record price.",
+   "explain": "The movement went outdoors and into houses, and its time ends with 1918. Today its paintings hold price records.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "What is left of Young Poland?",
+     "body": "More than paintings: also a style for houses, and a record at auction.",
+     "fields": {
+      "hook": "A house, some thistles and a record price."
+     },
+     "art": "thistles",
+     "source": "Deon24, record sale of Reality · National Museum in Kraków, Jan Stanisławski · Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Class is outside today",
+     "body": "Jan Stanisławski took his students out of the studio and into the open air. He was a master of small landscapes. Here are his thistles against the sun.",
+     "fields": {
+      "image": "thistles"
+     },
+     "art": null,
+     "source": "National Museum in Kraków, Jan Stanisławski · Niezła sztuka, Jan Stanisławski",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Old school, new school",
+     "body": "Stanisławski became professor of landscape in Kraków in 1897.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The academic way",
+        "value": "Students work indoors"
+       },
+       {
+        "label": "Stanisławski's way",
+        "value": "Students take their easels outside"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Kraków, Jan Stanisławski",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: outside",
+     "body": "",
+     "fields": {
+      "question": "What was new about Stanisławski's teaching?",
+      "options": [
+       "He banned colour",
+       "He used only photographs",
+       "He taught in the open air"
+      ],
+      "correct": 2,
+      "explanation": "It broke with the academic way of teaching."
+     },
+     "art": null,
+     "source": "National Museum in Kraków, Jan Stanisławski",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "wall",
+     "title": "A house in a new style",
+     "body": "Can a house be a national style? In Zakopane one man tried.",
+     "fields": {
+      "steps": [
+       {
+        "label": "A plan",
+        "text": "Zygmunt Gnatowski thinks of a highlander's cottage"
+       },
+       {
+        "label": "New idea",
+        "text": "Stanisław Witkiewicz talks him into more"
+       },
+       {
+        "label": "1893",
+        "text": "Koliba, the first Zakopane-style house, is ready"
+       },
+       {
+        "label": "After",
+        "text": "Witkiewicz designs more houses, even a chapel"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: where to look?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You want a style that feels Polish, but there is no Polish state. Where do Young Poland's artists look?",
+      "options": [
+       "In folk art and nature",
+       "In Russian palaces",
+       "In factory catalogues"
+      ],
+      "correct": 0,
+      "reveal": "They took ideas from folk traditions, wildlife and crafts, in Kraków and in Zakopane."
+     },
+     "art": "wyspianski",
+     "source": "William Morris Gallery, Young Poland · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 4: art for walls and windows",
+     "body": "Young Poland did not stop at the picture frame. Koliba is even older than the windows.",
+     "fields": {
+      "from": "Lesson 4: Wyspiański's windows",
+      "then": "A painter designed windows for a church.",
+      "now": "Witkiewicz designed whole houses in the Zakopane style."
+     },
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · Tatra Museum, Villa Koliba · William Morris Gallery, Young Poland",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: Koliba",
+     "body": "",
+     "fields": {
+      "question": "What is special about Villa Koliba?",
+      "options": [
+       "It is the oldest house in Poland",
+       "It is the first house in the Zakopane style",
+       "Wyspiański was born there"
+      ],
+      "correct": 1,
+      "explanation": "It was built in 1892 and 1893 to a design by Witkiewicz."
+     },
+     "art": null,
+     "source": "Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "price_guess",
+     "surface": "wall",
+     "title": "What is Reality worth?",
+     "body": "",
+     "fields": {
+      "image": "reality",
+      "question": "In June 2025 Malczewski's Reality was auctioned in Warsaw. It became the most expensive work of art ever sold in Poland. For how many million zloty?",
+      "unit": "million zł",
+      "values": [
+       1,
+       2,
+       4,
+       8,
+       12,
+       16,
+       22,
+       30,
+       45
+      ],
+      "answer": 6,
+      "reveal": "22.2 million zloty",
+      "history": [
+       {
+        "when": "1926",
+        "what": "Shown in public, then not again for 96 years"
+       },
+       {
+        "when": "2022",
+        "what": "Sold for 17 million, but the sale was cancelled over doubts about its owner"
+       },
+       {
+        "when": "2025",
+        "what": "Sold again, for 22.2 million"
+       }
+      ]
+     },
+     "art": null,
+     "source": "DESA Unicum, Reality · Deon24, record sale of Reality",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "Seven times the price in ten years",
+     "body": "Wyspiański drew Motherhood more than once. This price is for a version from 1904. In 2007 it had cost 620,000 zloty.",
+     "fields": {
+      "value": "4.4",
+      "unit": "million zł",
+      "context": "for a pastel, in 2017"
+     },
+     "art": null,
+     "source": "Forbes, Motherhood of 1904 · Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the end",
+     "body": "",
+     "fields": {
+      "question": "A London museum dates Young Poland from 1890 to which year?",
+      "options": [
+       "1918",
+       "1863",
+       "1939"
+      ],
+      "correct": 0,
+      "explanation": "That is also the year when Poland became a state again."
+     },
+     "art": null,
+     "source": "William Morris Gallery, Young Poland · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 5: under the paint",
+     "body": "",
+     "fields": {
+      "question": "What did Boznańska paint Girl with Chrysanthemums on?",
+      "options": [
+       "Glass",
+       "Silk",
+       "Cardboard"
+      ],
+      "correct": 2,
+      "explanation": "In Girl with Chrysanthemums the brown ground shows through at the edge.",
+      "recall_of": "young-poland-5-04"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know what is left",
+     "body": "The movement ended with 1918. Its pictures still make news.",
+     "fields": {
+      "chain": [
+       "Students paint in the open air",
+       "Folk art inspires new houses",
+       "1918 closes the period",
+       "Its paintings set price records"
+      ]
+     },
+     "art": null,
+     "source": "Deon24, record sale of Reality · Forbes, Motherhood of 1904 · National Museum in Kraków, Jan Stanisławski · William Morris Gallery, Young Poland",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Final: who painted it?",
+     "body": "No new facts. Just you and the pictures.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-final",
+   "n": 7,
+   "title": "Can you tell who painted it?",
+   "hook": "No new facts. Just you and the pictures.",
+   "explain": "Put the painters, the pictures and the history together.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Can you tell who painted it?",
+     "body": "Everything here comes from the six lessons.",
+     "fields": {
+      "hook": "No new facts. Just you and the pictures."
+     },
+     "art": "circle",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the city",
+     "body": "",
+     "fields": {
+      "question": "Which city was the centre of Young Poland?",
+      "options": [
+       "Kraków",
+       "Warsaw",
+       "Poznań"
+      ],
+      "correct": 0,
+      "explanation": "Under Austria, Polish culture had more freedom there.",
+      "recall_of": "young-poland-1-04"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Culture.pl, Polish Art of the 20th Century · The World of the Habsburgs, Polish autonomy in Galicia",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Strong outlines",
+     "body": "",
+     "fields": {
+      "question": "Which one is by Stanisław Wyspiański?",
+      "options": [
+       {
+        "image": "nauen",
+        "label": "Olga Boznańska, 1893"
+       },
+       {
+        "image": "wyspianski",
+        "label": "Stanisław Wyspiański, 1904"
+       }
+      ],
+      "correct": 1,
+      "explanation": "Pastel, with firm outlines and patterned clothes."
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "The dragonfly's father",
+     "body": "",
+     "fields": {
+      "question": "Which one did Józef Mehoffer paint?",
+      "options": [
+       {
+        "image": "garden",
+        "label": "Józef Mehoffer, 1902–1903"
+       },
+       {
+        "image": "chrysanthemums",
+        "label": "Olga Boznańska, 1894"
+       }
+      ],
+      "correct": 0,
+      "explanation": "The giant dragonfly gives it away. The girl with flowers is by Boznańska."
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: two masters",
+     "body": "",
+     "fields": {
+      "question": "Who painted Stańczyk long before Malczewski?",
+      "options": [
+       "Podkowiński",
+       "Mehoffer",
+       "Matejko"
+      ],
+      "correct": 2,
+      "explanation": "In 1862. Malczewski's jester came in 1908.",
+      "recall_of": "young-poland-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "DESA Unicum, Reality · Polish Academy of Sciences, Historyka, on Stańczyk",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A new situation",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A gallery owner offers you a “Boznańska”: strong black outlines, bright flat colours, a flattering smile. What do you think?",
+      "options": [
+       "It fits perfectly",
+       "It doesn't sound like her",
+       "She only painted flowers"
+      ],
+      "correct": 1,
+      "reveal": "Her palette was dark and narrow, and she did not flatter."
+     },
+     "art": "boznanska",
+     "source": "Arkady and Onet, on Boznańska's portraits · Culture.pl, Olga Boznańska",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: the bush",
+     "body": "",
+     "fields": {
+      "question": "Which came first: the pastel of the straw bushes or the play?",
+      "options": [
+       "The play",
+       "The pastel of the bushes",
+       "Both on the same day"
+      ],
+      "correct": 1,
+      "explanation": "The pastel is from 1898–1899. The Wedding opened in 1901.",
+      "recall_of": "young-poland-4-07"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · National Museum in Warsaw, Chochoły",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A friend says: “Young Poland’s centre was Warsaw, and its painters avoided history.” What is wrong?",
+      "options": [
+       "Only the city",
+       "The city and the history",
+       "Nothing, that is right"
+      ],
+      "correct": 1,
+      "reveal": "Its centre was Kraków. And Melancholia and Reality are full of Polish history."
+     },
+     "art": "melancholia",
+     "source": "Culture.pl, Polish Art of the 20th Century · DESA Unicum, Reality · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "The story in five steps",
+     "body": "Most of these paintings belong to the national museums in Kraków, Warsaw and Poznań.",
+     "fields": {
+      "chain": [
+       "A country without a state",
+       "Colour comes from Paris",
+       "History turns into a vision",
+       "Family, windows and a wedding",
+       "1918: Poland is back"
+      ]
+     },
+     "art": null,
+     "source": "Adam Mickiewicz University Press, on Józef Pankiewicz · Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński · Historia: poszukaj, Teodora Wyspiańska · History Files, Habsburg Cracow · National Museum in Poznań, Melancholia · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "wall",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "young-poland-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "wall",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "young-poland-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "room",
+     "title": "Where next?",
+     "body": "One movement down. Art has many more.",
+     "fields": {
+      "next": [
+       {
+        "title": "The Dutch Golden Age",
+        "why": "A market full of paintings, and Vermeer"
+       },
+       {
+        "title": "Impressionism",
+        "why": "Another art story to explore"
+       },
+       {
+        "title": "How an auction works",
+        "why": "What happens before the hammer falls"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "images": {
+  "stanczyk": {
+   "file": "yp-stanczyk.jpg",
+   "px": [
+    1188,
+    888
+   ],
+   "artist": "Jan Matejko",
+   "title": "Stańczyk",
+   "year": "1862",
+   "medium": "Oil on canvas, 88 × 120 cm",
+   "where": "National Museum in Warsaw",
+   "alt": "A jester in red sits alone in an armchair while a ball goes on behind him",
+   "w": 100,
+   "h": 100
+  },
+  "garden": {
+   "file": "yp-garden.jpg",
+   "px": [
+    921,
+    990
+   ],
+   "hi": [
+    {
+     "file": "yp-garden-dragonfly.jpg",
+     "x": 28.23,
+     "y": 3.939,
+     "w": 48.86,
+     "h": 26.263
+    }
+   ],
+   "artist": "Józef Mehoffer",
+   "title": "Strange Garden",
+   "year": "1902–1903",
+   "medium": "Oil on canvas, 222.5 × 208.5 cm",
+   "where": "National Museum in Warsaw",
+   "alt": "A woman in blue and a naked child in an orchard, under a giant golden dragonfly",
+   "w": 100,
+   "h": 100
+  },
+  "market": {
+   "file": "yp-market.jpg",
+   "px": [
+    1198,
+    878
+   ],
+   "artist": "Józef Pankiewicz",
+   "title": "Flower Market in front of the Madeleine",
+   "year": "1890",
+   "medium": "Oil on canvas",
+   "where": "National Museum in Poznań",
+   "alt": "Two women walk past flower stalls with red awnings",
+   "w": 100,
+   "h": 100
+  },
+  "street": {
+   "file": "yp-street.jpg",
+   "px": [
+    562,
+    833
+   ],
+   "artist": "Władysław Podkowiński",
+   "title": "Nowy Świat Street on a Summer Day",
+   "year": "1892",
+   "medium": "Oil on canvas",
+   "where": "National Museum in Warsaw",
+   "alt": "A sunny Warsaw street seen from a roof",
+   "w": 100,
+   "h": 100
+  },
+  "frenzy": {
+   "file": "yp-frenzy.jpg",
+   "px": [
+    598,
+    717
+   ],
+   "artist": "Władysław Podkowiński",
+   "title": "Frenzy of Exultations",
+   "year": "1894",
+   "medium": "Oil on canvas, 310 × 275 cm",
+   "where": "National Museum in Kraków",
+   "alt": "A woman with red hair clings to a rearing black horse",
+   "w": 100,
+   "h": 100
+  },
+  "melancholia": {
+   "file": "yp-melancholia.jpg",
+   "px": [
+    1198,
+    702
+   ],
+   "hi": [
+    {
+     "file": "yp-melancholia-left.jpg",
+     "x": -0.083,
+     "y": 16.382,
+     "w": 35.058,
+     "h": 39.886
+    },
+    {
+     "file": "yp-melancholia-right.jpg",
+     "x": 65.025,
+     "y": 7.835,
+     "w": 35.058,
+     "h": 39.886
+    }
+   ],
+   "artist": "Jacek Malczewski",
+   "title": "Melancholia",
+   "year": "1890–1894",
+   "medium": "Oil on canvas, 139 × 240 cm",
+   "where": "National Museum in Poznań",
+   "alt": "A crowd of men and boys with scythes whirls through a studio towards a window",
+   "w": 100,
+   "h": 100
+  },
+  "circle": {
+   "file": "yp-circle.jpg",
+   "px": [
+    1192,
+    847
+   ],
+   "artist": "Jacek Malczewski",
+   "title": "Vicious Circle",
+   "year": "1895–1897",
+   "medium": "Oil on canvas, 174 × 240 cm",
+   "where": "National Museum in Poznań",
+   "alt": "A boy sits on a tall ladder while figures whirl around him",
+   "w": 100,
+   "h": 100
+  },
+  "reality": {
+   "file": "yp-reality.jpg",
+   "px": [
+    1198,
+    653
+   ],
+   "artist": "Jacek Malczewski",
+   "title": "Reality",
+   "year": "1908",
+   "medium": "Oil on canvas, 115 × 209 cm",
+   "where": "Private collection",
+   "alt": "The painter, three girls with wings, old soldiers and a jester in red stand side by side",
+   "w": 100,
+   "h": 100
+  },
+  "wyspianski": {
+   "file": "yp-wyspianski.jpg",
+   "px": [
+    1186,
+    912
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Self-Portrait with Wife",
+   "year": "1904",
+   "medium": "Pastel on paper, 47.7 × 62.2 cm",
+   "where": "National Museum in Kraków",
+   "alt": "A woman in a red headscarf and beads beside a man with a fair beard",
+   "w": 100,
+   "h": 100
+  },
+  "motherhood": {
+   "file": "yp-motherhood.jpg",
+   "px": [
+    1186,
+    784
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Motherhood",
+   "year": "1905",
+   "medium": "Pastel on paper, 58.8 × 91 cm",
+   "where": "National Museum in Kraków",
+   "alt": "A mother feeds a baby while two girls look on, flowers behind them",
+   "w": 100,
+   "h": 100
+  },
+  "mulches": {
+   "file": "yp-mulches.jpg",
+   "px": [
+    1196,
+    774
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Straw Men (Chochoły)",
+   "year": "1898–1899",
+   "medium": "Pastel on paper, 69 × 107 cm",
+   "where": "National Museum in Warsaw",
+   "alt": "Rose bushes wrapped in straw stand in a ring in a dark park",
+   "w": 100,
+   "h": 100
+  },
+  "father": {
+   "file": "yp-father.jpg",
+   "px": [
+    423,
+    979
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "God the Father, design for a window",
+   "year": "1904",
+   "medium": "The artist's own copy of his 1897 design, 874 × 393 cm",
+   "where": "National Museum in Kraków",
+   "alt": "A tall window design: a bearded figure with one hand raised above blue and green waves",
+   "w": 100,
+   "h": 100
+  },
+  "chrysanthemums": {
+   "file": "yp-chrysanthemums.jpg",
+   "px": [
+    767,
+    990
+   ],
+   "hi": [
+    {
+     "file": "yp-chrysanthemums-face.jpg",
+     "x": 26.467,
+     "y": 8.99,
+     "w": 46.936,
+     "h": 33.333
+    },
+    {
+     "file": "yp-chrysanthemums-flowers.jpg",
+     "x": 14.733,
+     "y": 50.404,
+     "w": 37.81,
+     "h": 29.293
+    },
+    {
+     "file": "yp-chrysanthemums-corner.jpg",
+     "x": 73.403,
+     "y": 18.081,
+     "w": 26.728,
+     "h": 30.303
+    }
+   ],
+   "artist": "Olga Boznańska",
+   "title": "Girl with Chrysanthemums",
+   "year": "1894",
+   "medium": "Oil on cardboard, 88.5 × 69 cm",
+   "where": "National Museum in Kraków",
+   "alt": "A pale girl with dark eyes holds white flowers against a grey wall",
+   "w": 100,
+   "h": 100
+  },
+  "nauen": {
+   "file": "yp-nauen.jpg",
+   "px": [
+    740,
+    990
+   ],
+   "artist": "Olga Boznańska",
+   "title": "Portrait of Paul Nauen",
+   "year": "1893",
+   "medium": "Oil on canvas, 121 × 91 cm",
+   "where": "National Museum in Kraków",
+   "alt": "A man in black sits on a flowery sofa and looks at us from the side",
+   "w": 100,
+   "h": 100
+  },
+  "boznanska": {
+   "file": "yp-boznanska.jpg",
+   "px": [
+    765,
+    988
+   ],
+   "artist": "Olga Boznańska",
+   "title": "Self-Portrait",
+   "year": "undated",
+   "medium": "Painted on cardboard",
+   "where": "National Museum in Kraków",
+   "alt": "A woman with dark, pinned-up hair looks straight at us, painted on bare cardboard",
+   "w": 100,
+   "h": 100
+  },
+  "thistles": {
+   "file": "yp-thistles.jpg",
+   "px": [
+    448,
+    598
+   ],
+   "artist": "Jan Stanisławski",
+   "title": "Thistles against the Sun",
+   "year": "before 1895",
+   "medium": "Oil on canvas",
+   "where": "National Museum in Warsaw",
+   "alt": "Tall thistles glow in low light",
+   "w": 100,
+   "h": 100
+  }
+ }
+}

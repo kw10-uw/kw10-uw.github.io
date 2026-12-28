@@ -1,0 +1,2715 @@
+{
+ "id": "young-poland",
+ "world": "arts",
+ "project": null,
+ "title": "Młoda Polska",
+ "subtitle": "Malarze kraju bez państwa",
+ "promise": "Na tej ścieżce nauczysz się odróżniać Wyspiańskiego od Boznańskiej i czytać zatłoczone obrazy Malczewskiego. Dowiesz się też, jak polska sztuka rozkwitła bez polskiego państwa.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Sztuka bez państwa",
+   "intro": 1,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Kraków jako centrum",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Przeciw akademii",
+   "intro": 1,
+   "reused": [
+    2,
+    6
+   ]
+  },
+  {
+   "name": "Impresjonizm w Polsce",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Sztuka jako skandal",
+   "intro": 2,
+   "reused": [
+    3
+   ]
+  },
+  {
+   "name": "Symbole bez klucza",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Błazen Stańczyk",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Pastel i kontur",
+   "intro": 4,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Życie staje się teatrem",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Kobiety za drzwiami uczelni",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "Portrety bez schlebiania",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Styl zakopiański",
+   "intro": 6,
+   "reused": []
+  },
+  {
+   "name": "Rekordy cen",
+   "intro": 6,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "young-poland-1",
+   "n": 1,
+   "title": "Po co malować dla kraju bez państwa?",
+   "hook": "Bez państwa i bez króla. Za to z farbami.",
+   "explain": "Polskę podzieliły między siebie trzy mocarstwa. W Krakowie, gdzie polska kultura miała więcej swobody, młodzi artyści porzucili dawne obrazy historyczne i założyli własną grupę.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Po co malować dla kraju bez państwa?",
+     "body": "Około 1900 roku Polska nie istniała jako państwo. Jej artyści odpowiedzieli nowymi obrazami.",
+     "fields": {
+      "hook": "Bez państwa i bez króla. Za to z farbami."
+     },
+     "art": "garden",
+     "source": "History Files, Habsburg Cracow · William Morris Gallery, Young Poland",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "Co się stało z Polską?",
+     "body": "Rosja, Prusy i Austria podzieliły Polskę między siebie. Wróciła dopiero w 1918 roku.",
+     "fields": {
+      "value": "123",
+      "unit": "lata",
+      "context": "poza mapą, od 1795 do 1918 roku"
+     },
+     "art": null,
+     "source": "History Files, Habsburg Cracow · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Nie wszędzie tak samo",
+     "body": "Kraków leżał w zaborze austriackim. Stał się najsilniejszym ośrodkiem polskiej sztuki.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Pod Rosją",
+        "value": "Represje wobec polskiego życia"
+       },
+       {
+        "label": "Pod Austrią",
+        "value": "Polski w urzędach, szkołach i na uniwersytecie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Polish Art of the 20th Century · The World of the Habsburgs, Polish autonomy in Galicia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Co było wcześniej",
+     "body": "Jan Matejko malował sceny z historii. Jego błazen siedzi sam ze złą wieścią z wojny, a obok dwór tańczy.",
+     "fields": {
+      "image": "stanczyk",
+      "focus": 50
+     },
+     "art": null,
+     "source": "Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dlaczego Kraków?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego polska sztuka mogła łatwiej rozwijać się w Krakowie?",
+      "options": [
+       "Polska kultura miała tam więcej swobody",
+       "Mieszkał tam polski król",
+       "Leżał w zaborze rosyjskim"
+      ],
+      "correct": 0,
+      "explanation": "Kraków był pod Austrią. Od 1870 roku nawet na uniwersytecie wykładano po polsku."
+     },
+     "art": null,
+     "source": "The World of the Habsburgs, Polish autonomy in Galicia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Jak więc wyglądała nowa sztuka?",
+     "body": "To rodzina Józefa Mehoffera na letnich wakacjach pod Krakowem. Coś tu bardzo nie pasuje rozmiarem.",
+     "fields": {
+      "image": "garden",
+      "spots": [
+       {
+        "x": 33.5,
+        "y": 30,
+        "zoom": 2.6,
+        "title": "Szafir",
+        "text": "Jego żona Jadwiga. W listach Mehoffer pisał, że jest dla niego prawie synonimem tego koloru."
+       },
+       {
+        "x": 71,
+        "y": 72,
+        "zoom": 2.5,
+        "title": "Dziecko ze światła",
+        "text": "Ich mały syn Zbigniew z wysokimi malwami. Za nim, wśród drzew, spaceruje niania."
+       },
+       {
+        "x": 53,
+        "y": 14,
+        "zoom": 2.1,
+        "title": "Intruz",
+        "text": "Ogromna, płaska, złota ważka. Nikt w ogrodzie jej nie zauważa. Może to znak samego malarza, a może przypomnienie, że to tylko obraz."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "Nowi artyści się organizują",
+     "body": "W maju 1897 roku w krakowskich Sukiennicach na widzów czekała niespodzianka.",
+     "fields": {
+      "events": [
+       {
+        "date": "1897",
+        "event": "Nowa sztuka w Sukiennicach"
+       },
+       {
+        "date": "1897",
+        "event": "Jej artyści zakładają towarzystwo „Sztuka”"
+       },
+       {
+        "date": "1898",
+        "event": "Pojawia się nazwa Młoda Polska"
+       },
+       {
+        "date": "1900",
+        "event": "Szkoła staje się Akademią Sztuk Pięknych"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Polish Art of the 20th Century · RESTARTmag, Come Together · Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Co wisiało na ścianach?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Kraków, przed 1897 rokiem. Idziesz na wystawę sztuki. Co wypełnia ściany?",
+      "options": [
+       "Pejzaże",
+       "Wielkie sceny z historii",
+       "Portrety"
+      ],
+      "correct": 1,
+      "reveal": "Na wystawach królowało malarstwo historyczne. Wystawa z 1897 roku pokazała, że sztuka może wyglądać inaczej."
+     },
+     "art": "stanczyk",
+     "source": "RESTARTmag, Come Together",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-1-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Skąd ta nazwa?",
+     "body": "Słowo „młoda” znaczyło coś prostego: nową sztukę, w opozycji do zastanej.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Za granicą",
+        "value": "Były już Młoda Belgia i Młoda Skandynawia"
+       },
+       {
+        "label": "W Krakowie",
+        "value": "Artur Górski nadał w 1898 roku podobną nazwę swoim artykułom"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Nowa i zamknięta?",
+     "body": "",
+     "fields": {
+      "question": "Czy Młoda Polska była odcięta od reszty Europy?",
+      "options": [
+       "Tak, nikt inny jej nie znał",
+       "Tak, obca sztuka była zakazana",
+       "Nie, jej artyści współpracowali z grupami z innych miast"
+      ],
+      "correct": 2,
+      "explanation": "„Sztuka” współpracowała z Secesją Wiedeńską i czeską grupą Mánes. Ogród Mehoffera pojechał do Wiednia, St. Louis, Chicago i Monachium."
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · Toruń, Młoda Polska w ratuszu",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "pair",
+     "surface": "room",
+     "title": "Czterdzieści lat różnicy",
+     "body": "Dwa polskie obrazy ze zbiorów tego samego muzeum. Spójrz najpierw na światło, potem na temat.",
+     "fields": {
+      "sides": [
+       {
+        "image": "stanczyk",
+        "label": "Matejko, 1862",
+        "text": "Ciemny pokój i scena z historii."
+       },
+       {
+        "image": "garden",
+        "label": "Mehoffer, 1902–1903",
+        "text": "Słoneczny ogród i rodzina na wakacjach."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Już wiesz, gdzie to się zaczęło",
+     "body": "Ruch bez państwa, ale z miastem, towarzystwem i nazwą.",
+     "fields": {
+      "chain": [
+       "Polskę dzielą między siebie trzy mocarstwa",
+       "W Krakowie polska kultura ma więcej swobody",
+       "Artyści zakładają „Sztukę”",
+       "Ruch dostaje nazwę"
+      ]
+     },
+     "art": null,
+     "source": "History Files, Habsburg Cracow · RESTARTmag, Come Together · The World of the Habsburgs, Polish autonomy in Galicia · Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Dalej: kolor przyjeżdża z Paryża",
+     "body": "Dwaj przyjaciele, jeden rok i nóż.",
+     "fields": {},
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-2",
+   "n": 2,
+   "title": "Jak kolor przyjechał z Paryża?",
+   "hook": "Dwaj przyjaciele, jeden rok i nóż.",
+   "explain": "Podkowiński i Pankiewicz przywieźli impresjonizm z Paryża do Warszawy. Nie trwało to długo, a historia Podkowińskiego skończyła się skandalem.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "Jak kolor przyjechał z Paryża?",
+     "body": "W 1889 roku dwaj koledzy ze szkoły pojechali do Paryża. Wrócili i malowali już inaczej.",
+     "fields": {
+      "hook": "Dwaj przyjaciele, jeden rok i nóż."
+     },
+     "art": "market",
+     "source": "Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Obraz w nowych kolorach",
+     "body": "Józef Pankiewicz dopiero zaczął ten obraz, gdy zobaczył w Paryżu prace Moneta. Przemalował go nowymi kolorami, a po latach nazwał pierwszym obrazem impresjonistycznym w Polsce.",
+     "fields": {
+      "image": "market",
+      "focus": 30
+     },
+     "art": null,
+     "source": "Adam Mickiewicz University Press, on Józef Pankiewicz",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Paryskie światło nad Warszawą",
+     "body": "Władysław Podkowiński przywiózł nową metodę do domu. Oto warszawska ulica w letni dzień.",
+     "fields": {
+      "image": "street",
+      "spots": [
+       {
+        "x": 33,
+        "y": 58,
+        "zoom": 2.6,
+        "title": "Niebieski cień",
+        "text": "Cień na ulicy jest niebieski i fioletowy, nie czarny."
+       },
+       {
+        "x": 68,
+        "y": 73,
+        "zoom": 3.2,
+        "title": "Pomarańczowa plamka",
+        "text": "To parasolka. Ludzie są tu tylko drobnymi dotknięciami farby."
+       },
+       {
+        "x": 48,
+        "y": 18,
+        "zoom": 2.6,
+        "title": "Daleko",
+        "text": "Wieża rozpływa się w bladym błękicie."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Władysław Podkowiński · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Po staremu i po nowemu",
+     "body": "",
+     "fields": {
+      "question": "Który obraz namalowano nową metodą z Paryża?",
+      "options": [
+       {
+        "image": "stanczyk",
+        "label": "Jan Matejko, 1862"
+       },
+       {
+        "image": "market",
+        "label": "Józef Pankiewicz, 1890"
+       }
+      ],
+      "correct": 1,
+      "explanation": "Jasne światło, mocne kolory, a w cieniach błękit. Scena Matejki jest w większości ciemna."
+     },
+     "art": null,
+     "source": "Adam Mickiewicz University Press, on Józef Pankiewicz · Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-2-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Czy Warszawa się zachwyciła?",
+     "body": "Polski eksperyment z impresjonizmem trwał bardzo krótko.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Wszyscy od razu byli zachwyceni"
+       },
+       {
+        "label": "Fakt",
+        "value": "W 1890 roku krytycy pisali głównie z ironią, a winą często obarczali wzrok malarza"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Władysław Podkowiński · National Library of Poland, Polish Impressionism",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "Potem namalował to",
+     "body": "W 1894 roku Podkowiński pokazał coś zupełnie innego. To płótno ma ponad trzy metry wysokości.",
+     "fields": {
+      "image": "frenzy"
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "Wszyscy chcieli to zobaczyć",
+     "body": "Pokaz w Warszawie był sensacją i skandalem. Tylko pierwszego dnia przyszło około 1000 osób.",
+     "fields": {
+      "value": "12,000",
+      "unit": "widzów",
+      "context": "mniej więcej, przez nieco ponad miesiąc"
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Kwietniowy poranek",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Jest ranek 24 kwietnia 1894 roku, tuż przed końcem wystawy. Wchodzi Podkowiński. Co robi?",
+      "options": [
+       "Sprzedaje obraz",
+       "Tnie go nożem",
+       "Podpisuje kopie"
+      ],
+      "correct": 1,
+      "reveal": "Jego powody nie są jasne. Malarz zmarł niecały rok później, w wieku 28 lat."
+     },
+     "art": "frenzy",
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-2-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "wall",
+     "title": "Co się stało z obrazem?",
+     "body": "Obraz, który dziś oglądamy, najpierw pocięto, a potem złożono na nowo.",
+     "fields": {
+      "steps": [
+       {
+        "label": "1894",
+        "text": "Malarz go tnie"
+       },
+       {
+        "label": "Naprawa",
+        "text": "Po jego śmierci obraz zostaje naprawiony"
+       },
+       {
+        "label": "1901",
+        "text": "Feliks Jasieński kupuje go za 1000 rubli"
+       },
+       {
+        "label": "1904",
+        "text": "Oddaje go muzeum w Krakowie"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-2-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Skąd ten nóż?",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego Podkowiński pociął swój obraz?",
+      "options": [
+       "Kazała mu policja",
+       "Nikt nie przyszedł go obejrzeć",
+       "Nie wiemy tego na pewno"
+      ],
+      "correct": 2,
+      "explanation": "Jego powody nie są jasne. A klapy nie było: przyszło około 12 000 osób."
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "Z lekcji 1: przeciw staremu",
+     "body": "Trzy lata przed krakowską wystawą z 1897 roku Warszawa miała własny wstrząs.",
+     "fields": {
+      "from": "Lekcja 1: co królowało na wystawach",
+      "then": "Wielkie sceny z historii w akademickim stylu.",
+      "now": "W 1894 roku Podkowiński pokazuje nagą kobietę na dzikim koniu, bez żadnej sceny z historii."
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · RESTARTmag, Come Together · The paintings themselves",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Nazwa",
+     "body": "",
+     "fields": {
+      "question": "Skąd wzięła się nazwa Młoda Polska?",
+      "options": [
+       "Z ustawy",
+       "Z artykułów Artura Górskiego",
+       "Z obrazu Matejki"
+      ],
+      "correct": 1,
+      "explanation": "Opublikował je w krakowskim czasopiśmie „Życie” w 1898 roku.",
+      "recall_of": "young-poland-1-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Zachęta National Gallery of Art, Młoda Polska",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Już znasz historię koloru",
+     "body": "Od słońca do ciemności w pięć lat.",
+     "fields": {
+      "chain": [
+       "1889: dwaj przyjaciele jadą do Paryża",
+       "1890: Warszawa widzi nowe kolory",
+       "1894: „Szał uniesień” staje się sensacją",
+       "Malarz tnie obraz",
+       "Dziś jest w Krakowie"
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Dalej: zatłoczona pracownia Malczewskiego",
+     "body": "Trzy pokolenia w jednym pokoju.",
+     "fields": {},
+     "art": null,
+     "source": "National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-3",
+   "n": 3,
+   "title": "O czym jest Melancholia?",
+   "hook": "Trzy pokolenia w jednym pokoju.",
+   "explain": "Malczewski namalował stracony wiek Polski jako wir ludzi w pracowni. Żadna interpretacja nie wyjaśnia wszystkiego, a jego błazen prowadzi z powrotem do Matejki.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "O czym jest Melancholia?",
+     "body": "Jacek Malczewski pracował nad nią od 1890 do 1894 roku i nazwał ją swoim manifestem.",
+     "fields": {
+      "hook": "Trzy pokolenia w jednym pokoju."
+     },
+     "art": "melancholia",
+     "source": "Culture.pl, Malczewski, Melancholia · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Zacznij od lewej",
+     "body": "Czytaj jak zdanie, od sztalugi do okna. To pracownia malarza i jest pełna.",
+     "fields": {
+      "image": "melancholia",
+      "spots": [
+       {
+        "x": 5,
+        "y": 31,
+        "zoom": 3,
+        "title": "Malarz",
+        "text": "Siedzi przy sztaludze tyłem do nas. Jakby nie zauważał tego, co wychodzi z jego obrazu."
+       },
+       {
+        "x": 20,
+        "y": 32,
+        "zoom": 2.6,
+        "title": "Chłopcy",
+        "text": "Dzieci i młodzi mężczyźni wypadają z obrazu, niektórzy z kosami."
+       },
+       {
+        "x": 72,
+        "y": 23,
+        "zoom": 2.8,
+        "title": "Starcy",
+        "text": "Przy oknie ten sam tłum jest już stary. Są w nim także zesłańcy na Sybir."
+       },
+       {
+        "x": 89,
+        "y": 28,
+        "zoom": 3.4,
+        "title": "Kobieta w czerni",
+        "text": "Jest przy oknie i patrzy w ogród, nie na nas. To prawdopodobnie Melancholia."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Dla Kultury, Jacek Malczewski · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "wall",
+     "title": "Kto jest w tłumie?",
+     "body": "Muzeum w Poznaniu widzi w nich trzy pokolenia Polaków bez wolności.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Kosy",
+        "text": "Kosynierzy Kościuszki"
+       },
+       {
+        "label": "Mundury",
+        "text": "Żołnierze Napoleona"
+       },
+       {
+        "label": "1863",
+        "text": "Powstańcy z tego roku"
+       },
+       {
+        "label": "A także",
+        "text": "Zesłańcy na Sybir"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "W którą stronę?",
+     "body": "",
+     "fields": {
+      "question": "Dokąd zmierza tłum?",
+      "options": [
+       "Do okna",
+       "Do sztalugi",
+       "Do nas"
+      ],
+      "correct": 0,
+      "explanation": "Od sztalugi po lewej do otwartego okna po prawej. Po drodze chłopcy stają się starcami."
+     },
+     "art": null,
+     "source": "Dla Kultury, Jacek Malczewski · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Wolność czy koniec?",
+     "body": "Obie interpretacje mają zwolenników. Obraz nie mówi, która jest słuszna.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Okno jako obietnica",
+        "value": "Za oknem jest wolność"
+       },
+       {
+        "label": "Okno jako granica",
+        "value": "W środku jest walka, za oknem wieczność"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Malczewski, Melancholia · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spróbuj: twoja interpretacja",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Spójrz na obraz jeszcze raz i odpowiedz po swojemu. Nie ma dobrej odpowiedzi.",
+      "steps": [
+       "Czy kobieta ich zatrzymuje, czy na nich czeka?",
+       "Otwierasz okno szerzej czy zamykasz?"
+      ],
+      "check_in": "Co w obrazie podsunęło ci tę odpowiedź?"
+     },
+     "art": "melancholia",
+     "source": "Culture.pl, Malczewski, Melancholia",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "Inny tłum Malczewskiego",
+     "body": "W „Błędnym kole” na szczycie malarskiej drabiny siedzi chłopiec. Wokół niego z jednej strony wiruje radość, z drugiej cierpienie. Odczytuje się go jako artystę.",
+     "fields": {
+      "image": "circle",
+      "focus": 45
+     },
+     "art": null,
+     "source": "National Museum in Poznań, Vicious Circle · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Jedna odpowiedź?",
+     "body": "",
+     "fields": {
+      "question": "Co o Melancholii mówią historycy sztuki?",
+      "options": [
+       "Ma jeden tajny kod",
+       "Wciąż nie jest w pełni wyjaśniona",
+       "Chodzi w niej tylko o kolor"
+      ],
+      "correct": 1,
+      "explanation": "Po wielu interpretacjach zgadzają się co do jednego: obrazu nie wyjaśniono jeszcze do końca."
+     },
+     "art": null,
+     "source": "Culture.pl, Malczewski, Melancholia",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-3-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Czternaście lat później: Rzeczywistość",
+     "body": "To szopka, z małą Maryją i Dzieciątkiem u góry. Z przodu Malczewski ustawia siebie, starych zesłańców, anioły i znajomego błazna.",
+     "fields": {
+      "image": "reality",
+      "spots": [
+       {
+        "x": 15,
+        "y": 17,
+        "zoom": 2.4,
+        "title": "Teraźniejszość",
+        "text": "Sam malarz, w czarnym kapeluszu."
+       },
+       {
+        "x": 36,
+        "y": 15,
+        "zoom": 2.5,
+        "title": "Starcy",
+        "text": "Trzej mężczyźni w płaszczach. To powstańcy i zesłańcy na Sybir."
+       },
+       {
+        "x": 41,
+        "y": 38,
+        "zoom": 2.2,
+        "title": "Anioły",
+        "text": "Mają twarz jego córki Julii. Jeden ma zerwane łańcuchy, znak nadziei na wolną Polskę."
+       },
+       {
+        "x": 81,
+        "y": 14,
+        "zoom": 2.3,
+        "title": "Błazen",
+        "text": "Stańczyk, w czerwieni. To echo błazna Matejki, nauczyciela Malczewskiego."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · DESA Unicum, Reality · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "pair",
+     "surface": "room",
+     "title": "Dwaj błaźni, 46 lat różnicy",
+     "body": "Obaj to Stańczyk, obaj w czerwieni i żaden się nie śmieje.",
+     "fields": {
+      "sides": [
+       {
+        "image": "stanczyk",
+        "label": "Matejko, 1862",
+        "text": "Sam, gdy dwór tańczy."
+       },
+       {
+        "image": "reality",
+        "label": "Malczewski, 1908",
+        "text": "Po prawej, tuż obok innych."
+       }
+      ]
+     },
+     "art": null,
+     "source": "DESA Unicum, Reality · Polish Academy of Sciences, Historyka, on Stańczyk · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "Z lekcji 1: historia nie zniknęła",
+     "body": "Nie każdy nowy artysta się od niej odwrócił.",
+     "fields": {
+      "from": "Lekcja 1: co było wcześniej",
+      "then": "Matejko malował sceny z historii.",
+      "now": "Jego uczeń Malczewski namalował historię jako wizję w pracowni."
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · National Museum in Poznań, Melancholia · Polish Academy of Sciences, Historyka, on Stańczyk",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Widzowie",
+     "body": "",
+     "fields": {
+      "question": "Ile osób przyszło zobaczyć Szał uniesień Podkowińskiego?",
+      "options": [
+       "Około 120",
+       "Około 1200",
+       "Około 12 000"
+      ],
+      "correct": 2,
+      "explanation": "W nieco ponad miesiąc.",
+      "recall_of": "young-poland-2-06"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Culture.pl, Podkowiński, Frenzy of Exultations",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Już znasz Malczewskiego",
+     "body": "Żaden tajny klucz nie otwiera tych obrazów. Malarz i zesłańcy na Sybir są i w „Melancholii”, i w „Rzeczywistości”.",
+     "fields": {
+      "chain": [
+       "Pracownia zapełnia się historią",
+       "Dzieci starzeją się w drodze do okna",
+       "Znaczenie zostaje otwarte",
+       "Błazen łączy go z Matejką"
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · Culture.pl, Malczewski, Melancholia · DESA Unicum, Reality · Dla Kultury, Jacek Malczewski · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Dalej: Wyspiański robi wszystko",
+     "body": "Pastele, witraże i jedno słynne wesele.",
+     "fields": {},
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · Encyclopedia of Polish Theatre, on The Wedding",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-4",
+   "n": 4,
+   "title": "Jak jeden człowiek zrobił to wszystko?",
+   "hook": "Pastele, witraże i jedno słynne wesele.",
+   "explain": "Wyspiański rysował rodzinę pastelami, projektował witraże i zamienił prawdziwe wesele w dramat. Zmarł w wieku 38 lat.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "Jak jeden człowiek zrobił to wszystko?",
+     "body": "Stanisław Wyspiański był malarzem, projektantem i dramatopisarzem. Żył 38 lat.",
+     "fields": {
+      "hook": "Pastele, witraże i jedno słynne wesele."
+     },
+     "art": "wyspianski",
+     "source": "Culture.pl, Stanisław Wyspiański",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dlaczego pastele?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wyspiański portretował rodzinę pastelami, a nie farbami olejnymi. Dlaczego?",
+      "options": [
+       "Farby olejne były za drogie",
+       "Matejko zakazał mu oleju",
+       "Miał alergię na farby olejne"
+      ],
+      "correct": 2,
+      "reveal": "Farby olejne mu szkodziły, więc sięgnął po pastele."
+     },
+     "art": "motherhood",
+     "source": "America Magazine, on Wyspiański",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "wall",
+     "title": "Jedna dziewczynka, dwa razy",
+     "body": "Portret rodzinny z 1905 roku. Patrzą dwie dziewczynki, ale to jedna i ta sama córka.",
+     "fields": {
+      "image": "motherhood",
+      "spots": [
+       {
+        "x": 37,
+        "y": 61,
+        "zoom": 2.6,
+        "title": "Staś",
+        "text": "Mały synek przy piersi mamy. Mama to Teodora, żona artysty."
+       },
+       {
+        "x": 24,
+        "y": 56,
+        "zoom": 2.4,
+        "title": "Helenka z boku",
+        "text": "Córka przygląda się z bliska."
+       },
+       {
+        "x": 32,
+        "y": 19,
+        "zoom": 2.4,
+        "title": "Helenka z przodu",
+        "text": "Ta sama dziewczynka, w tym samym obrazie."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "On i ona",
+     "body": "Teodora pochodziła z chłopskiej rodziny i była służącą jego ciotki. W 1900 roku wziął z nią ślub. Tu ma czerwoną chustę i korale.",
+     "fields": {
+      "image": "wyspianski",
+      "focus": 35
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Culture.pl, Stanisław Wyspiański · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Policz dzieci",
+     "body": "",
+     "fields": {
+      "question": "Ile różnych dzieci jest na obrazie Macierzyństwo?",
+      "options": [
+       "Dwoje",
+       "Troje",
+       "Czworo"
+      ],
+      "correct": 0,
+      "explanation": "Mały Staś i Helenka, która pojawia się dwa razy."
+     },
+     "art": null,
+     "source": "Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "Okno pełne ruchu",
+     "body": "W 1897 roku zaprojektował witraże do kościoła Franciszkanów w Krakowie. Bóg unosi rękę i mówi: „Stań się”. To kopia projektu, którą zrobił w 1904 roku, wysoka na prawie dziewięć metrów.",
+     "fields": {
+      "image": "father"
+     },
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · National Museum in Kraków, God the Father · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "One tańczą",
+     "body": "Zimowa noc na krakowskich Plantach. „Niech pan patrzy, one tańczą”, mówił Wyspiański. Ale kto?",
+     "fields": {
+      "image": "mulches",
+      "spots": [
+       {
+        "x": 43,
+        "y": 47,
+        "zoom": 2.2,
+        "title": "Krąg",
+        "text": "Kilkanaście ciemnych postaci stoi w kole, jakby zastygły w tańcu."
+       },
+       {
+        "x": 55,
+        "y": 80,
+        "zoom": 2.6,
+        "title": "Słoma",
+        "text": "Teraz już widać: to krzew róży owinięty słomą na zimę."
+       },
+       {
+        "x": 51,
+        "y": 31,
+        "zoom": 3,
+        "title": "Latarnia",
+        "text": "Światło latarni pada na zamarzniętą kałużę."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Warsaw, Chochoły",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co to jest?",
+     "body": "",
+     "fields": {
+      "question": "Czym są ciemne postacie na obrazie Chochoły?",
+      "options": [
+       "Mnichami w śniegu",
+       "Żołnierzami na warcie",
+       "Krzewami róż w słomie"
+      ],
+      "correct": 2,
+      "explanation": "Taki owinięty krzew to chochoł. Zaraz znowu go spotkasz."
+     },
+     "art": null,
+     "source": "National Museum in Warsaw, Chochoły",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-4-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "Wesele staje się dramatem",
+     "body": "Poeta ożenił się z chłopką, a patrzyły na to tysiące ludzi. Świadkiem był Wyspiański, który niedawno zrobił to samo.",
+     "fields": {
+      "events": [
+       {
+        "date": "1900",
+        "event": "Wrzesień: ślub Wyspiańskiego z Teodorą"
+       },
+       {
+        "date": "1900",
+        "event": "Listopad: ślub poety w Krakowie"
+       },
+       {
+        "date": "1901",
+        "event": "Marzec: premiera „Wesela” w Krakowie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Culture.pl, Stanisław Wyspiański · Encyclopedia of Polish Theatre, on The Wedding",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Coś ożywa",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "W dramacie ożywa nietypowa postać. Podobną już widzieliśmy. Kto to?",
+      "options": [
+       "Policjant",
+       "Krzew owinięty słomą",
+       "Ważka"
+      ],
+      "correct": 1,
+      "reveal": "Chochoł. To postać niejednoznaczna."
+     },
+     "art": "mulches",
+     "source": "Encyclopedia of Polish Theatre, on The Wedding",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "Z lekcji 3: blisko Matejki",
+     "body": "Dwaj artyści nowego ruchu zaczynali blisko starego mistrza.",
+     "fields": {
+      "from": "Lekcja 3: nauczyciel Malczewskiego",
+      "then": "Malczewski uczył się u Matejki.",
+      "now": "Wyspiański malował według projektów Matejki ściany kościoła Mariackiego w Krakowie."
+     },
+     "art": null,
+     "source": "Culture.pl, Jacek Malczewski · Culture.pl, Stanisław Wyspiański",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Błazen",
+     "body": "",
+     "fields": {
+      "question": "Kim jest błazen na obrazie Rzeczywistość Malczewskiego?",
+      "options": [
+       "To Stańczyk",
+       "To sam malarz",
+       "To Kościuszko"
+      ],
+      "correct": 0,
+      "explanation": "W czerwieni, jak u Matejki. Malarz stoi po drugiej stronie, w czarnym kapeluszu.",
+      "recall_of": "young-poland-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "DESA Unicum, Reality",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Już znasz Wyspiańskiego",
+     "body": "Czerpał z tego, co blisko: z dzieci, parku i wesela, na którym był.",
+     "fields": {
+      "chain": [
+       "Olej mu szkodzi, więc sięga po pastele",
+       "1897: projektuje witraże do kościoła",
+       "1901: prawdziwe wesele staje się dramatem",
+       "1905: rysuje rodzinę w „Macierzyństwie”"
+      ]
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Culture.pl, Stanisław Wyspiański · Encyclopedia of Polish Theatre, on The Wedding · Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Dalej: Boznańska odmawia",
+     "body": "Złoty medal, propozycja pracy i stanowcze nie.",
+     "fields": {},
+     "art": null,
+     "source": "Polish History Museum, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-5",
+   "n": 5,
+   "title": "Czego odmówiła Boznańska?",
+   "hook": "Złoty medal, propozycja pracy i stanowcze nie.",
+   "explain": "Uczelnie w Krakowie i Monachium nie przyjmowały kobiet. Boznańska uczyła się w prywatnej pracowni i osiadła w Paryżu. Malowała powoli i bez schlebiania.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "Czego odmówiła Boznańska?",
+     "body": "Olga Boznańska urodziła się w Krakowie, a sławę zdobyła daleko od niego.",
+     "fields": {
+      "hook": "Złoty medal, propozycja pracy i stanowcze nie."
+     },
+     "art": "boznanska",
+     "source": "Culture.pl, Olga Boznańska · Polish History Museum, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Zamknięte drzwi",
+     "body": "W 1886 roku pojechała do Monachium i uczyła się w prywatnej pracowni.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Wystarczył talent, żeby dostać się na uczelnię"
+       },
+       {
+        "label": "Fakt",
+        "value": "Ani szkoła w Krakowie, ani akademia w Monachium nie przyjmowały kobiet"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska · Zintegrowana Platforma Edukacyjna, Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "wall",
+     "title": "Portret, który zdobył złoto",
+     "body": "Jej przyjaciel, malarz Paul Nauen, w czerni na kwiecistej kanapie. Znajdź niebieską filiżankę na czerwonej tacy. Portret dostał złoty medal w Wiedniu w 1894 roku.",
+     "fields": {
+      "image": "nauen"
+     },
+     "art": null,
+     "source": "Porta Polonica, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Zamknięta uczelnia",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego Boznańska nie studiowała na akademii w Monachium?",
+      "options": [
+       "Nie zdała egzaminu",
+       "Nie przyjmowano tam kobiet",
+       "Była za droga"
+      ],
+      "correct": 1,
+      "explanation": "Zostawały tylko kursy prywatne. Szkoła w Krakowie też nie przyjmowała kobiet."
+     },
+     "art": null,
+     "source": "Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Dziewczynka, która patrzy",
+     "body": "Rok po portrecie z medalem. Bez zabawek i bez uśmiechu. Obraz powstał na tekturze.",
+     "fields": {
+      "image": "chrysanthemums",
+      "spots": [
+       {
+        "x": 50,
+        "y": 25,
+        "zoom": 2.7,
+        "title": "Oczy",
+        "text": "Bardzo ciemne w bardzo bladej twarzy."
+       },
+       {
+        "x": 31,
+        "y": 64,
+        "zoom": 2.7,
+        "title": "Kwiaty",
+        "text": "Białe chryzantemy. Z bliska to tylko pociągnięcia pędzla."
+       },
+       {
+        "x": 89,
+        "y": 32,
+        "zoom": 3.2,
+        "title": "Brzeg",
+        "text": "Na brzegu prześwituje brązowe podłoże. Boznańska go nie zamalowała."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "Proszę się nie ruszać",
+     "body": "Malowała bardzo powoli. Modele musieli wracać raz za razem.",
+     "fields": {
+      "value": "Kilkadziesiąt",
+      "unit": "sesji",
+      "context": "do jednego portretu"
+     },
+     "art": null,
+     "source": "Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zła strona",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Zamawiasz portret u Boznańskiej. Czego dla ciebie nie zrobi?",
+      "options": [
+       "Nie dokończy twarzy",
+       "Nie użyje ciemnych barw",
+       "Nie upiększy cię"
+      ],
+      "correct": 2,
+      "reveal": "Od początku miała jedną zasadę: żadnego schlebiania."
+     },
+     "art": "nauen",
+     "source": "Arkady and Onet, on Boznańska's portraits",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Czyja to dziewczynka?",
+     "body": "",
+     "fields": {
+      "question": "Który obraz namalowała Olga Boznańska?",
+      "options": [
+       {
+        "image": "chrysanthemums",
+        "label": "Olga Boznańska, 1894"
+       },
+       {
+        "image": "motherhood",
+        "label": "Stanisław Wyspiański, 1905"
+       }
+      ],
+      "correct": 0,
+      "explanation": "Miękkie szarości i swobodne pociągnięcia. U Wyspiańskiego kontury są mocne, a ubrania pełne wzorów."
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Historia: poszukaj, Teodora Wyspiańska · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-5-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Pani profesor, proszę wracać",
+     "body": "Kraków kiedyś zamknął przed nią drzwi. Później zaproponował jej stanowisko profesorki.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Propozycja",
+        "value": "Julian Fałat proponuje jej profesurę na wydziale dla kobiet krakowskiej akademii"
+       },
+       {
+        "label": "Odpowiedź",
+        "value": "Stanowcze nie. Nasze źródła nie podają powodu"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "Życie za granicą",
+     "body": "W jednym z listów napisała, że w Krakowie „należy zawsze być smutnym i zatroskanym”.",
+     "fields": {
+      "events": [
+       {
+        "date": "1886",
+        "event": "Monachium"
+       },
+       {
+        "date": "1898",
+        "event": "Osiada na stałe w Paryżu"
+       },
+       {
+        "date": "1912",
+        "event": "Francuska Legia Honorowa"
+       },
+       {
+        "date": "1940",
+        "event": "Umiera w Paryżu"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Dziennik Polski, on Boznańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Odmowa",
+     "body": "",
+     "fields": {
+      "question": "Co odrzuciła Boznańska?",
+      "options": [
+       "Legię Honorową",
+       "Posadę na uczelni w Krakowie",
+       "Pracownię w Paryżu"
+      ],
+      "correct": 1,
+      "explanation": "Chodziło o profesurę na akademii. Mieszkała w Monachium, a od 1898 roku w Paryżu."
+     },
+     "art": null,
+     "source": "Culture.pl, Olga Boznańska · Polish History Museum, Olga Boznańska",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Alergia",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego Wyspiański rysował pastelami?",
+      "options": [
+       "Farby olejne mu szkodziły",
+       "Pastele były trwalsze",
+       "Nauczyła go Boznańska"
+      ],
+      "correct": 0,
+      "explanation": "Miał alergię na farby olejne. Boznańska malowała olejem.",
+      "recall_of": "young-poland-4-01"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Już znasz Boznańską",
+     "body": "To malarka z Krakowa, która zrobiła karierę w Monachium i Paryżu.",
+     "fields": {
+      "chain": [
+       "Szkoła sztuk pięknych w Krakowie nie przyjmuje kobiet",
+       "Uczy się w prywatnej pracowni w Monachium",
+       "Maluje powoli i bez schlebiania",
+       "Kraków zaprasza, a ona odmawia"
+      ]
+     },
+     "art": null,
+     "source": "Arkady and Onet, on Boznańska's portraits · Culture.pl, Olga Boznańska · Dziennik Polski, on Boznańska · Polish History Museum, Olga Boznańska · Zintegrowana Platforma Edukacyjna, Boznańska",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Dalej: góry i miliony",
+     "body": "Dom, kilka ostów i rekordowa cena.",
+     "fields": {},
+     "art": null,
+     "source": "Deon24, record sale of Reality · Niezła sztuka, Jan Stanisławski · Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-6",
+   "n": 6,
+   "title": "Co zostało z Młodej Polski?",
+   "hook": "Dom, kilka ostów i rekordowa cena.",
+   "explain": "Ruch wyszedł w plener i wszedł do domów, a jego czas kończy się w 1918 roku. Dziś jego obrazy biją rekordy cen.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Co zostało z Młodej Polski?",
+     "body": "Nie tylko obrazy: także styl w architekturze i rekord na aukcji.",
+     "fields": {
+      "hook": "Dom, kilka ostów i rekordowa cena."
+     },
+     "art": "thistles",
+     "source": "Deon24, record sale of Reality · National Museum in Kraków, Jan Stanisławski · Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Dziś lekcja na dworze",
+     "body": "Jan Stanisławski wyprowadził studentów z pracowni w plener. Był mistrzem małych pejzaży. To jego bodiaki, czyli osty, pod słońce.",
+     "fields": {
+      "image": "thistles"
+     },
+     "art": null,
+     "source": "National Museum in Kraków, Jan Stanisławski · Niezła sztuka, Jan Stanisławski",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Stara szkoła, nowa szkoła",
+     "body": "Stanisławski został profesorem pejzażu w Krakowie w 1897 roku.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Po akademicku",
+        "value": "Studenci pracują w sali"
+       },
+       {
+        "label": "U Stanisławskiego",
+        "value": "Studenci wychodzą ze sztalugami w plener"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Museum in Kraków, Jan Stanisławski",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "W plenerze",
+     "body": "",
+     "fields": {
+      "question": "Co było nowego w uczeniu Stanisławskiego?",
+      "options": [
+       "Zakazał koloru",
+       "Używał tylko fotografii",
+       "Uczył w plenerze"
+      ],
+      "correct": 2,
+      "explanation": "Zerwał w ten sposób z akademickimi metodami."
+     },
+     "art": null,
+     "source": "National Museum in Kraków, Jan Stanisławski",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "wall",
+     "title": "Dom w nowym stylu",
+     "body": "Czy dom może być stylem narodowym? W Zakopanem ktoś spróbował.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Plan",
+        "text": "Zygmunt Gnatowski myśli o góralskiej chałupie"
+       },
+       {
+        "label": "Nowy pomysł",
+        "text": "Stanisław Witkiewicz namawia go na coś więcej"
+       },
+       {
+        "label": "1893",
+        "text": "Gotowa jest Koliba, pierwszy dom w stylu zakopiańskim"
+       },
+       {
+        "label": "Potem",
+        "text": "Witkiewicz projektuje kolejne domy, a nawet kaplicę"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Gdzie szukać?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Szukasz stylu, który będzie polski, ale polskiego państwa nie ma. Gdzie patrzą artyści Młodej Polski?",
+      "options": [
+       "W sztukę ludową i przyrodę",
+       "W rosyjskie pałace",
+       "W katalogi fabryczne"
+      ],
+      "correct": 0,
+      "reveal": "Brali pomysły z tradycji ludowej, przyrody i rzemiosła, w Krakowie i w Zakopanem."
+     },
+     "art": "wyspianski",
+     "source": "William Morris Gallery, Young Poland · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "Z lekcji 4: sztuka na ściany i okna",
+     "body": "Młoda Polska nie kończyła się na ramie obrazu. Koliba jest nawet starsza niż witraże.",
+     "fields": {
+      "from": "Lekcja 4: witraże Wyspiańskiego",
+      "then": "Malarz zaprojektował okna do kościoła.",
+      "now": "Witkiewicz projektował całe domy w stylu zakopiańskim."
+     },
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · Tatra Museum, Villa Koliba · William Morris Gallery, Young Poland",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "young-poland-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Koliba",
+     "body": "",
+     "fields": {
+      "question": "Co wyróżnia willę Koliba?",
+      "options": [
+       "To najstarszy dom w Polsce",
+       "To pierwszy dom w stylu zakopiańskim",
+       "Urodził się w niej Wyspiański"
+      ],
+      "correct": 1,
+      "explanation": "Zbudowano ją w latach 1892–1893 według projektu Witkiewicza."
+     },
+     "art": null,
+     "source": "Tatra Museum, Villa Koliba",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "price_guess",
+     "surface": "wall",
+     "title": "Ile jest warta Rzeczywistość?",
+     "body": "",
+     "fields": {
+      "image": "reality",
+      "question": "Ten obraz pobił w 2025 roku rekord ceny dzieła sztuki w Polsce. Ile milionów złotych?",
+      "unit": "mln zł",
+      "values": [
+       1,
+       2,
+       4,
+       8,
+       12,
+       16,
+       22,
+       30,
+       45
+      ],
+      "answer": 6,
+      "reveal": "22,2 miliona złotych",
+      "history": [
+       {
+        "when": "1926",
+        "what": "Ostatni pokaz na 96 lat"
+       },
+       {
+        "when": "2022",
+        "what": "Sprzedana za 17 mln, sprzedaż unieważniono"
+       },
+       {
+        "when": "2025",
+        "what": "Sprzedana za 22,2 miliona"
+       }
+      ]
+     },
+     "art": null,
+     "source": "DESA Unicum, Reality · Deon24, record sale of Reality",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "Siedem razy drożej po dziesięciu latach",
+     "body": "Wyspiański rysował „Macierzyństwo” nie raz. Tu chodzi o wcześniejszą wersję, z 1904 roku. W 2007 roku kosztowała 620 000 zł.",
+     "fields": {
+      "value": "4.4",
+      "unit": "mln zł",
+      "context": "za pastel, w 2017 roku"
+     },
+     "art": null,
+     "source": "Forbes, Motherhood of 1904 · Historia: poszukaj, Teodora Wyspiańska",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "young-poland-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Koniec",
+     "body": "",
+     "fields": {
+      "question": "Londyńskie muzeum datuje Młodą Polskę od 1890 roku. Do którego?",
+      "options": [
+       "1918",
+       "1863",
+       "1939"
+      ],
+      "correct": 0,
+      "explanation": "To także rok, w którym Polska znów stała się państwem."
+     },
+     "art": null,
+     "source": "William Morris Gallery, Young Poland · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Podłoże",
+     "body": "",
+     "fields": {
+      "question": "Na czym Boznańska namalowała „Dziewczynkę z chryzantemami”?",
+      "options": [
+       "Na szkle",
+       "Na jedwabiu",
+       "Na tekturze"
+      ],
+      "correct": 2,
+      "explanation": "W „Dziewczynce z chryzantemami” brązowe podłoże prześwituje na brzegu.",
+      "recall_of": "young-poland-5-04"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Już wiesz, co zostało",
+     "body": "Ruch skończył się wraz z 1918 rokiem. O jego obrazach wciąż jest głośno.",
+     "fields": {
+      "chain": [
+       "Studenci malują w plenerze",
+       "Sztuka ludowa inspiruje nowe domy",
+       "Rok 1918 zamyka epokę",
+       "Obrazy biją rekordy cen"
+      ]
+     },
+     "art": null,
+     "source": "Deon24, record sale of Reality · Forbes, Motherhood of 1904 · National Museum in Kraków, Jan Stanisławski · William Morris Gallery, Young Poland",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Finał: kto to namalował?",
+     "body": "Żadnych nowych faktów. Tylko ty i obrazy.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "young-poland-final",
+   "n": 7,
+   "title": "Czy poznasz, kto to namalował?",
+   "hook": "Żadnych nowych faktów. Tylko ty i obrazy.",
+   "explain": "Połącz malarzy, obrazy i historię w całość.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "young-poland-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Czy poznasz, kto to namalował?",
+     "body": "Wszystko tutaj pochodzi z sześciu lekcji.",
+     "fields": {
+      "hook": "Żadnych nowych faktów. Tylko ty i obrazy."
+     },
+     "art": "circle",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "young-poland-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Miasto",
+     "body": "",
+     "fields": {
+      "question": "Które miasto było centrum Młodej Polski?",
+      "options": [
+       "Kraków",
+       "Warszawa",
+       "Poznań"
+      ],
+      "correct": 0,
+      "explanation": "Pod Austrią polska kultura miała tam więcej swobody.",
+      "recall_of": "young-poland-1-04"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Culture.pl, Polish Art of the 20th Century · The World of the Habsburgs, Polish autonomy in Galicia",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Mocne kontury",
+     "body": "",
+     "fields": {
+      "question": "Która praca jest autorstwa Stanisława Wyspiańskiego?",
+      "options": [
+       {
+        "image": "nauen",
+        "label": "Olga Boznańska, 1893"
+       },
+       {
+        "image": "wyspianski",
+        "label": "Stanisław Wyspiański, 1904"
+       }
+      ],
+      "correct": 1,
+      "explanation": "Pastel, z mocnym konturem i wzorzystym ubraniem."
+     },
+     "art": null,
+     "source": "America Magazine, on Wyspiański · Powiem Polsce, on Girl with Chrysanthemums · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Autor ważki",
+     "body": "",
+     "fields": {
+      "question": "Który obraz namalował Józef Mehoffer?",
+      "options": [
+       {
+        "image": "garden",
+        "label": "Józef Mehoffer, 1902–1903"
+       },
+       {
+        "image": "chrysanthemums",
+        "label": "Olga Boznańska, 1894"
+       }
+      ],
+      "correct": 0,
+      "explanation": "Zdradza go ogromna ważka. Dziewczynkę z kwiatami namalowała Boznańska."
+     },
+     "art": null,
+     "source": "National Museum in Warsaw and Culture.pl, Strange Garden · Powiem Polsce, on Girl with Chrysanthemums",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "young-poland-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwaj mistrzowie",
+     "body": "",
+     "fields": {
+      "question": "Kto namalował Stańczyka na długo przed Malczewskim?",
+      "options": [
+       "Podkowiński",
+       "Mehoffer",
+       "Matejko"
+      ],
+      "correct": 2,
+      "explanation": "W 1862 roku. Błazen Malczewskiego powstał w 1908.",
+      "recall_of": "young-poland-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "DESA Unicum, Reality · Polish Academy of Sciences, Historyka, on Stańczyk",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Nowa sytuacja",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "W galerii ktoś oferuje ci „Boznańską”: mocne czarne kontury, jaskrawe płaskie kolory, uśmiech jak z reklamy. Co myślisz?",
+      "options": [
+       "Pasuje idealnie",
+       "To nie brzmi jak ona",
+       "Malowała tylko kwiaty"
+      ],
+      "correct": 1,
+      "reveal": "Malowała wąską, ciemną paletą i nie schlebiała modelom."
+     },
+     "art": "boznanska",
+     "source": "Arkady and Onet, on Boznańska's portraits · Culture.pl, Olga Boznańska",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Krzew",
+     "body": "",
+     "fields": {
+      "question": "Co było pierwsze: pastel z chochołami czy dramat?",
+      "options": [
+       "Dramat",
+       "Pastel z chochołami",
+       "Jedno i drugie tego samego dnia"
+      ],
+      "correct": 1,
+      "explanation": "Pastel powstał w latach 1898–1899, a premiera „Wesela” była w 1901.",
+      "recall_of": "young-poland-4-07"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Culture.pl, Stanisław Wyspiański · National Museum in Warsaw, Chochoły",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "young-poland-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Znajdź błąd",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Ktoś mówi: „Centrum Młodej Polski była Warszawa, a jej malarze unikali historii”. Co jest nie tak?",
+      "options": [
+       "Tylko miasto",
+       "I miasto, i historia",
+       "Nic, to prawda"
+      ],
+      "correct": 1,
+      "reveal": "Centrum był Kraków. A „Melancholia” i „Rzeczywistość” są pełne polskiej historii."
+     },
+     "art": "melancholia",
+     "source": "Culture.pl, Polish Art of the 20th Century · DESA Unicum, Reality · National Museum in Poznań, Melancholia",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "young-poland-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "Historia w pięciu krokach",
+     "body": "Większość tych obrazów należy do muzeów narodowych w Krakowie, Warszawie i Poznaniu.",
+     "fields": {
+      "chain": [
+       "Kraj bez państwa",
+       "Kolor przyjeżdża z Paryża",
+       "Historia zamienia się w wizję",
+       "Rodzina, witraże i wesele",
+       "1918: Polska wraca"
+      ]
+     },
+     "art": null,
+     "source": "Adam Mickiewicz University Press, on Józef Pankiewicz · Culture.pl, Podkowiński, Frenzy of Exultations · Culture.pl, Władysław Podkowiński · Historia: poszukaj, Teodora Wyspiańska · History Files, Habsburg Cracow · National Museum in Poznań, Melancholia · Zintegrowana Platforma Edukacyjna, timeline",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "young-poland-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "wall",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "young-poland-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "wall",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każda idea świeci się przy lekcjach, w których się pojawiła.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "young-poland-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "room",
+     "title": "Co dalej?",
+     "body": "Jeden nurt za tobą. Sztuka ma ich znacznie więcej.",
+     "fields": {
+      "next": [
+       {
+        "title": "Złoty wiek malarstwa holenderskiego",
+        "why": "Rynek pełen obrazów i Vermeer"
+       },
+       {
+        "title": "Impresjonizm",
+        "why": "Kolejna historia o sztuce"
+       },
+       {
+        "title": "Jak działa aukcja",
+        "why": "Co się dzieje, zanim spadnie młotek"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "images": {
+  "stanczyk": {
+   "file": "yp-stanczyk.jpg",
+   "px": [
+    1188,
+    888
+   ],
+   "artist": "Jan Matejko",
+   "title": "Stańczyk",
+   "year": "1862",
+   "medium": "Olej na płótnie, 88 × 120 cm",
+   "where": "Muzeum Narodowe w Warszawie",
+   "alt": "Błazen w czerwieni siedzi samotnie w fotelu, a za nim trwa bal",
+   "w": 100,
+   "h": 100
+  },
+  "garden": {
+   "file": "yp-garden.jpg",
+   "px": [
+    921,
+    990
+   ],
+   "hi": [
+    {
+     "file": "yp-garden-dragonfly.jpg",
+     "x": 28.23,
+     "y": 3.939,
+     "w": 48.86,
+     "h": 26.263
+    }
+   ],
+   "artist": "Józef Mehoffer",
+   "title": "Dziwny ogród",
+   "year": "1902–1903",
+   "medium": "Olej na płótnie, 222,5 × 208,5 cm",
+   "where": "Muzeum Narodowe w Warszawie",
+   "alt": "Kobieta w błękicie i nagie dziecko w sadzie, nad nimi ogromna złota ważka",
+   "w": 100,
+   "h": 100
+  },
+  "market": {
+   "file": "yp-market.jpg",
+   "px": [
+    1198,
+    878
+   ],
+   "artist": "Józef Pankiewicz",
+   "title": "Targ na kwiaty przed kościołem św. Magdaleny",
+   "year": "1890",
+   "medium": "Olej na płótnie",
+   "where": "Muzeum Narodowe w Poznaniu",
+   "alt": "Dwie kobiety idą obok straganów z kwiatami pod czerwonymi markizami",
+   "w": 100,
+   "h": 100
+  },
+  "street": {
+   "file": "yp-street.jpg",
+   "px": [
+    562,
+    833
+   ],
+   "artist": "Władysław Podkowiński",
+   "title": "Nowy Świat w dzień letni",
+   "year": "1892",
+   "medium": "Olej na płótnie",
+   "where": "Muzeum Narodowe w Warszawie",
+   "alt": "Słoneczna warszawska ulica widziana z dachu",
+   "w": 100,
+   "h": 100
+  },
+  "frenzy": {
+   "file": "yp-frenzy.jpg",
+   "px": [
+    598,
+    717
+   ],
+   "artist": "Władysław Podkowiński",
+   "title": "Szał uniesień",
+   "year": "1894",
+   "medium": "Olej na płótnie, 310 × 275 cm",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Rudowłosa kobieta obejmuje szyję czarnego konia stającego dęba",
+   "w": 100,
+   "h": 100
+  },
+  "melancholia": {
+   "file": "yp-melancholia.jpg",
+   "px": [
+    1198,
+    702
+   ],
+   "hi": [
+    {
+     "file": "yp-melancholia-left.jpg",
+     "x": -0.083,
+     "y": 16.382,
+     "w": 35.058,
+     "h": 39.886
+    },
+    {
+     "file": "yp-melancholia-right.jpg",
+     "x": 65.025,
+     "y": 7.835,
+     "w": 35.058,
+     "h": 39.886
+    }
+   ],
+   "artist": "Jacek Malczewski",
+   "title": "Melancholia",
+   "year": "1890–1894",
+   "medium": "Olej na płótnie, 139 × 240 cm",
+   "where": "Muzeum Narodowe w Poznaniu",
+   "alt": "Tłum chłopców i mężczyzn z kosami pędzi przez pracownię ku oknu",
+   "w": 100,
+   "h": 100
+  },
+  "circle": {
+   "file": "yp-circle.jpg",
+   "px": [
+    1192,
+    847
+   ],
+   "artist": "Jacek Malczewski",
+   "title": "Błędne koło",
+   "year": "1895–1897",
+   "medium": "Olej na płótnie, 174 × 240 cm",
+   "where": "Muzeum Narodowe w Poznaniu",
+   "alt": "Chłopiec siedzi na wysokiej drabinie, a wokół wirują postacie",
+   "w": 100,
+   "h": 100
+  },
+  "reality": {
+   "file": "yp-reality.jpg",
+   "px": [
+    1198,
+    653
+   ],
+   "artist": "Jacek Malczewski",
+   "title": "Rzeczywistość",
+   "year": "1908",
+   "medium": "Olej na płótnie, 115 × 209 cm",
+   "where": "Kolekcja prywatna",
+   "alt": "Obok siebie stoją malarz, trzy dziewczęta ze skrzydłami, starzy żołnierze i błazen w czerwieni",
+   "w": 100,
+   "h": 100
+  },
+  "wyspianski": {
+   "file": "yp-wyspianski.jpg",
+   "px": [
+    1186,
+    912
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Autoportret z żoną",
+   "year": "1904",
+   "medium": "Pastel na papierze, 47,7 × 62,2 cm",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Kobieta w czerwonej chuście i koralach obok mężczyzny z jasną brodą",
+   "w": 100,
+   "h": 100
+  },
+  "motherhood": {
+   "file": "yp-motherhood.jpg",
+   "px": [
+    1186,
+    784
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Macierzyństwo",
+   "year": "1905",
+   "medium": "Pastel na papierze, 58,8 × 91 cm",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Matka karmi niemowlę, dwie dziewczynki patrzą, w tle kwiaty",
+   "w": 100,
+   "h": 100
+  },
+  "mulches": {
+   "file": "yp-mulches.jpg",
+   "px": [
+    1196,
+    774
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Chochoły",
+   "year": "1898–1899",
+   "medium": "Pastel na papierze, 69 × 107 cm",
+   "where": "Muzeum Narodowe w Warszawie",
+   "alt": "Krzewy róż owinięte słomą stoją w kręgu w ciemnym parku",
+   "w": 100,
+   "h": 100
+  },
+  "father": {
+   "file": "yp-father.jpg",
+   "px": [
+    423,
+    979
+   ],
+   "artist": "Stanisław Wyspiański",
+   "title": "Bóg Ojciec, projekt witraża",
+   "year": "1904",
+   "medium": "Replika projektu z 1897 roku, 874 × 393 cm",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Wysoki projekt okna: brodata postać z uniesioną ręką nad niebieskimi i zielonymi falami",
+   "w": 100,
+   "h": 100
+  },
+  "chrysanthemums": {
+   "file": "yp-chrysanthemums.jpg",
+   "px": [
+    767,
+    990
+   ],
+   "hi": [
+    {
+     "file": "yp-chrysanthemums-face.jpg",
+     "x": 26.467,
+     "y": 8.99,
+     "w": 46.936,
+     "h": 33.333
+    },
+    {
+     "file": "yp-chrysanthemums-flowers.jpg",
+     "x": 14.733,
+     "y": 50.404,
+     "w": 37.81,
+     "h": 29.293
+    },
+    {
+     "file": "yp-chrysanthemums-corner.jpg",
+     "x": 73.403,
+     "y": 18.081,
+     "w": 26.728,
+     "h": 30.303
+    }
+   ],
+   "artist": "Olga Boznańska",
+   "title": "Dziewczynka z chryzantemami",
+   "year": "1894",
+   "medium": "Olej na tekturze, 88,5 × 69 cm",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Blada dziewczynka o ciemnych oczach trzyma białe kwiaty na tle szarej ściany",
+   "w": 100,
+   "h": 100
+  },
+  "nauen": {
+   "file": "yp-nauen.jpg",
+   "px": [
+    740,
+    990
+   ],
+   "artist": "Olga Boznańska",
+   "title": "Portret Paula Nauena",
+   "year": "1893",
+   "medium": "Olej na płótnie, 121 × 91 cm",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Mężczyzna w czerni siedzi na kwiecistej kanapie i patrzy na nas z boku",
+   "w": 100,
+   "h": 100
+  },
+  "boznanska": {
+   "file": "yp-boznanska.jpg",
+   "px": [
+    765,
+    988
+   ],
+   "artist": "Olga Boznańska",
+   "title": "Autoportret",
+   "year": "bez daty",
+   "medium": "Malowany na tekturze",
+   "where": "Muzeum Narodowe w Krakowie",
+   "alt": "Kobieta z ciemnymi, upiętymi włosami patrzy prosto na nas, malowana na gołej tekturze",
+   "w": 100,
+   "h": 100
+  },
+  "thistles": {
+   "file": "yp-thistles.jpg",
+   "px": [
+    448,
+    598
+   ],
+   "artist": "Jan Stanisławski",
+   "title": "Bodiaki pod słońce",
+   "year": "przed 1895",
+   "medium": "Olej na płótnie",
+   "where": "Muzeum Narodowe w Warszawie",
+   "alt": "Wysokie osty świecą w niskim słońcu",
+   "w": 100,
+   "h": 100
+  }
+ }
+}
