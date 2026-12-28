@@ -137,6 +137,7 @@
    "title": "Gdzie leżą Niderlandy i czy to Holandia?",
    "hook": "Holandia to tylko ich część.",
    "explain": "Mała, płaska i zatłoczona delta z dwunastoma prowincjami. Dwie z nich nazywają się Holandia.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -867,6 +868,7 @@
    "title": "Jak mały kraj tak się wzbogacił?",
    "hook": "Statki, akcje i ciemna strona.",
    "explain": "Republikę wzbogacił handel, a część tego bogactwa pochodziła z niewolnictwa.",
+   "ask": "Jak Niderlandy tak się wzbogaciły?",
    "final": false,
    "checked": false,
    "slides": [
@@ -1175,6 +1177,7 @@
    "title": "Dlaczego wszyscy jeżdżą na rowerach?",
    "hook": "Rowerów jest więcej niż ludzi.",
    "explain": "Bezpieczne ulice to był wybór, po protestach z lat 70.",
+   "ask": "Dlaczego w Niderlandach wszyscy jeżdżą na rowerach?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1510,6 +1513,7 @@
    "title": "Co się tam je i świętuje?",
    "hook": "Surowa ryba, ciepłe wafle i morze pomarańczu.",
    "explain": "Proste jedzenie, szczere słowa i jeden bardzo pomarańczowy dzień.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1826,6 +1830,7 @@
    "title": "Co warto wiedzieć przed wyjazdem?",
    "hook": "Przyłóż kartę przy wejściu i nigdy nie zapomnij przy wyjściu.",
    "explain": "Zasady wjazdu, pociągi, przepisy o narkotykach i kilka zwrotów na pierwszy dzień.",
+   "feed": false,
    "final": false,
    "checked": false,
    "slides": [

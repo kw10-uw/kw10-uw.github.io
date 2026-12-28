@@ -160,6 +160,7 @@
    "title": "Where is Italy, really?",
    "hook": "A boot, two big islands and two countries inside.",
    "explain": "A long, mountainous country in the middle of the Mediterranean.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1630,6 +1631,7 @@
    "title": "What do people eat, drink and celebrate?",
    "hook": "There is no Italian food. There is food from Rome, Naples and Bologna.",
    "explain": "Every city has its own dishes, coffee has rules, and summer has a horse race.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1982,6 +1984,7 @@
    "title": "What should you know before you go?",
    "hook": "A small stamp can save you 50 euros.",
    "explain": "Entry rules, trains, driving zones, theft and a few phrases to use on day one.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [

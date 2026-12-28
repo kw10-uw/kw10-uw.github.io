@@ -454,6 +454,7 @@
    "title": "What made the army so strong?",
    "hook": "The real secret weapon was a pickaxe.",
    "explain": "Small groups, a safe camp every night, long service with a reward, and soldiers who also build.",
+   "ask": "What made the Roman army so strong?",
    "final": false,
    "checked": true,
    "slides": [
@@ -822,6 +823,7 @@
    "title": "How did roads and water hold it together?",
    "hook": "Water ran for miles, pushed by nothing but a slope.",
    "explain": "Roads, aqueducts and concrete let one city feed, move and govern an empire.",
+   "ask": "How did roads and water hold Rome together?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1182,6 +1184,7 @@
    "title": "What was daily life like?",
    "hook": "Most citizens in the city lived in blocks of flats.",
    "explain": "Crowded flats, baths, grain and games, in a society that held people as property.",
+   "ask": "What was daily life in Rome like?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1516,6 +1519,7 @@
    "title": "How did one man take all the power?",
    "hook": "Rome threw out its kings, then got an emperor.",
    "explain": "Civil wars broke the Republic; Augustus kept its forms while holding the real power.",
+   "ask": "How did one man take all the power in Rome?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1899,6 +1903,7 @@
    "title": "Why did the west fall?",
    "hook": "The last emperor in the west was a teenager.",
    "explain": "Civil wars, money, disease and lost lands: historians still disagree. The east lived on until 1453.",
+   "ask": "Why did the Roman Empire fall in the west?",
    "final": false,
    "checked": true,
    "slides": [

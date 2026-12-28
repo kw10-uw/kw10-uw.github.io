@@ -448,6 +448,7 @@
    "title": "How does it change colour so fast?",
    "hook": "It can hide in less than a second.",
    "explain": "Muscles open tiny colour sacs, mirror cells below reflect light, and skin bumps copy the texture, though it probably sees no colours.",
+   "ask": "How does an octopus change colour so fast?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1204,6 +1205,7 @@
    "title": "How does it hunt and escape?",
    "hook": "It slips through gaps barely wider than its beak.",
    "explain": "Suckers, a beak and venom catch the prey; jets, ink and a soft body get it away.",
+   "ask": "How does an octopus hunt and escape?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1584,6 +1586,7 @@
    "title": "Why does it live so briefly?",
    "hook": "A clever animal with very little time.",
    "explain": "Octopuses breed once. The mother guards her eggs without eating, and dies.",
+   "ask": "Why does an octopus live so briefly?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1944,6 +1947,7 @@
    "title": "How are squid different?",
    "hook": "Down there, eyes grow as big as footballs.",
    "explain": "Squid are fast hunters with two extra tentacles, and the colossal squid is the heaviest animal without a backbone.",
+   "ask": "How are squid different from octopuses?",
    "final": false,
    "checked": true,
    "slides": [

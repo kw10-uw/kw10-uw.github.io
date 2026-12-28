@@ -1967,6 +1967,7 @@
    "title": "How do you take the caffeine out?",
    "hook": "It leaves while the bean is still green.",
    "explain": "Green beans are moistened, then a solvent, water or high-pressure CO2 carries the caffeine away before roasting.",
+   "ask": "How do you take the caffeine out of coffee?",
    "final": false,
    "checked": true,
    "slides": [

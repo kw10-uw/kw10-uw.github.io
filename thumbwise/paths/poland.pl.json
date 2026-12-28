@@ -165,6 +165,7 @@
    "title": "Gdzie właściwie leży Polska?",
    "hook": "Szeroka równina, z jednej strony morze, z drugiej góry.",
    "explain": "Płaski kraj między większymi potęgami, otwarty na wschód i zachód.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1504,6 +1505,7 @@
    "title": "Co jemy i co świętujemy?",
    "hook": "Pierogi, puste krzesło i wiadro wody.",
    "explain": "Proste, sycące jedzenie i silne rodzinne tradycje.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1846,6 +1848,7 @@
    "title": "Co powiedzieć gościom z zagranicy?",
    "hook": "Słowo „dziękuję” może ich kosztować resztę.",
    "explain": "Zasady wjazdu, zamknięte sklepy, mandaty i kilka zwrotów na pierwszy dzień.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [

@@ -160,6 +160,7 @@
    "title": "Gdzie właściwie leżą Włochy?",
    "hook": "But, dwie wielkie wyspy i dwa państwa w środku.",
    "explain": "Długi, górzysty kraj pośrodku Morza Śródziemnego.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1630,6 +1631,7 @@
    "title": "Co Włosi jedzą, piją i świętują?",
    "hook": "Kuchni włoskiej nie ma. Jest kuchnia Rzymu, Neapolu i Bolonii.",
    "explain": "Każde miasto ma własne dania, kawa ma zasady, a latem odbywa się wyścig konny.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1982,6 +1984,7 @@
    "title": "Co warto wiedzieć przed wyjazdem?",
    "hook": "Mały stempel może oszczędzić ci 50 euro.",
    "explain": "Zasady wjazdu, pociągi, strefy dla aut, kradzieże i kilka zwrotów na pierwszy dzień.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [

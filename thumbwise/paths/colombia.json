@@ -165,6 +165,7 @@
    "title": "Where is Colombia, really?",
    "hook": "Two oceans, three mountain ranges and a huge piece of the Amazon.",
    "explain": "Two coasts, three Andes ranges and the Amazon make one country feel like several.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1784,6 +1785,7 @@
    "title": "What do people eat, dance to and celebrate?",
    "hook": "Every region has its own plate and its own rhythm.",
    "explain": "Regional food and music grew from Indigenous, African and Spanish roots.",
+   "feed": false,
    "final": false,
    "checked": false,
    "slides": [
@@ -2175,6 +2177,7 @@
    "title": "What should you know before you go?",
    "hook": "A little preparation makes the trip easier, and safer.",
    "explain": "Altitude, health, safety, money and a few phrases to use on day one.",
+   "feed": false,
    "final": false,
    "checked": false,
    "slides": [

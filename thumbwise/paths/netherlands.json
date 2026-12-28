@@ -137,6 +137,7 @@
    "title": "Where is the Netherlands, and is it Holland?",
    "hook": "Holland is only a part of it.",
    "explain": "A small, flat, crowded delta with twelve provinces, two of them called Holland.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -867,6 +868,7 @@
    "title": "How did a small country get so rich?",
    "hook": "Ships, shares and a dark side.",
    "explain": "Trade made the Dutch Republic rich, and part of that wealth came from slavery.",
+   "ask": "How did the Netherlands get so rich?",
    "final": false,
    "checked": false,
    "slides": [
@@ -1175,6 +1177,7 @@
    "title": "Why does everyone cycle?",
    "hook": "There are more bikes than people.",
    "explain": "Safe streets were a choice, made after protests in the 1970s.",
+   "ask": "Why does everyone cycle in the Netherlands?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1510,6 +1513,7 @@
    "title": "What do people eat and celebrate?",
    "hook": "Raw fish, hot waffles and a sea of orange.",
    "explain": "Simple food, honest words and one very orange day.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1826,6 +1830,7 @@
    "title": "What should you know before you go?",
    "hook": "Tap in, and never forget to tap out.",
    "explain": "Entry rules, trains, drug rules and a few phrases to use on day one.",
+   "feed": false,
    "final": false,
    "checked": false,
    "slides": [

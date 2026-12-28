@@ -454,6 +454,7 @@
    "title": "Skąd siła tej armii?",
    "hook": "Jej tajną bronią był kilof.",
    "explain": "Małe grupy, bezpieczny obóz co noc, długa służba z nagrodą i żołnierze, którzy też budują.",
+   "ask": "Skąd się brała siła rzymskiej armii?",
    "final": false,
    "checked": true,
    "slides": [
@@ -822,6 +823,7 @@
    "title": "Jak drogi i woda spajały imperium?",
    "hook": "Woda płynęła kilometrami dzięki samemu spadkowi.",
    "explain": "Drogi, akwedukty i beton pozwalały jednemu miastu żywić, przemieszczać i kontrolować imperium.",
+   "ask": "Jak drogi i woda spajały Rzym?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1182,6 +1184,7 @@
    "title": "Jak wyglądało codzienne życie?",
    "hook": "Większość obywateli w mieście mieszkała w blokach.",
    "explain": "Ciasne mieszkania, łaźnie, zboże i igrzyska, a wszystko w społeczeństwie, w którym ludzie bywali własnością.",
+   "ask": "Jak wyglądało codzienne życie w Rzymie?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1516,6 +1519,7 @@
    "title": "Jak jeden człowiek przejął całą władzę?",
    "hook": "Rzym wygnał królów, a potem dostał cesarza.",
    "explain": "Wojny domowe zniszczyły republikę. August zachował jej formy, ale prawdziwą władzę miał sam.",
+   "ask": "Jak jeden człowiek przejął całą władzę w Rzymie?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1899,6 +1903,7 @@
    "title": "Dlaczego upadł zachód?",
    "hook": "Ostatni cesarz na zachodzie był nastolatkiem.",
    "explain": "Wojny domowe, pieniądze, choroby i utracone ziemie: historycy wciąż się spierają. Wschód przetrwał do 1453 roku.",
+   "ask": "Dlaczego upadło zachodnie cesarstwo rzymskie?",
    "final": false,
    "checked": true,
    "slides": [

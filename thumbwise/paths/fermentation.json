@@ -1886,7 +1886,6 @@
        }
       ]
      },
-     "scan": "You scanned cucumbers at the market last week. Bacteria like these live on their skin.",
      "source": null,
      "checked": false,
      "kind": "hook"
@@ -2257,7 +2256,6 @@
      "fields": {
       "caption": "The bloom: wax, and wild yeast"
      },
-     "scan": "Remember the vineyard you scanned in September? That whitish dust on the grapes was partly yeast.",
      "source": null,
      "checked": false,
      "kind": "hook"

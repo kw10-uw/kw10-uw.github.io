@@ -1,7 +1,7 @@
 /* Offline support. App files: network first (so new paths show up), saved copy when offline or slow.
    Progress is NOT stored here; it lives in localStorage and survives updates. */
 const APP = "thumbwise-app-v1";
-const SHELL = ["./", "library.json", "manifest.webmanifest", "icons/icon-192.png",
+const SHELL = ["./", "library.json", "feed.json", "manifest.webmanifest", "icons/icon-192.png",
   "fonts/anton-latin-400-normal.woff2", "fonts/anton-latin-ext-400-normal.woff2", "fonts/caprasimo-latin-400-normal.woff2", "fonts/caprasimo-latin-ext-400-normal.woff2", "fonts/fraunces-latin-ext-opsz-normal.woff2", "fonts/fraunces-latin-ext-wght-italic.woff2", "fonts/fraunces-latin-opsz-normal.woff2", "fonts/fraunces-latin-wght-italic.woff2"];
 
 self.addEventListener("install", e => e.waitUntil((async () => {
@@ -9,6 +9,9 @@ self.addEventListener("install", e => e.waitUntil((async () => {
   await c.addAll(SHELL.map(u => new Request(u, {cache: "reload"})));
   const lib = await (await c.match("library.json")).json();
   await Promise.allSettled(lib.paths.flatMap(p => [c.add("paths/" + encodeURIComponent(p.id) + ".json"), ...(p.flag ? [c.add("flags/" + p.flag + ".svg")] : [])]));
+  // The paintings on the question cards, so Home is whole offline from the start.
+  const feed = await (await c.match("feed.json")).json();
+  await Promise.allSettled([...new Set(feed.filter(q => q.img).map(q => "paintings/" + q.img))].map(u => c.add(u)));
   await self.skipWaiting();
 })()));
 

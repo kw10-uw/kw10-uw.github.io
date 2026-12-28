@@ -165,6 +165,7 @@
    "title": "Gdzie właściwie leży Kolumbia?",
    "hook": "Dwa oceany, trzy pasma górskie i ogromny kawał Amazonii.",
    "explain": "Dwa wybrzeża, trzy pasma Andów i Amazonia sprawiają, że jeden kraj wydaje się kilkoma.",
+   "feed": false,
    "final": false,
    "checked": true,
    "slides": [
@@ -1784,6 +1785,7 @@
    "title": "Co się tam je, tańczy i świętuje?",
    "hook": "Każdy region ma własny talerz i własny rytm.",
    "explain": "Jedzenie i muzyka regionów wyrosły z korzeni rdzennych, afrykańskich i hiszpańskich.",
+   "feed": false,
    "final": false,
    "checked": false,
    "slides": [
@@ -2175,6 +2177,7 @@
    "title": "Co warto wiedzieć przed wyjazdem?",
    "hook": "Odrobina przygotowań sprawia, że podróż jest łatwiejsza i bezpieczniejsza.",
    "explain": "Wysokość, zdrowie, bezpieczeństwo, pieniądze i kilka zwrotów na pierwszy dzień.",
+   "feed": false,
    "final": false,
    "checked": false,
    "slides": [

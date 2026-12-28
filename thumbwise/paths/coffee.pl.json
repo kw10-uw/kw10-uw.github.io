@@ -1967,6 +1967,7 @@
    "title": "Jak wyjąć z kawy kofeinę?",
    "hook": "Znika, gdy ziarno jest jeszcze zielone.",
    "explain": "Zielone ziarna się zwilża, a potem rozpuszczalnik, woda albo CO2 pod wysokim ciśnieniem zabiera kofeinę jeszcze przed paleniem.",
+   "ask": "Jak wyjąć z kawy kofeinę?",
    "final": false,
    "checked": true,
    "slides": [

@@ -111,6 +111,7 @@
    "title": "Kto kupował te wszystkie obrazy?",
    "hook": "Rzadko Kościół. Kupcy, rzeźnicy, nawet szewcy.",
    "explain": "Na obrazy było stać wiele holenderskich rodzin. Malarze zaczęli więc pracować dla nieznajomych, tak jak wcześniej w Antwerpii.",
+   "ask": "Kto kupował te wszystkie holenderskie obrazy?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1965,6 +1966,7 @@
    "title": "Jak skończyła się hossa?",
    "hook": "Wojna uderzyła w rynek, który już słabł.",
    "explain": "Rynek przestał rosnąć, zanim uderzyła w niego wojna 1672 roku. Dziś dyskutuje się nawet o nazwie „złoty wiek”.",
+   "ask": "Jak skończyła się hossa na holenderskie obrazy?",
    "final": false,
    "checked": true,
    "slides": [

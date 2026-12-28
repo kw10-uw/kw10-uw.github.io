@@ -111,6 +111,7 @@
    "title": "Who bought all these paintings?",
    "hook": "Mostly not the church. Merchants, butchers, even cobblers.",
    "explain": "Many Dutch households could buy pictures, so painters began to work for strangers, as Antwerp's had done before them.",
+   "ask": "Who bought all the Dutch paintings?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1965,6 +1966,7 @@
    "title": "How did the boom end?",
    "hook": "War hit a market that was already tired.",
    "explain": "The market stopped growing before the war of 1672 hit it. Today even the name Golden Age is questioned.",
+   "ask": "How did the Dutch painting boom end?",
    "final": false,
    "checked": true,
    "slides": [

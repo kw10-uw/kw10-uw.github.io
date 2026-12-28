@@ -448,6 +448,7 @@
    "title": "Jak tak szybko zmienia kolor?",
    "hook": "Potrafi zniknąć w niecałą sekundę.",
    "explain": "Mięśnie otwierają maleńkie woreczki z barwnikiem, komórki pod nimi odbijają światło jak lustra, a wypustki skóry kopiują fakturę tła. A wszystko to prawdopodobnie bez widzenia kolorów.",
+   "ask": "Jak ośmiornica tak szybko zmienia kolor?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1204,6 +1205,7 @@
    "title": "Jak poluje i ucieka?",
    "hook": "Przeciśnie się przez szparę niewiele szerszą od własnego dzioba.",
    "explain": "Przyssawki, dziób i jad pomagają zdobyć ofiarę, a strumień wody, atrament i miękkie ciało pomagają uciec.",
+   "ask": "Jak ośmiornica poluje i ucieka?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1584,6 +1586,7 @@
    "title": "Dlaczego żyje tak krótko?",
    "hook": "Bystre zwierzę, które ma bardzo mało czasu.",
    "explain": "Ośmiornice rozmnażają się raz. Matka pilnuje jaj, nic nie je i umiera.",
+   "ask": "Dlaczego ośmiornica żyje tak krótko?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1944,6 +1947,7 @@
    "title": "Czym różnią się kałamarnice?",
    "hook": "Tam w dole oczy bywają wielkie jak piłka nożna.",
    "explain": "Kałamarnice to szybcy łowcy z dwiema dodatkowymi mackami, a kałamarnica kolosalna jest najcięższym zwierzęciem bez kręgosłupa.",
+   "ask": "Czym kałamarnica różni się od ośmiornicy?",
    "final": false,
    "checked": true,
    "slides": [

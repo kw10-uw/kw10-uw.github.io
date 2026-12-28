@@ -108,6 +108,7 @@
    "title": "Co jest tam razem z nami?",
    "hook": "Mieszkasz na małej skale obok wielkiego ognia.",
    "explain": "Jedna gwiazda ma prawie całą masę. Wokół niej, w ogromnych pustych odległościach, krąży osiem planet, planety karłowate i małe ciała.",
+   "ask": "Co krąży wokół Słońca razem z nami?",
    "final": false,
    "checked": true,
    "slides": [
@@ -452,6 +453,7 @@
    "title": "Jak to się zaczęło?",
    "hook": "Planety to resztki.",
    "explain": "Obłok zapadł się w wirujący dysk. Środek rozbłysł jako Słońce, a reszta zlepiła się w planety: skaliste blisko ciepła, z lodem dalej.",
+   "ask": "Jak powstał Układ Słoneczny?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1209,6 +1211,7 @@
    "title": "Z czego są olbrzymy?",
    "hook": "Na Jowiszu nigdy nie staniesz.",
    "explain": "Jowisz i Saturn to głównie wodór i hel, Uran i Neptun to głównie cięższe materiały lodowe, a wszystkie cztery mają pierścienie.",
+   "ask": "Z czego są planety olbrzymy?",
    "final": false,
    "checked": true,
    "slides": [

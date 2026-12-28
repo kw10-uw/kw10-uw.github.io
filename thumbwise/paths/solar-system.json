@@ -108,6 +108,7 @@
    "title": "What is out there with us?",
    "hook": "You live on a small rock near a big fire.",
    "explain": "One star holds nearly all the mass; eight planets, dwarf planets and small bodies circle it across huge empty distances.",
+   "ask": "What is out there with us in space?",
    "final": false,
    "checked": true,
    "slides": [
@@ -452,6 +453,7 @@
    "title": "How did it all begin?",
    "hook": "The planets are leftovers.",
    "explain": "A cloud collapsed into a spinning disc: the centre lit up as the Sun and the rest clumped into planets, rock near the heat and ice further out.",
+   "ask": "How did the Solar System begin?",
    "final": false,
    "checked": true,
    "slides": [
@@ -1209,6 +1211,7 @@
    "title": "What are the giants made of?",
    "hook": "You could never stand on Jupiter.",
    "explain": "Jupiter and Saturn are mostly hydrogen and helium, Uranus and Neptune mostly heavier icy materials, and all four have rings.",
+   "ask": "What are the giant planets made of?",
    "final": false,
    "checked": true,
    "slides": [
