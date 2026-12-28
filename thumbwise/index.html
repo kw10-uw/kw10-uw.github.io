@@ -94,7 +94,7 @@ body{display:grid;place-items:center}
 #home{overflow-y:auto}
 .home-in{padding:22px 20px 40px;display:flex;flex-direction:column;gap:16px}
 .brand{display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:20px}
-.brand i{width:26px;height:26px;border-radius:50%;background:var(--tangerine);display:inline-block;box-shadow:inset -5px -5px 0 #0002}
+.brand .mark{width:40px;height:40px;flex:none;margin:-8px 0 -4px}
 .home-title{font-family:var(--display);font-weight:400;font-size:56px;line-height:.92;margin:4px 0 0}
 .home-sub{font-family:var(--hand);font-size:28px;color:var(--tomato-d);margin:0;line-height:1}
 .promise{margin:0;font-size:15px;line-height:1.45}
@@ -496,6 +496,9 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .hero .big-btn{margin-top:8px}
 .segs{display:flex;gap:4px}.segs i{flex:1;height:7px;border-radius:4px;background:currentColor;opacity:.22}.segs i.on{opacity:1;background:#FF7A1A}
 .recall{background:#fff;border:3px solid #1E1B3A;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;color:#1E1B3A}
+/* the thumb looks over the daily question: only its eyes while it waits, the whole face after the answer */
+.peek{position:relative;padding-top:68px}.peek>.recall{position:relative;z-index:1}
+.pk{position:absolute;z-index:0;right:26px;top:0;width:72px;height:87px;pointer-events:none;transition:transform .5s cubic-bezier(.2,1.6,.4,1)}.pk.low{transform:translateY(17px)}
 .recall .from{font-size:13px;color:#1E1B3AC0}
 .recall .rq{margin:0;font-weight:700;font-size:18px;line-height:1.28}
 .recall .opt{border-color:#1E1B3A;box-shadow:0 3px 0 #1E1B3A}
@@ -564,7 +567,7 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 .lang button{border:0;background:none;min-height:38px;padding:0 14px;border-radius:9px;font-size:15px;font-weight:600;color:#1E1B3A}.lang button[aria-pressed=true]{background:#1E1B3A;color:#fff;font-weight:700}
 .entag{display:inline-block;vertical-align:middle;margin-left:7px;padding:1px 6px;border:1.5px solid currentColor;border-radius:6px;font:700 11px/1.35 var(--body);font-style:normal;letter-spacing:.03em;opacity:.8}
 .ghost{min-height:44px;font-size:14.5px}.small-note{font-size:13px}
-@media (prefers-reduced-motion:reduce){.home-in,#journey.open,.fb,.fb *,.opt.ok,.opt.bad,.rg.draw{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.pk,.pk.low{transition:none;transform:none}.home-in,#journey.open,.fb,.fb *,.opt.ok,.opt.bad,.rg.draw{animation:none!important}}
 @media (max-height:700px){.inner{padding-top:calc(62px + env(safe-area-inset-top,0px));padding-bottom:12px;gap:9px}.hero .hart{height:80px}}
 
 /* ================= Art: a quiet museum room. Colours from Vermeer's Milkmaid: plaster, dark room, lapis, straw ================= */
@@ -1217,7 +1220,7 @@ function score(d,name,row){return name==="tick"?[[0,TUNE[d].root+12,.32]]:name==
 function chain(c){const g=c.createGain(),k=c.createDynamicsCompressor(),w=c.createConvolver(),wg=c.createGain(),n=Math.floor(c.sampleRate*.7),b=c.createBuffer(2,n,c.sampleRate);
  for(let ch=0;ch<2;ch++){const x=b.getChannelData(ch);for(let i=0;i<n;i++)x[i]=(Math.random()*2-1)*(1-i/n)**4;}
  w.buffer=b;wg.gain.value=.16;g.gain.value=.5;g.connect(k);g.connect(w);w.connect(wg);wg.connect(k);k.threshold.value=-10;k.connect(c.destination);return g;}
-function wake(){if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;try{if(navigator.audioSession)navigator.audioSession.type="ambient";}catch(e){}ac=new A();out=chain(ac);}if(ac.state!=="running")ac.resume().catch(()=>{});}
+function wake(){if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;try{if(navigator.audioSession)navigator.audioSession.type="ambient";}catch(e){}try{ac=new A();out=chain(ac);}catch(e){ac=null;return;}}if(ac.state!=="running")ac.resume().catch(()=>{});}
 let live=[];
 function hush(){live.forEach(g=>{try{g.gain.cancelScheduledValues(0);g.gain.setTargetAtTime(0,ac.currentTime,.03);}catch(e){}});live=[];}
 /* kind: tick, right, wrong, remembered, lesson or path. Opening an old slide never plays anything. */
@@ -1238,6 +1241,8 @@ function face(mood,{x=60,y=70,s=1,c="#2A1810"}={}){
 const body=(f,sh)=>`<path d="M20 146C25 114 9 98 9 60 9 26 31 5 60 5s51 21 51 55c0 38-16 54-11 86Z" fill="${f}"/><path d="M90 16c12 9 18 25 18 44 0 38-16 54-11 84H84c-3-32 14-50 14-84 0-18-2-32-8-44Z" fill="${sh}"/><path d="M20 146C25 114 9 98 9 60 9 26 31 5 60 5s51 21 51 55c0 38-16 54-11 86" fill="none" stroke="${INK}" stroke-width="4"/>`;
 const HAIR='<path d="M25 48C28 28 42 18 60 18s32 10 35 30M36 47c3-12 12-19 24-19s21 7 24 19M48 46c2-6 6-9 12-9s10 3 12 9" fill="none" stroke="#B8480A" stroke-width="3.400" stroke-linecap="round"/>',SPARK="M0-18q3 15 18 18-15 3-18 18-3-15-18-18 15-3 18-18Z";
 const thumb=(mood,cls)=>`<svg class="th ${cls}" viewBox="0 -4 120 145" aria-hidden="true"><g class="bd">${body("#FF7A1A","#E05F08")}${HAIR}${face(mood)}</g></svg>`;
+/* Its head next to the name of the app */
+const MARK=`<svg class="mark" viewBox="2 0 116 116" aria-hidden="true">${body("#FF7A1A","#E05F08")}${HAIR}${face("recall")}</svg>`;
 const spark=`<svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="${SPARK}" fill="#FFC94A" stroke="#3A1E10" stroke-width="3" stroke-linejoin="round"/></svg>`;
 const still=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* Right answers in a row in this lesson, up to and including this slide. Worked out from the answers, so nothing extra is saved. */
@@ -1485,7 +1490,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.28-b7296b8d"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.28-1f2dd744"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
@@ -1573,7 +1578,7 @@ function renderToday(){
   const more=fresh.filter(p=>p!==pick).slice(0,8);
   $("home").className="view home-bg";
   $("home").innerHTML=`<div class="home-in">
-   <div class="tophead"><div class="brand"><i></i>Thumbwise</div><time>${new Date().toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"short"})}</time></div>
+   <div class="tophead"><div class="brand">${MARK}Thumbwise</div><time>${new Date().toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"short"})}</time></div>
    <h1 class="h1">${tr(started?(h<5?"Still up?":h<12?"Good morning":h<18?"Good afternoon":"Good evening"):"What do you want to learn today?")}</h1>
    ${installCard()}${hero}<div id="recall" hidden></div>
    ${more.length?`<h2 class="h2">${tr("Fresh topics")}</h2><div class="fresh">${more.map(p=>`<button class="fcard wt-${p.world}" type="button" data-p="${p.id}"><span class="wt-art">${artOf(p)}</span><b>${esc(p.title)}${enTag(p)}</b><span>${esc(p.subtitle)}</span><span class="fmeta">${p.lessons} ${plur(p.lessons,"lesson")} · ${p.minutes} min</span></button>`).join("")}</div>`:""}
@@ -1594,12 +1599,14 @@ function renderRecall(){const box=$("recall");
     const next=pool.filter(x=>!(x.r&&x.r.d===today)).sort((a,b)=>okNow(a)-okNow(b)||String(a.r?a.r.d:"").localeCompare(String(b.r?b.r.d:"")))[0];
     if(!next){box.hidden=!doneToday;box.innerHTML=doneToday?`<div class="recall"><p class="rq">${tr("That's every question for today.")}</p><p class="ans">${tr("New ones come back tomorrow.")}</p></div>`:"";return;}
     const f=next.s.fields;box.hidden=false;
-    box.innerHTML=`<div class="recall"><div><h2 class="h2" style="margin:0">${tr("Do you still know this?")}</h2><span class="from">${esc(next.d.title)} · ${lname(next.l)}</span></div><p class="rq">${esc(f.question)}</p>${optsHTML(next.s,f.options)}</div>`;
+    box.innerHTML=`<div class="peek">${thumb("recall","pk low")}<div class="recall"><div><h2 class="h2" style="margin:0">${tr("Do you still know this?")}</h2><span class="from">${esc(next.d.title)} · ${lname(next.l)}</span></div><p class="rq">${esc(f.question)}</p>${optsHTML(next.s,f.options)}</div></div>`;
     box.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{const i=+b.dataset.i,ok=i===f.correct;if(b.disabled)return;
       S.rec[next.s.id]={d:today,ok};logDay("r");save();
+      const pk=box.querySelector(".pk");pk.querySelector(".bd").lastElementChild.outerHTML=face(ok?"right":"think");pk.classList.remove("low");
       box.querySelectorAll(".opt").forEach((o,j)=>{o.disabled=true;o.classList.toggle("ok",j===f.correct);if(j===i&&!ok)o.classList.add("bad");if(j!==i&&j!==f.correct)o.classList.add("dim");});
       box.querySelector(".rv").outerHTML=`<p class="ans ${ok?"y":"n"}" role="status"><b>${tr(ok?"Still there!":"It slipped")}</b>${esc(f.explanation||"")}${ok?"":" "+tr("You'll see this one again tomorrow.")}</p><button class="ghost" type="button" data-more>${tr("Another one")}</button>`;
-      box.querySelector("[data-more]").addEventListener("click",renderRecall);}));});}
+      box.querySelector("[data-more]").addEventListener("click",renderRecall);
+      play("tick");play(ok?"right":"wrong",1,.09);buzz(ok?12:[18,50,18]);}));});}
 
 /* ================= library ================= */
 function renderLibrary(){
@@ -1699,6 +1706,6 @@ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catc
 if("serviceWorker" in navigator&&!/claude/.test(location.hostname)&&/^(https:|http:\/\/localhost)/.test(location.href)){
   navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
-fetch("library.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(l=>{RAW=l;localLib();applyLang();keepOffline();if(S.last&&!S.prog[S.last.path]&&l.paths.some(p=>p.id===S.last.path))S.prog[S.last.path]={done:0,total:l.paths.find(p=>p.id===S.last.path).lessons};renderHome();checkUpdate();try{if(sessionStorage.getItem("tw-updated")){sessionStorage.removeItem("tw-updated");toast(tr("Thumbwise is up to date"));}}catch(e){}}).catch(()=>{$("home").innerHTML='<div class="home-in"><div class="brand"><i></i>Thumbwise</div><p class="promise">'+tr("The library didn't load. Reload the page to try again.")+'</p></div>';});
+fetch("library.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(l=>{RAW=l;localLib();applyLang();keepOffline();if(S.last&&!S.prog[S.last.path]&&l.paths.some(p=>p.id===S.last.path))S.prog[S.last.path]={done:0,total:l.paths.find(p=>p.id===S.last.path).lessons};renderHome();checkUpdate();try{if(sessionStorage.getItem("tw-updated")){sessionStorage.removeItem("tw-updated");toast(tr("Thumbwise is up to date"));}}catch(e){}}).catch(()=>{$("home").innerHTML='<div class="home-in"><div class="brand">'+MARK+'Thumbwise</div><p class="promise">'+tr("The library didn't load. Reload the page to try again.")+'</p></div>';});
 </script>
 </html>
