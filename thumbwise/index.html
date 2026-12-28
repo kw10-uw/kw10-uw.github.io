@@ -239,8 +239,6 @@ h2.t{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(25px,3.
 .opt.ok{background:#2E7D4C;color:#fff}.opt.ok i{background:#FFFFFF33}
 .opt.bad{background:#C2361F;color:#fff}.opt.bad i{background:#FFFFFF33}
 .opt.dim{opacity:.45}
-.plus{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-family:var(--display);font-size:30px;color:#2E7D4C;background:#fff;padding:6px 16px;border-radius:999px;border:3px solid #2E7D4C;pointer-events:none;animation:plus 1.4s both}
-@keyframes plus{0%{opacity:0;transform:translate(-50%,-20%) scale(.6)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-90%)}}
 .prompt{margin:0 0 12px;font-weight:700;font-size:17px;line-height:1.35}
 .mat{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;padding:0;list-style:none}
 .mat li{font-size:12px;font-weight:600;background:#FFF1D6;border:1.5px solid #3A1E1033;border-radius:999px;padding:4px 9px}
@@ -287,22 +285,9 @@ input[type=range]{width:100%;accent-color:var(--tomato-d);height:30px}
 .cap-eyebrow{font-family:var(--hand);font-size:24px;font-weight:700;color:var(--acc)}
 
 /* lesson end */
-.done-stamp{align-self:center;font-family:var(--display);font-size:30px;color:var(--basil-d);border:4px solid var(--basil-d);padding:6px 18px;border-radius:10px;transform:rotate(-6deg);background:#FFFBF2;margin:6px 0 8px}
-.in .done-stamp{animation:slam2 .5s .2s both cubic-bezier(.2,1.6,.4,1)}
-@keyframes slam2{from{transform:scale(2.2) rotate(-14deg);opacity:0}to{transform:scale(1) rotate(-6deg);opacity:1}}
 .compliment{font-family:var(--hand);font-size:24px;font-weight:700;text-align:center;line-height:1.1;margin:4px 0}
-.nextcard{background:var(--panel);border:2px solid var(--fg);border-radius:14px;padding:10px 12px}
-.nextcard small{font-family:var(--mono);font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
-.nextcard b{display:block;font-size:17px;margin-top:2px}
 
 /* reward + map */
-.levels{display:flex;flex-direction:column;gap:8px}
-.lvl{display:flex;gap:10px;align-items:center;border:2.5px solid #3A1E1033;border-radius:14px;padding:10px 12px;background:#FFFBF2;color:var(--ink);opacity:.5}
-.lvl.on{opacity:1;border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
-.lvl.top{background:var(--basil-d);color:#fff}
-.lvl b{font-family:var(--display);font-weight:400;font-size:20px;display:block}
-.lvl span{font-size:12.5px}
-.lvl em{font-style:normal;font-size:22px;width:30px;text-align:center}
 .cmap{display:flex;flex-wrap:wrap;gap:8px}
 .node{border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;border:2px solid #FFF1D655;color:#FFF1D688}
 .node.lit{background:#FFC94A;color:#2A1810;border-color:#FFC94A;box-shadow:0 0 18px #FFC94A66}
@@ -325,9 +310,6 @@ input[type=range]{width:100%;accent-color:var(--tomato-d);height:30px}
 .sheet .row-btns button{flex:1}
 .toast{position:absolute;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--cream);padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;z-index:30;white-space:nowrap}
 
-/* confetti */
-.cf{position:absolute;width:8px;height:12px;border-radius:2px;pointer-events:none;z-index:9;animation:cf 1s ease-out forwards}
-@keyframes cf{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 
 /* ---------- art motion ---------- */
 .art .bob{animation:bob 3s ease-in-out infinite;transform-box:fill-box}
@@ -361,7 +343,7 @@ input[type=range]{width:100%;accent-color:var(--tomato-d);height:30px}
 @keyframes popc{0%,55%{transform:translateY(0) rotate(0)}70%{transform:translateY(-26px) rotate(-25deg)}100%{transform:translateY(0) rotate(0)}}
 @keyframes fillup{from{transform:scaleY(.45)}to{transform:scaleY(1)}}
 .slide:not(.in) .art *{animation-play-state:paused}
-@media (prefers-reduced-motion:reduce){.art *,.swipe svg,.in .steps li .n,.in .chain li,.in .done-stamp,.in .mcard.f .stamp{animation:none!important}.in .steps li .n{background:var(--acc);color:var(--bg)}}
+@media (prefers-reduced-motion:reduce){.art *,.swipe svg,.in .steps li .n,.in .chain li,.in .mcard.f .stamp{animation:none!important}.in .steps li .n{background:var(--acc);color:var(--bg)}}
 
 /* ---------- geography world: passport / atlas / navy / marigold ---------- */
 .geo{--display:"Anton",Impact,sans-serif;}
@@ -449,7 +431,7 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .checkin,.polaroid .cap,.an-art span,.breaks b,.compliment{font-style:italic;font-weight:600}
 .checkin{font-size:17px}.polaroid .cap{font-size:16px}.an-art span{font-size:14px}.breaks b{font-size:16px}
 .geo .eyebrow,.geo .ctx,.geo .home-sub,.geo .cover-hook{letter-spacing:0}
-.chip,.metas span,.m small,.vs .lab,.cbcard small,.nextcard small,.npath small,.scan small,.mk,.rng-l{font-size:12px;letter-spacing:.04em}
+.chip,.metas span,.m small,.vs .lab,.cbcard small,.npath small,.scan small,.mk,.rng-l{font-size:12px;letter-spacing:.04em}
 .node small{font-size:11px}
 .src,.src.draft{font-size:12px;line-height:1.35;color:var(--fg);opacity:.82;letter-spacing:0}
 .icon-btn{width:44px;height:44px;border-radius:22px}
@@ -473,35 +455,17 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .flexart{flex:1.4 1 0!important;min-height:84px;max-height:210px;height:auto;display:flex;justify-content:center;align-self:stretch}
 .flexart.sm{max-height:130px;min-height:64px}
 .flexart .art{max-width:290px}
-.measuring .done-stamp,.measuring .stamp{animation:none!important}.mcard.m{display:block}
+.measuring .stamp{animation:none!important}.mcard.m{display:block}
 /* last resort for the longest slides on small phones */
 .tight .dim,.tight .mini-art{display:none}.tight .chain li{padding:5px 10px}.tight .inner{gap:7px}.tight h2.t{font-size:24px}.tight .qbox{padding:11px}
 .measuring .m[hidden]{display:grid!important}.measuring .breaks[hidden],.measuring .mean[hidden]{display:block!important}
 .map{height:auto;width:min(100%,calc(clamp(230px,50vh,430px)*var(--ar)))}
-.fb{position:absolute;left:0;right:0;bottom:0;max-height:52%;overflow-y:auto;background:#FFFBF2;color:#1E1B3A;border-radius:22px 22px 0 0;border-top:6px solid #2E7D4C;padding:14px 20px calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;box-shadow:0 -6px 24px #0002;z-index:4}
-.fb.no{border-top-color:#C2361F}
-.fb.up{animation:fbup .32s cubic-bezier(.2,.9,.3,1) both}
-@keyframes fbup{from{transform:translateY(100%)}to{transform:none}}
-.fb b{font-size:19px;font-weight:800;color:#1F6B45;display:flex;align-items:center;gap:8px}.fb.no b{color:#B02E19}
-.fb b svg{flex:none}
-.fb p{margin:0;font-size:15.5px;line-height:1.42}
-.fb .go{border:0;border-radius:14px;min-height:48px;background:#2E7D4C;color:#fff;font-weight:800;font-size:16px}.fb.no .go{background:#1E1B3A}
-.fb .go:active{transform:translateY(2px)}
 .opt.bad{animation:nope .35s}
 @keyframes nope{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
 .opt.ok{animation:yep .35s}
 @keyframes yep{50%{transform:scale(1.03)}}
 
 /* end of a lesson */
-.score{display:flex;align-items:center;gap:14px;background:#FFFBF2;color:var(--ink);border:2.5px solid var(--ink);border-radius:18px;padding:12px 14px}
-.score>b{font-family:var(--display);font-weight:400;font-size:44px;line-height:1;white-space:nowrap}.score>b small{font-size:22px;opacity:.7}
-.score p{margin:0;font-size:14.5px;line-height:1.35}
-.qdots{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
-.qdots button{width:32px;height:32px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-weight:800;font-size:14px;padding:0;display:grid;place-items:center}
-.qdots .y{background:#2E7D4C;color:#fff;border-color:#2E7D4C}.qdots .n{background:#C2361F;color:#fff;border-color:#C2361F}
-.learned h3{margin:0 0 6px;font-size:15px}
-.learned ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.learned li{background:#FFC94A;color:#2A1810;border-radius:999px;padding:5px 12px;font-weight:700;font-size:14px}
 
 /* tabs */
 #tabs{position:absolute;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:repeat(3,1fr);background:#FFFBF2F5;border-top:2px solid #1E1B3A1F;padding:4px 10px calc(4px + env(safe-area-inset-bottom,0px));backdrop-filter:blur(8px);color:#1E1B3A}
@@ -600,7 +564,7 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 .lang button{border:0;background:none;min-height:38px;padding:0 14px;border-radius:9px;font-size:15px;font-weight:600;color:#1E1B3A}.lang button[aria-pressed=true]{background:#1E1B3A;color:#fff;font-weight:700}
 .entag{display:inline-block;vertical-align:middle;margin-left:7px;padding:1px 6px;border:1.5px solid currentColor;border-radius:6px;font:700 11px/1.35 var(--body);font-style:normal;letter-spacing:.03em;opacity:.8}
 .ghost{min-height:44px;font-size:14.5px}.small-note{font-size:13px}
-@media (prefers-reduced-motion:reduce){.home-in,#journey.open,.fb.up,.opt.ok,.opt.bad,.rg.draw{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.home-in,#journey.open,.fb,.fb *,.opt.ok,.opt.bad,.rg.draw{animation:none!important}}
 @media (max-height:700px){.inner{padding-top:calc(62px + env(safe-area-inset-top,0px));padding-bottom:12px;gap:9px}.hero .hart{height:80px}}
 
 /* ================= Art: a quiet museum room. Colours from Vermeer's Milkmaid: plaster, dark room, lapis, straw ================= */
@@ -670,6 +634,78 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 .opts.pics.rows{grid-template-columns:1fr}.opts.pics.rows .opt.pic img{height:clamp(110px,19vh,170px);object-fit:contain;background:#14110F}
 .opt.pic small{display:block;visibility:hidden;font-size:12.5px;line-height:1.3;font-weight:600;text-align:left}.opt.pic:disabled small{visibility:visible}
 .opt.pic.dim{opacity:.75}
+/* ================= answers and finishes: the thumb, its sounds and the poster (docs/15-game-feel.md) ================= */
+#phone{container-type:size}
+.ttl{font-family:var(--display);font-weight:400;line-height:1.05;margin:0}
+.fb{position:absolute;left:0;right:0;bottom:0;max-height:70%;z-index:4;display:flex;flex-direction:column;gap:10px;background:#FFFBF2;color:#2A1810;border:3px solid #3A1E10;border-bottom:0;border-radius:26px 26px 0 0;padding:12px 20px calc(20px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px #0002}
+.fb.up{animation:fbup .32s cubic-bezier(.2,.9,.3,1) both}
+@keyframes fbup{from{transform:translateY(100%)}to{transform:none}}
+.fb .hd{display:flex;align-items:flex-end;gap:12px;min-height:100px;flex:none}
+.fb .hd>div{padding-bottom:8px;flex:1;min-width:0}
+.fb .hd .th{width:92px;height:108px;flex:none;margin-bottom:-2px}
+.fb .ttl{font-size:clamp(25px,7.6cqw,31px);color:#1F6B45}.fb.no .ttl{color:#B02E19}
+.fb .ttl svg{width:22px;height:22px;margin-right:6px}
+.fb.snug{gap:7px;padding-top:8px}.fb.snug .hd{min-height:62px}.fb.snug .hd .th{width:60px;height:70px}.fb.snug .ttl{font-size:23px}.fb.snug .go{min-height:46px}.fb.snug p{font-size:14.5px;line-height:1.36}
+.fb.bare{max-height:52%;gap:6px}.fb.bare .hd{min-height:0}.fb.bare .hd>div{padding:0}.fb.bare .ttl{font-size:20px}.fb.bare .th,.fb.bare .base,.fb.bare .kept::before{display:none}.fb.bare .kept{margin-left:0;padding-left:10px}
+.fb .base{height:3px;background:#3A1E10;border-radius:2px;margin:-12px 0 2px;flex:none}
+.fb p{margin:0;font-size:15.5px;line-height:1.42;overflow-y:auto;min-height:0}
+.fb .go,.fin .go{border:0;border-radius:16px;min-height:52px;font-weight:800;font-size:17px;width:100%;flex:none;box-shadow:0 5px 0 var(--sh);transition:transform .06s,box-shadow .06s}
+.fb .go:active,.fin .go:active{transform:translateY(4px);box-shadow:0 1px 0 var(--sh)}
+.fb .go{background:#2E7D4C;color:#fff;--sh:#1B5231}.fb.no .go{background:#3A1E10;--sh:#000}
+.cnt{display:flex;align-items:center;gap:2px;font-weight:800;font-size:15px;margin-top:4px}
+.cnt svg{width:22px;height:22px;flex:none}.cnt span{margin-left:4px}.up .cnt svg:last-of-type{animation:pip .4s .3s both cubic-bezier(.2,1.8,.4,1)}
+.kept{position:relative;background:#FFC94A;border:3px solid #3A1E10;border-radius:12px;padding:5px 10px 6px 18px;margin:5px 0 0 -4px}
+.up .kept{animation:rise2 .3s .24s both}
+.kept small{display:block;font-size:14px;font-weight:600}
+.kept strong{display:block;font-size:19px;font-weight:800;line-height:1.15}
+.kept::before{content:"";position:absolute;top:50%;left:-11px;width:20px;height:20px;margin-top:-10px;border-radius:50%;background:#FF7A1A;border:3px solid #3A1E10}
+.th .bd{transform-origin:60px 140px}
+.up .hop .bd{animation:hop .52s .06s both cubic-bezier(.3,.7,.3,1)}
+@keyframes hop{0%{transform:translateY(90px) scale(1.1,.8)}45%{transform:translateY(-8px) scale(.92,1.1)}70%{transform:translateY(0) scale(1.08,.92)}100%{transform:none}}
+.up .tilt .bd{animation:tilt .6s .08s both cubic-bezier(.3,.7,.3,1)}
+.tilt .bd{transform:rotate(-5deg)}
+@keyframes tilt{0%{transform:translateY(90px)}40%{transform:none}65%{transform:rotate(-9deg)}85%{transform:rotate(3deg)}100%{transform:rotate(-5deg)}}
+@keyframes pip{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes rise2{from{transform:translateY(26px);opacity:0}to{transform:none;opacity:1}}
+@keyframes ink{from{stroke-dashoffset:var(--from,100)}to{stroke-dashoffset:var(--to,0)}}
+@keyframes slam3{from{transform:scale(2.3) rotate(var(--r,0deg));opacity:0}60%{opacity:1}to{transform:scale(1) rotate(var(--r,0deg));opacity:1}}
+/* finishes fill the slide; only the way out stays on top */
+.inner.fin{padding:calc(18px + env(safe-area-inset-top,0px)) 22px calc(22px + env(safe-area-inset-bottom,0px));gap:2cqh;align-items:center;text-align:center}
+.inner.fin::before,.inner.fin::after{display:none}
+.fin>*{position:relative;z-index:1}
+.fin h2,.fin h3,.fin p{margin:0}
+.fin .ttl{font-size:clamp(22px,7.3cqw,32px);line-height:1.2;padding:0 40px;margin:0 -10px;text-wrap:balance}
+.fin p{font-size:15.5px;line-height:1.35;max-width:34ch}
+.fin .sp{flex:1 1 0;min-height:0}
+.calm,.calm *{animation:none!important}.calm .lv b:not(:last-child){display:none}
+.slide.f-lesson{background:#4C5FD5}.slide.f-path{background:#FFC94A}
+#journey.finish .jhead{background:none;box-shadow:none;backdrop-filter:none}#journey.finish .chbar,#journey.finish .jcount,#journey.finish #note-btn{visibility:hidden}
+#journey.finish .icon-btn{background:#FFFBF2D9}
+.fin.lesson{color:#FFF6E4}
+.scene{flex:1 1 0;min-height:90px;width:calc(100% + 44px);margin:0 -22px -2cqh}
+.scene .lit{animation:ink .42s var(--at) both cubic-bezier(.3,.6,.3,1),ring .5s 1.5s both}
+.scene .miss{animation:rise2 .4s var(--at) both}
+@keyframes ring{40%{stroke-width:var(--fat)}}
+.floor{width:calc(100% + 44px);background:#FFFBF2;color:#3A1E10;border-top:4px solid #3A1E10;margin:0 -22px calc(-22px - env(safe-area-inset-bottom,0px));padding:2.2cqh 22px calc(22px + env(safe-area-inset-bottom,0px));display:grid;gap:1.6cqh;justify-items:center;flex:none}
+.floor h3{font-size:15px}
+.floor .go{background:#FFC94A;color:#3A1E10;--sh:#B98612}
+.pips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.pips button{width:36px;height:36px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;font-weight:800;background:#C2361F;color:#fff;animation:pip .4s var(--at) both cubic-bezier(.2,1.7,.4,1)}
+.pips .y{background:#2E7D4C}.pips .o{background:#FFFFFF;color:#3A1E10;box-shadow:inset 0 0 0 2.5px #3A1E10}
+.pips svg{width:19px;height:19px}
+.pills{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.pills span{background:#FFC94A;border:3px solid #3A1E10;border-radius:99px;padding:4px 14px;font-weight:800;font-size:16px;line-height:1.25;animation:pip .4s calc(var(--i)*.2s + 1.5s) both cubic-bezier(.2,1.7,.4,1)}
+.fin.path{color:#3A1E10}
+.fin.path .go{background:#3A1E10;color:#FFF6E4;--sh:#1A0C05}
+.pname{font:400 var(--fs)/.95 var(--display);color:#C2361F;margin:0;width:100%;text-wrap:balance;animation:slam3 .4s .15s both cubic-bezier(.2,1.4,.4,1);--r:-4deg;transform:rotate(-4deg)}
+.fin.path .pr{height:36cqh;flex:0 1 auto;min-height:60px}
+.pr .draw{animation:ink 1.6s .5s both cubic-bezier(.3,.6,.3,1)}
+.lv{display:grid;place-items:center;width:100%;font:400 clamp(27px,9.4cqw,42px)/1.05 var(--display)}
+.lv b{grid-area:1/1;font-weight:inherit;animation:lvup .78s calc(var(--i)*.75s + .55s) both}
+.lv b:last-child{animation:slam3 .4s calc(var(--i)*.75s + .55s) both cubic-bezier(.2,1.5,.4,1);background:#2E7D4C;color:#FFF6E4;padding:.12em .4em .2em;--r:-2deg;transform:rotate(-2deg)}
+@keyframes lvup{0%{transform:scale(.5);opacity:0}20%,80%{transform:none;opacity:1}100%{transform:translateY(-60%);opacity:0}}
+.fin>.bit{position:absolute;z-index:3;pointer-events:none;left:50%;top:42%;animation:bit var(--t) var(--dl) both cubic-bezier(.15,.7,.5,1)}
+@keyframes bit{0%{transform:translate(-50%,-50%) scale(.3);opacity:0}8%{opacity:1}45%{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(calc(var(--rot)*.5));opacity:1}100%{transform:translate(calc(-50% + var(--x)*1.15),calc(-50% + var(--y) + 62cqh)) rotate(var(--rot));opacity:0}}
 </style>
 
 <div id="phone">
@@ -787,9 +823,18 @@ const PL={
 "Continue":"Kontynuuj",
 "You called it!":"Dobre przeczucie!",
 "Right!":"Dobrze!",
+"Right again!":"Znowu dobrze!",
+"On a roll!":"Dobra passa!",
+"{0} in a row":"{0} z rzędu",
+"From lesson {0}":"Z lekcji {0}",
+"Continue":"Dalej",
+"Sounds":"Dźwięki",
+"On":"Włączone",
+"Off":"Wyłączone",
+"{0} ideas in {1} lessons.":"Pojęcia: {0}, lekcje: {1}.",
+"Your {0} ridge just grew.":"Linia „{0}” na twoim odcisku właśnie urosła.",
 "Not quite":"Niezupełnie",
 "Not this time":"Nie tym razem",
-"+1 remembered":"+1 zapamiętane",
 "You":"Ty",
 "Real:":"Naprawdę:",
 "Spot on!":"W punkt!",
@@ -1078,7 +1123,6 @@ const $=id=>document.getElementById(id);
 let cur=null, curIdx=0, ticker=null;
 
 function toast(t){const el=document.createElement("div");el.className="toast";el.textContent=t;$("phone").appendChild(el);setTimeout(()=>el.remove(),2200);}
-function confetti(x,y){const cols=[C.tom,C.basil,C.blue,C.butter];for(let i=0;i<22;i++){const p=document.createElement("i");p.className="cf";p.style.left=x+"px";p.style.top=y+"px";p.style.background=cols[i%4];p.style.setProperty("--dx",(Math.random()*220-110)+"px");p.style.setProperty("--dy",(Math.random()*-160-20)+"px");p.style.setProperty("--r",(Math.random()*540)+"deg");$("phone").appendChild(p);setTimeout(()=>p.remove(),1100);}}
 
 /* ================= slide templates ================= */
 const LES=()=>D.lessons;
@@ -1116,9 +1160,9 @@ try_it(s){const f=s.fields;const M={predict:"Predict",spot_the_mistake:"Spot the
    :`<div class="qbox" data-quiz><span class="mini-art">${art(s.art)}</span><p class="prompt">${esc(f.prompt)}</p>${optsHTML(s,f.options)}</div>`;
   return `<div class="inner"><span class="chip try">${tr("Try it")} · ${tr(M[f.mode]||"Try it")}</span><h2 class="t">${esc(cap(s.title.replace(/^(Try it yourself|Spot the (mistake|problem)|New food): ?/,"")))||esc(s.title)}</h2>${body}${srcLine(s)}</div>`;},
 capstone(s){return `<div class="inner"><div class="cap-eyebrow">${tr("The whole chain")}</div><h2 class="t">${esc(s.title)}</h2><ol class="chain">${(s.fields.chain||[]).map(c=>`<li>${esc(c)}</li>`).join("")}</ol><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
-next_lesson(s,L){const nx=LES()[LES().indexOf(L)+1];return `<div class="inner" data-end><div class="done-stamp">${L.final?tr("Path complete"):tr("Lesson {0} done",L.n)}</div><div class="score" data-score></div><div class="learned" data-learned></div>${nx?`<div class="nextcard"><small>${tr("Up next")}</small><b>${esc(nx.title)}</b><span class="body" style="font-size:14px">${esc(s.body||nx.hook||"")}</span></div><button class="big-btn" type="button" data-next>${nx.final?tr("Start the final"):tr("Start lesson {0}",nx.n)}</button><button class="ghost" type="button" data-home style="border-color:currentColor">${tr("Back to the path")}</button>`:`<button class="big-btn" type="button" data-home>${tr("Back to the path")}</button>`}</div>`;},
+next_lesson(s,L){return `<div class="inner fin lesson calm" data-end>${lessonEnd(L)}</div>`;},
 whats_next(s,L){return T.next_lesson(s,L);},
-reward(s){return `<div class="inner" data-reward><span class="chip qz">${tr("Mastery")}</span><h2 class="t">${tr("Your mastery level")}</h2><div class="levels" data-levels></div><p class="body" data-rtext></p></div>`;},
+reward(s,L){return `<div class="inner fin path calm" data-reward>${pathEnd(L,[D])}</div>`;},
 knowledge_map(s){return `<div class="inner" data-map><div class="eyebrow">${esc(tr("{0}, mapped",D.title))}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="cmap" data-nodes></div></div>`;},
 next_paths(s){return `<div class="inner"><div class="eyebrow">${tr("You finished the path")}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="npaths">${(s.fields.next||[]).map(n=>`<div class="npath"><small>${tr(liveTitle(n.title)?"Path · in the Library":"Path · coming later")}</small><b>${esc(n.title)}</b><span>${esc(n.why)}</span></div>`).join("")}</div><div class="compliment" data-total></div><button class="big-btn" type="button" data-home>${tr("Back to the path")}</button></div>`;},
 /* --- art templates --- */
@@ -1146,17 +1190,133 @@ function lessonOf(id){const L=LES().find(l=>l.slides.some(x=>x.id===id));return 
 
 /* ================= interactions ================= */
 const TICK='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>',CROSS='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
-/* Answer panel: slides up from the bottom, so the explanation and the next step are under the thumb. */
-function feedback(sec,ok,title,text,anim){
-  const f=document.createElement("div");f.className="fb"+(ok?"":" no")+(anim?" up":"");if(anim)f.setAttribute("role","status");
-  f.innerHTML=`<b>${ok?TICK:CROSS}${esc(title)}</b>${text?`<p>${esc(text)}</p>`:""}<button class="go" type="button">${LANG==="pl"?"Dalej":"Continue"}</button>`;
+/* ================= sound: everything is made here, nothing is recorded ================= */
+let ac=null,out=null;
+const hz=m=>440*2**((m-69)/12);
+function env(c,o,t,a,v,d){const g=c.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+a);g.gain.exponentialRampToValueAtTime(.0004,t+a+d);g.connect(o);return g;}
+function osc(c,o,type,f,t,a,v,d){const x=c.createOscillator();x.type=type;x.frequency.setValueAtTime(f,t);x.connect(env(c,o,t,a,v,d));x.start(t);x.stop(t+a+d+.05);return x;}
+const VOICE={
+ marimba(c,o,m,t,v){const f=hz(m);osc(c,o,"sine",f,t,.002,v*.62,.5);osc(c,o,"sine",f*3.93,t,.001,v*.2,.13);osc(c,o,"sine",f*9.6,t,.001,v*.06,.04);},
+ pluck(c,o,m,t,v){const f=hz(m),R=c.sampleRate,n=Math.round(R/f),L=Math.floor(R*.55),b=c.createBuffer(1,L,R),d=b.getChannelData(0);let s=0;
+  for(let i=0;i<n;i++){s=s*.55+(Math.random()*2-1)*.45;d[i]=s;}
+  for(let i=n+1;i<L;i++)d[i]=(d[i-n]+d[i-n-1])*.4965;let pk=.01;for(let i=0;i<L;i++)pk=Math.max(pk,Math.abs(d[i]));for(let i=0;i<L;i++)d[i]*=(1-i/L)/pk;
+  const x=c.createBufferSource(),g=c.createGain();x.buffer=b;g.gain.value=v*.5;x.connect(g);g.connect(o);x.start(t);
+  const y=osc(c,o,"sine",f*.6,t,.004,v*.4,.17);y.frequency.exponentialRampToValueAtTime(f,t+.05);}
+};
+/* A: the marimba of Path done. B: the thumb's plucked string. Notes are [seconds, midi note, loudness]. */
+const PENTA=[0,2,4,7,9,12,14,16,19];
+const TUNE={
+ A:{own:"marimba",gain:.95,root:72,wrong:[[0,55,1.3]],
+  lesson:[[.2,60,.8],[.2,72,.7],[.5,76,.6],[.75,79,.7],[.95,74,.6],[1.15,79,.7],[1.4,84,.9],[1.4,76,.6],[1.4,60,.6]],
+  path:[[.15,60,.8],[.15,72,.8],[.6,67,.6],[.6,72,.7],[.8,76,.6],[1.3,69,.6],[1.3,77,.7],[1.55,81,.6],[2.05,60,.8],[2.05,76,.7],[2.05,84,.9],[2.3,79,.5],[2.500,84,.6],[2.7,88,.8]]},
+ B:{own:"pluck",gain:1.15,root:67,wrong:[[0,55,.8],[.15,54,.500]],
+  lesson:[[.1,67,.7],[.35,71,.7],[.55,74,.8],[.8,72,.6],[1.02,76,.7],[1.25,74,.6],[1.5,79,.95],[1.5,71,.6]],
+  path:[[.35,67,.7],[.62,69,.7],[.89,71,.7],[1.16,74,.75],[1.43,72,.7],[1.7,76,.8],[1.97,78,.8],[2.25,79,1],[2.25,67,.7],[2.25,71,.6],[2.6,83,.7],[2.8,86,.8]]}};
+const right=(d,row)=>{const r=TUNE[d].root,i=Math.min(row-1,5);return [[0,r+PENTA[i],.7],[.11,r+PENTA[i+2],.9]];};
+function score(d,name,row){return name==="tick"?[[0,TUNE[d].root+12,.32]]:name==="right"?right(d,row):name==="remembered"?[...right(d,row),[.27,TUNE[d].root+PENTA[Math.min(row,4)+4],.8]]:TUNE[d][name];}
+function chain(c){const g=c.createGain(),k=c.createDynamicsCompressor(),w=c.createConvolver(),wg=c.createGain(),n=Math.floor(c.sampleRate*.7),b=c.createBuffer(2,n,c.sampleRate);
+ for(let ch=0;ch<2;ch++){const x=b.getChannelData(ch);for(let i=0;i<n;i++)x[i]=(Math.random()*2-1)*(1-i/n)**4;}
+ w.buffer=b;wg.gain.value=.16;g.gain.value=.5;g.connect(k);g.connect(w);w.connect(wg);wg.connect(k);k.threshold.value=-10;k.connect(c.destination);return g;}
+function wake(){if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;try{if(navigator.audioSession)navigator.audioSession.type="ambient";}catch(e){}ac=new A();out=chain(ac);}if(ac.state!=="running")ac.resume().catch(()=>{});}
+let live=[];
+function hush(){live.forEach(g=>{try{g.gain.cancelScheduledValues(0);g.gain.setTargetAtTime(0,ac.currentTime,.03);}catch(e){}});live=[];}
+/* kind: tick, right, wrong, remembered, lesson or path. Opening an old slide never plays anything. */
+function play(kind,row=1,after=0){if(S.sound===false)return;wake();if(!ac)return;const d=kind==="path"?"A":"B",g=ac.createGain();g.connect(out);live.push(g);const t=ac.currentTime+.015+after;score(d,kind,row).forEach(([s,m,l])=>VOICE[TUNE[d].own](ac,g,m,t+s,l*TUNE[d].gain));}
+/* iPhones only allow sound after a touch, and pause it when the app is left. */
+for(const x of ["touchend","click"])document.addEventListener(x,()=>{if(S.sound!==false&&!$("journey").hidden&&(!ac||ac.state!=="running"))wake();},{passive:true});
+const buzz=p=>{try{if(navigator.vibrate)navigator.vibrate(p);}catch(e){}};
+/* Our own character, the chosen design (First). Moods: right, row, recall, think, party, wink */
+const INK="#3A1E10";
+function face(mood,{x=60,y=70,s=1,c="#2A1810"}={}){
+ const ok=["right","row","party","wink"].includes(mood),th=mood==="think";let e="";
+ if(ok&&mood!=="wink"||mood==="party")e=`<path d="M-26 4q8-11 16 0M10 4q8-11 16 0"/>`;
+ else if(mood==="wink")e=`<ellipse cx="-18" cy="0" rx="6" ry="8" fill="${c}" stroke="none"/><circle cx="-16" cy="-4" r="2.400" fill="#fff" stroke="none"/><path d="M10 3q8-9 16 0"/>`;
+ else e=[-18,18].map(a=>`<ellipse cx="${a}" cy="0" rx="6" ry="8" fill="${c}" stroke="none"/><circle cx="${a+(th?-2.5:2)}" cy="${th?3.5:-4}" r="2.400" fill="#fff" stroke="none"/>`).join("");
+ if(th)e+='<path d="M-29-12q9-5 17-1M11-17q9-1 15 5"/>';
+ const m=ok?`<path d="M-16 16h32q-2 19-16 19T-16 16Z" fill="#7E1D0E"/><path d="M-8 31q8-7 16 0-8 6-16 0Z" fill="#FF9ECF" stroke="none"/>`:th?'<path d="M-10 25q7-6 12-1t9-1"/>':'<path d="M-12 19q12 13 24 0"/>';
+ return `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><g fill="#FF9A73" opacity=".9" stroke="none"><ellipse cx="-33" cy="16" rx="7" ry="4.500"/><ellipse cx="33" cy="16" rx="7" ry="4.500"/></g>${e}${m}</g>`;}
+const body=(f,sh)=>`<path d="M20 146C25 114 9 98 9 60 9 26 31 5 60 5s51 21 51 55c0 38-16 54-11 86Z" fill="${f}"/><path d="M90 16c12 9 18 25 18 44 0 38-16 54-11 84H84c-3-32 14-50 14-84 0-18-2-32-8-44Z" fill="${sh}"/><path d="M20 146C25 114 9 98 9 60 9 26 31 5 60 5s51 21 51 55c0 38-16 54-11 86" fill="none" stroke="${INK}" stroke-width="4"/>`;
+const HAIR='<path d="M25 48C28 28 42 18 60 18s32 10 35 30M36 47c3-12 12-19 24-19s21 7 24 19M48 46c2-6 6-9 12-9s10 3 12 9" fill="none" stroke="#B8480A" stroke-width="3.400" stroke-linecap="round"/>',SPARK="M0-18q3 15 18 18-15 3-18 18-3-15-18-18 15-3 18-18Z";
+const thumb=(mood,cls)=>`<svg class="th ${cls}" viewBox="0 -4 120 145" aria-hidden="true"><g class="bd">${body("#FF7A1A","#E05F08")}${HAIR}${face(mood)}</g></svg>`;
+const spark=`<svg viewBox="-20 -20 40 40" aria-hidden="true"><path d="${SPARK}" fill="#FFC94A" stroke="#3A1E10" stroke-width="3" stroke-linejoin="round"/></svg>`;
+const still=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* Right answers in a row in this lesson, up to and including this slide. Worked out from the answers, so nothing extra is saved. */
+function rowOf(s,L){const q=L.slides.filter(isQuiz);let n=0;for(let i=q.indexOf(s);i>=0&&S.ans[q[i].id]&&S.ans[q[i].id].ok;i--)n++;return n;}
+/* The idea behind a question from an earlier lesson: the concept of that lesson that its texts mention most, or else the title of the old slide. */
+function ideaBack(s,L){const id=s.fields.recall_of,from=id&&LES().find(l=>l.slides.some(x=>x.id===id));if(!from||from===L)return null;
+  const old=from.slides.find(x=>x.id===id),txt=JSON.stringify([old.title,old.body,old.fields,s.title,s.fields]).toLowerCase(),stem=w=>w.slice(0,Math.max(4,w.length-2));
+  const best=(D.concepts||[]).filter(c=>c.intro===from.n).map(c=>{const w=(c.name.toLowerCase().match(/[\p{L}\d]{4,}/gu)||[c.name.toLowerCase()]);return [w.filter(x=>txt.includes(stem(x))).length/w.length,c.name];}).sort((a,b)=>b[0]-a[0])[0];
+  return {from:lname(from),n:from.n,idea:best&&best[0]>.5?best[1]:cap(old.title.replace(/^[^:]{3,24}: ?/,""))};}
+
+/* ================= lesson done ================= */
+/* One line of the print; d is how far its top leans */
+const pitch=n=>n>4?62/(n-1):20.5,arc=(i,n,d=0)=>{const q=100+i*pitch(n),a=195-q,b=195+q,f=x=>x.toFixed(2),y=164;return `M${a} 300C${a} 246 ${f(a+d)} 220 ${f(a+d)} ${y}A${q} ${q} 0 0 1 ${f(b+d)} ${y}C${f(b+d)} 220 ${b} 246 ${b} 300`;};
+/* Which notes of the lesson melody the questions land on */
+const NOTES=[.1,.35,.55,.8,1.02,1.25,1.5],PICK={1:[6],2:[3,6],3:[1,3,6],4:[1,3,5,6],5:[1,2,3,5,6],6:[1,2,3,4,5,6],7:[0,1,2,3,4,5,6]};
+const beat=(i,n)=>PICK[n]?NOTES[PICK[n][i]]:+(.1+1.4*i/(n-1)).toFixed(2);
+const quizzes=L=>L.slides.map((s,j)=>({j,a:S.ans[s.id],q:isQuiz(s)})).filter(x=>x.q);
+/* The feet stay put, the head sways. Each question is one line of the print around it: lit when right, dotted when not. */
+function scene(Q){const n=Q.length,w=+(pitch(n)*.54).toFixed(1);
+ return `<svg class="scene" viewBox="24 -6 342 294" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g fill="none" stroke-width="${w}" stroke-linecap="round" style="--fat:${(w*1.36).toFixed(1)}">${Q.map((x,i)=>x.a&&x.a.ok?`<path class="lit" style="--at:${beat(i,n)}s" d="${arc(i,n)}" pathLength="100" stroke="#FFC94A" stroke-dasharray="100 200"/>`:`<path class="miss" style="--at:${beat(i,n)}s" d="${arc(i,n)}" stroke="#FFFFFF80" stroke-width="${(w*.45).toFixed(1)}" stroke-dasharray=".1 ${(w*1.2).toFixed(1)}"/>`).join("")}</g><g transform="translate(114 91) scale(1.350)"><g class="who"><path class="b1" fill="#FF7A1A"/><path class="b2" fill="#E05F08"/><path class="b3" fill="none" stroke="${INK}" stroke-width="4"/><g class="head">${HAIR}<g class="f1">${face("party")}</g><g class="f2">${face("wink")}</g></g></g></g></svg>`;}
+/* [seconds, tilt in degrees]: left, right, middle on the last note, then two smaller ones */
+const tilt=t=>{if(t>2.9)return 4*Math.sin((t-2.9)*1.7); /* stays alive, quietly */
+ for(let i=1;i<TILT.length;i++){const[a,x]=TILT[i-1],[b,y]=TILT[i];if(t>=a&&t<b)return x+(y-x)*(1-Math.cos(Math.PI*(t-a)/(b-a)))/2;}return 0;};
+const TILT=[[.3,0],[.55,-16],[1.02,16],[1.5,0],[1.98,-10],[2.46,10],[2.9,0]];
+function sway(e){const sec=e.closest(".slide"),q=s=>e.querySelector(s),lines=e.querySelectorAll(".lit,.miss"),t0=performance.now();
+ const pose=(deg,up,y)=>{const a=deg*Math.PI/180;
+  /* w: how much a point follows the head. The base has 0, so the neck bends in between. */
+  const P=(x,y,w=1)=>{const c=Math.cos(a*w),s=Math.sin(a*w),X=x-60,Y=y-114;return `${(60+X*c-Y*s).toFixed(2)} ${(114+X*s+Y*c-up*w).toFixed(2)}`;};
+  const l=`M20 146C25 118 ${P(9,98)} ${P(9,60)}C${P(9,26)} ${P(31,5)} ${P(60,5)}C${P(89,5)} ${P(111,26)} ${P(111,60)}C${P(111,98)} 95 118 100 146`;
+  q(".b1").setAttribute("d",l+"Z");q(".b3").setAttribute("d",l);
+  q(".b2").setAttribute("d",`M${P(90,16)}C${P(102,25)} ${P(108,41)} ${P(108,60)}C${P(108,98)} 92 118 97 146L84 146C81 116 ${P(98,94)} ${P(98,60)}C${P(98,42)} ${P(96,26)} ${P(90,16)}Z`);
+  q(".head").setAttribute("transform",`translate(0 ${-up}) rotate(${deg} 60 114)`);q(".who").setAttribute("transform",`translate(0 ${y})`);};
+ const draw=now=>{if(!e.isConnected||!sec.classList.contains("in"))return;const t=e.skipped?9+(now-t0)/1000:(now-t0)/1000;deg=tilt(t);
+  /* the lines follow the head, each a little later than the one inside it */
+  lines.forEach((l,i)=>l.setAttribute("d",arc(i,lines.length,tilt(t-.07*(i+1))*(1.15-i*.12))));
+  const s=t-1.42,hop=s>0&&s<.5?9*Math.sin(Math.PI*s/.5):0,u=Math.min(1,t/.34),y=150*(1-u)**3-(u<1?10*Math.sin(Math.PI*u):0);
+  const wink=t>1.48&&t<2.4;q(".f1").style.display=wink?"none":"";q(".f2").style.display=wink?"":"none";
+  pose(deg,Math.abs(deg)*.2+hop,y);requestAnimationFrame(draw);};
+ if(e.classList.contains("calm")){pose(0,0,0);q(".f2").style.display="none";}else draw(t0);}
+function lessonEnd(L){const Q=quizzes(L),n=Q.length,sc=lessonScore(L),left=sc.total-sc.answered,miss=sc.answered-sc.right,nx=LES()[LES().indexOf(L)+1],ideas=(D.concepts||[]).filter(c=>c.intro===L.n).map(c=>c.name);
+ const say=!n?"":!sc.answered?tr("You skipped the questions. Tap one to try it."):left?`${left} ${plur(left,"left")}. ${tr(left>1?"Tap one to answer.":"Tap it to answer.")}`:tr(!miss?"Every question right. That's yours now.":sc.right/sc.total>=.6?"Most of it stuck. Tap a red one to see why.":"A tricky one. Tap a red one to see why, or run the lesson again.");
+ return `<h2 class="ttl">${L.final||!nx?tr("Path complete"):tr("Lesson {0} done",L.n)}</h2>${scene(Q)}<div class="floor">${n?`<div class="pips">${Q.map((x,i)=>`<button type="button" class="${x.a?(x.a.ok?"y":""):"o"}" style="--at:${beat(i,n)}s" data-j="${x.j}" aria-label="${tr("Question {0}:",i+1)} ${tr(x.a?(x.a.ok?"right":"wrong"):"not answered")}">${x.a?(x.a.ok?TICK:CROSS):i+1}</button>`).join("")}</div><p>${say}</p>`:""}${ideas.length?`<h3>${tr("What you can use now")}</h3><div class="pills">${ideas.map((x,i)=>`<span style="--i:${i}">${esc(x)}</span>`).join("")}</div>`:""}<button class="go" type="button" data-fin="${nx?"next":"home"}">${nx?(nx.final?tr("Start the final"):tr("Start lesson {0}",nx.n)):tr("Back to the path")}</button></div>`;}
+
+/* ================= path done: the poster ================= */
+function burst(el,n,shapes,delay=0){for(let i=0;i<n;i++){const b=document.createElement("i"),a=Math.random()*6.28,r=.35+Math.random()*.65;b.className="bit";b.innerHTML=shapes[i%shapes.length];b.style.cssText=`--x:${(Math.cos(a)*r*52).toFixed(0)}cqw;--y:${(Math.sin(a)*r*34-10).toFixed(0)}cqh;--rot:${(Math.random()*900-450).toFixed(0)}deg;--t:${(1.3+Math.random()*.7).toFixed(2)}s;--dl:${(delay+Math.random()*.08).toFixed(2)}s`;b.addEventListener("animationend",()=>b.remove());el.appendChild(b);}}
+const box=(c,w=14,h=20,r=2)=>`<svg width="${w}" height="${h}"><rect width="${w}" height="${h}" rx="${r}" fill="${c}"/></svg>`,bean=c=>`<svg width="22" height="28" viewBox="0 0 22 28"><ellipse cx="11" cy="14" rx="10" ry="13" fill="${c}"/><path d="M12 2q-6 7 0 12t-1 12" fill="none" stroke="#FFC94A" stroke-width="2.500"/></svg>`;
+const star=c=>`<svg width="28" height="28" viewBox="-20 -20 40 40"><path d="${SPARK}" fill="${c}"/></svg>`;
+/* How full this path's ridge in the thumbprint is, before and after this lesson: the same sum as in Me. */
+function ridgeGrowth(ds,L){const c={right:0,answered:0},was={right:0,answered:0};
+ ds.filter(d=>d.world===D.world).forEach(d=>d.lessons.forEach(l=>l.slides.forEach(s=>{const a=S.ans[s.id];if(!a||!isQuiz(s))return;const ok=S.rec[s.id]?S.rec[s.id].ok:a.ok;for(const x of l.id===L.id?[c]:[c,was]){x.answered++;if(ok)x.right++;}})));
+ return [strength(was)*100,strength(c)*100];}
+function pathEnd(L,ds){const m=mastery(),N=LIB.worlds.length,at=LIB.worlds.findIndex(w=>w.id===D.world),[was,now]=ridgeGrowth(ds,L),len=D.title.length;
+ const levels=m.lvl?["Heard of it","Understand it","Can explain it"].slice(0,m.lvl):["You finished it"];
+ const line=(i,cls,col,st="")=>`<path class="${cls}" d="${ridgePath(i,N)}" pathLength="100" stroke="${col}" stroke-dasharray="100 200" ${st}/>`;
+ return `<div class="sp"></div><h1 class="pname" style="--fs:clamp(34px,${len<=8?24:len<=16?17:12}cqw,${len<=8?104:len<=16?76:56}px)">${esc(D.title)}</h1><svg class="pr" viewBox="0 0 280 300" fill="none" stroke-width="13" stroke-linecap="round" aria-hidden="true">${LIB.worlds.map((_,i)=>line(i,"","#3A1E1026")).join("")}${now>0?line(at,"draw","#C2361F",`stroke-dashoffset="${(100-now).toFixed(1)}" style="--from:${(100-was).toFixed(1)};--to:${(100-now).toFixed(1)}"`):""}</svg><div class="lv" role="img" aria-label="${tr(levels[levels.length-1])}">${levels.map((x,i)=>`<b style="--i:${i}">${tr(x)}</b>`).join("")}</div><p>${tr("{0} ideas in {1} lessons.",(D.concepts||[]).length,LES().length)} ${now>was?tr("Your {0} ridge just grew.",esc(worldOf(D.world).title)):""}${m.lvl<3?" "+tr("Run a lesson again to raise your level. Questions also come back in Today."):""}</p><div class="sp"></div><button class="go" type="button" data-fin="on">${tr("Continue")}</button>`;}
+function party(e,lvl){if(still())return;const s=D.id==="coffee"?[bean("#6B3A1E"),bean("#C2361F")]:[star("#C2361F"),star("#FF7A1A")];burst(e,30,[...s,box("#2E7D4C")],.2);burst(e,30,[...s,box("#FFF6E4")],.55+Math.max(0,lvl-1)*.75);}
+/* fresh: the lesson or path has just been finished, so its last screen may play once */
+let fresh=null;
+function showFinish(sec,L){const e=sec.querySelector(".fin");if(!e)return;const now=fresh===L.id;fresh=null;
+ const start=()=>{e.classList.toggle("calm",!now||still());if(now)buzz([20,80,20]);};
+ if(e.dataset.end!==undefined){e.innerHTML=lessonEnd(L);start();fitSlide(sec);sway(e);if(now)play("lesson");}
+ else loadStarted().then(ds=>{if(!e.isConnected)return;e.innerHTML=pathEnd(L,ds.includes(D)?ds:[...ds,D]);start();fitSlide(sec);if(now){play("path");party(e,mastery().lvl);}});}
+
+/* Answer panel: slides up from the bottom with the thumb on its edge. Everything about an answer is said here, nothing floats over the slide. */
+function feedback(sec,ok,title,text,anim,{row=1,back=null}={}){
+  if(anim){play("tick");play(!ok?"wrong":back?"remembered":"right",row,.09);buzz(ok?12:[18,50,18]);}
+  if(ok&&back)title=tr("Still there!");const f=document.createElement("div");f.className="fb"+(ok?"":" no")+(anim?" up":"");if(anim)f.setAttribute("role","status");
+  f.innerHTML=`<div class="hd">${thumb(!ok?"think":back?"recall":"right",ok?"hop":"tilt")}<div><h2 class="ttl">${ok?TICK:CROSS}${esc(title)}</h2>${ok&&row>1&&!back?`<div class="cnt">${spark.repeat(Math.min(row,5))}<span>${tr("{0} in a row",row)}</span></div>`:""}${ok&&back?`<div class="kept"><small>${tr("From lesson {0}",back.n)}</small><strong>${esc(back.idea)}</strong></div>`:""}</div></div><div class="base"></div>${text?`<p>${esc(text)}</p>`:""}<button class="go" type="button">${tr("Continue")}</button>`;
   f.querySelector(".go").addEventListener("click",()=>goSlide(+sec.dataset.i+1));
-  sec.appendChild(f);requestAnimationFrame(()=>{sec.style.setProperty("--fb",f.offsetHeight+"px");fitSlide(sec);});}
+  sec.appendChild(f);requestAnimationFrame(()=>{const n=sec.querySelector(".inner"),place=()=>{placeSheet(sec,f);fitSlide(sec);};place();
+    if(sec.classList.contains("tight")){f.classList.add("snug");place();}                       /* long question: a smaller thumb */
+    if(n.scrollHeight>n.clientHeight+4){f.classList.add("bare");place();}});}                   /* still too long: the words matter more than the thumb */
+/* The head looks over the edge, but only as far as the text beside it stays inside. */
+function placeSheet(sec,f){const hd=f.querySelector(".hd"),up=Math.max(0,Math.min(f.classList.contains("snug")?20:46,hd.offsetHeight-hd.lastElementChild.offsetHeight+4));hd.style.marginTop=-up+"px";sec.style.setProperty("--fb",f.offsetHeight+Math.max(0,up-12)+"px");}
 function goSlide(i){const sc=$("scroller");sc.scrollTo({top:i*sc.clientHeight,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});}
 /* Make each slide use its screen: the largest size that still fits, down to a readable minimum. */
 const FIT=[1.24,1.16,1.08,1,.94,.88,.83];
 function fitSlide(sec){const n=sec.querySelector(".inner");if(!n||!n.clientHeight)return;if(n.classList.contains("full")){sec.dispatchEvent(new Event("place"));return;}
-  const max=sec.querySelector("[data-map-t],[data-guess]")?1:9;n.classList.add("measuring");sec.classList.remove("tight");
+  const max=sec.querySelector("[data-map-t],[data-guess],.fin")?1:9;n.classList.add("measuring");sec.classList.remove("tight");
   const fits=()=>n.scrollHeight<=n.clientHeight+1&&n.scrollWidth<=n.clientWidth+1;
   /* One very long word or number shrinks alone, not the whole slide. */
   const cs=getComputedStyle(n),room=n.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),big=[...n.querySelectorAll("h1,h2,.bign b")];
@@ -1170,12 +1330,12 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fitAll);docum
 function wireSlide(sec,s,L){
   const q=sec.querySelector("[data-quiz]");
   if(q){const f=s.fields;const done=S.ans[s.id];
-    const show=(i,anim,ev)=>{const ok=i===f.correct;q.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;b.classList.toggle("ok",j===f.correct);if(j===i&&!ok)b.classList.add("bad");if(j!==i&&j!==f.correct)b.classList.add("dim");});
+    const show=(i,anim)=>{const ok=i===f.correct;q.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;b.classList.toggle("ok",j===f.correct);if(j===i&&!ok)b.classList.add("bad");if(j!==i&&j!==f.correct)b.classList.add("dim");});
       const txt=f.explanation||f.reveal||"";const isPredict=["predict","try_yourself","spot_the_mistake","transfer","explain","what_would_you_do"].includes(f.mode);
-      feedback(sec,ok,tr(ok?(isPredict?"You called it!":"Right!"):(isPredict?"Not quite":"Not this time")),txt,anim);
-      if(anim&&ok){const r=ev.target.getBoundingClientRect(),p=$("phone").getBoundingClientRect();if(!L.quiet)confetti(r.left-p.left+r.width/2,r.top-p.top);if(s.role==="recall"){const pl=document.createElement("div");pl.className="plus";pl.textContent=tr("+1 remembered");sec.appendChild(pl);setTimeout(()=>pl.remove(),1500);}}};
+      const row=ok?rowOf(s,L):0;
+      feedback(sec,ok,tr(!ok?(isPredict?"Not quite":"Not this time"):row>2?"On a roll!":row>1?"Right again!":isPredict?"You called it!":"Right!"),txt,anim,{row,back:ideaBack(s,L)});};
     if(done)show(done.i,false);
-    q.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",ev=>{if(S.ans[s.id])return;const i=+b.dataset.i;S.ans[s.id]={i,ok:i===s.fields.correct};logDay("q");save();show(i,true,ev);}));
+    q.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{if(S.ans[s.id])return;const i=+b.dataset.i;S.ans[s.id]={i,ok:i===s.fields.correct};logDay("q");save();show(i,true);}));
   }
   const pv=sec.querySelector("[data-pv]");
   if(pv){const v=pv.querySelector(".pv"),flip=()=>{const z=pv.classList.toggle("zoomin");$("journey").classList.toggle("bare",z);v.scrollLeft=z?(v.scrollWidth-v.clientWidth)*(s.fields.focus==null?50:s.fields.focus)/100:0;v.setAttribute("aria-label",tr(z?"Back to the text":"Fill the screen with the painting"));};
@@ -1197,7 +1357,7 @@ function wireSlide(sec,s,L){
     r.addEventListener("input",()=>{pg.querySelector(".pb").textContent=V(r.value);r.setAttribute("aria-valuetext",V(r.value)+" "+f.unit);});
     const tell=v=>{const d=Math.abs(v-f.answer);pg.querySelector("[data-ask]").remove();const t=pg.querySelector("[data-told]");t.hidden=false;t.style.display="contents";pg.querySelector("[data-you]").textContent=tr("Your bid: {0}.",V(v))+" "+tr(!d?"Exactly right.":d===1?"Very close.":v>f.answer?"Too high.":"Too low.");fitSlide(sec);return d<=1;};
     if(S.ans[s.id])tell(S.ans[s.id].v);
-    else pg.querySelector(".go2").addEventListener("click",ev=>{const v=+r.value,rr=ev.target.getBoundingClientRect(),ph=$("phone").getBoundingClientRect(),ok=tell(v);S.ans[s.id]={v,ok};logDay("q");save();if(ok)confetti(rr.left-ph.left+rr.width/2,rr.top-ph.top);});}
+    else pg.querySelector(".go2").addEventListener("click",()=>{const v=+r.value,ok=tell(v);S.ans[s.id]={v,ok};logDay("q");save();play("tick");play(ok?"right":"wrong",rowOf(s,L)||1,.09);});}
   const mt=sec.querySelector("[data-map-t]");
   if(mt){const P=s.fields.pins||[],pins=[...mt.querySelectorAll("[data-pin]")],card=mt.querySelector(".mcardx"),nx=card.querySelector(".mnext");let at=0;
     const go=i=>{at=i;pins.forEach((b,j)=>{b.classList.toggle("on",j===i);if(j===i)b.classList.add("seen");b.setAttribute("aria-pressed",j===i);});card.querySelector("b").textContent=(i+1)+". "+P[i].name;card.querySelector("p").textContent=P[i].text;nx.textContent=tr(i<P.length-1?"Next":"Again");};
@@ -1206,12 +1366,11 @@ function wireSlide(sec,s,L){
   const g=sec.querySelector("[data-guess]");
   if(g){const f=s.fields,r=g.querySelector("input"),v=g.querySelector(".gv"),dec=f.step&&f.step<1?1:0;
     r.addEventListener("input",()=>{v.textContent=num((+r.value).toFixed(dec));});
-    const show=(val,anim,ev)=>{r.value=val;r.disabled=true;v.textContent=num((+val).toFixed(dec));g.querySelector(".lock").hidden=true;const span=f.max-f.min,diff=Math.abs(val-f.answer)/span,ok=diff<=.08;
+    const show=(val,anim)=>{r.value=val;r.disabled=true;v.textContent=num((+val).toFixed(dec));g.querySelector(".lock").hidden=true;const span=f.max-f.min,diff=Math.abs(val-f.answer)/span,ok=diff<=.08;
       const pct=x=>((x-f.min)/span*100).toFixed(1)+"%";
-      g.querySelector(".rv").innerHTML=`<div class="track"><span class="mk you" style="left:${pct(val)}">${tr("You")}<i></i></span><span class="mk real" style="left:${pct(f.answer)}">${tr("Real:")} ${num(f.answer)}<i></i></span></div>`;feedback(sec,ok,tr(diff<=.03?"Spot on!":ok?"Very close!":diff<=.18?"Close-ish":"Not quite"),f.explanation,anim);
-      if(anim&&ok){const rr=ev.target.getBoundingClientRect(),p=$("phone").getBoundingClientRect();confetti(rr.left-p.left+rr.width/2,rr.top-p.top);}return ok;};
+      g.querySelector(".rv").innerHTML=`<div class="track"><span class="mk you" style="left:${pct(val)}">${tr("You")}<i></i></span><span class="mk real" style="left:${pct(f.answer)}">${tr("Real:")} ${num(f.answer)}<i></i></span></div>`;feedback(sec,ok,tr(diff<=.03?"Spot on!":ok?"Very close!":diff<=.18?"Close-ish":"Not quite"),f.explanation,anim,{row:ok?rowOf(s,L):0,back:ideaBack(s,L)});return ok;};
     if(S.ans[s.id])show(S.ans[s.id].v,false);
-    g.querySelector(".lock").addEventListener("click",ev=>{const val=+r.value;const ok=show(val,true,ev);S.ans[s.id]={v:val,ok};logDay("q");save();});
+    g.querySelector(".lock").addEventListener("click",()=>{const val=+r.value;S.ans[s.id]={v:val,ok:Math.abs(val-f.answer)/(f.max-f.min)<=.08};logDay("q");save();show(val,true);});
   }
   const an=sec.querySelector("[data-an-next]");
   if(an){an.addEventListener("click",()=>{const hid=[...sec.querySelectorAll(".m[hidden]")];const nx=hid[0];if(nx){nx.hidden=false;nx.classList.add("new");}
@@ -1221,9 +1380,11 @@ function wireSlide(sec,s,L){
   const t=sec.querySelector("[data-try]");
   if(t){const set=()=>{t.classList.add("saved");t.textContent=tr("Saved to your experiments ✓");};if(S.tries[s.id])set();
     t.addEventListener("click",()=>{S.tries[s.id]=!S.tries[s.id];save();if(S.tries[s.id]){set();toast(tr("Saved: we'll remind you"));}else{t.classList.remove("saved");t.textContent=tr("I'll try this");}});}
+  const fin=sec.querySelector(".fin");
+  if(fin){sec.classList.add(fin.classList.contains("path")?"f-path":"f-lesson");fin.addEventListener("click",ev=>{const b=ev.target.closest("button");
+    if(!b){fin.skipped=true;fin.getAnimations({subtree:true}).forEach(a=>{try{a.finish();}catch(e){}});return;} /* a tap anywhere skips to the end */
+    if(b.dataset.j)goSlide(+b.dataset.j);else if(b.dataset.fin==="next"){const n=LES()[LES().indexOf(L)+1];if(n)openLesson(n.id,0);}else if(b.dataset.fin==="on")goSlide(+sec.dataset.i+1);else navBack(goHome);});}
   sec.querySelectorAll("[data-home]").forEach(b=>b.addEventListener("click",()=>navBack(goHome)));
-  const nx=sec.querySelector("[data-next]");
-  if(nx)nx.addEventListener("click",()=>{const i=LES().indexOf(L);if(LES()[i+1])openLesson(LES()[i+1].id,0);});
 }
 function lessonScore(L){if(!L)return{right:0,total:0,answered:0};const qs=L.slides.filter(isQuiz);const ans=qs.filter(x=>S.ans[x.id]);return {right:ans.filter(x=>S.ans[x.id].ok).length,total:qs.length,answered:ans.length};}
 function totalTime(){return LES().reduce((a,l)=>a+(S.time[l.id]||0),0);}
@@ -1232,18 +1393,7 @@ function mastery(){const all=LES().flatMap(l=>l.slides).filter(x=>S.ans[x.id]);c
   const n=LES().filter(l=>!l.final).length,most=Math.ceil(n*.6);
   let lvl=0;if(lessonsDone>=1)lvl=1;if(lessonsDone>=most&&pct>=.6)lvl=2;if(lessonsDone>=n&&pct>=.6&&(!fin||fs.right>=Math.min(5,fs.total)))lvl=3;return {lvl,pct,fs,lessonsDone,most};}
 function refreshDynamic(sec,L){
-  const e=sec.querySelector("[data-end]");
-  if(e){const sc=lessonScore(L),qs=L.slides.map((x,i)=>[x,i]).filter(x=>isQuiz(x[0])),left=sc.total-sc.answered,miss=sc.answered-sc.right,m=mins(S.time[L.id]);
-    const say=!sc.answered?tr("You skipped the questions. Tap one to try it."):left?`${left} ${plur(left,"left")}. ${tr(left>1?"Tap one to answer.":"Tap it to answer.")}`:tr(!miss?"Every question right. That's yours now.":sc.right/sc.total>=.6?"Most of it stuck. Tap a red one to see why.":"A tricky one. Tap a red one to see why, or run the lesson again.");
-    const sEl=e.querySelector("[data-score]");sEl.hidden=!sc.total;
-    sEl.innerHTML=`<b>${sc.right}<small> / ${sc.total}</small></b><div><p>${say}</p><div class="qdots">${qs.map(([x,i],k)=>{const a=S.ans[x.id];return `<button type="button" class="${a?(a.ok?"y":"n"):""}" data-j="${i}" aria-label="${tr("Question {0}:",k+1)} ${tr(a?(a.ok?"right":"wrong"):"not answered")}">${a?(a.ok?"✓":"✕"):k+1}</button>`;}).join("")}</div></div>`;
-    sEl.querySelectorAll("[data-j]").forEach(b=>b.addEventListener("click",()=>goSlide(+b.dataset.j)));
-    const ideas=(D.concepts||[]).filter(c=>c.intro===L.n).map(c=>c.name),le=e.querySelector("[data-learned]");
-    le.innerHTML=ideas.length?`<h3>${tr("What you can use now")}${m?tr(", after {0} min",m):""}</h3><ul>${ideas.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";fitSlide(sec);}
-  const r=sec.querySelector("[data-reward]");
-  if(r){const m=mastery();const lv=[[tr("Heard of it"),tr("You finished lessons in the path")],[tr("Understand it"),tr("{0}+ lessons and 60% of quizzes right",m.most)],[tr("Can explain it"),tr("All lessons, 60%+ overall, and 5 right in the final")]];
-    r.querySelector("[data-levels]").innerHTML=lv.map((x,i)=>`<div class="lvl ${i<m.lvl?"on":""} ${i===m.lvl-1&&m.lvl===3?"top":""}"><em>${i<m.lvl?"★":"☆"}</em><div><b>${x[0]}</b><span>${x[1]}</span></div></div>`).join("");
-    r.querySelector("[data-rtext]").textContent=tr("You got {0}% of your answers right, and {1} of {2} in the final.",Math.round(m.pct*100),m.fs.right,m.fs.total);}
+  showFinish(sec,L);
   const mp=sec.querySelector("[data-map]");
   if(mp){const doneN=new Set(LES().filter(l=>S.done[l.id]||l.final).map(l=>l.n));
     mp.querySelector("[data-nodes]").innerHTML=D.concepts.map(c=>{const lit=doneN.has(c.intro);const n=[c.intro,...c.reused].map(x=>(LES().find(l=>l.final)||{}).n===x?"F":"L"+x).join(" ");return `<span class="node ${lit?"lit":""}">${esc(c.name)}<small>${n}</small></span>`;}).join("");}
@@ -1262,7 +1412,7 @@ function paint(el){if(innerWidth>=600)return;const c=getComputedStyle(el).backgr
 const SURF={passport:"passport geo",atlas:"atlas geo",marigold:"marigold geo",navy:"dark s-navy geo"};
 let io=null;
 function openLesson(id,start){
-  const L=LES().find(l=>l.id===id);cur=L;S.last={path:D.id,lesson:id,n:L.slides.length,label:lname(L)+" · "+L.title,lang:LANG};$("home").hidden=true;$("tabs").hidden=true;const J=$("journey");if(J.hidden){J.hidden=false;J.classList.add("open");setTimeout(()=>J.classList.remove("open"),350);}navTo(3);
+  const L=LES().find(l=>l.id===id);hush();cur=L;S.last={path:D.id,lesson:id,n:L.slides.length,label:lname(L)+" · "+L.title,lang:LANG};$("home").hidden=true;$("tabs").hidden=true;const J=$("journey");if(J.hidden){J.hidden=false;J.classList.add("open");setTimeout(()=>J.classList.remove("open"),350);}navTo(3);
   $("jtitle").textContent=lname(L)+" · "+L.title;
   const counts=[1,2,3].map(c=>L.slides.filter(x=>x.chapter===c).length);
   const bar=$("chbar");bar.style.gridTemplateColumns=counts.map(c=>c+"fr").join(" ");bar.innerHTML=counts.map(()=>"<span><i style='width:0'></i></span>").join("");
@@ -1278,13 +1428,13 @@ function openLesson(id,start){
   if(ticker)clearInterval(ticker);
   ticker=setInterval(()=>{if(!$("journey").hidden&&document.visibilityState==="visible"){S.time[L.id]=(S.time[L.id]||0)+1;if(S.time[L.id]%5===0)save();}},1000);
 }
-function setIdx(i){if(!cur)return;curIdx=i;const sEl=$("scroller").children[i];if(sEl)paint(sEl);S.pos[cur.id]=i;const L=cur,n=L.slides.length;$("jcount").textContent=String(i+1).padStart(2,"0")+"/"+n;
+function setIdx(i){if(!cur)return;curIdx=i;const sEl=$("scroller").children[i];if(sEl){paint(sEl);$("journey").classList.toggle("finish",!!sEl.querySelector(".fin"));}S.pos[cur.id]=i;const L=cur,n=L.slides.length;$("jcount").textContent=String(i+1).padStart(2,"0")+"/"+n;
   const s=L.slides[i];const spans=$("chbar").querySelectorAll("i");[1,2,3].forEach((c,k)=>{const idx=L.slides.map((x,j)=>x.chapter===c?j:-1).filter(j=>j>=0);const done=idx.filter(j=>j<=i).length;spans[k].style.width=(done/Math.max(1,idx.length)*100)+"%";});
-  if(["next_lesson","whats_next"].includes(s.template)||(L.final&&i>=n-3)){if(!S.done[L.id]){S.done[L.id]=true;S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};logDay("l");const r=$("phone").getBoundingClientRect();confetti(r.width/2,r.height*.3);}nextUp();}
+  if(["next_lesson","whats_next"].includes(s.template)||(L.final&&i>=n-3)){if(!S.done[L.id]){S.done[L.id]=true;S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};logDay("l");fresh=L.id;}nextUp();}
   $("note-btn").style.color=S.notes[s.id]?C.tom:"";save();}
 /* "Continue" always points at something unfinished. */
 function nextUp(d=D){const l=d.lessons.find(x=>!S.done[x.id]);S.last=l?{path:d.id,lesson:l.id,n:l.slides.length,label:lname(l)+" · "+l.title,lang:LANG}:null;}
-function goHome(){if(ticker)clearInterval(ticker);if(D){S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};VIEW={screen:"path",world:D.world};}save();$("journey").hidden=true;$("journey").classList.remove("bare");$("tabs").hidden=false;$("home").hidden=false;renderHome();navTo(2);applyUpdate();}
+function goHome(){hush();if(ticker)clearInterval(ticker);if(D){S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};VIEW={screen:"path",world:D.world};}save();$("journey").hidden=true;$("journey").classList.remove("bare");$("tabs").hidden=false;$("home").hidden=false;renderHome();navTo(2);applyUpdate();}
 
 $("exit").addEventListener("click",()=>navBack(goHome));
 $("scroller").addEventListener("keydown",e=>{const sc=$("scroller");if(["ArrowDown","PageDown"," "].includes(e.key)&&e.target===sc){e.preventDefault();sc.scrollBy({top:sc.clientHeight,behavior:"smooth"});}if(["ArrowUp","PageUp"].includes(e.key)&&e.target===sc){e.preventDefault();sc.scrollBy({top:-sc.clientHeight,behavior:"smooth"});}});
@@ -1335,7 +1485,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.28-11567802"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.28-b7296b8d"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
@@ -1464,6 +1614,8 @@ function renderLibrary(){
 }
 
 /* ================= me: the thumbprint ================= */
+/* One line of the thumbprint: number i of n */
+const ridgePath=(i,n)=>{const r=122-i*(122-26)/Math.max(1,n-1),b=[262,284,270,290,276,286,268][i%7]-i*2;return `M${140-r} ${b}V142a${r} ${r} 0 0 1 ${2*r} 0V${b-((i*13)%22)}`;};
 const RIDGE={work:"#FFF6E4","food-science":"#FF7466","how-things-work":"#5AA9FF",space:"#C9B6FF",history:"#F5BE3D",countries:"#5FD0C5",animals:"#9BD86C",arts:"#FF9ECF"};
 /* Strength grows with right answers and with how many there are, so one lucky answer isn't mastery. New topics never lower it. */
 const strength=c=>c.answered?c.right/(c.answered+5):0;
@@ -1478,9 +1630,8 @@ function renderMe(){
       const at=`${d.title} · ${lname(l)} · ${tr("slide")} ${i+1}`;if(S.notes[s.id])notes.push({t:S.notes[s.id],at,title:s.title,id:s.id});if(S.tries[s.id])tries.push({t:s.fields.prompt||s.title,at});});});});
     const act=cats.filter(c=>c.answered).sort((a,b)=>strength(b)-strength(a)),best=act[0],weak=act.filter(c=>c!==best&&c.answered>=5&&c.right/c.answered<.6).pop();
     const right=act.reduce((a,c)=>a+c.right,0),lessons=Object.keys(S.done).length,time=Object.values(S.time).reduce((a,b)=>a+b,0);
-    const N=cats.length,sw=Math.min(12,84/N),step=(122-26)/Math.max(1,N-1);
-    const ridge=(c,i)=>{const r=122-i*step,b=[262,284,270,290,276,286,268][i%7]-i*2;return `M${140-r} ${b}V142a${r} ${r} 0 0 1 ${2*r} 0V${b-((i*13)%22)}`;};
-    const print=`<svg class="tp" viewBox="0 0 280 300" role="img" aria-label="${esc(act.length?tr("Your thumbprint.")+" "+act.map(c=>c.w.title+": "+levelOf(c)).join(", "):tr("An empty thumbprint"))}" stroke-width="${sw}">${cats.map((c,i)=>`<path class="tr" d="${ridge(c,i)}"/>${c.answered?`<path class="rg draw" data-r="${c.w.id}" d="${ridge(c,i)}" pathLength="100" stroke="${RIDGE[c.w.id]||"#fff"}" stroke-dasharray="${Math.max(2,strength(c)*100).toFixed(1)} 200" style="animation-delay:${i*70}ms"/>`:""}`).join("")}<path d="M140 126q3 15 18 18-15 3-18 18-3-15-18-18 15-3 18-18Z" fill="#FF6B35"/></svg>`;
+    const N=cats.length,sw=Math.min(12,84/N);
+    const print=`<svg class="tp" viewBox="0 0 280 300" role="img" aria-label="${esc(act.length?tr("Your thumbprint.")+" "+act.map(c=>c.w.title+": "+levelOf(c)).join(", "):tr("An empty thumbprint"))}" stroke-width="${sw}">${cats.map((c,i)=>`<path class="tr" d="${ridgePath(i,N)}"/>${c.answered?`<path class="rg draw" data-r="${c.w.id}" d="${ridgePath(i,N)}" pathLength="100" stroke="${RIDGE[c.w.id]||"#fff"}" stroke-dasharray="${Math.max(2,strength(c)*100).toFixed(1)} 200" style="animation-delay:${i*70}ms"/>`:""}`).join("")}<path d="M140 126q3 15 18 18-15 3-18 18-3-15-18-18 15-3 18-18Z" fill="#FF6B35"/></svg>`;
     const cold=LIB.worlds.filter(w=>LIB.paths.some(p=>p.world===w.id)&&!by[w.id].answered).map(w=>w.title);
     const wk=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);const k=dayKey(d),x=S.days[k];return {l:d.toLocaleDateString(LOC(),{weekday:"short"}).slice(0,2),on:!!x,t:i===6,full:d.toLocaleDateString(LOC(),{weekday:"long"})};}),onN=wk.filter(x=>x.on).length;
     root.innerHTML=`<section class="print"><h1>${best?(strength(best)>=.55?tr(strength(best)>=.75?"You're great at {0}":"You're strong at {0}",esc(best.w.title)):tr("{0} is taking shape",esc(best.w.title))):tr("Your thumbprint starts here")}</h1>
@@ -1491,8 +1642,8 @@ function renderMe(){
      <h2 class="h2">${tr("Last 7 days")}</h2><div class="week" role="img" aria-label="${tr("Learned on {0} of the last 7 days",onN)}">${wk.map(x=>`<div class="${x.t?"td":""}"><i class="${x.on?"on":""}">${x.on?TICK:""}</i>${x.l}</div>`).join("")}</div>
      <h2 class="h2">${tr("Saved")}</h2><div class="box"><details><summary>${tr("Things to try")}<span>${tries.length}</span></summary><div class="in">${tries.length?`<ul>${tries.map(x=>`<li>${esc(x.t)}<small>${esc(x.at)}</small></li>`).join("")}</ul>`:tr(`Tap "I'll try this" on a Try it slide and it lands here.`)}</div></details>
       <details><summary>${tr("Notes")}<span>${notes.length}</span></summary><div class="in">${notes.length?`<ul>${notes.map(x=>`<li>${esc(x.t)}<small>${esc(x.at)} · ${esc(x.title)}</small></li>`).join("")}</ul><button class="ghost" type="button" id="copy">${tr("Copy all notes")}</button><div id="copy-out"></div>`:tr("Tap the pencil on any slide to leave a note.")}</div></details></div>
-     <h2 class="h2">${tr("Settings")}</h2><div class="box"><div class="row lang" role="group" aria-label="${tr("Language")}">${tr("Language")}<span>${[["en","English"],["pl","Polski"]].map(([k,v])=>`<button type="button" lang="${k}" data-lang="${k}" aria-pressed="${k===LANG}">${v}</button>`).join("")}</span></div>${backupBox()}${updateBox()}</div>`;
-    wireBackup();root.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));if($("upd"))$("upd").addEventListener("click",()=>checkUpdate(true));
+     <h2 class="h2">${tr("Settings")}</h2><div class="box"><div class="row lang" role="group" aria-label="${tr("Language")}">${tr("Language")}<span>${[["en","English"],["pl","Polski"]].map(([k,v])=>`<button type="button" lang="${k}" data-lang="${k}" aria-pressed="${k===LANG}">${v}</button>`).join("")}</span></div><div class="row lang" role="group" aria-label="${tr("Sounds")}">${tr("Sounds")}<span>${[[1,"On"],[0,"Off"]].map(([k,v])=>`<button type="button" data-snd="${k}" aria-pressed="${!!k===(S.sound!==false)}">${tr(v)}</button>`).join("")}</span></div>${backupBox()}${updateBox()}</div>`;
+    wireBackup();root.querySelectorAll("[data-snd]").forEach(b=>b.addEventListener("click",()=>{S.sound=b.dataset.snd==="1";save();root.querySelectorAll("[data-snd]").forEach(x=>x.setAttribute("aria-pressed",x===b));hush();play("right");}));root.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));if($("upd"))$("upd").addEventListener("click",()=>checkUpdate(true));
     root.querySelectorAll("[data-c]").forEach(b=>b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")!=="true",tp=root.querySelector(".tp");
       root.querySelectorAll("[data-c]").forEach(x=>x.setAttribute("aria-pressed",x===b&&on));tp.classList.toggle("pick",on);tp.querySelectorAll(".rg").forEach(r=>r.classList.toggle("sel",on&&r.dataset.r===b.dataset.c));}));
     if($("copy"))$("copy").addEventListener("click",()=>{const txt=tr("Thumbwise notes")+" ("+notes.length+")\n\n"+notes.map(x=>`${x.at} · ${x.title} [${x.id}]\n  ${x.t}`).join("\n");
