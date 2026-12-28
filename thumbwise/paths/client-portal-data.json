@@ -1704,14 +1704,14 @@
      "surface": "desk",
      "art": "medal",
      "title": "You can now design a client portal",
-     "body": "One portal, three jobs. Isolate each client on the server and in the database. Serve small precomputed copies, for example from your app's database. Trace every number and recommendation to its definition and evidence.",
+     "body": "Isolate clients, serve small copies, trace every number.",
      "fields": {
       "chain": [
        "The tenant comes from a token claim, or is verified against the user's access records, on every request",
        "The server checks every request and denies by default; one missed check can expose data",
        "Row-level security, under an app role that isn't owner, superuser or BYPASSRLS, is the second wall",
        "The warehouse computes on a schedule into a small copy that can live in your app's database, optionally behind a short per-tenant cache; every copy and cache entry carries its tenant",
-       "Every number has one definition, a source and a refresh time; every recommendation links to its evidence. Our own rule, borrowing the AQuA Book's approver and lesson 1's server check: only the approver can publish, checked on the server"
+       "Every number has one definition, a source and a refresh time; every recommendation links to its evidence. Our own rule: only the approver can publish, checked on the server"
       ]
      },
      "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies' · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
