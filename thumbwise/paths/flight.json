@@ -1,0 +1,2714 @@
+{
+ "id": "flight",
+ "world": "how-things-work",
+ "project": null,
+ "title": "Flight",
+ "subtitle": "How planes get up and stay up",
+ "promise": "After this path you can explain what holds a plane up, how it steers, how a jet engine pushes, what turbulence is, how controllers keep planes apart, and how a plane lands.",
+ "rhythm": "One lesson a day: a week from runway to runway.",
+ "concepts": [
+  {
+   "name": "Lift",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Four forces",
+   "intro": 1,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Angle of attack",
+   "intro": 1,
+   "reused": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Stall",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Three axes",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Control surfaces",
+   "intro": 2,
+   "reused": [
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Thrust",
+   "intro": 3,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Bypass air",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Turbulence",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Jet stream",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Separation",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Radar and transponders",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Flaps and spoilers",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "flight-1",
+   "n": 1,
+   "title": "What holds a plane up?",
+   "hook": "One of the most popular explanations is wrong.",
+   "explain": "Wings turn air downwards, and the air pushes the wings up.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "What holds a plane up?",
+     "body": "The wings do the lifting, not the engines. But how do they do it?",
+     "fields": {
+      "hook": "One of the most popular explanations is wrong."
+     },
+     "art": "airliner",
+     "source": "NASA Glenn, Four Forces on an Airplane · NASA Glenn, Incorrect lift theory",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Four forces in balance",
+     "body": "In ideal cruise, lift equals weight and thrust equals drag. With nothing left over, the plane keeps a constant speed. A cruising airliner comes closest to this.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Lift: up",
+        "x": 44.8,
+        "y": 7.2
+       },
+       {
+        "text": "Weight: down",
+        "x": 44.8,
+        "y": 74.7
+       },
+       {
+        "text": "Thrust: forwards",
+        "x": 67.4,
+        "y": 42.7
+       },
+       {
+        "text": "Drag: backwards",
+        "x": 23.3,
+        "y": 42.7
+       }
+      ]
+     },
+     "art": "four-forces",
+     "source": "NASA Glenn, Airplane Cruise · NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "Engines push, wings lift",
+     "body": "The engines only have to overcome drag, the resistance of the air. Gliders have no engines and still fly. A Boeing 767 once glided too.",
+     "fields": {
+      "image_desc": "Flying without engine push",
+      "caption": "Flying without engine push"
+     },
+     "art": "glide",
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, Gliding flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the engines' job",
+     "body": "",
+     "fields": {
+      "question": "What do the engines do when a plane cruises?",
+      "options": [
+       "Push it up against its weight",
+       "Push it forwards against drag",
+       "Share both jobs equally"
+      ],
+      "correct": 1,
+      "explanation": "The engines overcome drag. Lifting is the job of the wings."
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-1-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Air goes down, wing goes up",
+     "body": "As air flows past, the wing pushes it down. The air pushes the wing up, just as hard. This is Newton's third law at work.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Air bends down",
+        "x": 60.2,
+        "y": 28.5
+       },
+       {
+        "text": "Air leaves downwards",
+        "x": 66.4,
+        "y": 72.1
+       },
+       {
+        "text": "Lift",
+        "x": 43.8,
+        "y": 7.2
+       }
+      ]
+     },
+     "art": "wing-flow",
+     "source": "Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "night",
+     "title": "Like a swimmer pushing water",
+     "body": "A swimmer pushes water one way and moves the other way. A wing does something similar with air.",
+     "fields": {
+      "familiar": "A swimmer in a pool",
+      "concept": "A wing in the air",
+      "pairs": [
+       {
+        "familiar": "Hands push water back",
+        "real": "Wing pushes air down"
+       },
+       {
+        "familiar": "Water pushes swimmer forwards",
+        "real": "Air pushes wing up"
+       }
+      ],
+      "where_it_breaks": "A swimmer pushes with moving arms. A wing just moves through the air."
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "blueprint",
+     "title": "Newton or Bernoulli? Both",
+     "body": "These are two parts of one story. To make lift, the air must turn downwards and also change speed.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Newton: push and push back",
+        "value": "The wing pushes air down, the air pushes the wing up"
+       },
+       {
+        "label": "Bernoulli: speed and pressure",
+        "value": "Faster air can go with lower pressure. Pressure drops above the wing, so the push from below wins"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Feel the air push back",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Can a flat piece of cardboard make lift? Hold one in the wind of a fan and feel for yourself.",
+      "materials": [
+       "Stiff cardboard, about A4 size",
+       "A fan with a safety guard"
+      ],
+      "steps": [
+       "Set the fan on low. Keep fingers, hair and cardboard away from the blades.",
+       "Stand about one metre in front. Hold the cardboard level with both hands.",
+       "Raise the edge nearest the fan a little. Feel which way it is pushed.",
+       "Raise that edge a bit more. What changes?"
+      ],
+      "reveal": "You may feel a push up and back. The tilted card turns air down, and the air pushes back. A flat plate can make lift, but less than a streamlined wing.",
+      "check_in": "Did you feel the cardboard being pushed?"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "The longer-path story fails",
+     "body": "It says air on top has a longer path, but must arrive at the same time. In fact, the air on top arrives first.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Top air: already there",
+        "x": 67.9,
+        "y": 38.3
+       },
+       {
+        "text": "Bottom air: still on its way",
+        "x": 55.1,
+        "y": 58.7
+       }
+      ]
+     },
+     "art": "race",
+     "source": "NASA Glenn, Incorrect lift theory · Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: which wings work?",
+     "body": "",
+     "fields": {
+      "question": "Does a wing need a longer top side to make lift?",
+      "options": [
+       "Yes, always",
+       "No, even a flat plate can lift",
+       "Only when flying upside down"
+      ],
+      "correct": 1,
+      "explanation": "Flat plates can lift. So can wings with the same shape above and below. Planes can even fly upside down."
+     },
+     "art": null,
+     "source": "NASA Glenn, Incorrect lift theory · Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "The angle that matters",
+     "body": "The angle between the wing and the oncoming air is called the angle of attack. As it grows, the wing turns the air more.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Wing line",
+        "x": 48.4,
+        "y": 37.4
+       },
+       {
+        "text": "Wind direction",
+        "x": 27.4,
+        "y": 69.4
+       },
+       {
+        "text": "Angle of attack",
+        "x": 37.1,
+        "y": 41.0
+       }
+      ]
+     },
+     "art": "angle",
+     "source": "Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: what does speed do?",
+     "body": "",
+     "fields": {
+      "question": "Twice the speed, all else equal: how many times the lift?",
+      "min": 1,
+      "max": 10,
+      "answer": 4,
+      "unit": "times",
+      "explanation": "About four times: lift grows roughly with the square of speed. It also depends on air density, so thinner air gives less lift."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Too steep, and lift drops",
+     "body": "Beyond a critical angle, air breaks away from the top of the wing and lift falls. This is a stall. It can happen at any speed.",
+     "fields": {
+      "value": "15°",
+      "unit": "angle of attack",
+      "context": "Typical critical angle; the usual range is 8° to 20°"
+     },
+     "art": "stall",
+     "source": "Wikipedia, 'Lift (force)' · Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“The plane stalled. That means its engines stopped working.” What is wrong?",
+      "options": [
+       "A stall is about the wing",
+       "Only gliders can stall",
+       "A stall means more lift"
+      ],
+      "correct": 0,
+      "reveal": "A stall does not mean that the engines have stopped. The wing has passed its critical angle and lost lift. A glider with no engine can stall too."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "You now know what holds planes up",
+     "body": "Wings turn air downwards, and the air pushes the wings up.",
+     "fields": {
+      "chain": [
+       "Engines push against drag",
+       "Wings turn the air down",
+       "The air pushes the wings up",
+       "More speed gives more lift",
+       "Too steep an angle: a stall"
+      ]
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Lift (force)' · Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "night",
+     "title": "Next: How does a pilot steer?",
+     "body": "Which parts of the plane does a pilot move to turn?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "flight-2",
+   "n": 2,
+   "title": "How does a pilot steer in the air?",
+   "hook": "A plane turns with its wings, not with its rudder.",
+   "explain": "Movable parts on the wings and tail roll, pitch and yaw the plane.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "How does a pilot steer in the air?",
+     "body": "The rudder swings the nose, but it hardly changes where the plane is going.",
+     "fields": {
+      "hook": "A plane turns with its wings, not with its rudder."
+     },
+     "art": "airliner",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Three moving parts, three movements",
+     "body": "A plane can rotate in three ways: roll, pitch and yaw. The pilot has a moving part for each one.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ailerons: roll",
+        "x": 65.3,
+        "y": 54.3
+       },
+       {
+        "text": "Elevators: pitch",
+        "x": 55.1,
+        "y": 79.2
+       },
+       {
+        "text": "Rudder: yaw",
+        "x": 45.9,
+        "y": 73.0
+       }
+      ]
+     },
+     "art": "surfaces",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "Roll: one wing drops, one rises",
+     "body": "Ailerons sit on the back edge of each wing, near the tip. They move in opposite directions. In the picture, the plane flies towards you.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Left up",
+        "text": "The left wing gets less lift"
+       },
+       {
+        "label": "Right down",
+        "text": "The right wing gets more lift"
+       },
+       {
+        "label": "Roll",
+        "text": "Left wing drops, right wing rises"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "roll",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Pitch: tail down, nose up",
+     "body": "The pilot pulls the stick back and the elevators go up. They push the tail down, so the nose goes up.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Tail pushed down",
+        "x": 26.4,
+        "y": 41.0
+       },
+       {
+        "text": "Nose goes up",
+        "x": 66.4,
+        "y": 33.8
+       }
+      ]
+     },
+     "art": "pitch",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "Yaw: the nose swings sideways",
+     "body": "The rudder is typically moved with pedals. It turns the nose, but has little effect on the direction of travel.",
+     "fields": {
+      "image_desc": "The nose swings, seen from above",
+      "caption": "The nose swings, seen from above"
+     },
+     "art": "yaw",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: which part?",
+     "body": "",
+     "fields": {
+      "question": "Which parts make one wing drop and the other rise?",
+      "options": [
+       "The elevators",
+       "The ailerons",
+       "The rudder"
+      ],
+      "correct": 1,
+      "explanation": "The raised aileron cuts lift on its wing. The lowered one adds lift on the other."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "To turn, lean the lift",
+     "body": "The pilot tilts the plane, and the lift tilts with the wings. Part of it now points sideways. That part changes the plane's direction.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Lift leans to the side",
+        "x": 54.1,
+        "y": 9.8
+       },
+       {
+        "text": "Weight still points down",
+        "x": 45.9,
+        "y": 78.3
+       }
+      ]
+     },
+     "art": "bank",
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "blueprint",
+     "title": "Like pulling a suitcase",
+     "body": "Pull a suitcase by a slanted strap. One pull does two jobs: it lifts a little and moves the case along.",
+     "fields": {
+      "familiar": "A slanted suitcase strap",
+      "concept": "Lift in a turn",
+      "pairs": [
+       {
+        "familiar": "The strap is slanted",
+        "real": "The lift is tilted"
+       },
+       {
+        "familiar": "Part pulls up",
+        "real": "Part opposes the weight"
+       },
+       {
+        "familiar": "Part pulls along",
+        "real": "Part pulls sideways"
+       }
+      ],
+      "where_it_breaks": "In a turn, the wings must carry all of the plane's weight, not just part."
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Flight control surfaces' · Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "night",
+     "title": "So what is the rudder for?",
+     "body": "Ailerons have a side effect called adverse yaw: they make the nose swing too. The rudder can cancel that.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Ailerons",
+        "text": "The pilot starts to roll the plane"
+       },
+       {
+        "label": "Side effect",
+        "text": "The nose yaws as well"
+       },
+       {
+        "label": "Rudder",
+        "text": "The pilot uses the pedals against it"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "yaw",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Your feet on the pedals",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You fly straight ahead. You press only the left pedal and leave the stick alone. What is the main effect?",
+      "options": [
+       "The nose swings, the path hardly changes",
+       "The plane makes a sharp turn",
+       "The tail is pushed down"
+      ],
+      "correct": 0,
+      "reveal": "The rudder swings the nose but has little effect on the direction of travel. To turn, tilt the wings, so that part of the lift points sideways."
+     },
+     "art": "surfaces",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "blueprint",
+     "title": "Warped wings or hinged parts",
+     "body": "The Wright brothers are credited with the first practical control surfaces. Glenn Curtiss developed parts on hinges.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Wright brothers",
+        "value": "Wing warping, using the wing's outer back edges"
+       },
+       {
+        "label": "Glenn Curtiss",
+        "value": "Ailerons: hinged parts attached to the wings"
+       }
+      ]
+     },
+     "art": "biplane",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the stall",
+     "body": "",
+     "fields": {
+      "question": "What makes a wing stall?",
+      "options": [
+       "The engines stop working",
+       "Its angle of attack gets too large",
+       "Slow flight, and nothing else"
+      ],
+      "correct": 1,
+      "explanation": "Past a critical angle, typically about 15 degrees, lift drops. This can happen at any speed, and it does not mean the engines stopped.",
+      "recall_of": "flight-1-12"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "night",
+     "title": "Tight turns bring the stall closer",
+     "body": "In a turn, the wings must carry the plane's weight and give extra lift as well.",
+     "fields": {
+      "from": "Lesson 1: angle of attack and stall",
+      "then": "Past the critical angle of attack, a wing loses lift.",
+      "now": "Tighten a turn, and the wing reaches that angle at a higher speed."
+     },
+     "art": "stall",
+     "source": "Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "flight-2-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "You now know how pilots steer",
+     "body": "Movable parts on the wings and tail roll, pitch and yaw the plane.",
+     "fields": {
+      "chain": [
+       "Ailerons roll the plane",
+       "Elevators move the nose up or down",
+       "The rudder swings the nose sideways",
+       "Tilted lift turns the plane",
+       "Tighter turns stall at higher speeds"
+      ]
+     },
+     "art": "bank",
+     "source": "Wikipedia, 'Flight control surfaces' · Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-2-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "night",
+     "title": "Next: How does a jet engine push?",
+     "body": "What happens to the air that goes in?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "flight-3",
+   "n": 3,
+   "title": "How does a jet engine push?",
+   "hook": "Most of the air never touches the fire.",
+   "explain": "A big fan forces air backwards, hot gas rushes out of the back, and the plane is pushed forwards.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "How does a jet engine push?",
+     "body": "In modern airliner engines, most of the air flows around the hot centre. It still helps to push.",
+     "fields": {
+      "hook": "Most of the air never touches the fire."
+     },
+     "art": "fan",
+     "source": "Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like letting go of a balloon",
+     "body": "Hot gas rushes out of the back. The push on the plane points to the front. Newton's third law calls this action and reaction.",
+     "fields": {
+      "familiar": "A balloon you let go",
+      "concept": "A jet engine",
+      "pairs": [
+       {
+        "familiar": "Air rushes out",
+        "real": "Hot gas rushes out"
+       },
+       {
+        "familiar": "The balloon shoots away",
+        "real": "Plane is pushed forwards"
+       }
+      ],
+      "where_it_breaks": "A balloon soon runs empty. An engine takes in air and burns fuel."
+     },
+     "art": "balloon-jet",
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Jet engine'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "night",
+     "title": "The push has a name",
+     "body": "You have met this force before.",
+     "fields": {
+      "from": "Lesson 1: the four forces",
+      "then": "Four forces act on a flying plane. Drag, the resistance of the air, works against its motion.",
+      "now": "The engine makes thrust. Its job is to overcome that drag."
+     },
+     "art": "four-forces",
+     "source": "NASA Glenn, Airplane Cruise · NASA Glenn, Four Forces on an Airplane",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "flight-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: who does the lifting?",
+     "body": "",
+     "fields": {
+      "question": "Which part of a plane makes most of the lift?",
+      "options": [
+       "The engines",
+       "The wings",
+       "The tail"
+      ],
+      "correct": 1,
+      "explanation": "The wings do the lifting. The engines only have to overcome drag.",
+      "recall_of": "flight-1-02"
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Inside an airliner engine",
+     "body": "The fan forces air backwards. Some of it goes through the hot core. Most of it goes around, as bypass air.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Fan",
+        "x": 31.0,
+        "y": 23.2
+       },
+       {
+        "text": "Compressor",
+        "x": 38.7,
+        "y": 41.0
+       },
+       {
+        "text": "Burner",
+        "x": 46.9,
+        "y": 41.0
+       },
+       {
+        "text": "Turbine",
+        "x": 55.1,
+        "y": 41.0
+       },
+       {
+        "text": "Bypass air",
+        "x": 44.8,
+        "y": 22.3
+       }
+      ]
+     },
+     "art": "engine",
+     "source": "Wikipedia, 'Jet engine' · Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "The way through the core",
+     "body": "Igniters light the fire when the engine starts. After that, the fire keeps itself going.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Squeeze",
+        "text": "The compressor presses the air together"
+       },
+       {
+        "label": "Burn",
+        "text": "Fuel mixes with the air and burns"
+       },
+       {
+        "label": "Turn",
+        "text": "Turbines drive the compressor and the fan"
+       },
+       {
+        "label": "Push",
+        "text": "The nozzle turns heat and pressure into speed"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "bypass",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Jet engine' · Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: who drives whom?",
+     "body": "",
+     "fields": {
+      "question": "What powers the compressor while the engine runs?",
+      "options": [
+       "The igniters",
+       "The nozzle",
+       "The turbine"
+      ],
+      "correct": 2,
+      "explanation": "The turbine takes energy from the hot gas flowing through it. That energy powers the compressor."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Jet engine'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Most air can go round",
+     "body": "Take a bypass ratio of 6 as an example. The first production turbofan, the Rolls-Royce Conway, had a ratio of only 0.3.",
+     "fields": {
+      "value": "6",
+      "unit": "times more air",
+      "context": "goes round the core than through it"
+     },
+     "art": "bypass",
+     "source": "Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "More air, moved more slowly",
+     "body": "For the same thrust, a turbofan is much quieter. It is also the most efficient engine type from about 500 to 1,000 km/h.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Turbojet",
+        "value": "All the air goes through the burner"
+       },
+       {
+        "label": "Turbofan",
+        "value": "Pushes more air, in a slower jet"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Take a guess: the cool air",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Bypass air is cool and fairly slow. How much of a turbofan's total thrust does it give?",
+      "options": [
+       "Almost nothing",
+       "Between 30% and 70%",
+       "All of it"
+      ],
+      "correct": 1,
+      "reveal": "Between 30% and 70% of the thrust comes from this cool air. The rest comes from the hot jet out of the core."
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Working close to melting",
+     "body": "Turbine blades need special alloys and clever air cooling. And the burner, just in front of them, is even hotter.",
+     "fields": {
+      "value": "1,040–1,090",
+      "unit": "°C",
+      "context": "at a turbine blade, not far from its melting point"
+     },
+     "art": "engine",
+     "source": "Wikipedia, 'Jet engine' · Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Flying high is a trade",
+     "body": "High up, the air is cold, and jet engines work more efficiently. But at very high altitudes the air is too thin for burning.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Fuel use",
+        "value": "Falls as the outside air gets colder"
+       },
+       {
+        "label": "Thrust",
+        "value": "Also falls as the plane climbs"
+       }
+      ]
+     },
+     "art": null,
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Jet engine'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "blueprint",
+     "title": "From a patent to reliable engines",
+     "body": "The He 178 became the world's first jet plane. Engines once shut down in flight 40 times per 100,000 engine flight hours. Later it was less than once.",
+     "fields": {
+      "events": [
+       {
+        "date": "January 1930",
+        "event": "Whittle submits his first patent, England"
+       },
+       {
+        "date": "September 1937",
+        "event": "HeS 1 jet engine is running"
+       },
+       {
+        "date": "Late 1990s",
+        "event": "Under 1 shutdown per 100,000 hours"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Jet engine'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What if there is no thrust?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "In the Gimli Glider incident, a Boeing 767 reached a glide ratio of 12:1. At that ratio, how far could a plane glide from 10 km up?",
+      "options": [
+       "It drops straight down",
+       "About 12 km",
+       "About 120 km"
+      ],
+      "correct": 2,
+      "reveal": "12:1 means 12 km forwards for every 1 km down. From 10 km up, that makes 120 km. This is pure arithmetic at that ratio, not a forecast for a real flight."
+     },
+     "art": "glide",
+     "source": "Wikipedia, Gliding flight",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "night",
+     "title": "You now know how a jet pushes",
+     "body": "A big fan forces air backwards, hot gas rushes out of the back, and the plane is pushed forwards.",
+     "fields": {
+      "chain": [
+       "Gas goes back, thrust pushes forwards",
+       "The turbine powers the compressor",
+       "Extra turbines drive the big fan",
+       "In most airliners, most air goes round the core",
+       "Without thrust, a plane can still glide"
+      ]
+     },
+     "art": null,
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Jet engine' · Wikipedia, 'Turbofan' · Wikipedia, Gliding flight",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "blueprint",
+     "title": "Next: What is turbulence?",
+     "body": "Can a clear sky still be bumpy?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "flight-4",
+   "n": 4,
+   "title": "What is turbulence?",
+   "hook": "The sky can be clear and still be bumpy.",
+   "explain": "Uneven moving air bumps the plane, sometimes out of a clear sky.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "What is turbulence?",
+     "body": "It is air that moves unevenly. Normally you cannot see it, and it often comes unexpectedly.",
+     "fields": {
+      "hook": "The sky can be clear and still be bumpy."
+     },
+     "art": "airliner",
+     "source": "FAA, 'Turbulence: Staying Safe' · National Weather Service (ZHU training page), 'Turbulence'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "night",
+     "title": "The air has its own plans",
+     "body": "Same air, new question.",
+     "fields": {
+      "from": "Lesson 3: how a jet engine pushes",
+      "then": "The engine's fan forces air backwards.",
+      "now": "The air outside is moving too, and not always evenly."
+     },
+     "art": null,
+     "source": "National Weather Service (ZHU training page), 'Turbulence' · Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "flight-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like a boat on choppy water",
+     "body": "A boat goes up and down with the water. A plane can be moved up or down by the air.",
+     "fields": {
+      "familiar": "A boat on choppy water",
+      "concept": "A plane in turbulence",
+      "pairs": [
+       {
+        "familiar": "Choppy water",
+        "real": "Unevenly moving air"
+       },
+       {
+        "familiar": "The boat rocks",
+        "real": "The plane bumps"
+       }
+      ],
+      "where_it_breaks": "You can see waves coming. Turbulence normally cannot be seen."
+     },
+     "art": null,
+     "source": "FAA, 'Turbulence: Staying Safe' · National Weather Service (ZHU training page), 'Turbulence' · University of Reading, 'Aviation turbulence strengthened as the world warmed'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "blueprint",
+     "title": "Cause one: warm ground",
+     "body": "On warm summer days the sun heats the ground unevenly. Bare, rocky and sandy ground warms faster. Pilots can expect turbulence on such days.",
+     "fields": {
+      "image_desc": "Uneven air shakes the plane",
+      "caption": "Uneven air shakes the plane"
+     },
+     "art": "bumps",
+     "source": "National Weather Service (ZHU training page), 'Turbulence'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the bumps",
+     "body": "",
+     "fields": {
+      "question": "What is turbulence?",
+      "options": [
+       "A place with no air",
+       "Air moving unevenly",
+       "An engine losing power"
+      ],
+      "correct": 1,
+      "explanation": "Turbulence is irregular movement of the air itself. Normally you cannot see it."
+     },
+     "art": null,
+     "source": "FAA, 'Turbulence: Staying Safe' · National Weather Service (ZHU training page), 'Turbulence'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Cause two: mountains",
+     "body": "Rough, swirling air can form downwind of mountain ridges. These mountain waves may reach 160 km (100 miles) or more past the mountains.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mountain",
+        "x": 36.6,
+        "y": 58.7
+       },
+       {
+        "text": "Waves behind it",
+        "x": 58.7,
+        "y": 23.2
+       }
+      ]
+     },
+     "art": "mountain-wave",
+     "source": "National Weather Service (ZHU training page), 'Turbulence'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Cause three: thunderstorms",
+     "body": "Air moving up and down in a storm may be strong enough to move a plane up or down. The rough air can reach far outside a severe storm.",
+     "fields": {
+      "value": "20",
+      "unit": "miles",
+      "context": "Turbulence can be expected up to this far away"
+     },
+     "art": "storm",
+     "source": "National Weather Service (ZHU training page), 'Turbulence'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "blueprint",
+     "title": "Cause four: rivers of wind",
+     "body": "Jet streams are narrow, fast winds, around 9 km up or higher. They flow west to east, typically at around 180 km/h. Airlines often ride them to save time.",
+     "fields": {
+      "image_desc": "A jet stream around the globe",
+      "caption": "A jet stream around the globe"
+     },
+     "art": "jet-stream",
+     "source": "FAA, 'Turbulence: Staying Safe' · Wikipedia, 'Jet stream'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What do you expect?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Your plane flies near a jet stream. The sky looks clear and there is no storm. Can it still get bumpy?",
+      "options": [
+       "No, clear air is smooth",
+       "Yes, it can",
+       "Only close to the ground"
+      ],
+      "correct": 1,
+      "reveal": "Yes. Jet streams cause wind shear: the wind's speed or direction changes from one place to another. That can cause clear-air turbulence. It is strongest on the cold side of the jet stream."
+     },
+     "art": null,
+     "source": "FAA, 'Turbulence: Staying Safe' · National Weather Service (ZHU training page), 'Turbulence' · Wikipedia, 'Jet stream'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Four levels of turbulence",
+     "body": "At a typical point over the North Atlantic, 2020 had about 547 hours of light clear-air turbulence and about 27 hours of severe.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Light",
+        "text": "Slight bumps or small changes in height"
+       },
+       {
+        "label": "Moderate",
+        "text": "Like light, but somewhat stronger"
+       },
+       {
+        "label": "Severe",
+        "text": "Large, sudden changes in height or tilt"
+       },
+       {
+        "label": "Extreme",
+        "text": "Tossed about violently, impossible to control"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "bumps",
+     "source": "National Weather Service (ZHU training page), 'Turbulence' · University of Reading, 'Aviation turbulence strengthened as the world warmed'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Why the seat belt matters",
+     "body": "Turbulence is normal and happens often, but it can be dangerous. People without a belt can be thrown from their seats. The FAA's advice: stay buckled at all times.",
+     "fields": {
+      "value": "About 200",
+      "unit": "serious injuries",
+      "context": "US airline flights, 2009 to 2023, most of them crew"
+     },
+     "art": "belt",
+     "source": "FAA, 'Turbulence: Staying Safe'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "blueprint",
+     "title": "Some skies are getting bumpier",
+     "body": "Severe clear-air turbulence at a typical point over the North Atlantic rose by 55%. The researchers say the increases fit the effects of climate change.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "1979",
+        "value": "17.7 hours a year"
+       },
+       {
+        "label": "2020",
+        "value": "27.4 hours a year"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Reading, 'Aviation turbulence strengthened as the world warmed'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "A margin in the rules",
+     "body": "US rules prescribe a load called the limit load. Unless another rule says otherwise, a safety factor of 1.5 must be applied to it.",
+     "fields": {
+      "value": "1.5",
+      "unit": "times",
+      "context": "The safety factor applied to the limit load"
+     },
+     "art": "wing-flex",
+     "source": "US Code of Federal Regulations, 14 CFR 25.303 Factor of safety",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the engine",
+     "body": "",
+     "fields": {
+      "question": "Where does most of the air go in a high-bypass jet engine?",
+      "options": [
+       "Through the burner",
+       "Around the core",
+       "Into the fuel tank"
+      ],
+      "correct": 1,
+      "explanation": "Most of it is bypass air. At a bypass ratio of 6, six times more air takes the bypass duct.",
+      "recall_of": "flight-3-07"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "night",
+     "title": "You now understand the bumps",
+     "body": "Uneven moving air bumps the plane, sometimes out of a clear sky.",
+     "fields": {
+      "chain": [
+       "Turbulence is air moving unevenly",
+       "Warm ground, mountains and storms can cause it",
+       "Jet streams can cause it in clear air",
+       "It ranges from light to extreme",
+       "So keep your seat belt buckled"
+      ]
+     },
+     "art": "airliner",
+     "source": "FAA, 'Turbulence: Staying Safe' · National Weather Service (ZHU training page), 'Turbulence' · Wikipedia, 'Jet stream'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "blueprint",
+     "title": "Next: Who keeps planes apart?",
+     "body": "Who makes sure two planes do not get too close?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "flight-5",
+   "n": 5,
+   "title": "Who keeps planes apart?",
+   "hook": "About 44,000 flights a day, in the United States alone.",
+   "explain": "Controllers keep set distances between planes, and a system on board warns the pilots too.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "Who keeps planes apart?",
+     "body": "At peak times, about 5,500 planes are in the sky the FAA looks after.",
+     "fields": {
+      "hook": "The FAA in the US handles about 44,360 flights a day."
+     },
+     "art": "airliner",
+     "source": "FAA, Air Traffic By The Numbers",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "night",
+     "title": "Height matters again",
+     "body": "Up and down, for a new reason.",
+     "fields": {
+      "from": "Lesson 4: what turbulence is",
+      "then": "Air in a thunderstorm may be strong enough to move a plane up or down.",
+      "now": "A difference in height is also one way to keep two planes apart."
+     },
+     "art": null,
+     "source": "FAA Air Traffic Control order, Chapter 5 Radar, Section 5 · National Weather Service (ZHU training page), 'Turbulence'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "flight-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "It began near London",
+     "body": "Croydon Airport was the first in the world with air traffic control. From February 1920, pilots got basic information about traffic, weather and their location.",
+     "fields": {
+      "image_desc": "An airport control tower",
+      "caption": "An airport control tower"
+     },
+     "art": "tower",
+     "source": "Wikipedia, 'Air traffic control'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "One airport, several controllers",
+     "body": "Approach and departure control came later, after radar was adopted in the 1950s. There are also area control centres. Some near the coast watch planes over the ocean too.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Clearance",
+        "text": "Gives the route, typically before the plane taxis"
+       },
+       {
+        "label": "Ground",
+        "text": "Is responsible for the airport's movement areas"
+       },
+       {
+        "label": "Tower",
+        "text": "Is responsible for the runways in use"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "runway",
+     "source": "Wikipedia, 'Air traffic control'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the runway",
+     "body": "",
+     "fields": {
+      "question": "Who is responsible for the runway in use?",
+      "options": [
+       "Ground control",
+       "Clearance delivery",
+       "The tower"
+      ],
+      "correct": 2,
+      "explanation": "The tower is responsible for active runways. Ground control has the airport's movement areas, and clearance delivery gives out routes."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Air traffic control'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "night",
+     "title": "How far apart is enough?",
+     "body": "These are US minimums for one case. Other cases have their own numbers. Planes closer than this sideways may be separated by height instead.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Under 40 miles from the radar antenna",
+        "value": "3 miles apart"
+       },
+       {
+        "label": "40 miles or more from it",
+        "value": "5 miles apart"
+       }
+      ]
+     },
+     "art": "spacing",
+     "source": "FAA Air Traffic Control order, Chapter 5 Radar, Section 5",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Every flight needs a name",
+     "body": "Safe separation needs clear names, called call signs. Controllers may speak the local language, but must use English if asked.",
+     "fields": {
+      "familiar": "Calling a friend in a busy room",
+      "concept": "A controller calling one plane",
+      "pairs": [
+       {
+        "familiar": "Your friend's name",
+        "real": "The call sign"
+       },
+       {
+        "familiar": "The busy room",
+        "real": "The busy sky"
+       }
+      ],
+      "where_it_breaks": "Two friends can share a name. Call signs should be distinctive."
+     },
+     "art": "headset",
+     "source": "FAA, Air Traffic By The Numbers · Wikipedia, 'Air traffic control'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "Radar asks, the plane answers",
+     "body": "Primary radar sees objects that reflect enough of its energy. Secondary radar needs a transponder on the plane, which answers. Most such systems also get the plane's height.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Radar asks",
+        "x": 35.6,
+        "y": 26.7
+       },
+       {
+        "text": "Plane answers",
+        "x": 48.9,
+        "y": 57.0
+       },
+       {
+        "text": "Its code",
+        "x": 68.4,
+        "y": 71.2
+       }
+      ]
+     },
+     "art": "transponder",
+     "source": "Wikipedia, 'Air traffic control' · Wikipedia, Secondary surveillance radar",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Or the plane speaks first",
+     "body": "With a system called ADS-B, radar does not need to ask. The plane broadcasts its own position. It can work in places where a radar system cannot be built.",
+     "fields": {
+      "image_desc": "Three planes on a screen",
+      "caption": "Three planes on a screen"
+     },
+     "art": "radar",
+     "source": "Wikipedia, 'Air traffic control'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "How many plane codes?",
+     "body": "",
+     "fields": {
+      "question": "A transponder code has four digits, each 0 to 7. How many codes exist?",
+      "min": 100,
+      "max": 10000,
+      "answer": 4096,
+      "unit": "codes",
+      "explanation": "Each digit has 8 options: 8 × 8 × 8 × 8 = 4,096. The codes are used to identify planes."
+     },
+     "art": null,
+     "source": "Wikipedia, Secondary surveillance radar",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Planes also watch for each other",
+     "body": "TCAS is a system on board that helps prevent collisions. It warns the pilots, and works independently of equipment on the ground.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Look",
+        "text": "Checks for other planes with an active transponder"
+       },
+       {
+        "label": "Warn",
+        "text": "Within 40 seconds of a possible collision"
+       },
+       {
+        "label": "Agree",
+        "text": "The two planes' systems coordinate their instructions"
+       },
+       {
+        "label": "Instruct",
+        "text": "Under 25 seconds: typically one climbs, one descends"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "tcas",
+     "source": "Wikipedia, 'Traffic collision avoidance system'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Two voices, one choice",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A controller tells the pilot to descend. At the same moment, TCAS says: climb. What must the pilot do?",
+      "options": [
+       "Climb, as TCAS says",
+       "Descend, as the controller says",
+       "Stay level and ask"
+      ],
+      "correct": 0,
+      "reveal": "Climb. The TCAS instruction comes first, even when it conflicts with the controller. The two planes' systems coordinate, so the other plane is typically told to do the opposite."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Traffic collision avoidance system'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "blueprint",
+     "title": "Why the order matters",
+     "body": "In one accident, the pilots of one plane did not follow their TCAS instruction. Both planes descended, and people died in the collision.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "TCAS instruction",
+        "value": "Always comes first"
+       },
+       {
+        "label": "Controller's instruction",
+        "value": "Gives way if the two conflict"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Traffic collision avoidance system'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: rivers of wind",
+     "body": "",
+     "fields": {
+      "question": "Which way do jet streams flow around the globe?",
+      "options": [
+       "East to west",
+       "West to east",
+       "Straight up"
+      ],
+      "correct": 1,
+      "explanation": "Jet streams flow from west to east. Airlines often try to fly with them, to save time and fuel costs.",
+      "recall_of": "flight-4-07"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Jet stream'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "night",
+     "title": "You now know who keeps watch",
+     "body": "Controllers keep minimum distances between planes, and a system on board warns the pilots too.",
+     "fields": {
+      "chain": [
+       "Controllers work to prevent collisions",
+       "Planes are kept apart by distance or height",
+       "Transponders answer radar with a code",
+       "On board, TCAS watches for other planes",
+       "If TCAS and the controller disagree, TCAS comes first"
+      ]
+     },
+     "art": "airliner",
+     "source": "FAA Air Traffic Control order, Chapter 5 Radar, Section 5 · Wikipedia, 'Air traffic control' · Wikipedia, 'Traffic collision avoidance system' · Wikipedia, Secondary surveillance radar",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "blueprint",
+     "title": "Next: How does a plane land?",
+     "body": "How does a fast plane come down gently and stop?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "flight-6",
+   "n": 6,
+   "title": "How does a plane land?",
+   "hook": "For landing, the wings change shape.",
+   "explain": "Flaps and slats let the plane fly slowly; spoilers, brakes and reverse thrust stop it on the ground.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "How does a plane land?",
+     "body": "A plane follows a gentle slope down to the runway. Then three tools help it stop.",
+     "fields": {
+      "hook": "For landing, the wings change shape."
+     },
+     "art": "touchdown",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "night",
+     "title": "Remember the stall?",
+     "body": "A plane's stall speed is not one fixed number. It depends on weight, altitude and how the plane is set up.",
+     "fields": {
+      "from": "Lesson 1: the stall",
+      "then": "Past a critical angle of attack, a wing loses lift.",
+      "now": "For landing, the wing changes shape. That lowers the stall speed, so the plane can fly slower."
+     },
+     "art": "stall",
+     "source": "Wikipedia, 'Flight control surfaces' · Wikipedia, 'Stall (fluid dynamics)'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "flight-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "A new shape for slow flight",
+     "body": "Flaps bend down and make the wing more curved. Slats extend the front of the wing. Both lower the stall speed.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Slat: extends the front",
+        "x": 28.4,
+        "y": 33.8
+       },
+       {
+        "text": "Flap: bends down",
+        "x": 62.8,
+        "y": 42.7
+       }
+      ]
+     },
+     "art": "flaps",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "blueprint",
+     "title": "Slow, but not too slow",
+     "body": "This speed is called VREF. Below it, a jet can start to sink fast. A common error is coming in too fast.",
+     "fields": {
+      "value": "1.3",
+      "unit": "times the stall speed",
+      "context": "With the plane set up for landing"
+     },
+     "art": "airliner",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: other wing parts",
+     "body": "",
+     "fields": {
+      "question": "Which parts make one wing drop and the other rise?",
+      "options": [
+       "The slats",
+       "The elevators",
+       "The ailerons"
+      ],
+      "correct": 2,
+      "explanation": "Ailerons move in opposite directions. The raised one reduces lift on its wing, the lowered one adds lift.",
+      "recall_of": "flight-2-02"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "A radio path to the runway",
+     "body": "The instrument landing system guides planes by radio. One signal, the localizer, is for left and right. The other, the glide slope, is for up and down.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Glide path: about 3 degrees",
+        "x": 44.8,
+        "y": 49.8
+       },
+       {
+        "text": "Runway",
+        "x": 60.2,
+        "y": 73.8
+       },
+       {
+        "text": "Radio signal",
+        "x": 63.3,
+        "y": 58.7
+       }
+      ]
+     },
+     "art": "approach",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Instrument landing system'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What if the slope is flatter?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A jet comes in at 2 degrees instead of the recommended 3. What happens to its landing distance?",
+      "options": [
+       "It gets longer",
+       "It gets shorter",
+       "It stays the same"
+      ],
+      "correct": 0,
+      "reveal": "The flatter approach adds 500 feet, about 150 metres. That is why pilots should avoid a flat approach."
+     },
+     "art": null,
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "The runway number is a direction",
+     "body": "Runway numbers go from 01 to 36. The number is generally the compass direction divided by ten. So 09 means 90 degrees: east.",
+     "fields": {
+      "image_desc": "Runway 09 points east",
+      "caption": "Runway 09 points east"
+     },
+     "art": "runway",
+     "source": "Wikipedia, 'Runway'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "blueprint",
+     "title": "Like walking into the wind",
+     "body": "Walk into the wind, and more air rushes past you. Planes use this effect when they land into the wind.",
+     "fields": {
+      "familiar": "Walking into the wind",
+      "concept": "Landing into the wind",
+      "pairs": [
+       {
+        "familiar": "You face the wind",
+        "real": "The plane faces it"
+       },
+       {
+        "familiar": "More air passes you",
+        "real": "Faster air meets wings"
+       }
+      ],
+      "where_it_breaks": "Wind only makes your walk harder. A plane's wings get more lift from it."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Runway'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Same runway, other end",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Planes are landing on runway 09. Then the wind turns round, and they use the same runway in the opposite direction. What is its number now?",
+      "options": [
+       "18",
+       "27",
+       "36"
+      ],
+      "correct": 1,
+      "reveal": "It is runway 27. The opposite direction is half a turn away: 180 degrees. So the two numbers differ by 18, and 9 + 18 = 27."
+     },
+     "art": "runway",
+     "source": "Wikipedia, 'Runway'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Landing when you can hardly see",
+     "body": "The instrument landing system is called ILS. At the decision height, pilots must see enough to land. In the lowest visibility, the landing must be automatic.",
+     "fields": {
+      "events": [
+       {
+        "date": "1929",
+        "event": "ILS tests begin in the US"
+       },
+       {
+        "date": "1938",
+        "event": "First scheduled US airliner ILS landing"
+       },
+       {
+        "date": "March 1964",
+        "event": "First fully automatic airliner ILS landing"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Instrument landing system'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "night",
+     "title": "Not steady? Go around",
+     "body": "Pilots check at a set height that the approach is steady. If it is not, they should break off the landing. This is a go-around.",
+     "fields": {
+      "image_desc": "A go-around instead of a landing",
+      "caption": "A go-around instead of a landing"
+     },
+     "art": "go-around",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "Four tools for a landing",
+     "body": "From the start of the runway to touchdown takes only 5 to 7 seconds. The flare comes first. Reverse thrust helps most early, brakes later, as speed drops.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Flare",
+        "text": "Nose up a little, to sink slower"
+       },
+       {
+        "label": "Spoilers",
+        "text": "Panels flip up, wheels grip better"
+       },
+       {
+        "label": "Reverse thrust",
+        "text": "Works better at high speed"
+       },
+       {
+        "label": "Brakes",
+        "text": "Work best at low speed"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "touchdown",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "flight-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: panels up",
+     "body": "",
+     "fields": {
+      "question": "After touchdown, panels on the wing flip up. How do these spoilers help?",
+      "options": [
+       "They give the wing more lift",
+       "They lift weight off the wheels",
+       "They put more weight on the wheels"
+      ],
+      "correct": 2,
+      "explanation": "Spoilers disturb the air around the wing. More weight rests on the wheels, so the tyres grip the runway better."
+     },
+     "art": "spoilers",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "You now know how planes land",
+     "body": "The wing changes shape to fly slowly. On the ground, three tools stop the plane.",
+     "fields": {
+      "chain": [
+       "Flaps and slats allow slower flight",
+       "A slope of about 3 degrees leads down",
+       "Not steady? Go around",
+       "The flare softens the descent",
+       "Spoilers, reverse thrust and brakes slow it"
+      ]
+     },
+     "art": null,
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "night",
+     "title": "Next: explain a flight?",
+     "body": "Can you use it all on new cases?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "flight-final",
+   "n": 7,
+   "title": "Can you explain a flight?",
+   "hook": "No new lesson. Just you and a window seat.",
+   "explain": "Use every idea on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "flight-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "Can you explain a flight?",
+     "body": "Seven questions, some about new situations, and then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and a window seat."
+     },
+     "art": "airliner",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "flight-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 1: the air race",
+     "body": "",
+     "fields": {
+      "question": "Air splits at a lifting wing. Which part reaches the back edge first?",
+      "options": [
+       "The air on top",
+       "The air underneath",
+       "Both at the same moment"
+      ],
+      "correct": 0,
+      "explanation": "The air on top arrives first. The popular story that both must arrive together is wrong.",
+      "recall_of": "flight-1-08"
+     },
+     "art": null,
+     "source": "NASA Glenn, Incorrect lift theory · Wikipedia, 'Lift (force)'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: your wing drops",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "From your window seat, you see your wing drop. On the other side, the wing rises. The plane starts to turn. What pulls it into the turn?",
+      "options": [
+       "The rudder alone",
+       "The engine on one side",
+       "The leaning lift"
+      ],
+      "correct": 2,
+      "reveal": "The lift leans with the wings. Part of it now points sideways, and that part changes the plane's direction. The rudder swings the nose, but has little effect on the direction of travel.",
+      "recall_of": "flight-2-06"
+     },
+     "art": "roll",
+     "source": "Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 3: where the push comes from",
+     "body": "",
+     "fields": {
+      "question": "Which air gives a turbofan engine its thrust?",
+      "options": [
+       "Only the hot jet",
+       "The hot jet and the bypass air",
+       "Only the cool bypass air"
+      ],
+      "correct": 1,
+      "explanation": "Cool bypass air gives between 30% and 70% of the thrust. The rest comes from the hot jet out of the core.",
+      "recall_of": "flight-3-09"
+     },
+     "art": "fan",
+     "source": "NASA Glenn, Four Forces on an Airplane · Wikipedia, 'Turbofan'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "The friend next to you says: “If the engines fail, the plane drops like a stone.” Which answer is best?",
+      "options": [
+       "No: the wings still lift, so it glides",
+       "Yes: the engines hold it up",
+       "No: engines only matter for take-off"
+      ],
+      "correct": 0,
+      "reveal": "The wings do the lifting, not the engines. Without thrust, a plane can glide. A Boeing 767 once reached a glide ratio of 12:1. That means 12 km forwards for every 1 km down.",
+      "recall_of": "flight-3-13"
+     },
+     "art": "engine",
+     "source": "NASA Glenn, Airplane Cruise · NASA Glenn, Four Forces on an Airplane · Wikipedia, Gliding flight",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 4: bumps without clouds",
+     "body": "",
+     "fields": {
+      "question": "The sky is clear, but the plane shakes. What can cause this?",
+      "options": [
+       "Nothing: clear air is always smooth",
+       "Only a thunderstorm",
+       "A jet stream"
+      ],
+      "correct": 2,
+      "explanation": "Jet streams cause wind shear: the wind's speed or direction changes from place to place. That can make clear air bumpy.",
+      "recall_of": "flight-4-08"
+     },
+     "art": "bumps",
+     "source": "FAA, 'Turbulence: Staying Safe' · National Weather Service (ZHU training page), 'Turbulence' · Wikipedia, 'Jet stream'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 5: far enough apart",
+     "body": "",
+     "fields": {
+      "question": "US example, near the radar antenna: at least how far apart must planes be?",
+      "min": 1,
+      "max": 10,
+      "answer": 3,
+      "unit": "miles",
+      "explanation": "At least 3 miles in that case, and 5 miles when 40 miles or more from the antenna. Other cases have their own numbers.",
+      "recall_of": "flight-5-05"
+     },
+     "art": null,
+     "source": "FAA Air Traffic Control order, Chapter 5 Radar, Section 5",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "flight-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: the panels stay flat",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Your plane has just touched down. From your window seat, you see panels rise from the wing. What would happen if they stayed flat?",
+      "options": [
+       "The plane would stop sooner",
+       "The tyres would grip less",
+       "The wing would lose more lift"
+      ],
+      "correct": 1,
+      "reveal": "The panels are spoilers. They disturb the air around the wing and put more weight on the wheels, so the tyres grip better. Flat panels would not give that extra grip.",
+      "recall_of": "flight-6-12"
+     },
+     "art": "spoilers",
+     "source": "FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · Wikipedia, 'Flight control surfaces'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "flight-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "A whole flight in five steps",
+     "body": "Next time you have a window seat, try telling this story yourself.",
+     "fields": {
+      "chain": [
+       "Engines push forwards, wings turn air down",
+       "Leaning lift turns the plane",
+       "Uneven air can shake it, even in clear sky",
+       "Controllers and TCAS help prevent collisions",
+       "Flaps allow slower flight, spoilers help tyres grip"
+      ]
+     },
+     "art": "touchdown",
+     "source": "FAA, 'Turbulence: Staying Safe' · FAA, Airplane Flying Handbook (FAA-H-8083-3C), Chapter 16 · NASA Glenn, Four Forces on an Airplane · National Weather Service (ZHU training page), 'Turbulence' · University of Reading, 'Aviation turbulence strengthened as the world warmed' · Wikipedia, 'Air traffic control' · Wikipedia, 'Flight control surfaces' · Wikipedia, 'Lift (force)' · Wikipedia, 'Traffic collision avoidance system'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "flight-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "night",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "flight-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "draft",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "flight-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "blueprint",
+     "title": "Where next?",
+     "body": "Which question would you like to answer next?",
+     "fields": {
+      "next": [
+       {
+        "title": "The internet",
+        "why": "How does a video find its way to your phone?"
+       },
+       {
+        "title": "Engines and motors",
+        "why": "What makes a wheel turn?"
+       },
+       {
+        "title": "Electricity",
+        "why": "What happens when you flip a switch?"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "airliner": "<path transform=\"translate(40 128) scale(0.8)\" d=\"M-34 16a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 24 38Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"translate(166 40) scale(0.7)\" d=\"M-34 16a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 24 38Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(100 84) rotate(-10) scale(1.0 1.0)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g></g>",
+  "wing-flow": "<g fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 52Q50 20 96 34T186 92M176 90l11 3 1-12\"/><path d=\"M6 74Q34 50 60 50\"/><path d=\"M6 118Q70 104 116 120T184 146M174 144l11 3 0-12\"/></g><g transform=\"translate(98 82) rotate(10) scale(0.95)\"><path d=\"M-62 6Q-60-20-22-20 20-18 66 8 10 12-40 14-60 14-62 6Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M92 52L92 8M100 18L92 8 84 18\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "four-forces": "<g transform=\"translate(100 84) rotate(0) scale(0.72 0.72)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M96 58L96 10M104 20L96 10 88 20\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 112L96 152M88 142L96 152 104 142\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M162 84L194 84M184 92L194 84 184 76\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 84L4 84M14 76L4 84 14 92\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "race": "<g transform=\"translate(100 84) rotate(0) scale(1.1)\"><path d=\"M-62 6Q-60-20-22-20 20-18 66 8 10 12-40 14-60 14-62 6Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"4\" stroke-dasharray=\"2 9\" stroke-linecap=\"round\"><path d=\"M12 84Q50 34 100 42T190 90M12 96Q90 124 190 98\"/></g><circle cx=\"186\" cy=\"76\" r=\"10\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"136\" cy=\"112\" r=\"10\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "angle": "<path d=\"M20 98h160\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-dasharray=\"8 9\" stroke-linecap=\"round\"/><g transform=\"rotate(16 176 98)\"><path d=\"M36 94Q34 68 76 66 126 66 176 98 120 102 70 104 38 104 36 94Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 96L176 98\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-dasharray=\"8 7\" stroke-linecap=\"round\"/></g><path d=\"M64 97Q62 82 68 68\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M4 122L48 122M40 129L48 122 40 115\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 142L48 142M40 149L48 142 40 135\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "stall": "<g transform=\"translate(92 86) rotate(28) scale(0.95)\"><path d=\"M-62 6Q-60-20-22-20 20-18 66 8 10 12-40 14-60 14-62 6Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 58Q24 38 44 34\"/><path d=\"M4 112Q60 116 100 134T180 152\"/><path class=\"wig\" d=\"M76 40q14-16 24-2t-10 14-6-12M118 50q16-18 28-2t-12 16-6-14M152 84q16-16 26 0t-12 14-6-12\"/></g>",
+  "surfaces": "<path d=\"M92 62L8 102v14l84-14ZM108 62l84 40v14l-84-14Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M94 122l-32 20v10l38-8 38 8v-10l-32-20Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 6q14 12 14 40v76q0 18-14 28-14-10-14-28V46q0-28 14-40Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M91 28q9-8 18 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 108l30-14 2 12-32 8ZM190 108l-30-14-2 12 32 8Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 146l26-7 1 8-29 6ZM136 146l-26-7-1 8 29 6Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M97 124h6v30h-6Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bank": "<g transform=\"rotate(26 100 96)\"><path d=\"M80 96L6 88v8l74 14ZM120 96l74-8v8l-74 14Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M97 74v-34h6v34Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 76l28-4M130 76l-28-4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"96\" r=\"25\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 90q16-10 32 0l-3 8H87Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"112\" r=\"11\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"112\" r=\"11\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 30L100 2M108 12L100 2 92 12\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M100 132L100 156M93 148L100 156 107 148\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "roll": "<g transform=\"rotate(16 100 84)\"><path d=\"M80 84L6 76v8l74 14ZM120 84l74-8v8l-74 14Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M97 62v-34h6v34Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 64l28-4M130 64l-28-4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"84\" r=\"25\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 78q16-10 32 0l-3 8H87Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"100\" r=\"11\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"100\" r=\"11\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 58Q30 28 62 16M50 12l13 3-6 12\"/><path d=\"M180 112Q172 138 142 150M154 152l-13-2 6-12\"/></g>",
+  "pitch": "<g transform=\"translate(98 96) rotate(-14) scale(0.82 0.82)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M176 100Q190 70 172 40M166 52l5-13 13 6\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 64L24 98M16 89L24 98 32 89\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "yaw": "<g transform=\"translate(20 16) scale(.8)\"><path d=\"M92 62L8 102v14l84-14ZM108 62l84 40v14l-84-14Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M94 122l-32 20v10l38-8 38 8v-10l-32-20Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 6q14 12 14 40v76q0 18-14 28-14-10-14-28V46q0-28 14-40Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M91 28q9-8 18 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M66 14Q100-4 134 14M122 2l13 12-16 4\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "biplane": "<path d=\"M22 38h150l10 14H32ZM22 100h150l10 14H32Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 52v48M82 52v48M122 52v48M160 52v48M44 52l38 48M122 52l38 48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M8 64h16v24H8ZM184 58h10v36h-10Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"84\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 114q-10 22 14 24h84\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "engine": "<path d=\"M14 20Q80 4 150 26v10H14ZM14 140Q80 156 150 134v-10H14Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 58h104l44 12v20l-44 12H40Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 80q0-14 14-18v36q-14-4-14-18Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 38h10v84H38Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 60v40M72 62v36M82 65v30\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\"/><g class=\"flick\"><path d=\"M96 92q-6-14 8-26 2 8 8 8 0-8 6-12 8 14 2 30Z\" fill=\"#F08A3C\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M130 64v32M140 66v28\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M38 80h150\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"3 5\"/><path d=\"M62 46L130 46M123 52L130 46 123 40\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 114L130 114M123 120L130 114 123 108\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "fan": "<circle cx=\"100\" cy=\"80\" r=\"72\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"spin\" style=\"transform-origin:100px 80px\"><path transform=\"rotate(0 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(30 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(60 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(90 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(120 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(150 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(180 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(210 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(240 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(270 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(300 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"rotate(330 100 80)\" d=\"M96 66Q84 44 96 22h14q-8 22-4 44Z\" fill=\"#A9D3F0\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"80\" r=\"16\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 80q8-10 12 0\" fill=\"none\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bypass": "<path d=\"M12 20h112v120H12Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 62h76v36H56Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 36L184 36M175 44L184 36 175 28\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 50L184 50M175 58L184 50 175 42\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 110L184 110M175 118L184 110 175 102\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M24 124L184 124M175 132L184 124 175 116\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M66 80L186 80M177 88L186 80 177 72\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 28v104\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\"/>",
+  "balloon-jet": "<g class=\"bob\"><path d=\"M46 78Q50 26 108 26q58 2 66 54-8 50-66 52Q52 132 46 78Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 70l-14-8v32l14-8Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 44q28 4 36 24\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><path d=\"M26 66L6 58M24 78H2M26 90L6 98\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+  "glide": "<path d=\"M4 148h192\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(46 46) rotate(8) scale(0.46 0.46)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M78 58L186 142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"7 8\" stroke-linecap=\"round\"/><path d=\"M152 146l12-34 12 20 8-12 12 26Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 78v66M38 88l8-10 8 10M38 134l8 10 8-10\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "storm": "<path transform=\"translate(100 64) scale(1.9)\" d=\"M-34 16a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 24 38Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path class=\"flick\" d=\"M104 92l-18 28h16l-10 30 32-40h-18l10-18Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 146L48 106M56 115L48 106 40 115\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 104L158 146M150 137L158 146 166 137\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "mountain-wave": "<path d=\"M4 152L62 62l22 30 12-14 44 74Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 62l-13 20 12 4 10-8Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 74Q30 60 62 40T112 62 150 50 192 58\"/><path d=\"M4 44Q34 36 62 18Q90 2 112 24T150 32 192 28\"/><path class=\"wig\" d=\"M132 92q14-12 22 0t-10 12M164 108q14-12 22 0t-10 12\"/></g>",
+  "jet-stream": "<circle cx=\"100\" cy=\"82\" r=\"70\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 60q14-24 38-20l8 16-14 12 6 14-18 8q-22-10-20-30ZM112 92q22-14 36 4l-10 28-20 8q-14-20-6-40Z\" fill=\"#5DA36F\" stroke=\"#13243A\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 62Q56 84 84 58T142 54 172 62\" fill=\"none\" stroke=\"#13243A\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M26 62Q56 84 84 58T142 54 168 61\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M160 42l20 22-26 10Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bumps": "<g class=\"shake\"><g transform=\"translate(96 72) rotate(-6) scale(0.78 0.78)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g></g><g fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M8 124q14-16 28 0t28 0 28 0 28 0 28 0 28 0\"/><path d=\"M22 146q14-14 28 0t28 0 28 0 28 0 28 0\"/><path d=\"M20 24q10-12 20 0t20 0\"/></g>",
+  "belt": "<path d=\"M4 58h74v44H4ZM122 58h74v44h-74Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"46\" width=\"72\" height=\"68\" rx=\"10\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"78\" y=\"58\" width=\"48\" height=\"44\" rx=\"6\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M102 70v20M92 80h20\" stroke=\"#E8553A\" stroke-width=\"0\"/><path d=\"M86 80h32M108 70l10 10-10 10\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 68h44M14 92h44M142 68h44M142 92h44\" stroke=\"#B8C0C8\" stroke-width=\"3\" stroke-dasharray=\"5 6\"/>",
+  "wing-flex": "<ellipse cx=\"100\" cy=\"106\" rx=\"24\" ry=\"24\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 104Q34 100 8 40l10 0Q44 86 82 90ZM120 104Q166 100 192 40l-10 0Q156 86 118 90Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M78 112L8 116M122 112l70 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"6 8\"/><path d=\"M20 104L14 62M22 69L14 62 8 71\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 104L186 62M192 71L186 62 178 69\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "tower": "<path d=\"M84 74h32l8 78H76Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M54 34h92l-14 40H68Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 34l4 40M116 34l-4 40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 24h104v10H48Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 24V6M92 8h16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 152h176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M164 30q12 18 0 36M178 22q18 26 0 52M36 30q-12 18 0 36M22 22q-18 26 0 52\"/></g>",
+  "radar": "<rect x=\"16\" y=\"6\" width=\"168\" height=\"148\" rx=\"16\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"62\" fill=\"#143D33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"40\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"80\" r=\"18\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"3\"/><g class=\"spin\" style=\"transform-origin:100px 80px\"><path d=\"M100 80L100 20A60 60 0 0 1 142 38Z\" fill=\"#5DA36F\" opacity=\".7\"/></g><g fill=\"#FFC94A\"><circle cx=\"72\" cy=\"56\" r=\"6\"/><circle cx=\"132\" cy=\"98\" r=\"6\"/><circle cx=\"86\" cy=\"116\" r=\"6\"/></g>",
+  "transponder": "<g transform=\"translate(132 42) rotate(0) scale(0.52 0.52)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M20 152l12-44h20l12 44Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M18 74q4 34 42 32Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 84L92 56M90 67L92 56 81 56\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g><path d=\"M110 70L70 104M72 93L70 104 81 104\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"112\" y=\"92\" width=\"72\" height=\"40\" rx=\"8\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"148\" y=\"120\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"24\" font-weight=\"700\" fill=\"#13243A\">2741</text>",
+  "spacing": "<g transform=\"translate(48 44) rotate(0) scale(0.42 0.42)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><g transform=\"translate(154 44) rotate(0) scale(0.42 0.42)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M50 84h102M62 74L50 84l12 10M140 74l12 10-12 10\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48 66v30M154 66v30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"4 6\"/><path d=\"M4 146h192M20 146l10-20 10 20M150 146l12-26 12 26\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tcas": "<g transform=\"translate(48 82) rotate(0) scale(0.46 0.46)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><g transform=\"translate(152 82) rotate(0) scale(-0.46 0.46)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M48 58L48 14M57 25L48 14 39 25\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M152 106L152 150M143 139L152 150 161 139\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path class=\"pulse\" d=\"M100 58l20 34H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 70v10M100 86v1\" stroke=\"#13243A\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+  "approach": "<path d=\"M4 142h192\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 134h74v10h-74Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M126 139h60\" stroke=\"#F6EBDD\" stroke-width=\"3\" stroke-dasharray=\"8 7\"/><path d=\"M58 64L146 132\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"6\" stroke-dasharray=\"8 9\" stroke-linecap=\"round\"/><g transform=\"translate(42 48) rotate(16) scale(0.44 0.44)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M98 140q-2-6 0-11\" fill=\"none\"/><path d=\"M160 134l8-22 8 22Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M156 108q-8-12 2-22M180 108q8-12-2-22\"/></g>",
+  "runway": "<path d=\"M72 4h56l56 152H16Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 14v14M100 40v18M100 72v20\" stroke=\"#F6EBDD\" stroke-width=\"7\"/><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" font-weight=\"800\" fill=\"#F6EBDD\">09</text><path d=\"M40 150l2-10M56 150l1-10M144 150l-1-10M160 150l-2-10\" stroke=\"#F6EBDD\" stroke-width=\"7\"/>",
+  "flaps": "<path d=\"M50 56Q54 30 92 32 130 36 146 58L142 72Q90 66 52 74 48 66 50 56Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 50Q30 60 24 84q14-4 18-18Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 64q22 16 30 46-24-12-38-36Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 40Q40 8 96 14T188 70M4 112Q70 88 124 106T168 150M156 146l13 4 4-13\"/></g>",
+  "spoilers": "<g transform=\"translate(100 104) rotate(0) scale(1.25)\"><path d=\"M-62 6Q-60-20-22-20 20-18 66 8 10 12-40 14-60 14-62 6Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M92 80l24-46 11 6-16 48Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M124 90l26-40 10 7-18 40Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 66Q40 48 88 46M4 40Q50 24 96 22\"/><path class=\"wig\" d=\"M134 28q14-14 24 0t-10 14M166 58q14-14 22 0t-10 14\"/></g>",
+  "touchdown": "<g transform=\"translate(94 98) rotate(-6) scale(0.86 0.86)\"><path d=\"M-6 20v14M44 20v14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"38\" r=\"6\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"38\" r=\"6\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g><path d=\"M4 142h192\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle class=\"pulse\" cx=\"62\" cy=\"132\" r=\"9\"/><circle class=\"pulse\" cx=\"46\" cy=\"126\" r=\"12\"/><circle class=\"pulse\" cx=\"28\" cy=\"132\" r=\"8\"/></g>",
+  "go-around": "<path d=\"M4 146h192M120 146h64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 140h76v10h-76Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 40Q86 132 130 104T186 24\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"7\" stroke-dasharray=\"9 10\" stroke-linecap=\"round\"/><g transform=\"translate(156 58) rotate(-36) scale(0.5 0.5)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g>",
+  "headset": "<path d=\"M40 92V78a60 60 0 0 1 120 0v14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M40 92V78a60 60 0 0 1 120 0v14\" fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"78\" width=\"32\" height=\"50\" rx=\"14\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"144\" y=\"78\" width=\"32\" height=\"50\" rx=\"14\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 128q4 22 44 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"94\" cy=\"147\" rx=\"14\" ry=\"9\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
+ }
+}
