@@ -69,6 +69,16 @@
         "title": "Zwierzęta",
         "tagline": "Supermoce, umysły i zwierzęta z sąsiedztwa"
       }
+    },
+    {
+      "id": "arts",
+      "title": "Art",
+      "tagline": "Paintings, painters and the people who bought them",
+      "img": "goldfinch.jpg",
+      "pl": {
+        "title": "Sztuka",
+        "tagline": "Obrazy, malarze i ci, którzy je kupowali"
+      }
     }
   ],
   "paths": [
@@ -286,6 +296,23 @@
         "title": "Latanie",
         "subtitle": "Jak samoloty wzbijają się i nie spadają",
         "svg": "<path transform=\"translate(40 128) scale(0.8)\" d=\"M-34 16a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 24 38Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path transform=\"translate(166 40) scale(0.7)\" d=\"M-34 16a16 16 0 0 1 2-32 22 22 0 0 1 42-6 18 18 0 0 1 24 38Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(100 84) rotate(-10) scale(1.0 1.0)\"><path d=\"M-74-10L-88-46h20l24 32Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78-12Q-40-20 40-20 76-18 82 0 76 16 40 18H-20Q-66 14-78-12Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56-16q14 2 18 10H52Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 4L-34 34h-14L-14 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-62-6l-22 8h-10l14-12Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40-7h78\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-dasharray=\"1 10\" stroke-linecap=\"round\"/></g></g>"
+      }
+    },
+    {
+      "id": "dutch-golden-age",
+      "world": "arts",
+      "project": null,
+      "title": "The Dutch Golden Age",
+      "subtitle": "Painters, buyers and prices",
+      "lessons": 7,
+      "slides": 101,
+      "minutes": 25,
+      "checked": true,
+      "updated": "2026-12-28",
+      "img": "girl.jpg",
+      "pl": {
+        "title": "Złoty wiek malarstwa holenderskiego",
+        "subtitle": "Malarze, kupcy i ceny"
       }
     }
   ]

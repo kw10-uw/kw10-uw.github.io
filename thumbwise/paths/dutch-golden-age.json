@@ -1,0 +1,2934 @@
+{
+ "id": "dutch-golden-age",
+ "world": "arts",
+ "project": null,
+ "title": "The Dutch Golden Age",
+ "subtitle": "Painters, buyers and prices",
+ "promise": "After this path you can explain who bought Dutch paintings and how they were sold, tell a van Goyen from a Ruisdael, and say why Rembrandt went broke and Vermeer was forgotten.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Painting for the market",
+   "intro": 1,
+   "reused": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Middle-class buyers",
+   "intro": 1,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Antwerp came first",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Specialising",
+   "intro": 2,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Fast and cheap, or few and fine",
+   "intro": 2,
+   "reused": [
+    3,
+    6
+   ]
+  },
+  {
+   "name": "Dealers, guilds and lotteries",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "The power of a name",
+   "intro": 3,
+   "reused": [
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Made to order",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Debt and insolvency",
+   "intro": 4,
+   "reused": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Rediscovery",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Forgery",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "The end of the boom",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Whose golden age?",
+   "intro": 6,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "dutch-golden-age-1",
+   "n": 1,
+   "title": "Who bought all these paintings?",
+   "hook": "Mostly not the church. Merchants, butchers, even cobblers.",
+   "explain": "Many Dutch households could buy pictures, so painters began to work for strangers, as Antwerp's had done before them.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "Who bought all these paintings?",
+     "body": "In the 1600s, Dutch homes filled up with pictures. These four are shown to scale.",
+     "fields": {
+      "hook": "Mostly not the church. Merchants, butchers, even cobblers.",
+      "hang": [
+       {
+        "image": "leyster",
+        "x": 0,
+        "y": 0
+       },
+       {
+        "image": "milkmaid",
+        "x": 74,
+        "y": 0
+       },
+       {
+        "image": "goldfinch",
+        "x": 74,
+        "y": 54
+       },
+       {
+        "image": "girl",
+        "x": 101,
+        "y": 54
+       }
+      ]
+     },
+     "art": null,
+     "source": "E. J. Sluijter, On Brabant Rubbish, Journal of Historians of Netherlandish Art 1:2 · Mauritshuis, Girl with a Pearl Earring · Mauritshuis, The Goldfinch · National Gallery of Art, Judith Leyster · National Gallery of Art, Painting in the Dutch Golden Age · Rijksmuseum, The Milkmaid · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "One town, full of pictures",
+     "body": "It is an estimate for the mid-1600s. Delft had about 4,000 houses. That is ten pictures for each house, though many homes had none.",
+     "fields": {
+      "value": "40,000",
+      "unit": "paintings",
+      "context": "in the houses of Delft, perhaps even more"
+     },
+     "art": null,
+     "source": "J. M. Montias, Art Collections in Seventeenth-Century Delft",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "This is that town",
+     "body": "Vermeer painted his home town from across the water. Perhaps two thirds of its people lived in homes with paintings.",
+     "fields": {
+      "image": "delft",
+      "focus": 55
+     },
+     "art": null,
+     "source": "J. M. Montias, Art Collections in Seventeenth-Century Delft · Mauritshuis, View of Delft",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "wall",
+     "title": "Did everyone own paintings?",
+     "body": "The buyers ran from rich town leaders to modest tradesmen. Poorer homes often had prints or drawings instead.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Every Dutch farmhand had paintings on the wall"
+       },
+       {
+        "label": "Fact",
+        "value": "Most buyers were middle class. Labourers probably couldn't afford a painting"
+       }
+      ]
+     },
+     "art": null,
+     "source": "C. W. Fock, Art Ownership in Leiden, Journal of Historians of Netherlandish Art 13:1 · National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: a visitor's report",
+     "body": "",
+     "fields": {
+      "question": "What did the English traveller Peter Mundy write about the Dutch in 1640?",
+      "options": [
+       "Paintings hung only in churches",
+       "Even butchers and cobblers had pictures",
+       "Nobody would sell him a painting"
+      ],
+      "correct": 1,
+      "explanation": "He wrote that butchers, smiths and cobblers had a few. Historians do doubt another traveller, who said that even peasants bought paintings."
+     },
+     "art": null,
+     "source": "C. W. Fock, Art Ownership in Leiden, Journal of Historians of Netherlandish Art 13:1 · E. J. Sluijter, On Brabant Rubbish, Journal of Historians of Netherlandish Art 1:2",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "A new kind of customer",
+     "body": "In the Protestant Dutch Republic the church no longer ordered much art. Painters turned to the open market.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Working to order",
+        "value": "The customer comes first, then the painting"
+       },
+       {
+        "label": "Working for the market",
+        "value": "The painting comes first, then you hope for a customer"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "A table that shows off",
+     "body": "Merchants grew rich on world trade and bought paintings for their homes. This one is full of goods from far away.",
+     "fields": {
+      "image": "claesz",
+      "spots": [
+       {
+        "x": 52,
+        "y": 17,
+        "zoom": 2.5,
+        "title": "A bird from America",
+        "text": "The turkey first came from North America. Here it sits on its own pie, feathers and all."
+       },
+       {
+        "x": 64.5,
+        "y": 42,
+        "zoom": 2.9,
+        "title": "A shell from the Pacific",
+        "text": "A nautilus shell, set on a golden foot."
+       },
+       {
+        "x": 84,
+        "y": 61,
+        "zoom": 2.7,
+        "title": "A bowl from China",
+        "text": "Chinese porcelain was a luxury. This one is piled with fruit."
+       },
+       {
+        "x": 54.5,
+        "y": 56.5,
+        "zoom": 2.9,
+        "title": "The dark side of the pie",
+        "text": "The turkey pie was spiced with nutmeg. Enslaved people grew it in the Moluccas, in Southeast Asia."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Rijksmuseum, Still Life with a Turkey Pie · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a landscape nobody ordered",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A painter starts a landscape that nobody has ordered. What is the biggest risk?",
+      "options": [
+       "The church will forbid it",
+       "The customer will ask for changes",
+       "It may never find a buyer"
+      ],
+      "correct": 2,
+      "reveal": "Painters often did not know who would buy a picture, or if it would sell at all."
+     },
+     "art": "goyen",
+     "source": "Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "lapis",
+     "title": "How many were painted?",
+     "body": "Ad van der Woude worked from the number of homes and a small sample of lists from Delft. Some art historians called it hocus pocus.",
+     "fields": {
+      "value": "5 to 10",
+      "unit": "million",
+      "context": "in two centuries, says one bold estimate"
+     },
+     "art": null,
+     "source": "Taylor & Francis, on Ad van der Woude's estimate",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "Antwerp did it first",
+     "body": "Selling ready-made art to strangers was not a Dutch invention. Antwerp had dealers a century earlier, and its first sales hall even before that.",
+     "fields": {
+      "events": [
+       {
+        "date": "1445",
+        "event": "A hall for art sales opens"
+       },
+       {
+        "date": "1540",
+        "event": "A year-round hall, about 100 stalls"
+       },
+       {
+        "date": "1585",
+        "event": "The city falls, artists leave"
+       },
+       {
+        "date": "1600s",
+        "event": "The Dutch market grows"
+       }
+      ]
+     },
+     "art": null,
+     "source": "HNA Review of Books, on F. Vermeylen, Painting for the Market",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: who was first?",
+     "body": "",
+     "fields": {
+      "question": "Which city had a busy art market about a century before Holland?",
+      "options": [
+       "Antwerp",
+       "Amsterdam",
+       "Delft"
+      ],
+      "correct": 0,
+      "explanation": "Antwerp had sales halls and professional dealers. After the city fell in 1585, many artists left."
+     },
+     "art": null,
+     "source": "HNA Review of Books, on F. Vermeylen, Painting for the Market",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know the buyers",
+     "body": "Painters often did not know who would buy their work.",
+     "fields": {
+      "chain": [
+       "The church orders less art",
+       "Merchants and tradesmen buy paintings",
+       "Painters start working for strangers",
+       "Homes fill up with pictures"
+      ]
+     },
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: why did painters specialise?",
+     "body": "Cows, clouds or lemons: pick one.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "dutch-golden-age-2",
+   "n": 2,
+   "title": "Why did painters specialise?",
+   "hook": "Cows, clouds or lemons: pick one.",
+   "explain": "In a crowded market it paid to be known for one thing, and to find a faster or finer way to paint it.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Why did painters specialise?",
+     "body": "When you sell to strangers, it helps to be known for one thing. Paulus Potter chose cows.",
+     "fields": {
+      "hook": "Cows, clouds or lemons: pick one."
+     },
+     "art": "ruisdael",
+     "source": "Apollo, The Birth of the Art Market (exhibition, Hamburg) · National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "wall",
+     "title": "A smaller share for the Bible",
+     "body": "These are pictures listed in Haarlem inventories. In the same years, landscapes and seascapes grew from 12 to 21 in every 100.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "1605–1624",
+        "value": "42 in 100 pictures were Bible scenes"
+       },
+       {
+        "label": "1645–1650",
+        "value": "18 in 100 pictures were Bible scenes"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the new favourites",
+     "body": "",
+     "fields": {
+      "question": "Which pictures took a bigger share of Haarlem inventories by 1650?",
+      "options": [
+       "Bible scenes",
+       "Landscapes, seascapes and everyday scenes",
+       "Maps of Italy"
+      ],
+      "correct": 1,
+      "explanation": "Landscapes and seascapes grew from 12 to 21 in 100, and everyday scenes from 6 to 13."
+     },
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Fast, thin and brown",
+     "body": "Jan van Goyen used few colours: cheap browns and pale blues. He painted thinly, wet into wet, with few layers. It saved both paint and time.",
+     "fields": {
+      "image": "goyen",
+      "focus": 40
+     },
+     "art": null,
+     "source": "E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2 · Smarthistory, The Dutch art market in the 17th century · The Met, View of Haarlem and the Haarlemmer Meer",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "A painter in a hurry",
+     "body": "One art historian thinks van Goyen could do that, or even one a day. Counting only the pictures he dated, 67 are from 1646.",
+     "fields": {
+      "value": "2",
+      "unit": "paintings a week",
+      "context": "at the very least"
+     },
+     "art": null,
+     "source": "E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "price_guess",
+     "surface": "wall",
+     "title": "What did a van Goyen cost?",
+     "body": "",
+     "fields": {
+      "image": "goyen",
+      "question": "In 1647 his originals were auctioned in The Hague. What did one cost on average?",
+      "unit": "guilders",
+      "values": [
+       1,
+       3,
+       9,
+       25,
+       60,
+       150,
+       400,
+       1000
+      ],
+      "answer": 2,
+      "reveal": "About 9 guilders",
+      "history": [
+       {
+        "when": "1647",
+        "what": "9.3 guilders on average for originals, about 4 for copies"
+       },
+       {
+        "when": "1651",
+        "what": "300 and 650 guilders for two large pictures made to order"
+       },
+       {
+        "when": "To compare",
+        "what": "A skilled worker earned about 1 guilder a day"
+       }
+      ]
+     },
+     "art": null,
+     "source": "A. Jager, Mass market for history painting, Journal of Historians of Netherlandish Art 7:1 · E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "The other way: drama",
+     "body": "Jacob van Ruisdael made one mill look like a hero. It stands above the castle and the church, against dark rain clouds.",
+     "fields": {
+      "image": "ruisdael",
+      "focus": 78
+     },
+     "art": null,
+     "source": "Rijksmuseum, The Windmill at Wijk bij Duurstede",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Two landscapes, two painters",
+     "body": "",
+     "fields": {
+      "question": "Which one is by van Goyen, the fast painter with few colours?",
+      "options": [
+       {
+        "image": "ruisdael",
+        "label": "Jacob van Ruisdael, around 1670"
+       },
+       {
+        "image": "goyen",
+        "label": "Jan van Goyen, 1646"
+       }
+      ],
+      "correct": 1,
+      "explanation": "Low, flat land in browns and pale blues, thinly painted. Ruisdael's mill rises against dark rain clouds."
+     },
+     "art": null,
+     "source": "Smarthistory, The Dutch art market in the 17th century · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "A family feast, not all happy",
+     "body": "It is the feast of St Nicholas. Steen was known for homes in chaos: the Dutch still call a messy home “a Jan Steen household”.",
+     "fields": {
+      "image": "steen",
+      "spots": [
+       {
+        "x": 13.8,
+        "y": 43,
+        "zoom": 2.7,
+        "title": "The boy who got nothing nice",
+        "text": "He is crying. The girl behind him is holding a shoe. Look inside."
+       },
+       {
+        "x": 38,
+        "y": 46.5,
+        "zoom": 3.2,
+        "title": "What was in the shoe",
+        "text": "Birch twigs, the present for naughty children."
+       },
+       {
+        "x": 34,
+        "y": 60,
+        "zoom": 2.7,
+        "title": "The favourite",
+        "text": "She hugs her new doll. Her mother reaches out, but she will not share."
+       },
+       {
+        "x": 84,
+        "y": 85,
+        "zoom": 2.7,
+        "title": "A bread for the day",
+        "text": "The large, shiny loaf is a duivekater, a sweet white bread eaten at this feast."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mauritshuis, Jan Steen · Smarthistory, Jan Steen, Feast of St. Nicholas",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-2-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: an impossible bouquet",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Rachel Ruysch combined flowers from different seasons. How did she do it?",
+      "options": [
+       "She used sketches made when each one bloomed",
+       "She dried them all first",
+       "She only painted from other pictures"
+      ],
+      "correct": 0,
+      "reveal": "Flower painters kept detailed sketches made in season, then put them together in one picture."
+     },
+     "art": "ruysch",
+     "source": "Mauritshuis, Rachel Ruysch · National Gallery London, Rachel Ruysch, Flowers in a Vase",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "painting",
+     "surface": "room",
+     "title": "Few, fine and expensive",
+     "body": "Ruysch's pictures often sold for more than Rembrandt's did in his lifetime. A few sales a year were enough.",
+     "fields": {
+      "image": "ruysch"
+     },
+     "art": null,
+     "source": "Mauritshuis, Rachel Ruysch · National Gallery London, Rachel Ruysch",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 1: painting for strangers",
+     "body": "It cut both ways: painters needed buyers, and buyers needed to find painters.",
+     "fields": {
+      "from": "Lesson 1: a new kind of customer",
+      "then": "Painters often did not know who would buy their work.",
+      "now": "So many became known for one thing, and buyers knew where to go for it."
+     },
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "dutch-golden-age-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: why the market?",
+     "body": "",
+     "fields": {
+      "question": "Why did Dutch painters turn to the open market?",
+      "options": [
+       "The king ordered them to",
+       "Paint became free",
+       "The church no longer ordered much art"
+      ],
+      "correct": 2,
+      "explanation": "In the Protestant Dutch Republic the church was no longer a main customer.",
+      "recall_of": "dutch-golden-age-1-05"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know the specialists",
+     "body": "Van Goyen painted many pictures, fast and at low cost. Ruysch needed to sell only a few expensive ones.",
+     "fields": {
+      "chain": [
+       "More painters compete for buyers",
+       "Many become known for one thing",
+       "Some paint fast and cheap",
+       "Some sell few pictures at high prices"
+      ]
+     },
+     "art": null,
+     "source": "E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2 · Mauritshuis, Rachel Ruysch · National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: from easel to buyer",
+     "body": "By dealer, by fair or by lottery ticket.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "dutch-golden-age-3",
+   "n": 3,
+   "title": "How did a painting reach its buyer?",
+   "hook": "By dealer, by fair or by lottery ticket.",
+   "explain": "Selling pictures became a trade of its own, with dealers, guild rules, cheap copies and false signatures.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "How did a painting reach its buyer?",
+     "body": "Selling pictures became a trade of its own, with rules and tricks.",
+     "fields": {
+      "hook": "By dealer, by fair or by lottery ticket."
+     },
+     "art": "leyster",
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "wall",
+     "title": "Four ways to sell a picture",
+     "body": "Booksellers and auctions sold paintings too.",
+     "fields": {
+      "steps": [
+       {
+        "label": "The studio",
+        "text": "Buyers come to see finished work"
+       },
+       {
+        "label": "The dealer",
+        "text": "He buys the picture and sells it on"
+       },
+       {
+        "label": "The fair",
+        "text": "Rotterdam's yearly fair was full of pictures"
+       },
+       {
+        "label": "The lottery",
+        "text": "You buy a chance to win one"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Apollo, The Birth of the Art Market (exhibition, Hamburg) · E. J. Sluijter, On Brabant Rubbish, Journal of Historians of Netherlandish Art 1:2 · National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "The guild against the lottery",
+     "body": "Painters' guilds protected their members from outsiders. In Haarlem, not everyone agreed with the rules.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The guild",
+        "value": "People only want so many pictures, so limit the sales"
+       },
+       {
+        "label": "The rebels",
+        "value": "A lottery can make people want more pictures"
+       }
+      ]
+     },
+     "art": null,
+     "source": "N. De Marchi, The role of Dutch auctions and lotteries, J. of Economic Behavior and Organization · National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: who was right?",
+     "body": "",
+     "fields": {
+      "question": "What did the lotteries show?",
+      "options": [
+       "Paintings brought bad luck",
+       "People could be made to want more",
+       "Guilds were not needed for bread"
+      ],
+      "correct": 1,
+      "explanation": "Economist Neil De Marchi says the lotteries showed that demand could be created."
+     },
+     "art": null,
+     "source": "N. De Marchi, The role of Dutch auctions and lotteries, J. of Economic Behavior and Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "A dealer's stock",
+     "body": "Cornelis Doeck, a dealer in Amsterdam, died in 1664. His pictures were cheap: probably under 4 guilders on average.",
+     "fields": {
+      "value": "576",
+      "unit": "paintings",
+      "context": "in the stock of one dealer"
+     },
+     "art": null,
+     "source": "A. Jager, Mass market for history painting, Journal of Historians of Netherlandish Art 7:1",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "wall",
+     "title": "How to make a cheap painting",
+     "body": "Some dealers had painters working in their attics. Painters without a reputation were paid little.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Cheap wood",
+        "text": "Panels in standard sizes, cheaper than canvas"
+       },
+       {
+        "label": "Few colours",
+        "text": "Thin paint, a limited palette"
+       },
+       {
+        "label": "Fast backgrounds",
+        "text": "One layer, wet paint into wet"
+       },
+       {
+        "label": "Repeat",
+        "text": "Use the same scene again"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "A. Jager, Mass market for history painting, Journal of Historians of Netherlandish Art 7:1",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a pupil walks out",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "In 1635 a pupil left Judith Leyster's studio after a few days, for the studio of Frans Hals. What did she do?",
+      "options": [
+       "She closed her studio",
+       "She said nothing",
+       "She asked for compensation"
+      ],
+      "correct": 2,
+      "reveal": "She got only part of it. She was fined too, because she had never reported the pupil to the guild."
+     },
+     "art": "leyster",
+     "source": "Rijksmuseum, Judith Leyster",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "wall",
+     "title": "The rival",
+     "body": "This is how Frans Hals painted: bold, loose and rough. No record proves that he taught Leyster, but her work comes close to his.",
+     "fields": {
+      "image": "hals"
+     },
+     "art": null,
+     "source": "National Gallery of Art, Judith Leyster · Rijksmuseum, The Merry Drinker",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "So who painted this one?",
+     "body": "For a long time the answer was Frans Hals. Then someone looked at the wall above the jug.",
+     "fields": {
+      "image": "toper",
+      "spots": [
+       {
+        "x": 68.5,
+        "y": 23.8,
+        "zoom": 8,
+        "title": "A date, joined letters, a star",
+        "text": "1629, then J and L joined together, and a star. Leyster means guiding star. This is how Judith Leyster signed."
+       },
+       {
+        "x": 35,
+        "y": 29,
+        "zoom": 2.4,
+        "title": "The style fooled people",
+        "text": "His cheeks are flushed from drink. The style is close to that of Hals. In 1893 her mark was noticed, and she got her picture back."
+       },
+       {
+        "x": 17,
+        "y": 84,
+        "zoom": 2.7,
+        "title": "The rest of the evening",
+        "text": "A pipe and a dish of glowing coals wait on the table. The jug is empty."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Rijksmuseum, Judith Leyster · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "Lost and found",
+     "body": "She was a guild member with pupils of her own. After her death she was little known for more than two hundred years.",
+     "fields": {
+      "events": [
+       {
+        "date": "1633",
+        "event": "Leyster joins the Haarlem guild"
+       },
+       {
+        "date": "1635",
+        "event": "She has three pupils"
+       },
+       {
+        "date": "1660",
+        "event": "She dies and is forgotten"
+       },
+       {
+        "date": "1893",
+        "event": "Her star is found"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Gallery of Art, Judith Leyster · Rijksmuseum, Judith Leyster",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Whose drinker is whose?",
+     "body": "",
+     "fields": {
+      "question": "Which one is by Judith Leyster?",
+      "options": [
+       {
+        "image": "toper",
+        "label": "Judith Leyster, 1629"
+       },
+       {
+        "image": "hals",
+        "label": "Frans Hals, around 1629"
+       }
+      ],
+      "correct": 0,
+      "explanation": "The man with the red feather. Her star is on the wall above his jug."
+     },
+     "art": null,
+     "source": "Rijksmuseum, Judith Leyster · The paintings themselves",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the price",
+     "body": "",
+     "fields": {
+      "question": "At a 1647 auction, what did an original van Goyen cost on average?",
+      "options": [
+       "About 9 guilders",
+       "About 90 guilders",
+       "About 900 guilders"
+      ],
+      "correct": 0,
+      "explanation": "About nine days' pay for a skilled worker.",
+      "recall_of": "dutch-golden-age-2-05"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "A. Jager, Mass market for history painting, Journal of Historians of Netherlandish Art 7:1 · E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 2: fast painting",
+     "body": "A quick method could belong to one good painter or to a whole attic.",
+     "fields": {
+      "from": "Lesson 2: fast, thin and brown",
+      "then": "Van Goyen saved time and paint, so each picture cost less to make.",
+      "now": "Dealers had cheap pictures made in much the same way."
+     },
+     "art": null,
+     "source": "A. Jager, Mass market for history painting, Journal of Historians of Netherlandish Art 7:1 · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "dutch-golden-age-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know the trade",
+     "body": "At one 1647 auction, van Goyen's own pictures cost about twice as much as copies.",
+     "fields": {
+      "chain": [
+       "Dealers often stand between painter and buyer",
+       "Guilds try to control sales",
+       "Dealers sell cheap, repeated scenes",
+       "A famous name hides a forgotten one"
+      ]
+     },
+     "art": null,
+     "source": "A. Jager, Mass market for history painting, Journal of Historians of Netherlandish Art 7:1 · E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2 · National Gallery of Art, Painting in the Dutch Golden Age · Rijksmuseum, Judith Leyster · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: Rembrandt's money",
+     "body": "High prices, an expensive house and an empty purse.",
+     "fields": {},
+     "art": null,
+     "source": "P. Crenshaw, Rembrandt's Bankruptcy, Cambridge University Press · Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "dutch-golden-age-4",
+   "n": 4,
+   "title": "How did Rembrandt lose everything?",
+   "hook": "High prices, an expensive house and an empty purse.",
+   "explain": "Rembrandt earned well from portraits, pupils and dealing, but he bought a house beyond his means. His pupils still make experts unsure.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "How did Rembrandt lose everything?",
+     "body": "He was a painter, a teacher and a dealer. He earned well, and still ran out of money.",
+     "fields": {
+      "hook": "High prices, an expensive house and an empty purse."
+     },
+     "art": "self",
+     "source": "P. Crenshaw, Rembrandt's Bankruptcy, Cambridge University Press · Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "The price of a Rembrandt",
+     "body": "A skilled craftsman earned about 250 guilders in a whole year.",
+     "fields": {
+      "value": "340",
+      "unit": "guilders",
+      "context": "for a painting, on average"
+     },
+     "art": null,
+     "source": "Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "pair",
+     "surface": "room",
+     "title": "Painted like royalty",
+     "body": "Life size and head to toe was usually for monarchs and other dignitaries. The sugar came from Brazil, where enslaved people worked the cane.",
+     "fields": {
+      "sides": [
+       {
+        "image": "marten",
+        "label": "Marten Soolmans",
+        "text": "His father was a big sugar producer in Amsterdam."
+       },
+       {
+        "image": "oopjen",
+        "label": "Oopjen Coppit",
+        "text": "She came from an old, rich Amsterdam family."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Artforum and Rijksmuseum, on Marten and Oopjen",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: a bold choice",
+     "body": "",
+     "fields": {
+      "question": "What was unusual about these two portraits?",
+      "options": [
+       "They were painted outdoors",
+       "They were life size and full length",
+       "They were painted by a pupil"
+      ],
+      "correct": 1,
+      "explanation": "That style was usually kept for monarchs and other important people."
+     },
+     "art": null,
+     "source": "Artforum and Rijksmuseum, on Marten and Oopjen",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "wall",
+     "title": "Three ways to earn",
+     "body": "He even called himself a dealer in official papers.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Portraits",
+        "text": "His main income"
+       },
+       {
+        "label": "Pupils",
+        "text": "Over forty, 100 guilders a year each"
+       },
+       {
+        "label": "Dealing",
+        "text": "His pupils' work, and even a Rubens"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 1: made to order",
+     "body": "Rembrandt earned most of his money from portraits made to order.",
+     "fields": {
+      "from": "Lesson 1: a new kind of customer",
+      "then": "Most painters made pictures first and looked for buyers later.",
+      "now": "Portraits were the exception. You had to order your own face."
+     },
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age · Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "dutch-golden-age-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "It was never a night watch",
+     "body": "A company of Amsterdam's civic guards paid to be in this picture. The name came more than a century later, when dirt and old varnish had darkened it.",
+     "fields": {
+      "image": "night",
+      "spots": [
+       {
+        "x": 49,
+        "y": 52,
+        "zoom": 2.7,
+        "title": "The man in charge",
+        "text": "Captain Frans Banninck Cocq, in black with a red sash. He tells his lieutenant to march the company out."
+       },
+       {
+        "x": 61,
+        "y": 68,
+        "zoom": 3.2,
+        "title": "A hand made of shadow",
+        "text": "The captain's hand throws a shadow on the lieutenant's pale coat."
+       },
+       {
+        "x": 22,
+        "y": 62,
+        "zoom": 2.5,
+        "title": "Load, fire, clean",
+        "text": "The man in red is loading his gun. Further right, one gun is fired and another is cleaned."
+       },
+       {
+        "x": 4,
+        "y": 60,
+        "zoom": 2.3,
+        "title": "The missing strip",
+        "text": "The painting was later cut to fit between two doors. The biggest piece came off this side and was never found."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Artnet, The Night Watch · National Gallery London, The Company of Captain Banning Cocq · Rijksmuseum, 10 things about Rembrandt's Night Watch",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "price_guess",
+     "surface": "wall",
+     "title": "What did the guards pay?",
+     "body": "",
+     "fields": {
+      "image": "night",
+      "question": "Rembrandt finished it in 1642. What was he paid for the whole painting?",
+      "unit": "guilders",
+      "values": [
+       100,
+       250,
+       600,
+       1000,
+       1600,
+       4000,
+       8000,
+       20000
+      ],
+      "answer": 4,
+      "reveal": "1,600 guilders",
+      "history": [
+       {
+        "when": "1642",
+        "what": "About 100 guilders from each man, more for a better place"
+       },
+       {
+        "when": "To compare",
+        "what": "His own house had cost 13,000 guilders three years before"
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Gallery London, The Company of Captain Banning Cocq · Rembrandt House Museum, Rembrandt the Entrepreneur · Rijksmuseum, 10 things about Rembrandt's Night Watch",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-4-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "A house beyond his means",
+     "body": "He borrowed about two thirds of it in 1639, then filled the house with more than he could afford. After 1649 he stopped paying.",
+     "fields": {
+      "value": "13,000",
+      "unit": "guilders",
+      "context": "for one house in Amsterdam"
+     },
+     "art": null,
+     "source": "P. Crenshaw, Rembrandt's Bankruptcy, Cambridge University Press · Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: the summer of 1656",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Rembrandt cannot pay what he owes. What happens next?",
+      "options": [
+       "He gives up his goods to pay his debts",
+       "The guild pays for him",
+       "He flees to Italy"
+      ],
+      "correct": 0,
+      "reveal": "He asked for a kind of insolvency called cessio bonorum. The city sold his goods to repay the people he owed."
+     },
+     "art": "self",
+     "source": "P. Crenshaw, Rembrandt's Bankruptcy, Cambridge University Press",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "painting",
+     "surface": "room",
+     "title": "One year after the sale",
+     "body": "His house and his things had just been auctioned. This is how he painted himself the next year, 1659.",
+     "fields": {
+      "image": "self"
+     },
+     "art": null,
+     "source": "National Gallery of Art, Rembrandt, Self-Portrait, 1659",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "How many Rembrandts are there?",
+     "body": "Many of his pupils copied his style. The count has gone down and up again, and experts rarely all agree.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Listed in 1935",
+        "value": "630 paintings"
+       },
+       {
+        "label": "Listed in 2014",
+        "value": "340 paintings"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Art UK, Rembrandt van Rijn: the master of the portrait · Artnet News, on E. van de Wetering's Rembrandt catalogue · Dulwich Picture Gallery / RKD, Rembrandt",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: is it by him?",
+     "body": "",
+     "fields": {
+      "question": "Why is it hard to say which paintings are by Rembrandt?",
+      "options": [
+       "He never signed anything",
+       "They all burned in 1656",
+       "Many pupils imitated his work"
+      ],
+      "correct": 2,
+      "explanation": "He had more than forty pupils, probably over fifty, and the number of accepted paintings keeps changing."
+     },
+     "art": null,
+     "source": "Art UK, Rembrandt van Rijn: the master of the portrait · Dulwich Picture Gallery / RKD, Rembrandt",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the hidden mark",
+     "body": "",
+     "fields": {
+      "question": "What showed that the 'Frans Hals' was by Judith Leyster?",
+      "options": [
+       "Her initials with a star",
+       "A letter from Hals",
+       "The colour of the feather"
+      ],
+      "correct": 0,
+      "explanation": "JL and a star, on the wall above the jug.",
+      "recall_of": "dutch-golden-age-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Rijksmuseum, Judith Leyster",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know Rembrandt's money",
+     "body": "High prices did not save him. He spent more than he could afford.",
+     "fields": {
+      "chain": [
+       "Portraits and pupils bring money",
+       "An expensive house brings a big debt",
+       "The payments stop",
+       "Everything is sold"
+      ]
+     },
+     "art": null,
+     "source": "P. Crenshaw, Rembrandt's Bankruptcy, Cambridge University Press · Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: Vermeer's two lives",
+     "body": "Once almost worthless. Now in a museum.",
+     "fields": {},
+     "art": null,
+     "source": "Mauritshuis, Girl with a Pearl Earring",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "dutch-golden-age-5",
+   "n": 5,
+   "title": "How was Vermeer forgotten and found?",
+   "hook": "Once almost worthless. Now in a museum.",
+   "explain": "Vermeer painted little, died in debt and was forgotten. A French critic brought him back, and soon there were forgers.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "How was Vermeer forgotten and found?",
+     "body": "A small number of pictures, a big debt and a very long wait.",
+     "fields": {
+      "hook": "Once almost worthless. Now in a museum."
+     },
+     "art": "girl",
+     "source": "Google Arts & Culture / Mauritshuis, on Vermeer's rediscovery · Mauritshuis, Girl with a Pearl Earring",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "painting",
+     "surface": "room",
+     "title": "Small enough to carry home",
+     "body": "One maid, one window, a thin stream of milk. In 1696 this painting sold for 175 guilders.",
+     "fields": {
+      "image": "milkmaid",
+      "focus": 45
+     },
+     "art": null,
+     "source": "Essential Vermeer, clients and patrons · Rijksmuseum, The Milkmaid",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "A quiet kitchen, up close",
+     "body": "Vermeer put a lot into this small picture. Follow the three marks.",
+     "fields": {
+      "image": "milkmaid",
+      "spots": [
+       {
+        "x": 49,
+        "y": 6.5,
+        "zoom": 3.1,
+        "title": "The empty wall is not empty",
+        "text": "Nails were pulled out and left holes in the plaster. One nail is still there, above the maid and to the left, with its own small shadow."
+       },
+       {
+        "x": 42,
+        "y": 69,
+        "zoom": 3.3,
+        "title": "Light made of dots",
+        "text": "Up close, the crust breaks into small dabs of pale paint. Step back, and it is bread in window light."
+       },
+       {
+        "x": 84.5,
+        "y": 88,
+        "zoom": 3.3,
+        "title": "He changed his mind here",
+        "text": "Under the paint is a fire basket. Such baskets held a bowl of hot coals, to keep newborns warm."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Rijksmuseum, The Milkmaid · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "A very short list",
+     "body": "Washington's National Gallery says 34. One expert suggests he painted 45 to 50 in all. Either way, very few.",
+     "fields": {
+      "value": "37",
+      "unit": "paintings",
+      "context": "by Vermeer, says the Rijksmuseum"
+     },
+     "art": null,
+     "source": "CNN, on the 2023 Vermeer exhibition · Rijksmuseum, press release on the 2023 Vermeer exhibition · The Art Newspaper, on lost Vermeers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: an unlikely collector",
+     "body": "",
+     "fields": {
+      "question": "Who in Delft owned at least three Vermeers?",
+      "options": [
+       "The mayor's horse doctor",
+       "A baker",
+       "A French duke"
+      ],
+      "correct": 1,
+      "explanation": "Hendrick van Buyten. He took two pictures from Vermeer's widow, as security for a debt of over 600 guilders."
+     },
+     "art": null,
+     "source": "Essential Vermeer, clients and patrons · The Leiden Collection, Johannes Vermeer",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a better name",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "When few people knew Vermeer, false signatures were sometimes put on his paintings. Why?",
+      "options": [
+       "To hide that it was stolen",
+       "Vermeer was not a member of a guild",
+       "A better-known name brought a better price"
+      ],
+      "correct": 2,
+      "reveal": "The name was Pieter de Hooch. Collectors paid more for him than for the unknown Vermeer."
+     },
+     "art": "delft",
+     "source": "Google Arts & Culture / Mauritshuis, on Vermeer's rediscovery",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "price_guess",
+     "surface": "wall",
+     "title": "What was she worth?",
+     "body": "",
+     "fields": {
+      "image": "girl",
+      "question": "In 1881 she was auctioned in The Hague, so dirty that it was hard to see what she was. What did she sell for?",
+      "unit": "guilders",
+      "values": [
+       1,
+       2,
+       5,
+       10,
+       25,
+       50,
+       100,
+       250,
+       500,
+       1000,
+       5000
+      ],
+      "answer": 1,
+      "reveal": "2 guilders and 30 cents",
+      "history": [
+       {
+        "when": "1696",
+        "what": "17 or 36 guilders, if she is one of three pictures sold in Amsterdam"
+       },
+       {
+        "when": "1881",
+        "what": "2 guilders and 30 cents commission. Victor de Stuers saw it was a Vermeer, but agreed not to bid"
+       },
+       {
+        "when": "1902",
+        "what": "The buyer, Arnoldus des Tombe, left her to the Mauritshuis"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mauritshuis, Girl with a Pearl Earring",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "lapis",
+     "title": "Forgotten, then found",
+     "body": "In 1866 the French critic Thoré-Bürger published a catalogue of Vermeer's work in three parts. People began to look again.",
+     "fields": {
+      "events": [
+       {
+        "date": "1675",
+        "event": "Vermeer dies, aged 43"
+       },
+       {
+        "date": "1696",
+        "event": "21 Vermeers in one auction"
+       },
+       {
+        "date": "1866",
+        "event": "A critic lists his paintings"
+       },
+       {
+        "date": "1902",
+        "event": "The Girl goes to a museum"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Essential Vermeer, clients and patrons · Google Arts & Culture / Mauritshuis, on Vermeer's rediscovery · Mauritshuis, Girl with a Pearl Earring · The Frick Collection, Frick's Vermeers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "room",
+     "title": "Stolen, and still missing",
+     "body": "Isabella Stewart Gardner bought this in Paris in 1892, from the estate of Thoré-Bürger. Thieves took it in 1990.",
+     "fields": {
+      "image": "concert"
+     },
+     "art": null,
+     "source": "Isabella Stewart Gardner Museum, The Concert",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "wall",
+     "title": "The Vermeer that fooled a museum",
+     "body": "It was the work of Han van Meegeren. In 1947 he was convicted of falsification and fraud, and given one year in prison.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "A great museum can always spot a fake"
+       },
+       {
+        "label": "Fact",
+        "value": "In 1938 one in Rotterdam paid 520,000 guilders for a fake Vermeer"
+       }
+      ]
+     },
+     "art": null,
+     "source": "A. Blankert, The Case of Han van Meegeren's Fake Vermeer · Essential Vermeer, false Vermeers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what fooled them?",
+     "body": "",
+     "fields": {
+      "question": "What did the Rotterdam museum believe it had bought?",
+      "options": [
+       "A copy by a pupil",
+       "A newly found Vermeer",
+       "A lost Rembrandt"
+      ],
+      "correct": 1,
+      "explanation": "It was by Han van Meegeren."
+     },
+     "art": null,
+     "source": "A. Blankert, The Case of Han van Meegeren's Fake Vermeer · Essential Vermeer, false Vermeers",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "wall",
+     "title": "Try it yourself: slow looking",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Look for longer than feels normal. Any painting will do, on a wall or on a screen.",
+      "steps": [
+       "Look for one full minute. No reading, no photos",
+       "Find where the light comes from",
+       "Name three details you missed at first"
+      ],
+      "check_in": "What did you see only at the end?"
+     },
+     "art": "milkmaid",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: Rembrandt's income",
+     "body": "",
+     "fields": {
+      "question": "What brought Rembrandt most of his money?",
+      "options": [
+       "Portraits made to order",
+       "Selling his house",
+       "Teaching"
+      ],
+      "correct": 0,
+      "explanation": "Pupils and dealing helped too, but portraits were his main income.",
+      "recall_of": "dutch-golden-age-4-04"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know Vermeer's two lives",
+     "body": "A painter's name can lose its value, and find it again.",
+     "fields": {
+      "chain": [
+       "He paints few pictures",
+       "He dies in debt and is forgotten",
+       "A critic brings him back",
+       "Fame brings high prices, and fakes"
+      ]
+     },
+     "art": null,
+     "source": "A. Blankert, The Case of Han van Meegeren's Fake Vermeer · Google Arts & Culture / Mauritshuis, on Vermeer's rediscovery · Rijksmuseum, press release on the 2023 Vermeer exhibition · The Frick Collection, Frick's Vermeers",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Next: the end of the boom",
+     "body": "War hit a market that was already tired.",
+     "fields": {},
+     "art": null,
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · The Leiden Collection, Johannes Vermeer",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "dutch-golden-age-6",
+   "n": 6,
+   "title": "How did the boom end?",
+   "hook": "War hit a market that was already tired.",
+   "explain": "The market stopped growing before the war of 1672 hit it. Today even the name Golden Age is questioned.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "wall",
+     "title": "How did the boom end?",
+     "body": "In 1672 war came and hit the art trade hard. But the trouble had started earlier.",
+     "fields": {
+      "hook": "War hit a market that was already tired."
+     },
+     "art": "goldfinch",
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · The Leiden Collection, Johannes Vermeer",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "wall",
+     "title": "The signs came early",
+     "body": "War hit the art trade hard. But the market had been slowing down for years.",
+     "fields": {
+      "events": [
+       {
+        "date": "1640s",
+        "event": "Parents send fewer children to painters"
+       },
+       {
+        "date": "1650s",
+        "event": "Collectors buy less new art"
+       },
+       {
+        "date": "1660s",
+        "event": "The market stops growing"
+       },
+       {
+        "date": "1672",
+        "event": "France invades, the art trade suffers"
+       }
+      ]
+     },
+     "art": null,
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · The Frick Collection, Frick's Vermeers · The Leiden Collection, Johannes Vermeer · Westfälischer Friede research centre, The Dutch market for paintings",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: one bad year?",
+     "body": "",
+     "fields": {
+      "question": "What is the fairest way to describe 1672?",
+      "options": [
+       "Painting was banned that year",
+       "The market was at its best until that day",
+       "War hit a market that was already weak"
+      ],
+      "correct": 2,
+      "explanation": "Growth had ended by the 1660s. Then the war hit the art trade hard."
+     },
+     "art": null,
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · The Leiden Collection, Johannes Vermeer",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "lapis",
+     "title": "From lesson 5: Vermeer's debts",
+     "body": "One family shows what the war could do.",
+     "fields": {
+      "from": "Lesson 5: Vermeer dies in debt",
+      "then": "Vermeer died in 1675, aged 43. The couple had eleven children.",
+      "now": "His widow blamed the war. She said he could sell neither his own work nor the pictures he dealt in."
+     },
+     "art": null,
+     "source": "Essential Vermeer, clients and patrons · The Frick Collection, Frick's Vermeers · The Leiden Collection, Johannes Vermeer",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "dutch-golden-age-6-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a few sales a year",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Rachel Ruysch only needed to sell a few pictures a year. How could she live on that?",
+      "options": [
+       "Rich buyers paid very high prices",
+       "The guild paid her a salary",
+       "She sold prints instead"
+      ],
+      "correct": 0,
+      "reveal": "Rich collectors and European royalty bought her work, for very high prices."
+     },
+     "art": "ruysch",
+     "source": "Mauritshuis, Rachel Ruysch",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "look_closer",
+     "surface": "room",
+     "title": "Flowers past their best",
+     "body": "Ruysch painted this in 1700. Unlike most bouquets of the time, this one is already fading.",
+     "fields": {
+      "image": "ruysch",
+      "spots": [
+       {
+        "x": 24,
+        "y": 69,
+        "zoom": 3,
+        "title": "A dying leaf",
+        "text": "It is brown and curling at the edge."
+       },
+       {
+        "x": 60.5,
+        "y": 67,
+        "zoom": 3.4,
+        "title": "A visitor",
+        "text": "A bee sits deep inside the rose."
+       },
+       {
+        "x": 27,
+        "y": 84.5,
+        "zoom": 3.4,
+        "title": "Another visitor",
+        "text": "A grasshopper stands on the stone ledge, almost lost in the dark. Her signature is below, to the left."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Mauritshuis, Rachel Ruysch · The paintings themselves",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "wall",
+     "title": "What is left in Delft?",
+     "body": "Historian John Michael Montias doubted there were even that many. In the mid-1600s the town had perhaps 40,000 to 50,000.",
+     "fields": {
+      "value": "100",
+      "unit": "paintings",
+      "context": "of those, or fewer, still in Delft, one historian guessed"
+     },
+     "art": null,
+     "source": "J. M. Montias, Art Collections in Seventeenth-Century Delft",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "painting",
+     "surface": "wall",
+     "title": "One small bird",
+     "body": "Carel Fabritius painted this bird in 1654. Only a few of his works are known. He scratched the yellow wing with the end of his brush.",
+     "fields": {
+      "image": "goldfinch"
+     },
+     "art": null,
+     "source": "Mauritshuis, The Goldfinch",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: a short life",
+     "body": "",
+     "fields": {
+      "question": "What happened to Fabritius in 1654, the year he painted this bird?",
+      "options": [
+       "He moved to Italy",
+       "He died in an explosion",
+       "He gave up painting"
+      ],
+      "correct": 1,
+      "explanation": "A gunpowder store in Delft blew up. He was 32. He left just twelve paintings."
+     },
+     "art": null,
+     "source": "Mauritshuis, The Goldfinch: small, ordinary and world-famous",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "price_guess",
+     "surface": "wall",
+     "title": "What does a Rembrandt cost now?",
+     "body": "",
+     "fields": {
+      "image": "marten",
+      "question": "In 2016 Rembrandt's portraits of Marten and Oopjen were sold as a pair. For how many million euros?",
+      "unit": "million euros",
+      "values": [
+       2,
+       5,
+       15,
+       40,
+       80,
+       160,
+       300,
+       600
+      ],
+      "answer": 5,
+      "reveal": "160 million euros",
+      "history": [
+       {
+        "when": "2016",
+        "what": "France and the Netherlands bought the pair together, for 80 million euros each"
+       },
+       {
+        "when": "2022",
+        "what": "The Netherlands paid 175 million euros for one Rembrandt, The Standard Bearer"
+       }
+      ]
+     },
+     "art": null,
+     "source": "The Art Newspaper, on Rembrandt purchases",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "lapis",
+     "title": "Golden for whom?",
+     "body": "The Amsterdam Museum said the name hides poverty, war and slavery. The Rijksmuseum said it stands for a time of great wealth, with dark sides.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Amsterdam Museum",
+        "value": "Dropped the name Golden Age in 2019"
+       },
+       {
+        "label": "Rijksmuseum",
+        "value": "Decided to keep using it"
+       }
+      ]
+     },
+     "art": null,
+     "source": "DutchNews and NL Times, Amsterdam Museum drops 'Golden Age'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "dutch-golden-age-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the missing part",
+     "body": "",
+     "fields": {
+      "question": "What do critics say the name 'Golden Age' leaves out?",
+      "options": [
+       "Tulips and windmills",
+       "The names of the painters",
+       "Poverty, war and slavery"
+      ],
+      "correct": 2,
+      "explanation": "That is why the Amsterdam Museum now says 'the 17th century'. The Rijksmuseum keeps the old name."
+     },
+     "art": null,
+     "source": "DutchNews and NL Times, Amsterdam Museum drops 'Golden Age'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: an impossible bouquet",
+     "body": "",
+     "fields": {
+      "question": "How could Ruysch paint flowers from different seasons together?",
+      "options": [
+       "She had a heated garden",
+       "She used sketches made in season",
+       "She painted for a whole year at one vase"
+      ],
+      "correct": 1,
+      "explanation": "Each flower was drawn when it bloomed, then added to the picture.",
+      "recall_of": "dutch-golden-age-2-09"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Mauritshuis, Rachel Ruysch · National Gallery London, Rachel Ruysch, Flowers in a Vase",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "You now know how it ended",
+     "body": "One Rembrandt can now cost over 100 million euros, and museums disagree about the name Golden Age.",
+     "fields": {
+      "chain": [
+       "Collectors buy less new art",
+       "The market stops growing",
+       "War hits hard in 1672",
+       "Today a Rembrandt sells for 175 million"
+      ]
+     },
+     "art": null,
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · DutchNews and NL Times, Amsterdam Museum drops 'Golden Age' · The Art Newspaper, on Rembrandt purchases · The Leiden Collection, Johannes Vermeer · Westfälischer Friede research centre, The Dutch market for paintings",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "wall",
+     "title": "Final: can you read the market?",
+     "body": "No new facts. Just you and the pictures.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "dutch-golden-age-final",
+   "n": 7,
+   "title": "Can you read the market?",
+   "hook": "No new facts. Just you and the pictures.",
+   "explain": "Put the buyers, the painters and the prices together.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "dutch-golden-age-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "room",
+     "title": "Can you read the market?",
+     "body": "Everything here comes from the six lessons.",
+     "fields": {
+      "hook": "No new facts. Just you and the pictures."
+     },
+     "art": "night",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "dutch-golden-age-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the buyers",
+     "body": "",
+     "fields": {
+      "question": "Who were most of the buyers?",
+      "options": [
+       "The large middle class",
+       "The church",
+       "Foreign kings"
+      ],
+      "correct": 0,
+      "explanation": "From modest tradesmen to rich town leaders. The church was no longer a main customer.",
+      "recall_of": "dutch-golden-age-1-03"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "Which one was made to order?",
+     "body": "",
+     "fields": {
+      "question": "Which picture was most likely made to order?",
+      "options": [
+       {
+        "image": "goyen",
+        "label": "A landscape, most likely for the market"
+       },
+       {
+        "image": "marten",
+        "label": "A portrait, most likely made to order"
+       }
+      ],
+      "correct": 1,
+      "explanation": "Commissions were rare except for portraits, and this is a portrait."
+     },
+     "art": null,
+     "source": "National Gallery of Art, Painting in the Dutch Golden Age",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A new situation",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A young artist online posts nothing but painted cats, and is now known for it. Which old Dutch idea is this?",
+      "options": [
+       "The painters' guild",
+       "The lottery",
+       "Specialising"
+      ],
+      "correct": 2,
+      "reveal": "In a crowded market it helps to be known for one thing. Paulus Potter did it with cows."
+     },
+     "art": "steen",
+     "source": "Apollo, The Birth of the Art Market (exhibition, Hamburg) · National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lessons 2 and 4: prices",
+     "body": "",
+     "fields": {
+      "question": "Which sold for the most in the 1600s?",
+      "options": [
+       "An average van Goyen",
+       "The Night Watch",
+       "An average Rembrandt"
+      ],
+      "correct": 1,
+      "explanation": "1,600 guilders, against about 340 for an average Rembrandt, and 9 for a van Goyen at a 1647 auction.",
+      "recall_of": "dutch-golden-age-4-07"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "E. J. Sluijter, Jan van Goyen, Journal of Historians of Netherlandish Art 13:2 · National Gallery London, The Company of Captain Banning Cocq · Rembrandt House Museum, Rembrandt the Entrepreneur",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "spot_it",
+     "surface": "signal",
+     "title": "The bargain of 1881",
+     "body": "",
+     "fields": {
+      "question": "Which Vermeer cost its buyer 2 guilders and 30 cents, fee included?",
+      "options": [
+       {
+        "image": "girl",
+        "label": "Girl with a Pearl Earring, sold in 1881"
+       },
+       {
+        "image": "milkmaid",
+        "label": "The Milkmaid: 175 guilders in 1696"
+       }
+      ],
+      "correct": 0,
+      "explanation": "She was so dirty that it was hard to see what she was."
+     },
+     "art": null,
+     "source": "Essential Vermeer, clients and patrons · Mauritshuis, Girl with a Pearl Earring",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "dutch-golden-age-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 5: names",
+     "body": "",
+     "fields": {
+      "question": "What can happen when one name sells better than another?",
+      "options": [
+       "Paint dries faster",
+       "Guilds close down",
+       "Pictures get the wrong name"
+      ],
+      "correct": 2,
+      "explanation": "Some Vermeers got a false de Hooch signature, to fetch a better price.",
+      "recall_of": "dutch-golden-age-5-05"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Google Arts & Culture / Mauritshuis, on Vermeer's rediscovery",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "dutch-golden-age-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A friend says: “The Dutch invented the art market, and one bad year killed it.” What is wrong?",
+      "options": [
+       "Only the second part",
+       "Both parts are too simple",
+       "Nothing, that is right"
+      ],
+      "correct": 1,
+      "reveal": "Antwerp had an art market about a century earlier. And the Dutch market had stopped growing before 1672."
+     },
+     "art": "delft",
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · HNA Review of Books, on F. Vermeylen, Painting for the Market",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "dutch-golden-age-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "room",
+     "title": "The market in five steps",
+     "body": "Next time you see a Dutch painting, ask who it was made for.",
+     "fields": {
+      "chain": [
+       "Many households buy pictures",
+       "Painters specialise to stand out",
+       "Dealers and guilds shape the trade",
+       "The boom fades",
+       "Some names are forgotten, then found again"
+      ]
+     },
+     "art": null,
+     "source": "C. Rasterhoff, Painting and Publishing as Cultural Industries · Google Arts & Culture / Mauritshuis, on Vermeer's rediscovery · National Gallery of Art, Painting in the Dutch Golden Age · Smarthistory, The Dutch art market in the 17th century",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "dutch-golden-age-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "wall",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "dutch-golden-age-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "wall",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "dutch-golden-age-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "room",
+     "title": "Where next?",
+     "body": "You know one market. Art has many.",
+     "fields": {
+      "next": [
+       {
+        "title": "Impressionism",
+        "why": "Another art story to explore"
+       },
+       {
+        "title": "Young Poland",
+        "why": "A path about Polish art"
+       },
+       {
+        "title": "How an auction works",
+        "why": "What happens before the hammer falls"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "images": {
+  "milkmaid": {
+   "file": "milkmaid.jpg",
+   "px": [
+    1032,
+    1156
+   ],
+   "hi": [
+    {
+     "file": "milkmaid-bread.jpg",
+     "x": 25.478,
+     "y": 54.435,
+     "w": 29.388,
+     "h": 22.177
+    },
+    {
+     "file": "milkmaid-nail.jpg",
+     "x": 43.224,
+     "y": 0.0,
+     "w": 47.474,
+     "h": 35.786
+    },
+    {
+     "file": "milkmaid-stove.jpg",
+     "x": 70.578,
+     "y": 78.629,
+     "w": 29.388,
+     "h": 21.371
+    }
+   ],
+   "artist": "Johannes Vermeer",
+   "title": "The Milkmaid",
+   "year": "around 1660",
+   "medium": "Oil on canvas, 45.5 × 41 cm",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 45.5,
+   "w": 41,
+   "alt": "A kitchen maid pours milk beside a window"
+  },
+  "girl": {
+   "file": "girl.jpg",
+   "px": [
+    1003,
+    1188
+   ],
+   "artist": "Johannes Vermeer",
+   "title": "Girl with a Pearl Earring",
+   "year": "around 1665",
+   "medium": "Oil on canvas, 44.5 × 39 cm",
+   "where": "Mauritshuis, The Hague",
+   "h": 44.5,
+   "w": 39,
+   "alt": "A girl in a blue and yellow headscarf looks over her shoulder"
+  },
+  "delft": {
+   "file": "delft.jpg",
+   "px": [
+    1190,
+    990
+   ],
+   "artist": "Johannes Vermeer",
+   "title": "View of Delft",
+   "year": "around 1660",
+   "medium": "Oil on canvas, 96.5 × 115.7 cm",
+   "where": "Mauritshuis, The Hague",
+   "h": 96.5,
+   "w": 115.7,
+   "alt": "A walled town with red roofs across the water, under big clouds"
+  },
+  "concert": {
+   "file": "concert.jpg",
+   "px": [
+    881,
+    989
+   ],
+   "artist": "Johannes Vermeer",
+   "title": "The Concert",
+   "year": "around 1664",
+   "medium": "Oil on canvas, 72.5 × 64.7 cm",
+   "where": "Stolen in 1990 from the Gardner Museum, Boston",
+   "h": 72.5,
+   "w": 64.7,
+   "alt": "Two women and a man make music in a room with a black and white floor"
+  },
+  "goldfinch": {
+   "file": "goldfinch.jpg",
+   "px": [
+    645,
+    989
+   ],
+   "artist": "Carel Fabritius",
+   "title": "The Goldfinch",
+   "year": "1654",
+   "medium": "Oil on panel, 33.5 × 22.8 cm",
+   "where": "Mauritshuis, The Hague",
+   "h": 33.5,
+   "w": 22.8,
+   "alt": "A small bird on a chain sits on its feeding box"
+  },
+  "leyster": {
+   "file": "leyster.jpg",
+   "px": [
+    864,
+    990
+   ],
+   "artist": "Judith Leyster",
+   "title": "Self-Portrait",
+   "year": "around 1630",
+   "medium": "Oil on canvas, 74.6 × 65.1 cm",
+   "where": "National Gallery of Art, Washington",
+   "h": 74.6,
+   "w": 65.1,
+   "alt": "A painter in a wide lace collar turns from her easel and smiles"
+  },
+  "toper": {
+   "file": "toper.jpg",
+   "px": [
+    937,
+    990
+   ],
+   "hi": [
+    {
+     "file": "toper-star.jpg",
+     "x": 54.216,
+     "y": 13.131,
+     "w": 29.883,
+     "h": 23.232
+    }
+   ],
+   "artist": "Judith Leyster",
+   "title": "The Jolly Drinker",
+   "year": "1629",
+   "medium": "Oil on canvas, 88.2 × 87.9 cm",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 88.2,
+   "w": 87.9,
+   "alt": "A laughing man with a red feather in his hat holds up an empty jug"
+  },
+  "hals": {
+   "file": "hals.jpg",
+   "px": [
+    788,
+    990
+   ],
+   "artist": "Frans Hals",
+   "title": "The Merry Drinker",
+   "year": "around 1629",
+   "medium": "Oil on canvas, 81 × 66.5 cm",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 81,
+   "w": 66.5,
+   "alt": "A man in a large black hat holds out his glass"
+  },
+  "goyen": {
+   "file": "goyen.jpg",
+   "px": [
+    1182,
+    806
+   ],
+   "artist": "Jan van Goyen",
+   "title": "View of Haarlem and the Haarlemmer Meer",
+   "year": "1646",
+   "medium": "Oil on wood, 34.6 × 50.5 cm",
+   "where": "The Met, New York",
+   "h": 34.6,
+   "w": 50.5,
+   "alt": "Low, wet land under a huge grey-brown sky"
+  },
+  "ruisdael": {
+   "file": "ruisdael.jpg",
+   "px": [
+    1198,
+    986
+   ],
+   "artist": "Jacob van Ruisdael",
+   "title": "The Windmill at Wijk bij Duurstede",
+   "year": "around 1670",
+   "medium": "Oil on canvas, 83 × 101 cm",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 83,
+   "w": 101,
+   "alt": "A tall windmill above a river, dark clouds behind it"
+  },
+  "claesz": {
+   "file": "claesz.jpg",
+   "px": [
+    1200,
+    666
+   ],
+   "artist": "Pieter Claesz",
+   "title": "Still Life with a Turkey Pie",
+   "year": "1627",
+   "medium": "Oil on panel, 76.5 × 135 cm",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 76.5,
+   "w": 135,
+   "alt": "A table with pies, oysters, fruit in a porcelain bowl and a turkey in its feathers"
+  },
+  "steen": {
+   "file": "steen.jpg",
+   "px": [
+    842,
+    990
+   ],
+   "hi": [
+    {
+     "file": "steen-children.jpg",
+     "x": -0.238,
+     "y": 38.283,
+     "w": 49.881,
+     "h": 35.354
+    }
+   ],
+   "artist": "Jan Steen",
+   "title": "The Feast of St Nicholas",
+   "year": "1665–1668",
+   "medium": "Oil on canvas, 82 × 70.5 cm",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 82,
+   "w": 70.5,
+   "alt": "A noisy family: a girl hugs a doll, a boy cries, others laugh"
+  },
+  "ruysch": {
+   "file": "ruysch.jpg",
+   "px": [
+    742,
+    989
+   ],
+   "hi": [
+    {
+     "file": "ruysch-ledge.jpg",
+     "x": 0.135,
+     "y": 50.051,
+     "w": 99.73,
+     "h": 50.152
+    }
+   ],
+   "artist": "Rachel Ruysch",
+   "title": "Vase with Flowers",
+   "year": "1700",
+   "medium": "Oil on canvas, 79.5 × 60.2 cm",
+   "where": "Mauritshuis, The Hague",
+   "h": 79.5,
+   "w": 60.2,
+   "alt": "Roses, a striped tulip, an iris and poppies glow against a dark background"
+  },
+  "night": {
+   "file": "night.jpg",
+   "px": [
+    1120,
+    930
+   ],
+   "hi": [
+    {
+     "file": "night-captain.jpg",
+     "x": 23.214,
+     "y": 43.871,
+     "w": 50.0,
+     "h": 49.785
+    }
+   ],
+   "artist": "Rembrandt",
+   "title": "The Night Watch",
+   "year": "1642",
+   "medium": "Oil on canvas, more than 4 metres wide",
+   "where": "Rijksmuseum, Amsterdam",
+   "h": 363,
+   "w": 438,
+   "alt": "A captain in black and a lieutenant in pale yellow lead a crowd of armed men"
+  },
+  "self": {
+   "file": "self.jpg",
+   "px": [
+    760,
+    988
+   ],
+   "artist": "Rembrandt",
+   "title": "Self-Portrait",
+   "year": "1659",
+   "medium": "Oil on canvas, 84.5 × 66 cm",
+   "where": "National Gallery of Art, Washington",
+   "h": 84.5,
+   "w": 66,
+   "alt": "An ageing man in a dark beret looks straight at us"
+  },
+  "marten": {
+   "file": "marten.jpg",
+   "px": [
+    628,
+    990
+   ],
+   "artist": "Rembrandt",
+   "title": "Marten Soolmans",
+   "year": "1634",
+   "medium": "Oil on canvas, 207.5 × 132 cm",
+   "where": "Shared by the Rijksmuseum and the Louvre",
+   "h": 207.5,
+   "w": 132,
+   "alt": "A young man in black with a lace collar and huge rosettes on his shoes"
+  },
+  "oopjen": {
+   "file": "oopjen.jpg",
+   "px": [
+    627,
+    990
+   ],
+   "artist": "Rembrandt",
+   "title": "Oopjen Coppit",
+   "year": "1634",
+   "medium": "Oil on canvas, 207.5 × 132 cm",
+   "where": "Shared by the Rijksmuseum and the Louvre",
+   "h": 207.5,
+   "w": 132,
+   "alt": "A young woman in black with a lace collar, pearls and a fan"
+  }
+ }
+}
