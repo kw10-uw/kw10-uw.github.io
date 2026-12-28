@@ -300,7 +300,8 @@
         "label": "Plugs",
         "value": "Types C, F and L, 230 V"
        }
-      ]
+      ],
+      "flag_vertical": true
      },
      "art": null,
      "source": "ISTAT (September 2026) · CIA World Factbook, 'Italy' · Jackery plug guide",

@@ -1,0 +1,1781 @@
+{
+ "id": "client-portal-data",
+ "world": "work",
+ "project": null,
+ "title": "Portale klienckie na danych z hurtowni",
+ "subtitle": "Oddziel klientów, podawaj dane szybko, buduj zaufanie",
+ "promise": "Na tej ścieżce poznasz sposoby na to, żeby portal pokazywał każdemu klientowi tylko jego dane, żeby liczby z hurtowni trafiały do aplikacji bez ogromnego rachunku i żeby każdą liczbę i rekomendację dało się prześledzić i wykorzystać.",
+ "rhythm": "One lesson a day: three lessons and a short final, about 20 minutes in all.",
+ "concepts": [
+  {
+   "name": "Modele izolacji tenantów",
+   "intro": 1,
+   "reused": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Autoryzacja na serwerze (IDOR)",
+   "intro": 1,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Sesje, tokeny i dostawcy tożsamości",
+   "intro": 1,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Najmniejsze uprawnienia i RLS",
+   "intro": 1,
+   "reused": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "OLAP a OLTP",
+   "intro": 2,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Rozliczanie mocy hurtowni",
+   "intro": 2,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Warstwa z gotowymi wynikami",
+   "intro": 2,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Cache i świeżość",
+   "intro": 2,
+   "reused": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Zdefiniowane metryki (warstwa semantyczna)",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Rekomendacje oparte na dowodach",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "client-portal-data-1",
+   "n": 1,
+   "title": "Jak portal oddziela dane klientów?",
+   "hook": "Zmieniasz jedną liczbę w adresie i widzisz raport innego klienta. Zdarza się to częściej, niż myślisz.",
+   "explain": "Serwer przy każdym żądaniu sprawdza, kim jesteś i do czego masz prawo, a baza danych pilnuje tej samej zasady jako drugi mur.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Każdy klient widzi tylko swoje dane",
+     "body": "Dziś: zasada, dzięki której jeden klient nie czyta liczb drugiego. Kod na serwerze powinien sprawdzać ją przy każdym żądaniu. Baza może sprawdzić ją jeszcze raz: to opcjonalny drugi mur, który wiele rozwiązań pomija jako zbyt skomplikowany.",
+     "fields": {
+      "hook": "Zmieniasz jedną nazwę w adresie. Czyje przychody widzisz?"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "ink",
+     "art": "laptop",
+     "role": "hook",
+     "title": "Jedna nazwa do podmiany odsłoniła tysiące sklepów",
+     "body": "OWASP opisuje taki atak: platforma pokazuje sklepom wykresy przychodów z adresu /shops/{shopName}/revenue_data.json. Atakujący mógł pobrać listę wszystkich sklepów z innego endpointu, a potem prosty skrypt podmieniał nazwę w adresie. Efekt: dane o sprzedaży tysięcy sklepów.",
+     "fields": {
+      "image_desc": "A browser address bar showing /shops/{shopName}/revenue_data.json with the shop name highlighted and a cursor about to replace it. Behind it, a revenue bar chart.",
+      "caption": "Jedna nazwa w adresie decyduje, czyje to dane"
+     },
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "client-portal-data-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "art": "shield",
+     "title": "Największe ryzyko w sieci w 2021 roku",
+     "body": "W zestawieniu Top 10 z 2021 roku OWASP uznało wadliwą kontrolę dostępu za najpoważniejszą lukę aplikacji webowych. Na liście dotyczącej API błędna autoryzacja na poziomie obiektu jest oceniona jako łatwa do wykorzystania i powszechna.",
+     "fields": {
+      "value": "#1",
+      "unit": "ryzyko w sieci",
+      "context": "Wadliwa kontrola dostępu w OWASP Top 10 z 2021 roku"
+     },
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Zalogowany to jeszcze nie odizolowany",
+     "body": "Logowanie potwierdza, kim ktoś jest. Izolacja to osobne zadanie: na podstawie tenanta ogranicza dane, do których sięga każde żądanie. Tenant to tutaj jedna organizacja klienta.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Po zalogowaniu klient widzi tylko własne dane."
+       },
+       {
+        "label": "Fakt",
+        "value": "Użytkownik może być zalogowany i autoryzowany, a i tak dotrzeć do danych innego tenanta."
+       }
+      ]
+     },
+     "art": null,
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Czy logowanie wystarczy?",
+     "body": "",
+     "fields": {
+      "question": "Klient ma ważną sesję. Czy to powstrzyma go przed czytaniem wykresów innego klienta?",
+      "options": [
+       "Tak, logowanie wystarczy",
+       "Nie, każde żądanie i tak wymaga sprawdzenia tenanta",
+       "Tylko jeśli hasła są haszowane przez Argon2"
+      ],
+      "correct": 1,
+      "explanation": "Logowanie potwierdza, kim jest. Niekoniecznie blokuje dane innego tenanta, więc każde żądanie trzeba ograniczyć do jego własnego."
+     },
+     "art": null,
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "client-portal-data-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Silos czy pula: osobno czy razem",
+     "body": "Wiele systemów łączy oba modele. AWS nazywa to modelem mostu. Jednego lepiej unikać: osobnej tabeli dla każdego klienta w jednej bazie. Trudno ją potem odpytywać, zarządzać nią i ją aktualizować.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Silos: osobna baza dla klienta",
+        "value": "Dane każdego klienta są odizolowane. Kosztuje to jednak więcej niż współdzielenie, bo każdy ma własną bazę."
+       },
+       {
+        "label": "Pula: wspólne tabele z kolumną tenanta",
+        "value": "Zwykle najtaniej. Dane rozdzielają twój kod i identyfikator tenanta."
+       }
+      ]
+     },
+     "art": null,
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "desk",
+     "art": "relay",
+     "title": "Jak tenant podróżuje z każdym żądaniem",
+     "body": "Powiązanie użytkownika z klientem zapisuj przez stałe, unikalne identyfikatory. Ciasteczko niesie identyfikator sesji, który serwer sprawdza. Token może sam nieść informację o tenancie. Tak czy inaczej, przychodzi z każdym żądaniem.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Powiązanie",
+        "text": "Użytkownik przypisany do tenanta, np. przez zaproszenie"
+       },
+       {
+        "label": "Logowanie",
+        "text": "Dostaje ciasteczko sesji albo token"
+       },
+       {
+        "label": "Każde żądanie",
+        "text": "Przeglądarka wysyła ciasteczko albo token w nagłówku"
+       },
+       {
+        "label": "Serwer czyta",
+        "text": "Bierze z niego tenanta albo sprawdza go z uprawnieniami"
+       }
+      ]
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · MDN Web Docs, 'Using HTTP cookies' · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "ink",
+     "art": "shield",
+     "title": "Jak karta do pokoju hotelowego",
+     "body": "Recepcja raz sprawdza, kim jesteś. Potem twoja karta otwiera tylko twój pokój, a każde drzwi sprawdzają ją za każdym razem. Portal potrzebuje tego samego: jednego logowania, a potem sprawdzania przy każdym żądaniu.",
+     "fields": {
+      "familiar": "Karta hotelowa",
+      "concept": "Sprawdzanie tenanta przy każdym żądaniu",
+      "pairs": [
+       {
+        "familiar": "Recepcja sprawdza dowód",
+        "real": "Logowanie"
+       },
+       {
+        "familiar": "Karta zakodowana na pokój",
+        "real": "Tenant powiązany z sesją"
+       },
+       {
+        "familiar": "Każde drzwi sprawdzają kartę",
+        "real": "Serwer sprawdza każde żądanie"
+       }
+      ],
+      "where_it_breaks": "Drzwi w hotelu same sprawdzają karty. Portal robi to tylko tam, gdzie to ustawisz."
+     },
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "art": "speech",
+     "title": "Używasz ciasteczka sesji? Ustaw trzy flagi",
+     "body": "HttpOnly: JavaScript go nie odczyta, co pomaga przy XSS. Secure: wysyłane tylko przez HTTPS. SameSite=Strict: wysyłane tylko z żądaniami z twojej strony. I przy każdym logowaniu wydawaj nowe ciasteczko sesji.",
+     "fields": {
+      "image_desc": "A Set-Cookie response header, e.g. Set-Cookie: id=a3fWa; Secure; HttpOnly; SameSite=Strict, with the three attributes highlighted.",
+      "caption": "Trzy flagi w jednym nagłówku Set-Cookie"
+     },
+     "source": "MDN Web Docs, 'Using HTTP cookies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Znajdź błąd w tej obsłudze",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "GET /api/charts?client_id=42. Kod sprawdza, czy sesja jest ważna, a potem wykonuje SELECT ... WHERE client_id = client_id z adresu. Gdzie jest błąd?",
+      "options": [
+       "Używa GET",
+       "Ufa client_id wysłanemu przez przeglądarkę",
+       "Adres jest za długi",
+       "Używa SQL"
+      ],
+      "correct": 1,
+      "reveal": "Ufa client_id z przeglądarki. Zmień 42 na 43, a ważna sesja odczyta wykresy innego klienta. Bierz tenanta z sesji lub tokenu i sprawdzaj dostęp przy każdym żądaniu. Losowe identyfikatory pomagają, ale nie zastąpią sprawdzenia."
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Własne hasła czy zewnętrzny dostawca?",
+     "body": "Microsoft nazywa prowadzenie własnego systemu tożsamości antywzorcem. Haszowanie i solenie często nie wystarcza. Dwa zastrzeżenia: przygotuj się na awarię dostawcy, a dane o uprawnieniach mogą nadal być w twojej aplikacji.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Hasła we własnym zakresie",
+        "value": "Przechowujesz hasze, obsługujesz MFA, ograniczasz próby logowania, wykrywasz ataki siłowe i prowadzisz dzienniki."
+       },
+       {
+        "label": "Zewnętrzny dostawca tożsamości",
+        "value": "Infrastrukturą i obsługą zajmuje się dostawca. MFA i dostęp warunkowy w zestawie. Zwykle obsługuje aktualne standardy tożsamości."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "ink",
+     "art": "shield",
+     "title": "Sprawdzenie przy każdym żądaniu",
+     "body": "Umieść je w jednym wspólnym miejscu, na przykład w middleware Django, a nie osobno w każdej ścieżce. OWASP ostrzega, że poprawne sprawdzanie uprawnień przy samej tylko większości żądań nie wystarcza.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Odczytaj tenanta",
+        "text": "Weź go z sesji albo tokenu"
+       },
+       {
+        "label": "Pobierz rekord",
+        "text": "Weź rekord, o który pyta żądanie"
+       },
+       {
+        "label": "Sprawdź dostęp",
+        "text": "Czy ten użytkownik może to z nim zrobić?"
+       },
+       {
+        "label": "Domyślnie odmów",
+        "text": "Co nie jest wyraźnie dozwolone, jest odrzucane"
+       }
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Wystarczy jedno pominięte sprawdzenie",
+     "body": "OWASP przypomina, że atakujący potrzebuje tylko jednego wejścia. Jeśli tenanta sprawdza 49 z twoich 50 endpointów, wyciek jest w pięćdziesiątym. Dlatego sprawdzenie powinno być w jednym wspólnym miejscu.",
+     "fields": {
+      "value": "1",
+      "unit": "pominięte sprawdzenie",
+      "context": "może narazić poufność zasobu"
+     },
+     "art": null,
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "desk",
+     "art": "gears",
+     "title": "Drugi mur: row-level security w PostgreSQL",
+     "body": "Włączasz je dla konkretnej tabeli i dodajesz politykę. Polityka działa na każdym wierszu, zanim zadziałają warunki zapytania. Brak polityki to brak wierszy: domyślna odmowa. Haczyk: każde zapytanie musi nieść użytkownika i tenanta.",
+     "fields": {
+      "image_desc": "The two SQL lines from the PostgreSQL docs: ALTER TABLE accounts ENABLE ROW LEVEL SECURITY; and CREATE POLICY account_managers ON accounts TO managers USING (manager = current_user);",
+      "caption": "Dwie instrukcje z dokumentacji PostgreSQL"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Kto przechodzi obok drugiego muru",
+     "body": "Łącz więc portal przez konto, które ma tylko potrzebne uprawnienia, a nie przez właściciela tabeli. Po uruchomieniu regularnie sprawdzaj, czy uprawnień nie przybyło.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Superużytkownicy i role z BYPASSRLS",
+        "value": "Zawsze omijają zabezpieczenia wierszy"
+       },
+       {
+        "label": "Właściciel tabeli",
+        "value": "Zwykle je omija, chyba że ustawiono FORCE ROW LEVEL SECURITY"
+       },
+       {
+        "label": "Osobna rola aplikacji bez własności",
+        "value": "Każdy wiersz musi przejść przez politykę"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zapytanie, które zapomniało o filtrze",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Portal łączy się z PostgreSQL jako właściciel tabeli z wykresami. Włączasz RLS z polityką tenanta. Jedno zapytanie zapomina o filtrze WHERE. Co widzi klient A?",
+      "options": [
+       "Tylko wiersze klienta A",
+       "Żadnych wierszy",
+       "Wiersze wszystkich klientów",
+       "Błąd"
+      ],
+      "correct": 2,
+      "reveal": "Wiersze wszystkich klientów. Właściciel tabeli zwykle omija zabezpieczenia wierszy, więc polityka w ogóle nie działa. Rozwiązanie: łącz się rolą, która nie jest właścicielem, superużytkownikiem ani nie ma BYPASSRLS. Samo FORCE ROW LEVEL SECURITY nie zatrzyma superużytkowników.",
+      "recall_of": "client-portal-data-1-14"
+     },
+     "art": null,
+     "source": "PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Sprawdź to w tym tygodniu w swoim panelu",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Ustal, skąd każdy ekran panelu bierze klienta, i udowodnij, że jeden klient nie odczyta danych drugiego.",
+      "materials": [
+       "Lista ekranów panelu",
+       "Dwa testowe konta klientów"
+      ],
+      "steps": [
+       "Wypisz wszystkie ekrany i zapytania, które uruchamiają.",
+       "Przy każdym zanotuj, skąd pochodzi identyfikator klienta: z sesji lub tokenu czy z adresu lub treści żądania. Jeśli z adresu lub treści, sprawdź, czy serwer weryfikuje go z uprawnieniami użytkownika.",
+       "Zaloguj się jako testowy klient A i zmień w żądaniu identyfikator na klienta B.",
+       "Zrób z tego automatyczny test, który nie przechodzi, gdy odczyt cudzych danych się uda. Dopóki nie przechodzi, blokuj wdrożenia."
+      ],
+      "check_in": "Tenant z sesji lub tokenu, albo zawsze sprawdzany z uprawnieniami?"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-1-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "shield",
+     "title": "Już wiesz, jak portale oddzielają klientów",
+     "body": "Dwa mury poza zasięgiem przeglądarki: serwer sprawdza każde żądanie. Przy włączonym row-level security i roli aplikacji, która nie jest właścicielem, superużytkownikiem ani nie ma BYPASSRLS, baza sprawdza każdy wiersz.",
+     "fields": {
+      "chain": [
+       "Logowanie to nie izolacja",
+       "Każdego użytkownika przypisuje się do tenanta na początku",
+       "Tenant pochodzi z sesji lub tokenu albo jest sprawdzany z uprawnieniami przy każdym żądaniu",
+       "Serwer sprawdza każde żądanie i domyślnie odmawia",
+       "Drugi mur to row-level security, z rolą aplikacji, która nie jest właścicielem, superużytkownikiem ani nie ma BYPASSRLS"
+      ]
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-1-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Dalej: szybkie i tanie dane z hurtowni",
+     "body": "Klienci są oddzieleni. W następnej lekcji: jak szybko przenieść ich liczby z hurtowni do portalu bez ogromnego rachunku.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "client-portal-data-2",
+   "n": 2,
+   "title": "Jak szybko i tanio podać aplikacji dane z hurtowni?",
+   "hook": "Hurtownia potrafi przejrzeć miliardy wierszy, a jednak dashboard, który pyta ją przy każdym kliknięciu, bywa wolny i drogi.",
+   "explain": "Hurtownia robi ciężkie obliczenia wcześniej, a aplikacji odpowiada mała warstwa z gotowymi wynikami i cache.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Szybkie i tanie dane z hurtowni",
+     "body": "Dziś: gdzie robić ciężkie obliczenia, co zamiast tego powinna czytać aplikacja i jak oszacować rachunek dla własnego panelu.",
+     "fields": {
+      "hook": "Zbudowana dla petabajtów. Dlaczego więc każde kliknięcie może kosztować?"
+     },
+     "source": "Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP)",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "art": "relay",
+     "title": "Pamiętasz, jak podróżuje tenant? Liczy się każda podróż",
+     "body": "Każde wyświetlenie strony wysyła żądania do serwera. Dzisiejsze pytanie: do czego każde z nich powinno sięgać?",
+     "fields": {
+      "from": "Lekcja 1 · Jak podróżuje tenant",
+      "then": "Tenant pochodzi z sesji lub tokenu albo jest sprawdzany z uprawnieniami przy każdym żądaniu",
+      "now": "Jeśli każde żądanie uruchamia też zapytanie do hurtowni, każde może ją obudzić. Automatyczne wznawianie jest domyślnie włączone."
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "ink",
+     "art": "clock",
+     "role": "hook",
+     "title": "Minuta minimum za każde obudzenie",
+     "body": "Zapytanie, które budzi hurtownię, kosztuje pełną minutę, nawet jeśli trwa kilka sekund. Potem opłata biegnie co sekundę aż do automatycznego uśpienia. Snowflake radzi ustawić je nisko, na przykład na 5 lub 10 minut albo mniej. Uśpiona nie zużywa kredytów.",
+     "fields": {
+      "value": "60",
+      "unit": "sekund",
+      "context": "płacisz za każde uruchomienie lub wznowienie hurtowni"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "client-portal-data-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Stworzona do analiz, nie do kliknięć",
+     "body": "Portal jest pośrodku: dużo czyta, ale każda strona chce kilku liczb dla jednego klienta, i to od razu. Microsoft zauważa, że większość systemów nie jest czysto OLTP. W Snowflake „warehouse” to moc obliczeniowa, która wykonuje zapytania i kosztuje, gdy działa.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Analityczne (OLAP), jak twoja hurtownia danych",
+        "value": "Dużo odczytów, mało zapisów. Podsumowania z wielkich zbiorów. Odświeżane rzadziej, dobre do decyzji strategicznych."
+       },
+       {
+        "label": "Transakcyjne (OLTP), jak baza aplikacji",
+        "value": "Dużo zapisów, umiarkowanie odczytów. Zapisują zdarzenia na bieżąco i od razu udostępniają je aplikacjom."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP) · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Do czego służy hurtownia?",
+     "body": "",
+     "fields": {
+      "question": "Do którego zadania zoptymalizowana jest hurtownia danych?",
+      "options": [
+       "Do wielu małych zapisów, gdy użytkownicy klikają",
+       "Do dużych odczytów i podsumowań z mnóstwa danych",
+       "Do przechowywania sesji użytkowników"
+      ],
+      "correct": 1,
+      "explanation": "Magazyny analityczne (OLAP) są zoptymalizowane pod duże odczyty i nieliczne zapisy, szczególnie podsumowania z wielkich zbiorów. Zapisywanie kliknięć na bieżąco to zadanie OLTP."
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "client-portal-data-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "gears",
+     "title": "Cykl rozliczeń hurtowni",
+     "body": "Automatyczne uśpienie to kompromis. Krótsze jest tańsze: Snowflake radzi 5 lub 10 minut albo mniej. Dłuższe zachowuje cache tabel i unika wolnych pierwszych zapytań: na to Snowflake zaleca co najmniej 10 minut. Dopasuj je do swojego obciążenia.",
+     "fields": {
+      "is_cycle": true,
+      "steps": [
+       {
+        "label": "Rozmiar",
+        "text": "X-Small (Gen1): 1 kredyt na godzinę, każdy rozmiar to dwa razy więcej"
+       },
+       {
+        "label": "Wznowienie",
+        "text": "Budzi ją dowolne zapytanie, minimum 1 minuta"
+       },
+       {
+        "label": "Praca",
+        "text": "Opłata co sekundę aż do uśpienia"
+       },
+       {
+        "label": "Uśpienie",
+        "text": "Bez kredytów, ale znika cache danych"
+       }
+      ]
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Ten sam panel: 220 kredytów albo 3,5–8",
+     "body": "Założenia: X-Small, 1 kredyt na godzinę. A: działa 10 godzin przez 22 dni robocze. B: 6-minutowe zadanie przez 30 nocy plus 1–10 minut do uśpienia, a aplikacja czyta własną bazę, nie Snowflake. Nie liczymy magazynu danych ani kosztu tej bazy.",
+     "fields": {
+      "mode": "size_bars",
+      "rows": [
+       {
+        "label": "A: zapytanie do hurtowni przy każdym wyświetleniu",
+        "value": "220 kredytów miesięcznie"
+       },
+       {
+        "label": "B: nocne podsumowanie skopiowane do bazy aplikacji",
+        "value": "Od 3,5 do 8 kredytów miesięcznie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "desk",
+     "art": "oven",
+     "title": "Jak piekarnia, która piecze przed otwarciem",
+     "body": "Policz wcześniej to, czego potrzebuje każdy ekran, żeby nic nie liczyć przy żądaniu. To ogólny wzorzec Materialized View według Microsoftu: gotowa kopia, która może leżeć w innym miejscu, na przykład w bazie aplikacji. Nie chodzi o materialized view w Snowflake.",
+     "fields": {
+      "familiar": "Piekarnia, która piecze przed otwarciem",
+      "concept": "Tabela z gotowymi wynikami",
+      "pairs": [
+       {
+        "familiar": "Piec w nocy",
+        "real": "Zaplanowane odświeżenie w hurtowni"
+       },
+       {
+        "familiar": "Półka gotowych bochenków",
+        "real": "Tabela z gotowymi wynikami"
+       },
+       {
+        "familiar": "Bochenek przez ladę",
+        "real": "Szybki odczyt aplikacji"
+       }
+      ],
+      "where_it_breaks": "Czerstwy chleb widać od razu. Nieudane odświeżenie po cichu podaje stare liczby."
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "fridge",
+     "title": "Przed tabelą krótki cache",
+     "body": "Microsoft nazywa to cache-aside, a w przykładzie dane wygasają po pięciu minutach. Za krótko i ciągle sięgasz do magazynu. Za długo i dane się starzeją. Dobre dla danych, które często się czyta, rzadko zmienia i które mogą być trochę nieaktualne.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Sprawdź",
+        "text": "Poszukaj w cache"
+       },
+       {
+        "label": "Brak",
+        "text": "Nie ma? Przeczytaj gotową tabelę"
+       },
+       {
+        "label": "Zapisz",
+        "text": "Dodaj z czasem ważności, np. 5 minut"
+       },
+       {
+        "label": "Zwróć",
+        "text": "Odeślij wynik do aplikacji"
+       }
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "art": "clock",
+     "title": "Jak świeże dane wystarczą?",
+     "body": "Najpierw ustal, jak stare dane może pokazywać każdy ekran. Zbuduj nową wersję i dopiero podmień, żeby czytający mieli zawsze ostatnią kompletną. Ustaw alert, gdy widok jest starszy, niż dopuszczasz.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Odświeżanie według planu, np. co noc",
+        "value": "Zmiany widać dopiero po następnym odświeżeniu."
+       },
+       {
+        "label": "Odświeżanie po zdarzeniu",
+        "value": "Aktualizuje, gdy zmienią się dane źródłowe. Jeśli zmieniają się szybko, może mocno obciążać i kosztować."
+       }
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Czy klient B dostanie wynik A z cache?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wykres klienta A uruchomił SELECT ... WHERE client_id = 'A'. Klient B otwiera ten sam wykres: ten sam SQL, ale client_id = 'B'. Czy B skorzysta z zapisanego wyniku A?",
+      "options": [
+       "Tak, to ten sam wykres",
+       "Nie",
+       "Tylko w większej hurtowni"
+      ],
+      "correct": 1,
+      "reveal": "Nie. Potrzebne są między innymi identyczne zapytanie i niezmienione dane w tabeli. Nawet wtedy nie ma gwarancji. Wyniki wygasają 24 godziny po ostatnim użyciu (najwyżej po 31 dniach). Zapytanie każdego klienta jest inne, więc nie licz, że ten cache obniży rachunek."
+     },
+     "source": "Snowflake Documentation: Using persisted query results, Working with materialized views, Hybrid tables, Hybrid tables limitations",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "ink",
+     "art": "race",
+     "title": "Domyślny poziom współbieżności: 8",
+     "body": "To ustawienie domyślne, a nie sztywny limit: prawdziwa liczba zależy od wielkości i złożoności zapytań. Gdy brakuje zasobów, hurtownia z jednym klastrem ustawia zapytania w kolejce. W trybie Auto-scale z wieloma klastrami uruchamia kolejne, a każdy zużywa kredyty.",
+     "fields": {
+      "value": "8",
+      "unit": "domyślny poziom współbieżności",
+      "context": "ustawienie domyślne hurtowni; naprawdę zależy od zapytań"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Poniedziałkowa kolejka",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Poniedziałek, 9:00. 40 klientów otwiera portal, a każdy dashboard wysyła 6 zapytań do jednej hurtowni X-Small. Strony wiszą w kolejce. Zespół zwiększa ją do Large, 8 kredytów na godzinę. Gdzie jest błąd?",
+      "options": [
+       "X-Small nigdy nie uciągnie dashboardu",
+       "Zmiana rozmiaru nie służy do współbieżności",
+       "Trzeba wyłączyć automatyczne uśpienie"
+      ],
+      "correct": 1,
+      "reveal": "Według Snowflake zmiana rozmiaru nie jest rozwiązaniem na współbieżność. Przy kolejkach wskazuje więcej hurtowni albo hurtownię wieloklastrową, a każdy działający klaster kosztuje. Głębsze rozwiązanie: 240 zapytań obsłuż z tabeli podsumowań w bazie aplikacji."
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "art": "gears",
+     "title": "Tabele hybrydowe: szybki odczyt, ale wciąż hurtownia",
+     "body": "Magazyn wierszowy z indeksami, z małym opóźnieniem i dużą współbieżnością, np. do podawania gotowych podsumowań w interfejsie. Ale odczyt to zapytanie, więc wymaga działającej hurtowni. Wady: więcej miejsca, brak cache wyników, 2 TB na bazę.",
+     "fields": {
+      "image_desc": "A block of horizontal rows with an index tab on the side, labelled 'hybrid table: row store + indexes', inside a box labelled 'Snowflake', next to a small API/UI box reading from it through a running warehouse. No speed figures.",
+      "caption": "Magazyn wierszowy do szybkich odczytów"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL) · Snowflake Documentation: Using persisted query results, Working with materialized views, Hybrid tables, Hybrid tables limitations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "desk",
+     "art": "shield",
+     "title": "Pamiętasz drugi mur? Kopie też go potrzebują",
+     "body": "Microsoft: zapisywanie wrażliwych danych w cache może być niewłaściwe, szczególnie we wspólnym. Lepiej pobierać je z głównego źródła. Jeśli już, zapisuj tylko to, co bezpieczne, z oznaczeniem tenanta. Serwer i tak sprawdza każde żądanie.",
+     "fields": {
+      "from": "Lekcja 1 · Drugi mur",
+      "then": "Przy włączonym row-level security i roli aplikacji, która nie jest właścicielem, superużytkownikiem ani nie ma BYPASSRLS, baza sprawdza każdy wiersz.",
+      "now": "Tabele podsumowań to kopie danych klientów. Ich magazyn wymaga takiej samej albo ściślejszej kontroli dostępu, a odświeżanie musi pomijać wiersze spoza zakresu."
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Zbudować czy kupić gotową analitykę?",
+     "body": "To punkty do rozważenia, nie wyrok: opierają się na dokumentacji jednego produktu. Zanim zdecydujesz, porównaj inne narzędzia i sprawdź, co pasuje do twojego hostingu.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Własne rozwiązanie",
+        "value": "Budujesz i utrzymujesz tabele podsumowań, zadania odświeżania i cache."
+       },
+       {
+        "label": "Gotowe, np. Power BI osadzone dla klientów",
+        "value": "Własne logowanie, klienci nie potrzebują licencji Power BI. Produkcja wymaga wykupionej pojemności. Bez wizualizacji w R i Pythonie."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn: Power BI embedded analytics overview",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Które konto czyta?",
+     "body": "",
+     "fields": {
+      "question": "Portal tylko czyta gotowe tabele. Którego konta powinien używać?",
+      "options": [
+       "Konta, które jest właścicielem tabel",
+       "Osobnej roli bez własności, która czyta tylko to, co potrzebne",
+       "Roli administratora, żeby odczyt zawsze się udał"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja 1: łącz portal przez konto, które ma tylko potrzebne uprawnienia, a nie przez właściciela tabeli. Tutaj to znaczy: tylko odczyt.",
+      "recall_of": "client-portal-data-1-14"
+     },
+     "art": null,
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-2-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Sprawdź to w tym tygodniu w swoim panelu",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Oszacuj miesięczne kredyty na dwa sposoby: zapytanie przy każdym wyświetleniu albo nocne podsumowanie w bazie aplikacji. Zapisz też, jak stare dane może pokazywać każdy ekran.",
+      "materials": [
+       "Rozmiar hurtowni, liczba klastrów i ustawienie uśpienia",
+       "Historia zapytań z ostatniego tygodnia",
+       "Lista ekranów panelu"
+      ],
+      "steps": [
+       "Policz dzienne wyświetlenia i godziny, na które się rozkładają.",
+       "Sprawdź rozmiar hurtowni, kredyty na godzinę, liczbę klastrów i minuty do uśpienia.",
+       "Opcja A: godziny działania × kredyty na godzinę × działające klastry × dni robocze.",
+       "Opcja B: (minuty nocnego zapytania + minuty do uśpienia) ÷ 60 × kredyty na godzinę × 30. Tylko gdy aplikacja czyta z własnej bazy.",
+       "Przy każdym ekranie zapisz, jak stare mogą być dane: minuty, godziny czy dzień."
+      ],
+      "check_in": "A kontra B: ile kredytów miesięcznie?"
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-2-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "oven",
+     "title": "Już wiesz, jak szybko i tanio podawać dane",
+     "body": "Hurtownia robi ciężkie obliczenia według planu. Aplikacja czyta z własnej bazy gotową tabelę ograniczoną do tenanta. Cache krótko i tylko to, co bezpieczne, z oznaczeniem tenanta. Hurtownia danych to nie baza aplikacji.",
+     "fields": {
+      "chain": [
+       "Hurtownia Snowflake kosztuje, gdy działa: co najmniej minuta za wznowienie, potem aż do uśpienia",
+       "Każde zapytanie w Snowflake, nawet do tabeli podsumowań lub hybrydowej, wymaga hurtowni i może ją obudzić",
+       "Hurtownie są stworzone do dużych odczytów analitycznych, a domyślny poziom współbieżności w Snowflake to 8",
+       "Licz więc wcześniej, według planu, i kopiuj podsumowanie do bazy aplikacji",
+       "Cache krótko i tylko bezpieczne dane, z oznaczeniem tenanta, a każda kopia ma taką samą lub ściślejszą kontrolę dostępu"
+      ]
+     },
+     "source": "Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · Microsoft Azure Architecture Center: Online Transaction Processing (OLTP) and Online Analytical Processing (OLAP) · Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL) · Snowflake Documentation: Using persisted query results, Working with materialized views, Hybrid tables, Hybrid tables limitations",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-2-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Dalej: kiedy dashboardowi można zaufać?",
+     "body": "Liczby klientów docierają już szybko i tanio. W następnej lekcji: co zrobić, żeby klienci im ufali i na ich podstawie działali.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "client-portal-data-3",
+   "n": 3,
+   "title": "Kiedy dashboardowi klienta można zaufać i działać?",
+   "hook": "Wykres, którego nikt nie umie wyjaśnić, to wykres, na podstawie którego nikt nie działa.",
+   "explain": "Każda liczba prowadzi do jednej zdefiniowanej metryki ze źródłem i czasem odświeżenia, a każda rekomendacja do dowodów i decyzji.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Dashboardy, którym klienci ufają",
+     "body": "Dziś: zdefiniuj każdą liczbę raz, pokaż, skąd pochodzi i jak jest świeża, a każdą rekomendację połącz z dowodami i decyzją, o którą prosi.",
+     "fields": {
+      "hook": "Pytanie na dziś: czy klient wie, co oznacza każda liczba?"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "ink",
+     "role": "hook",
+     "title": "Dwa kafelki, dwie odpowiedzi, to samo pytanie",
+     "body": "Przykład: przegląd pokazuje 1240 aktywnych klientów, a strona marketingu 1310. Oba zapytania zadziałały poprawnie. Po prostu inaczej definiują „aktywny”. W którą liczbę uwierzy klient? Wartości, które sobie przeczą, nie są spójne.",
+     "fields": {
+      "image_desc": "One client's portal with two metric tiles, both labelled 'Active customers': 1,240 on the Overview tab and 1,310 on the Marketing tab. A small 'illustrative' tag in the corner.",
+      "caption": "Ta sama etykieta, dwie różne liczby"
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "client-portal-data-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dokładne to nie to samo co przydatne",
+     "body": "Brytyjskie rządowe zasady jakości danych traktują jakość jako przydatność do celu, a dokładność jako jeden z jej wymiarów. Mówią też: podawaj jasne definicje i nie zakładaj, że użytkownicy dużo wiedzą o jakości danych.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Jeśli liczby są dokładne, dane są wystarczająco dobre."
+       },
+       {
+        "label": "Fakt",
+        "value": "Jakość to przydatność do celu: dane dokładne, ale też spójne i dość aktualne do danego użycia."
+       }
+      ]
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Który wymiar zawiódł?",
+     "body": "",
+     "fields": {
+      "question": "Dwa kafelki „aktywni klienci” pokazują 1240 i 1310. Który wymiar pasuje najlepiej?",
+      "options": [
+       "Aktualność",
+       "Spójność",
+       "Poprawność formatu"
+      ],
+      "correct": 1,
+      "explanation": "Spójność: dwa kafelki z tą samą etykietą pokazują sprzeczne wartości. Pomoże jedna jasna definicja. Poprawność formatu dotyczy zakresu i zapisu, a aktualność opóźnienia."
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "client-portal-data-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "desk",
+     "title": "Zacznij od decyzji klienta",
+     "body": "Dashboard to przegląd, jedno miejsce do śledzenia bieżącego stanu. Po resztę klient może zejść do raportów, więc dodawaj szczegół tylko wtedy, gdy trzeba go śledzić.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Zapytaj",
+        "text": "Które metryki pomagają temu klientowi zdecydować?"
+       },
+       {
+        "label": "Lewy górny róg",
+        "text": "Tam najważniejsza liczba"
+       },
+       {
+        "label": "Wyróżnij",
+        "text": "Duża na karcie, z kontekstem"
+       },
+       {
+        "label": "Przytnij",
+        "text": "Zostaw tylko to, co niezbędne, na jednym ekranie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "ink",
+     "art": "scroll",
+     "title": "Jak jeden wzorcowy przepis dla wszystkich lokali",
+     "body": "Warstwa semantyczna trzyma definicję każdej metryki w jednym miejscu. Narzędzia i aplikacje pytają ją o liczbę. Według dbt zmieniona definicja odświeża się wszędzie, gdzie jest używana.",
+     "fields": {
+      "familiar": "Jeden wzorcowy przepis dla sieci restauracji",
+      "concept": "Jedna centralna definicja metryki (warstwa semantyczna)",
+      "pairs": [
+       {
+        "familiar": "Karta z przepisem",
+        "real": "Jedna definicja metryki"
+       },
+       {
+        "familiar": "Kuchnia każdego lokalu",
+        "real": "Każdy dashboard lub aplikacja"
+       },
+       {
+        "familiar": "Zmieniasz kartę raz",
+        "real": "Zmiana dociera na każdy ekran"
+       }
+      ],
+      "where_it_breaks": "Kucharze improwizują. Warstwa sama pisze SQL, ale tylko dla ekranów, które z niej korzystają."
+     },
+     "source": "dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Definiować raz czy w każdym narzędziu?",
+     "body": "Uczciwie: argumenty za centralną warstwą pochodzą z dokumentacji samego dbt, a jego Semantic Layer wymaga konta dbt Starter lub Enterprise. Zapytaj: w ilu miejscach pokażesz tę liczbę?",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Centralna warstwa semantyczna (np. dbt)",
+        "value": "Definicja raz, w warstwie modelowania. Ta sama w każdym narzędziu. Zmiana odświeża się wszędzie."
+       },
+       {
+        "label": "W każdym narzędziu osobno",
+        "value": "Alternatywa wymieniona przez dbt: definicje w warstwie BI. Nasze źródła nie podają argumentów za nią."
+       }
+      ]
+     },
+     "art": null,
+     "source": "dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "desk",
+     "art": "clock",
+     "title": "Pamiętasz plan odświeżania? Pokaż go",
+     "body": "Brytyjskie zasady jakości danych: dane są aktualne, jeśli opóźnienie między zebraniem a udostępnieniem pasuje do zamierzonego użycia. Proponujemy pokazywać na ekranie, kiedy ostatnio je odświeżono, żeby klienci mogli to ocenić.",
+     "fields": {
+      "from": "Lekcja 2 · Jak świeże dane wystarczą?",
+      "then": "Najpierw decyzja, jak stare dane może pokazywać każdy ekran, a potem sposób odświeżania, np. co noc.",
+      "now": "Proponujemy etykietę świeżości: „Aktualizacja co noc, ostatnia o 02:00”. Klient nie zna twojego planu, dopóki go nie pokażesz."
+     },
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "ink",
+     "title": "Budowa liczby, której można ufać",
+     "body": "To nasza propozycja etykiet, oparta na brytyjskiej radzie, by podawać jasne definicje i informacje o jakości. Dwie pochodzą od Microsoftu: najwyżej 3–4 cyfry („3,4 miliona”, a nie „3 400 000”) i spójne okresy.",
+     "fields": {
+      "base_diagram": "metric-card",
+      "labels": [
+       {
+        "text": "Wartość, najwyżej 3–4 cyfry",
+        "points_to": "wielka liczba"
+       },
+       {
+        "text": "Definicja w jednym zdaniu",
+        "points_to": "link pod tytułem"
+       },
+       {
+        "text": "Źródło",
+        "points_to": "wiersz ze źródłem"
+       },
+       {
+        "text": "Aktualizacja: czas ostatniego odświeżenia",
+        "points_to": "czas w stopce"
+       },
+       {
+        "text": "Jasny, spójny okres",
+        "points_to": "etykieta okresu"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview') · UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Gdy wykres nie ma jeszcze danych",
+     "body": "Pierwszego dnia nowy klient widzi pusty wykres. Dobry pusty stan mówi, dlaczego jest pusto i kiedy pojawią się dane albo co zrobić dalej. Jeśli to błąd, podaj więcej szczegółów, żeby dało się go naprawić.",
+     "fields": {
+      "image_desc": "Two tiles side by side. Left: a blank chart reading only 'No data'. Right: an empty state titled 'Your first results are on the way', body 'They arrive after tonight's refresh.' Wording illustrative.",
+      "caption": "„Brak danych” czy „Pierwsze wyniki po dzisiejszym nocnym odświeżeniu”"
+     },
+     "art": null,
+     "source": "IBM Carbon Design System, 'Empty states' pattern",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "gears",
+     "title": "Zmienia się jedna definicja",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Metryki są w centralnej warstwie semantycznej. Zespół zmienia „aktywnego klienta” z 30 dni na 90. Trzy ekrany portalu czytają go z tej warstwy. Ile z nich trzeba edytować?",
+      "options": [
+       "Trzy, każdy osobno",
+       "Jeden, najczęściej używany",
+       "Żadnego: zmiana dociera do wszystkich trzech"
+      ],
+      "correct": 2,
+      "reveal": "Żadnego, gdy zmiana jest już wdrożona. Zmieniona definicja odświeża się wszędzie. Ale klienci mogą zobaczyć skok liczby, więc uprzedź ich: brytyjskie zasady każą z wyprzedzeniem informować o zmianach, które mogą wpłynąć na jakość."
+     },
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "desk",
+     "art": "handshake",
+     "title": "Od analizy do opublikowanej rekomendacji",
+     "body": "Wzór pożyczony z brytyjskich rządowych wytycznych do analiz (AQuA Book), a nie zasada pisana dla portali. Zatwierdzanie powinno iść według procedur twojej organizacji i być proporcjonalne do analizy.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Analityk",
+        "text": "Robi analizę, na której opiera się porada"
+       },
+       {
+        "label": "Zapisy",
+        "text": "Notuje założenia i podjęte decyzje"
+       },
+       {
+        "label": "Kontroler",
+        "text": "Sprawdza pracę i opisuje jej stan"
+       },
+       {
+        "label": "Zatwierdzający",
+        "text": "Zatwierdza tylko to, co spełnia standard"
+       }
+      ]
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "ink",
+     "art": "speech",
+     "title": "Karta rekomendacji, przykład",
+     "body": "Przykład. W lewym górnym rogu nagłówek. Pod nim wykres z dowodem z tego samego okresu, jedno zapisane założenie, decyzja, o którą prosisz, i osoba, która to sprawdziła. Z brytyjskich wytycznych rządowych: mów otwarcie o ograniczeniach.",
+     "fields": {
+      "image_desc": "A card at the top left of a client view. Headline: 'Move 20% of paid-social budget to email'. Small evidence chart: 'Email vs paid social, 1-31 October'. Assumption: 'Assumes email list size stays flat'. Decision: 'Approve the shift for November?'. Footer: 'Reviewed by: lead analyst, 4 Nov'. All content illustrative.",
+      "caption": "Nagłówek, dowód, założenie, decyzja, sprawdzający"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "laptop",
+     "title": "Błąd na karcie",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Jest maj. Karta mówi: „E-mail wypadł w zeszłym miesiącu lepiej niż płatne social media”. Pod spodem: wykres z dowodem przefiltrowany na marzec, jedno założenie i „Sprawdzenie: główny analityk”. Co jest nie tak?",
+      "options": [
+       "Podaje, kto sprawdził",
+       "Nagłówek i wykres dotyczą różnych miesięcy",
+       "Zapisuje założenie"
+      ],
+      "correct": 1,
+      "reveal": "„Zeszły miesiąc” to teraz kwiecień, a wykres pokazuje marzec. Microsoft radzi: nie zestawiaj zeszłego miesiąca z wykresem przefiltrowanym na konkretny miesiąc. Okresy mają być wyraźne i spójne: napisz „marzec”."
+     },
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Promowane czy certyfikowane: pokaż, kto sprawdził",
+     "body": "Przykład jednego produktu (Microsoft Power BI). O certyfikację może poprosić każdy, ale nadać ją mogą tylko osoby wskazane przez administratora. Portal może pokazać klientom podobną różnicę: „gotowe, jeszcze niesprawdzone” i „sprawdzone”.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Promowane",
+        "value": "Autorzy uważają, że można to udostępnić."
+       },
+       {
+        "label": "Certyfikowane",
+        "value": "Uprawniona osoba potwierdziła, że spełnia standardy jakości."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "client-portal-data-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "desk",
+     "art": "shield",
+     "title": "Pamiętasz sprawdzenie na serwerze? Publikacja to też akcja",
+     "body": "W pożyczonym modelu AQuA zatwierdza się tylko to, co spełnia standard. W Power BI certyfikować mogą tylko osoby wskazane przez administratora. Wróć do sprawdzenia z lekcji 1: to serwer decyduje, kto może publikować.",
+     "fields": {
+      "from": "Lekcja 1 · Sprawdzenie przy każdym żądaniu",
+      "then": "Serwer pytał przy każdym żądaniu: czy ten użytkownik może to zrobić z tym rekordem? Co nie było wyraźnie dozwolone, było odrzucane.",
+      "now": "„Opublikuj rekomendację” to też akcja. Zgodnie z lekcją 1: pozwalaj na nią tylko wskazanym osobom i za każdym razem sprawdzaj to na serwerze."
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview')",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "client-portal-data-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "clock",
+     "role": "recall",
+     "title": "Gdy odświeżenie się nie uda",
+     "body": "",
+     "fields": {
+      "question": "Nocne odświeżenie się nie udało. Wciąż działa ostatnia kompletna tabela, bez etykiety świeżości. Co widzą klienci?",
+      "options": [
+       "Komunikat o błędzie",
+       "Wczorajsze liczby, które wyglądają na aktualne",
+       "Puste wykresy"
+      ],
+      "correct": 1,
+      "explanation": "Lekcja 2: nieudane odświeżenie po cichu podaje stare liczby, które wyglądają na aktualne. Proponowana etykieta „Aktualizacja” mówi klientom, że nie są świeże.",
+      "recall_of": "client-portal-data-2-07"
+     },
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework'",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-3-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Sprawdź to w tym tygodniu w swoim portalu",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Spraw, żeby każdą liczbę w panelu dało się prześledzić, a jedną rekomendację wykorzystać.",
+      "materials": [
+       "Lista ekranów panelu",
+       "Plan odświeżania z lekcji 2",
+       "Jedna prawdziwa rekomendacja dla klienta"
+      ],
+      "steps": [
+       "Wypisz wszystkie metryki, które pokaże panel.",
+       "Przy każdej: definicja w jednym zdaniu, tabela źródłowa i czas odświeżenia.",
+       "Zaznacz metryki, które w dwóch miejscach zdefiniowano inaczej.",
+       "Naszkicuj jeden widok: rekomendacja w lewym górnym rogu, wykres z dowodem, jedno założenie.",
+       "Ustal, kto to zatwierdza, zanim zobaczy to klient."
+      ],
+      "check_in": "Czy któraś metryka ma dwie definicje?"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview') · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-3-18",
+     "order": 18,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "medal",
+     "title": "Już wiesz, co buduje zaufanie do dashboardu",
+     "body": "Każda liczba prowadzi do jednej zdefiniowanej metryki, a jej źródło i czas odświeżenia łatwo znaleźć. Każda rekomendacja prowadzi do dowodów, założeń i decyzji, a publikuje się ją dopiero po zatwierdzeniu.",
+     "fields": {
+      "chain": [
+       "Zacznij od decyzji klienta, w lewym górnym rogu, a szczegóły daj o kliknięcie dalej",
+       "Zdefiniuj każdą metrykę raz, prostymi słowami, i używaj jej wszędzie",
+       "Nasza rada: pokaż przy każdej liczbie źródło i czas odświeżenia",
+       "Połącz każdą rekomendację z dowodami, założeniami i decyzją",
+       "Według sprawdzenia z lekcji 1: publikować mogą tylko wskazane osoby"
+      ]
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Learn, 'Tips for Designing a Great Power BI Dashboard' (with 'Lineage in Fabric' and 'Endorsement overview') · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-3-19",
+     "order": 19,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Dalej: portal kliencki od początku do końca",
+     "body": "Żadnych nowości. Tylko ty i nowe sytuacje, w których izolacja, podawanie danych i zaufanie działają razem.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "client-portal-data-final",
+   "n": 4,
+   "title": "Umiesz zaprojektować portal kliencki od początku do końca?",
+   "hook": "Żadnych nowości. Tylko ty i nowe sytuacje z portalami.",
+   "explain": "Użyj razem izolacji, podawania danych i zaufania w nowych sytuacjach.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "client-portal-data-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "laptop",
+     "title": "Zaprojektuj portal od początku do końca",
+     "body": "Trzy powtórki z lekcji, trzy nowe sytuacje, około 3–4 minut. Izolacja, podawanie danych i zaufanie, wszystko razem.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i nowe sytuacje z portalami."
+     },
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "client-portal-data-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "shield",
+     "role": "recall",
+     "title": "Lekcja 1: drugi mur",
+     "body": "Portal łączy się z PostgreSQL jako właściciel tabeli z wykresami. Row-level security jest włączone, z polityką tenanta.",
+     "fields": {
+      "question": "Zapytanie zapomina o filtrze tenanta. Co widzi klient A?",
+      "options": [
+       "Tylko wiersze klienta A",
+       "Żadnych wierszy",
+       "Wiersze wszystkich klientów"
+      ],
+      "correct": 2,
+      "explanation": "Wiersze wszystkich klientów. Właściciel tabeli zwykle omija zabezpieczenia wierszy. Łącz się rolą aplikacji, która nie jest właścicielem, superużytkownikiem ani nie ma BYPASSRLS.",
+      "recall_of": "client-portal-data-1-15"
+     },
+     "source": "PostgreSQL Documentation, '5.10. Row Security Policies'",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "laptop",
+     "title": "Wspólny cache wykresów",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Portal czyta nocne podsumowanie z bazy aplikacji przez 5-minutowy cache z kluczem 'revenue_chart_october'. Klient A otwiera wykres o 9:00, klient B o 9:02. Gdzie jest błąd?",
+      "options": [
+       "Ważność 5 minut",
+       "W kluczu cache nie ma tenanta",
+       "Podsumowanie jest tylko co noc"
+      ],
+      "correct": 1,
+      "reveal": "B dostaje wykres A: ten sam klucz, brak odczytu z bazy. Microsoft: wrażliwych danych lepiej nie trzymać w cache, zwłaszcza wspólnym, tylko pobierać je z głównego źródła. Jeśli już, działa lekcja 1: dodaj tenanta do klucza.",
+      "recall_of": "client-portal-data-2-14"
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "ink",
+     "art": "clock",
+     "role": "recall",
+     "title": "Lekcja 2: koszt budzenia",
+     "body": "",
+     "fields": {
+      "question": "Hurtownia budzi się dla 5-sekundowego zapytania. Za ile sekund co najmniej zapłacisz?",
+      "min": 0,
+      "max": 120,
+      "step": 5,
+      "answer": 60,
+      "unit": "sekund",
+      "explanation": "Za 60. Każde uruchomienie lub wznowienie to pełna minuta, a potem opłata co sekundę aż do uśpienia. Wiele małych pobudek przy wyświetleniach się sumuje.",
+      "recall_of": "client-portal-data-2-02"
+     },
+     "source": "Snowflake Documentation: Overview of warehouses, Warehouse considerations, Understanding compute cost, Optimizing the warehouse cache, Parameters (MAX_CONCURRENCY_LEVEL)",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "shield",
+     "title": "Szybki eksport do CSV",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Nowa ścieżka GET /api/export?client_id=42 zwraca CSV z wierszami WHERE client_id = wartość z adresu. Przycisk jest ukryty przed innymi klientami. Dodano ją poza wspólnym middleware. Gdzie jest błąd?",
+      "options": [
+       "CSV to zły format",
+       "Ufa adresowi i ukrytemu przyciskowi, bez sprawdzenia na serwerze",
+       "Czyta tabelę podsumowań"
+      ],
+      "correct": 1,
+      "reveal": "Zmień 42 na 43: plik innego klienta. OWASP: nie polegaj na kontroli dostępu po stronie klienta, a jedno pominięte sprawdzenie może ujawnić dane. Przenieś ścieżkę za wspólne sprawdzenie. Bierz tenanta z tokenu albo weryfikuj go z uprawnieniami użytkownika.",
+      "recall_of": "client-portal-data-1-11"
+     },
+     "source": "Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "desk",
+     "role": "recall",
+     "title": "Lekcja 3: który wymiar zawiódł?",
+     "body": "Przykładowe liczby. Oba zapytania czytają te same dane w tym samym czasie, ale każdy ekran liczy „aktywnych” po swojemu.",
+     "fields": {
+      "question": "Przegląd pokazuje 1240 aktywnych klientów, Marketing 1310, w tym samym miesiącu. Który wymiar zawiódł?",
+      "options": [
+       "Aktualność",
+       "Spójność",
+       "Dokładność"
+      ],
+      "correct": 1,
+      "explanation": "Spójność: dwie wartości tej samej rzeczy sobie przeczą. Rozwiązanie: zdefiniuj „aktywny” raz i używaj tej definicji na każdym ekranie.",
+      "recall_of": "client-portal-data-3-03"
+     },
+     "art": null,
+     "source": "UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "client-portal-data-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "speech",
+     "title": "Skok o 12%",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Opublikowana karta mówi: „Aktywnych klientów przybyło o 12% od września: rozszerz program lojalnościowy”. Wrzesień liczono zapytaniem 30-dniowym, październik 90-dniowym. Co przewidujesz?",
+      "options": [
+       "To prawdziwy trend: rozszerzamy program",
+       "Skok może wynikać ze zmiany definicji",
+       "To stary cache"
+      ],
+      "correct": 1,
+      "reveal": "Te dwa miesiące inaczej liczą „aktywnych”, więc nie da się ich porównać, a dowód nie wspiera porady. Zdefiniuj metrykę raz, przelicz oba miesiące i przed ponowną publikacją daj dowód do zatwierdzenia. Uprzedzaj klientów o zmianach definicji.",
+      "recall_of": "client-portal-data-3-10"
+     },
+     "source": "HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "client-portal-data-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "medal",
+     "title": "Umiesz już zaprojektować portal kliencki",
+     "body": "Oddziel klientów, podawaj małe kopie, śledź każdą liczbę.",
+     "fields": {
+      "chain": [
+       "Tenant pochodzi z tokenu albo jest sprawdzany z uprawnieniami przy każdym żądaniu",
+       "Serwer sprawdza każde żądanie i domyślnie odmawia; jedno pominięte sprawdzenie może ujawnić dane",
+       "Drugi mur to row-level security, z rolą aplikacji, która nie jest właścicielem, superużytkownikiem ani nie ma BYPASSRLS",
+       "Hurtownia liczy według planu małą kopię, która może leżeć w bazie aplikacji, ewentualnie z krótkim cache na tenanta; każda kopia i wpis w cache mają oznaczenie tenanta",
+       "Każda liczba ma jedną definicję, źródło i czas odświeżenia, a każda rekomendacja prowadzi do dowodów. Nasza zasada: publikuje tylko zatwierdzający, sprawdzany na serwerze"
+      ]
+     },
+     "source": "AWS SaaS guidance: Well-Architected SaaS Lens ('Silo, Pool, and Bridge Models', 'Identity and access management', 'Preventing cross tenant access') and SaaS Architecture Fundamentals whitepaper ('Tenant isolation') · HM Treasury / Government Analysis Function, 'The AQuA Book' (2025) · Microsoft Azure Architecture Center, multitenant solutions guide (identity approaches, identity considerations, tenancy models, storage and data approaches) · Microsoft Azure Architecture Center: Materialized View pattern and Cache-Aside pattern · OWASP API Security Top 10 2023, 'API1:2023 Broken Object Level Authorization', and OWASP Authorization Cheat Sheet · PostgreSQL Documentation, '5.10. Row Security Policies' · UK Government Data Quality Hub, 'The Government Data Quality Framework' · dbt Developer Hub, 'dbt Semantic Layer' (with 'Build your metrics')",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "client-portal-data-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "signal",
+     "art": "medal",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "client-portal-data-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "ink",
+     "title": "Twoja mapa wiedzy",
+     "body": "Wszystkie poznane hasła i lekcje, w których wracały.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "client-portal-data-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "draft",
+     "title": "Co dalej?",
+     "body": "Ścieżki, które zaczynają się tam, gdzie kończy się ta.",
+     "fields": {
+      "next": [
+       {
+        "title": "Logowanie przez zewnętrznego dostawcę tożsamości",
+        "why": "Ostrzeżenie z lekcji 1 zastosowane w praktyce"
+       },
+       {
+        "title": "Testowanie i monitorowanie odświeżania danych",
+        "why": "Wyłap po cichu przestarzałe liczby, zanim zrobią to klienci"
+       },
+       {
+        "title": "Hosting i wdrożenie portalu",
+        "why": "Decyzja, którą ta ścieżka zostawiła otwartą"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ]
+}

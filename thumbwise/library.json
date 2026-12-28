@@ -100,7 +100,11 @@
       "minutes": 18,
       "checked": true,
       "updated": "2026-12-13",
-      "art": "laptop"
+      "art": "laptop",
+      "pl": {
+        "title": "Portale klienckie na danych z hurtowni",
+        "subtitle": "Oddziel klientów, podawaj dane szybko, buduj zaufanie"
+      }
     },
     {
       "id": "colombia",
@@ -113,7 +117,11 @@
       "minutes": 27,
       "checked": false,
       "updated": "2026-12-25",
-      "flag": "co"
+      "flag": "co",
+      "pl": {
+        "title": "Kolumbia",
+        "subtitle": "Dwa morza, trzy pasma gór, wiele historii"
+      }
     },
     {
       "id": "italy",
@@ -126,7 +134,11 @@
       "minutes": 24,
       "checked": false,
       "updated": "2026-12-25",
-      "flag": "it"
+      "flag": "it",
+      "pl": {
+        "title": "Włochy",
+        "subtitle": "Stare miasta, młody kraj"
+      }
     },
     {
       "id": "netherlands",
@@ -139,7 +151,11 @@
       "minutes": 24,
       "checked": false,
       "updated": "2026-12-25",
-      "flag": "nl"
+      "flag": "nl",
+      "pl": {
+        "title": "Niderlandy",
+        "subtitle": "Niski kraj, proste słowa"
+      }
     },
     {
       "id": "poland",
@@ -152,7 +168,11 @@
       "minutes": 24,
       "checked": false,
       "updated": "2026-12-25",
-      "flag": "pl"
+      "flag": "pl",
+      "pl": {
+        "title": "Polska",
+        "subtitle": "Kraj, który wrócił"
+      }
     },
     {
       "id": "gps",

@@ -228,7 +228,8 @@ h2.t{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(25px,3.
 
 /* quiz + try it */
 .qbox{background:var(--panel);border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:5px 5px 0 var(--ink);color:var(--ink)}
-.s-dark .qbox{background:#FFFBF2}
+.s-dark .qbox,.s-ink .qbox{background:#FFFBF2}
+.flag.up{flex-direction:row;height:104px;width:156px;margin:10px auto;border:1px solid #1B2A3340}
 .q{margin:0 0 12px;font-weight:800;font-size:19px;line-height:1.25}
 .opts{display:flex;flex-direction:column;gap:9px}
 .opt{text-align:left;border:2.5px solid var(--ink);background:#fff;border-radius:12px;padding:11px 12px;font-weight:700;font-size:15px;box-shadow:0 4px 0 var(--ink);display:flex;gap:10px;align-items:center}
@@ -568,6 +569,7 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .tl-b small{font-size:13px;opacity:.78}.tl-b em{font-style:normal;font-size:13px;font-weight:700;opacity:.8}
 
 html[lang=pl] #phone,html[lang=pl] #journey{--display:"Fraunces Display",Georgia,serif}
+html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 /* me */
 .print{background:#16163F;color:#F7F7FB;border-radius:26px;padding:20px 16px 18px;display:flex;flex-direction:column;gap:12px}
 .print h1{font-family:var(--display);font-weight:400;font-size:27px;line-height:1.12;margin:0;text-wrap:balance}
@@ -836,7 +838,7 @@ const FORMS={lesson:["lesson","lessons","lekcja","lekcje","lekcji"],path:["path"
 const plur=(n,k)=>{const w=FORMS[k];if(LANG!=="pl")return w[n===1?0:1];const a=n%10,b=n%100;return w[n===1?2:a>1&&a<5&&!(b>11&&b<15)?3:4];};
 const tr=(t,...a)=>{const x=LANG==="pl"&&PL[t]?PL[t].replace(/(^|[ („])([aiouwz]) /gi,"$1$2\u00a0"):t;return a.length?x.replace(/\{(\d)\}/g,(_,i)=>a[i]):x;};
 /* 1,234.5 in English is 1 234,5 in Polish. Only touches plain numbers. */
-const num=v=>{const t=String(v??"");return LANG==="pl"&&/^[~+−-]?[\d.,]+$/.test(t)?t.replace(/,/g,"\u00a0").replace(".",","):t;};
+const num=v=>{const t=String(v??"");return LANG==="pl"&&/^[~+−-]?[\d.,–-]+\+?$/.test(t)?t.replace(/,/g,"\u00a0").replace(/\.(?=\d)/g,","):t;};
 const LOC=()=>LANG==="pl"?"pl-PL":"en-GB";
 
 /* ================= art library (viewBox 200x160) ================= */
@@ -1036,7 +1038,7 @@ map(s){const m=D.map,f=s.fields,P=f.pins||[],W=m.w,H=m.h,xy=(lon,lat)=>[(lon-m.l
     for(let i=0;i<q.length-1;i++){const[a,b]=[q[i].map(Number),q[i+1].map(Number)],n=Math.max(1,Math.round(Math.hypot(b[0]-a[0],b[1]-a[1])/13));for(let j=0;j<n;j++){const x=a[0]+(b[0]-a[0])*j/n,y=a[1]+(b[1]-a[1])*j/n;o+=`<path d="M${(x-7).toFixed(1)} ${(y+5).toFixed(1)}l7-12 7 12Z"/>`;}}return o;}).join("");
   return `<div class="inner" data-map-t><div class="eyebrow">${esc(f.eyebrow||tr("On the map"))}</div><h2 class="t">${esc(s.title)}</h2><div class="map" style="--ar:${W}/${H}"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><path d="${esc(m.around)}" fill="#EFE6D3" stroke="#1B2A3359" stroke-width="1"/><path d="${esc(m.country)}" fill="#F5BE3D" stroke="#1B2A33" stroke-width="2.5" stroke-linejoin="round"/><path d="${esc(m.lakes||"")}" fill="#BFDDE7" stroke="#2E86AB" stroke-width="1"/><path d="${esc(m.rivers||"")}" fill="none" stroke="#2E86AB" stroke-width="2" stroke-linecap="round"/><g fill="#8A5A2B" stroke="#1B2A33" stroke-width="1" stroke-linejoin="round">${ranges}</g>${(m.labels||[]).map(l=>{const c=xy(l.lon,l.lat);return `<text x="${c[0].toFixed(1)}" y="${c[1].toFixed(1)}" text-anchor="middle" font-family="Fraunces,serif" font-size="${l.sea?13:12}" font-weight="600" ${l.sea?'font-style="italic" fill="#1F5F7A"':'fill="#1B2A33A6"'}>${esc(l.t)}</text>`;}).join("")}</svg>${P.map((p,i)=>{const c=xy(p.lon,p.lat);return `<button class="mpin" type="button" data-pin="${i}" style="left:${(c[0]/W*100).toFixed(2)}%;top:${(c[1]/H*100).toFixed(2)}%" aria-label="${esc(p.name)}"><i>${i+1}</i></button>`;}).join("")}</div>${f.note?`<p class="mnote">${esc(f.note)}</p>`:""}<div class="mcardx" aria-live="polite"><b></b><p></p><button class="mnext" type="button">${tr("Next")}</button></div>${s.body?`<p class="body">${esc(s.body)}</p>`:""}${srcLine(s)}</div>`;},
 country_card(s){const f=s.fields;
-  return `<div class="inner"><div class="eyebrow">${tr("Country card")}</div><h2 class="t">${esc(s.title)}</h2><div class="ccard"><div class="flag${f.flag?"":" img"}" role="img" aria-label="${esc(f.flag_alt||"Flag")}">${!f.flag&&D.flag?flagImg(D.flag):""}${(f.flag||[]).map(x=>`<span style="flex:${+x.size||1};background:${/^#[0-9a-f]{6}$/i.test(x.color)?x.color:"#ccc"}"></span>`).join("")}</div><dl class="cfacts">${(f.facts||[]).map(x=>`<div><dt>${esc(x.label)}</dt><dd>${esc(x.value)}</dd></div>`).join("")}</dl></div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
+  return `<div class="inner"><div class="eyebrow">${tr("Country card")}</div><h2 class="t">${esc(s.title)}</h2><div class="ccard"><div class="flag${f.flag?f.flag_vertical?" up":"":" img"}" role="img" aria-label="${esc(f.flag_alt||"Flag")}">${!f.flag&&D.flag?flagImg(D.flag):""}${(f.flag||[]).map(x=>`<span style="flex:${+x.size||1};background:${/^#[0-9a-f]{6}$/i.test(x.color)?x.color:"#ccc"}"></span>`).join("")}</div><dl class="cfacts">${(f.facts||[]).map(x=>`<div><dt>${esc(x.label)}</dt><dd>${esc(x.value)}</dd></div>`).join("")}</dl></div><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 phrases(s){return `<div class="inner"><div class="eyebrow">${tr("Say it like a local")}</div><h2 class="t">${esc(s.title)}</h2><p class="body">${esc(s.body)}</p><div class="phr">${(s.fields.cards||[]).map(c=>`<button class="ph-c" type="button" aria-expanded="false" data-ph><b lang="${esc(s.fields.lang||"es")}">${esc(c.phrase)}</b><em>${tr("Say:")} ${esc(c.say)}</em><span class="mean" hidden>${esc(c.meaning)}</span></button>`).join("")}</div>${srcLine(s)}</div>`;},
 travel_tip(s){const f=s.fields,li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join("");
   return `<div class="inner"><div class="eyebrow">${tr("Travel tip:")} ${esc(f.topic)}</div><h2 class="t">${esc(s.title)}</h2>${s.body?`<p class="body">${esc(s.body)}</p>`:""}<div class="tip"><div class="tipb do"><h3>${tr("Do")}</h3><ul>${li(f.dos)}</ul></div><div class="tipb dont"><h3>${tr("Don't")}</h3><ul>${li(f.donts)}</ul></div></div><div class="tipmeta"><span class="dt">${tr(s.checked?"Checked":"Looked up")} ${esc(f.checked_on)}</span>${(f.links||[]).filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div>${srcLine(s)}</div>`;},
@@ -1215,7 +1217,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.28-2aa4e2e4"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.28-e3690421"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){

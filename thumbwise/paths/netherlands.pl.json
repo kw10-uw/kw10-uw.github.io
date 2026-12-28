@@ -1,0 +1,2467 @@
+{
+ "id": "netherlands",
+ "world": "countries",
+ "project": null,
+ "title": "Niderlandy",
+ "subtitle": "Niski kraj, proste słowa",
+ "promise": "Na tej ścieżce poznasz Niderlandy: jak ludzie żyją poniżej poziomu morza, dlaczego Holandia to tylko część tego kraju i jak przetrwać na ścieżce rowerowej.",
+ "rhythm": "One lesson a day: a week to get to know the country.",
+ "concepts": [
+  {
+   "name": "Holandia to dwie prowincje",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Poniżej poziomu morza",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Wały, poldery i pompy",
+   "intro": 2,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Rady wodne",
+   "intro": 2,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Powódź z 1953 roku",
+   "intro": 2,
+   "reused": []
+  },
+  {
+   "name": "Handel i VOC",
+   "intro": 3,
+   "reused": []
+  },
+  {
+   "name": "Niewolnictwo i przeprosiny",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Okupacja i Zagłada",
+   "intro": 3,
+   "reused": []
+  },
+  {
+   "name": "Tulipanowa gorączka",
+   "intro": 3,
+   "reused": [
+    5
+   ]
+  },
+  {
+   "name": "Ścieżki rowerowe z protestów",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Zasady na rowerze",
+   "intro": 4,
+   "reused": [
+    6
+   ]
+  },
+  {
+   "name": "Holenderska bezpośredniość",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "Dzień Króla",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Karta przy wejściu i wyjściu",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "map": {
+  "w": 330,
+  "h": 353,
+  "lon0": 2.9,
+  "lat1": 53.75,
+  "kx": 68.6842,
+  "ky": 112,
+  "country": "M295.0 56.6L295.0 63.3L293.4 68.6L294.8 84.2L292.7 91.5L287.1 100.3L285.9 103.7L284.1 123.5L282.9 125.9L272.4 124.1L263.5 124.9L261.1 126.7L261.3 130.7L264.0 133.3L259.1 135.3L260.7 142.7L262.0 144.3L274.8 147.6L278.3 147.0L279.8 145.4L284.9 155.1L282.5 164.1L283.4 170.2L280.4 172.0L276.6 176.7L273.7 178.0L270.0 183.4L264.4 184.5L261.8 188.5L259.6 189.2L259.1 190.4L259.3 192.1L266.4 195.9L268.5 198.3L268.6 200.4L264.0 206.3L262.1 207.3L256.1 207.5L249.2 209.8L244.7 213.0L238.9 211.7L239.2 215.3L236.6 216.0L236.4 214.3L232.7 213.2L231.1 211.0L228.4 211.4L221.6 207.6L219.3 208.8L223.6 213.7L218.7 212.4L208.2 216.6L208.0 217.6L210.5 221.0L210.3 223.3L208.8 226.0L211.4 226.3L213.7 227.8L214.4 228.5L213.5 231.7L215.1 233.7L219.7 235.8L218.9 241.3L226.2 251.0L227.0 256.7L226.2 263.3L227.2 264.6L226.2 269.4L223.1 272.4L216.8 284.3L217.1 288.9L218.7 289.8L222.1 287.4L223.7 287.9L221.6 289.6L223.0 290.9L211.7 299.6L208.7 304.5L207.4 304.7L204.7 302.2L202.8 303.2L204.3 311.9L208.0 310.5L213.2 310.9L212.9 315.9L217.3 318.4L216.8 324.5L213.6 325.9L212.8 330.3L210.8 331.0L212.7 334.5L212.6 336.0L198.7 335.8L195.9 333.4L194.2 335.5L192.8 335.5L191.5 334.8L192.3 330.9L188.2 328.7L187.1 327.0L187.0 324.5L191.9 318.8L193.9 317.9L196.7 312.5L193.9 312.5L197.6 305.4L196.7 304.1L197.2 301.5L198.6 301.8L199.1 301.1L200.0 298.8L199.5 297.2L202.3 296.4L200.8 294.7L202.0 292.4L201.2 290.5L197.9 290.9L194.4 287.4L189.5 287.9L187.2 285.9L183.3 284.7L181.7 283.4L181.0 278.7L178.1 275.9L176.6 275.7L171.0 279.0L159.0 279.0L159.0 275.0L157.8 273.5L152.7 272.9L151.3 268.7L148.9 266.1L149.7 258.9L148.4 256.3L146.1 254.6L145.1 254.9L141.3 262.0L138.1 264.1L134.2 262.5L127.9 261.7L129.1 260.2L132.1 261.7L132.1 254.7L129.0 252.5L125.8 253.6L118.8 261.2L112.7 261.0L111.4 260.0L111.6 254.7L108.7 254.9L101.5 258.4L102.3 259.3L101.6 262.1L104.1 266.1L103.8 268.0L102.5 268.8L93.5 266.6L91.7 261.1L89.4 262.6L83.2 262.4L75.5 257.3L72.6 257.0L68.8 262.6L63.7 264.2L54.2 257.1L48.8 258.2L43.6 256.6L37.8 248.7L38.3 245.8L45.4 241.4L63.8 239.4L66.4 240.2L68.4 242.6L69.1 244.2L66.7 246.5L73.3 247.2L76.6 248.5L79.5 251.1L82.8 258.1L89.3 258.8L95.0 257.9L95.9 255.3L93.9 251.1L86.1 248.1L81.8 248.1L74.7 241.9L80.2 239.6L86.4 239.9L89.8 241.9L88.6 238.9L84.9 238.5L83.3 236.4L83.3 232.9L85.4 231.4L87.7 231.2L85.2 229.2L80.5 227.7L77.9 220.2L74.3 217.3L66.7 219.7L66.1 216.6L73.0 213.1L78.8 214.6L80.9 213.5L77.8 209.2L78.5 206.2L76.6 197.4L77.1 196.6L82.9 196.9L85.3 195.4L95.1 183.4L103.5 171.0L110.5 158.3L116.6 139.3L121.5 106.8L124.4 99.3L125.4 90.9L126.8 87.6L131.0 88.3L131.7 87.6L132.2 88.5L131.1 91.9L132.8 93.9L135.6 94.8L138.3 94.6L142.7 91.2L149.6 89.2L165.7 74.7L170.3 73.1L175.0 59.3L178.9 55.2L181.4 54.1L184.9 50.1L189.5 49.1L191.9 47.0L211.6 38.5L231.7 37.8L234.3 39.3L236.7 37.8L246.9 34.9L263.1 32.4L269.9 33.5L272.5 35.4L274.8 44.6L278.1 47.5L283.0 49.7L284.2 49.3L285.6 50.2L287.5 49.3L286.7 50.9L287.2 54.1L295.0 56.6ZM30.9 266.0L44.1 261.3L48.4 264.2L55.1 266.2L58.8 268.8L64.2 269.6L72.5 266.4L74.5 262.0L77.5 262.7L80.4 266.5L83.9 267.8L86.3 268.0L87.9 265.7L90.8 266.8L89.8 271.0L87.1 274.8L83.7 277.5L72.1 284.4L62.4 285.0L60.5 283.4L60.2 279.5L48.7 275.5L42.2 276.5L41.3 281.1L38.0 281.6L33.8 280.4L31.1 275.7L30.9 266.0ZM78.1 231.2L82.2 232.9L81.7 235.9L79.3 237.1L72.8 238.1L68.8 236.1L67.7 233.1L62.5 229.7L61.5 229.6L59.4 232.0L55.0 231.8L54.0 230.4L54.2 226.8L56.7 225.2L62.8 224.2L71.4 225.0L74.0 226.2L78.1 231.2ZM136.9 71.6L136.9 72.3L138.3 72.3L136.9 75.5L131.7 81.0L130.2 84.0L127.9 84.6L125.5 83.7L124.2 80.8L125.9 74.6L130.9 69.1L134.2 63.0L136.7 63.7L136.4 65.4L138.1 68.9L138.0 70.7L136.9 71.6ZM135.9 59.3L143.3 51.5L148.0 48.9L151.4 49.3L151.4 50.1L146.7 51.3L138.1 60.2L135.9 59.3ZM173.3 35.8L184.4 33.2L182.8 35.4L176.9 36.2L177.3 37.8L176.4 38.2L173.6 38.5L158.5 44.5L156.6 44.5L155.8 42.8L156.5 40.8L161.4 38.5L172.2 36.7L173.3 35.8ZM190.5 31.6L207.0 30.9L209.8 32.4L203.0 33.9L195.9 33.9L190.9 35.8L189.1 35.4L187.9 33.7L188.3 32.1L189.5 31.2L190.5 31.6ZM227.5 27.0L234.3 26.4L236.2 27.0L236.2 27.8L223.4 31.5L222.1 33.2L221.4 30.1L227.5 27.0ZM243.2 21.7L248.0 23.1L247.0 23.9L243.2 21.7Z",
+  "around": "M-26.0 298.2L-23.6 307.9L-20.0 312.4L-19.8 314.6L-22.2 317.9L-20.8 322.8L-21.5 325.3L-19.2 328.6L-14.3 329.4L-7.8 339.0L-0.9 342.0L4.9 335.1L14.0 332.2L15.7 332.7L19.8 339.9L22.8 342.1L23.6 344.7L22.7 346.6L25.5 361.0L27.5 363.2L31.7 365.1L39.6 361.8L41.1 362.7L40.3 364.8L41.2 365.5L45.6 365.5L48.6 366.6L51.1 370.1L52.3 384.2L54.7 386.6L58.7 381.2L64.6 381.3L68.4 383.6L75.8 381.5L82.3 387.0L84.2 391.2L85.4 391.8L86.7 389.4L89.1 391.0L89.4 392.9L86.0 397.1L84.2 405.6L88.0 405.8L90.0 413.3L85.0 417.2L84.6 422.8L89.4 425.3L94.6 424.5L105.4 427.6L107.5 427.2L120.7 421.2L121.8 418.2L122.4 410.6L129.7 402.8L131.6 401.9L131.9 403.6L134.8 403.5L135.4 404.3L134.8 410.6L133.7 409.8L132.4 412.8L132.3 416.0L129.4 424.7L130.3 426.2L133.6 427.6L134.6 429.7L132.9 436.5L133.9 438.9L133.9 443.1L136.3 444.2L142.2 442.7L146.0 446.1L149.9 447.7L155.9 455.0L157.5 455.5L162.0 454.6L164.8 457.8L164.7 463.3L166.3 463.4L167.2 461.9L171.9 464.5L175.2 470.9L175.6 476.1L177.0 476.5L181.8 473.4L185.6 474.5L186.8 472.0L188.5 471.1L193.0 472.5L195.5 470.5L198.5 471.8L201.9 476.0L208.0 478.0L210.2 482.6L218.3 481.4L220.3 478.0L222.7 477.6L222.3 476.5L226.2 476.1L230.0 477.1L235.3 480.8L240.6 479.9L248.1 484.4L248.6 487.0L252.6 492.2L252.3 493.1L251.1 493.1L251.1 495.4L256.9 501.6L256.9 503.7L258.5 504.7L259.7 508.8L261.2 508.1L261.1 512.6L262.8 514.6L269.4 515.5L270.6 513.8L270.2 508.5L275.7 508.9L282.3 511.6L283.0 518.7L284.5 519.9L286.6 518.5L287.1 516.1L292.3 519.2L298.2 519.2L300.4 520.2L302.0 517.7L304.5 517.0L305.7 514.2L309.8 513.1L310.1 514.3L314.3 515.0L314.8 516.6L314.0 517.6L317.4 522.6L323.4 525.1L325.2 527.8L328.7 527.2L331.5 528.0L334.7 526.6L340.5 528.4L345.6 528.1L356.5 534.3L363.3 535.8L364.0 536.6L360.5 542.8L356.5 553.6L353.0 555.4L351.5 558.7L348.2 559.2L347.5 563.2L343.1 568.2L340.2 570.2L337.3 575.1L336.7 576.8L337.5 576.8L-137.4 576.8L-137.4 433.9L-115.3 422.4L-103.6 411.6L-99.2 406.2L-97.1 399.3L-94.7 396.0L-92.4 395.6L-85.6 399.1L-84.3 398.4L-86.2 396.2L-84.8 396.2L-84.8 395.4L-87.5 394.9L-89.7 391.3L-93.3 388.9L-92.6 380.9L-91.2 377.9L-88.6 378.5L-92.4 374.7L-91.1 370.1L-90.7 360.3L-88.6 358.6L-90.8 354.1L-91.8 344.0L-91.5 339.7L-88.9 331.5L-90.6 322.7L-85.6 320.4L-80.4 314.3L-67.2 308.4L-52.6 305.8L-40.1 301.4L-35.4 301.8L-26.0 298.2ZM467.1 558.2L467.1 576.8L316.8 576.8L337.5 576.8L336.7 576.8L337.3 575.1L340.2 570.2L343.1 568.2L347.5 563.2L348.2 559.2L351.5 558.7L353.0 555.4L356.5 553.6L360.5 542.8L364.0 536.6L356.5 534.3L345.6 528.1L340.5 528.4L334.7 526.6L331.5 528.0L328.7 527.2L325.2 527.8L323.4 525.1L317.4 522.6L314.0 517.6L314.8 516.6L314.3 515.0L310.1 514.3L309.8 513.1L305.7 514.2L304.5 517.0L302.0 517.7L300.4 520.2L298.2 519.2L292.3 519.2L287.1 516.1L286.6 518.5L284.5 519.9L283.0 518.7L282.3 511.6L275.7 508.9L270.2 508.5L270.6 513.8L269.4 515.5L262.8 514.6L261.1 512.6L261.2 508.1L259.7 508.8L258.5 504.7L256.9 503.7L256.9 501.6L251.1 495.4L251.1 493.1L252.3 493.1L252.6 492.2L248.6 487.0L248.1 484.4L240.6 479.9L236.6 481.0L237.0 468.5L241.6 460.4L240.6 458.6L246.7 453.5L246.3 452.2L247.2 452.2L246.3 449.8L247.4 442.9L240.2 441.4L235.9 437.9L233.7 438.5L232.6 435.6L228.2 432.6L224.8 424.9L224.0 426.4L221.0 419.5L220.7 415.9L219.5 414.6L221.8 405.0L220.9 403.7L221.3 401.9L224.3 399.6L223.0 396.0L225.9 392.8L231.6 390.0L231.4 387.9L232.6 386.0L237.8 385.6L238.6 384.7L236.1 378.8L237.0 371.4L235.1 367.8L236.1 366.1L230.5 364.6L227.2 365.5L225.5 363.3L226.0 362.3L224.7 362.0L225.1 360.6L224.0 359.1L228.9 354.2L230.0 351.2L223.9 350.3L223.1 348.7L224.0 348.1L218.5 340.1L213.7 340.6L213.7 337.4L212.4 336.6L212.7 334.5L210.8 331.0L212.8 330.3L213.6 325.9L216.8 324.5L217.3 318.4L212.9 315.9L213.2 310.9L208.0 310.5L204.3 311.9L202.8 303.2L204.7 302.2L207.4 304.7L208.7 304.5L211.7 299.6L223.0 290.9L221.6 289.6L223.7 287.9L222.1 287.4L218.7 289.8L217.1 288.9L216.8 284.3L223.1 272.4L226.2 269.4L227.2 264.6L226.2 263.3L227.0 256.7L226.2 251.0L218.9 241.3L219.7 235.8L215.1 233.7L213.5 231.7L214.4 228.5L213.7 227.8L211.4 226.3L208.8 226.0L210.3 223.3L210.5 221.0L208.0 217.6L208.2 216.6L218.7 212.4L223.6 213.7L219.3 208.8L221.6 207.6L228.4 211.4L231.1 211.0L232.7 213.2L236.4 214.3L236.6 216.0L239.2 215.3L238.9 211.7L244.7 213.0L249.2 209.8L256.1 207.5L262.1 207.3L264.0 206.3L268.6 200.4L268.5 198.3L266.4 195.9L259.3 192.1L259.6 189.2L261.8 188.5L264.4 184.5L270.0 183.4L273.7 178.0L276.6 176.7L280.4 172.0L283.6 169.6L282.5 164.1L284.9 155.1L279.8 145.4L278.3 147.0L274.8 147.6L262.0 144.3L260.7 142.7L259.1 135.3L264.0 133.3L261.3 130.7L261.1 126.7L263.5 124.9L272.4 124.1L282.9 125.9L284.1 123.5L285.9 103.7L287.1 100.3L292.7 91.5L294.8 84.2L293.4 68.6L295.0 63.3L295.0 56.6L297.6 53.4L297.4 50.8L299.1 48.2L301.6 47.7L306.8 50.1L305.1 47.7L302.4 46.7L286.8 46.2L284.2 45.0L283.2 41.8L283.2 33.5L285.1 26.6L285.7 25.6L289.8 26.2L291.3 23.8L290.6 21.6L287.7 19.7L288.5 17.0L297.1 9.4L302.6 7.3L313.1 6.1L316.2 8.0L347.0 3.1L352.4 4.7L352.0 8.7L353.9 12.7L359.1 17.8L358.5 19.9L361.8 22.0L361.0 25.1L354.3 27.8L356.2 32.9L357.1 33.9L358.8 33.2L360.8 33.6L364.4 38.0L368.1 37.8L371.9 30.8L372.3 27.0L370.3 24.7L366.2 25.2L367.4 17.9L368.9 15.4L372.9 14.8L374.2 15.4L376.9 19.4L388.2 23.1L383.9 29.5L383.6 39.1L384.9 43.9L384.5 30.8L385.5 28.4L388.5 26.0L389.1 22.8L385.2 14.0L383.7 9.3L383.7 5.6L389.7 -12.1L392.0 -14.7L395.1 -16.0L397.3 -15.5L404.0 -10.4L409.4 -9.1L420.1 -10.1L421.4 -11.6L426.8 -12.9L432.3 -12.8L433.4 -13.7L437.8 -12.9L446.6 0.8L452.3 6.7L453.2 10.1L457.9 16.8L466.8 21.7L467.1 23.5L466.5 19.5L459.1 15.4L456.8 12.9L455.5 4.3L448.9 0.1L446.1 -9.1L436.7 -15.2L425.4 -16.0L421.0 -17.6L419.5 -16.0L417.9 -16.5L413.2 -21.0L407.5 -32.1L411.5 -33.4L417.3 -30.7L418.8 -31.4L420.2 -39.0L417.2 -42.3L417.4 -44.3L415.7 -44.8L409.4 -42.0L406.1 -48.2L408.4 -54.2L408.0 -56.6L413.6 -58.7L416.4 -63.6L410.8 -60.5L411.3 -62.0L403.5 -60.5L401.0 -60.9L396.9 -58.1L393.1 -60.5L391.7 -63.0L391.5 -65.9L392.5 -67.0L398.1 -68.2L398.1 -68.9L395.0 -70.3L393.9 -68.9L393.5 -71.4L394.8 -73.5L396.3 -72.9L401.9 -74.3L411.1 -74.8L419.3 -80.2L419.8 -82.0L419.8 -84.7L411.3 -95.4L409.2 -95.9L407.0 -95.0L406.5 -95.8L408.9 -97.4L405.6 -105.0L397.6 -110.4L398.0 -113.1L394.8 -119.6L394.4 -122.5L395.7 -128.4L400.6 -127.6L406.9 -129.5L412.4 -128.6L417.8 -126.5L432.4 -123.2L433.5 -122.3L434.5 -118.3L435.7 -117.8L441.8 -118.0L445.4 -119.8L446.8 -118.5L450.0 -118.8L454.1 -120.7L458.8 -125.0L459.0 -121.0L466.6 -119.6L467.1 -118.4L467.1 558.2ZM267.7 16.3L262.5 17.8L264.9 21.0L262.8 19.4L260.7 20.1L259.4 19.5L258.2 16.9L266.8 14.6L267.7 16.3ZM272.9 8.7L275.5 7.4L284.8 6.3L287.5 7.1L272.9 8.7ZM290.8 4.7L293.9 2.9L297.6 2.3L305.4 2.5L301.9 4.4L293.5 5.4L290.8 4.7ZM306.8 2.5L309.3 1.5L311.5 2.5L310.5 3.2L306.8 2.5ZM317.1 -1.4L323.3 -1.4L324.7 -0.1L316.9 0.5L316.7 2.5L314.7 2.6L314.2 -0.8L317.1 -1.4ZM-26.0 298.2L15.4 271.1L30.9 266.0L31.1 275.7L32.1 278.5L35.8 281.3L41.3 281.1L42.2 276.5L48.7 275.5L60.2 279.5L60.5 283.4L62.4 285.0L70.5 284.9L87.1 274.8L89.8 271.0L90.8 266.8L96.4 274.8L95.9 278.0L98.3 274.8L95.4 273.4L95.0 268.8L93.5 266.6L99.3 268.5L103.8 268.0L104.1 266.1L101.6 262.1L102.3 259.3L101.5 258.4L110.8 254.5L112.2 255.6L111.4 260.0L112.7 261.0L118.8 261.2L125.8 253.6L128.0 252.4L131.4 253.8L132.3 256.4L132.1 261.7L129.1 260.2L127.9 261.7L134.2 262.5L138.1 264.1L141.3 262.0L145.1 254.9L146.1 254.6L148.4 256.3L149.7 258.9L148.9 266.1L151.3 268.7L152.7 272.9L157.8 273.5L159.0 275.0L159.0 279.0L171.0 279.0L176.6 275.7L178.1 275.9L181.0 278.7L181.7 283.4L183.3 284.7L187.2 285.9L189.5 287.9L194.4 287.4L197.9 290.9L201.2 290.5L202.0 292.4L200.8 294.7L202.3 296.4L199.5 297.2L200.0 298.8L199.1 301.1L198.6 301.8L197.2 301.5L196.7 304.1L197.6 305.4L193.9 312.5L196.7 312.5L193.9 317.9L191.9 318.8L187.0 324.5L187.1 327.0L188.2 328.7L192.3 330.9L191.5 334.8L192.8 335.5L194.2 335.5L195.9 333.4L198.7 335.8L212.6 336.0L213.7 337.4L213.7 340.6L218.5 340.1L219.8 341.5L224.0 348.1L223.1 348.7L223.9 350.3L230.0 351.2L228.9 354.2L224.0 359.1L225.1 360.6L224.7 362.0L226.0 362.3L225.5 363.3L227.2 365.5L230.5 364.6L236.1 366.1L235.1 367.8L237.0 371.4L236.1 378.8L238.6 384.7L237.8 385.6L232.6 386.0L231.4 387.9L231.6 390.0L225.9 392.8L223.7 395.1L223.0 396.0L224.3 399.6L223.3 401.0L221.4 401.5L220.9 403.7L221.8 405.0L221.0 406.5L220.0 406.0L218.7 402.2L215.6 403.4L213.9 402.8L212.8 400.4L210.3 401.5L208.9 405.6L204.2 409.1L203.6 412.4L201.8 414.7L201.7 417.9L199.4 419.7L200.0 422.5L196.7 426.0L193.6 432.2L193.3 433.2L196.3 435.9L194.5 435.7L194.8 438.0L193.7 439.6L194.2 442.4L197.7 445.4L199.6 451.1L202.6 452.0L202.3 457.3L204.7 458.3L205.1 459.9L201.2 466.7L202.4 467.4L201.8 469.2L198.5 471.8L195.5 470.5L193.0 472.5L188.5 471.1L186.8 472.0L185.6 474.5L181.8 473.4L177.0 476.5L175.6 476.1L175.2 470.9L171.9 464.5L167.2 461.9L166.3 463.4L164.7 463.3L164.8 457.8L162.0 454.6L157.5 455.5L155.9 455.0L149.9 447.7L146.0 446.1L142.2 442.7L134.5 443.9L132.9 436.5L134.6 429.7L133.6 427.6L130.3 426.2L129.4 424.7L132.3 416.0L132.4 412.8L133.7 409.8L134.8 410.6L135.3 406.3L134.8 403.5L131.9 403.6L131.6 401.9L129.7 402.8L122.4 410.6L121.8 418.2L119.9 421.7L117.1 422.2L105.4 427.6L94.6 424.5L89.4 425.3L84.6 422.8L85.0 417.2L90.0 413.3L88.0 405.8L84.2 405.6L86.0 397.1L89.4 392.9L89.1 391.0L86.7 389.4L85.4 391.8L84.2 391.2L82.3 387.0L75.8 381.5L68.4 383.6L64.6 381.3L58.7 381.2L54.7 386.6L52.3 384.2L51.1 370.1L48.6 366.6L45.6 365.5L41.2 365.5L40.3 364.8L41.1 362.7L39.6 361.8L31.7 365.1L27.5 363.2L25.5 361.0L22.7 346.6L23.6 344.7L22.8 342.1L19.8 339.9L15.7 332.7L14.0 332.2L4.9 335.1L-0.9 342.0L-7.8 339.0L-14.3 329.4L-19.2 328.6L-21.5 325.3L-20.8 322.8L-22.2 317.9L-19.8 314.6L-20.0 312.4L-23.6 307.9L-26.0 298.2Z",
+  "rivers": "M203.1 131.4L204.5 130.9L206.8 132.2L211.2 137.7L214.1 137.7L219.5 143.6L222.2 150.7L221.2 153.4L218.5 154.5L218.9 155.7L217.6 160.0L220.2 162.4L223.0 170.2L223.9 170.8L225.9 169.4L226.1 181.5L227.2 185.4L221.3 189.1L221.3 191.9L223.6 191.7L223.1 194.3L219.4 196.3L216.6 195.2L213.0 197.1L212.5 198.9L210.5 199.1L208.8 200.6M167.0 200.1L165.6 200.5L161.7 198.3L159.4 199.5L156.1 199.6L151.4 195.6L146.3 198.9L143.5 198.2L138.5 202.0L132.6 202.0L128.9 204.7L122.3 207.4L116.4 207.4L110.5 205.1L107.2 206.6L99.0 207.7L91.9 205.1L84.3 198.0L82.3 197.2M377.8 463.7L375.0 457.6L375.2 454.6L376.3 452.4L380.4 450.6L383.0 446.1L379.4 446.1L378.8 444.9L373.6 432.2L374.7 428.3L373.3 424.5L365.9 415.7L364.1 414.8L353.6 418.0L347.7 421.9L341.9 423.0L340.0 418.8L334.2 412.9L331.3 406.2L331.1 402.3L326.3 400.0L321.4 392.0L326.1 390.8L322.3 384.7L323.7 377.0L321.5 374.0L313.4 372.4L308.2 369.7L304.4 365.5L300.1 356.5L296.3 353.3L295.7 347.1L293.6 341.7L288.9 337.1L287.7 334.5L284.6 332.6L283.5 329.8L279.9 325.9L280.7 324.2L284.0 322.0L285.1 320.2L279.9 318.3L279.0 314.4L280.9 311.1L279.0 308.6L279.5 305.3L274.3 300.3L271.5 299.4L273.2 295.2L271.3 293.7L271.0 290.1L268.0 291.1L267.4 287.4L265.1 287.7L262.9 286.0L262.7 282.6L263.3 281.9L265.0 282.7L265.8 281.4L261.3 277.7L263.1 271.5L257.8 267.7L259.3 265.7L262.7 265.1L263.5 264.2L263.2 261.0L261.6 258.8L262.2 255.3L260.0 254.2L262.3 251.2L259.3 246.5L260.0 244.7L253.6 243.4L253.2 237.5L254.2 236.2L253.2 234.2L246.7 233.1L243.9 229.2L241.4 227.4L241.8 225.0L240.9 223.6L236.4 222.2L234.3 218.1L232.0 216.1L218.7 212.4L213.9 208.8L212.6 208.9L211.2 212.0L208.1 209.8L203.3 212.7L198.5 210.5L196.7 208.6L193.6 207.8L181.5 207.1L175.9 208.1L169.9 216.4L167.4 217.3L165.1 215.1L156.6 216.6L150.5 215.1L143.2 215.7M143.2 215.7L138.0 215.1L135.3 217.5L129.8 218.1L126.4 221.3L122.0 227.4M103.2 228.7L97.8 226.4L80.9 213.5M191.7 334.0L192.6 327.7L192.3 323.2L191.0 320.9L193.8 317.9L196.7 312.5L193.8 312.5L197.6 305.3L196.7 304.0L197.2 301.5L198.5 301.8L199.1 301.1L200.0 298.8L199.5 297.2L202.3 296.4L200.7 294.7L201.0 293.4L203.3 291.0L206.0 288.7L209.2 289.3L209.8 288.0L208.4 286.4L211.5 285.6L212.2 282.4L214.0 280.0L213.6 278.0L215.1 277.7L219.8 273.4L222.1 268.0L224.0 266.4L223.4 261.5L225.4 251.1L222.9 249.9L220.8 246.0L216.6 244.1L214.7 238.5L211.7 234.5L212.1 233.5L210.2 228.2L205.2 226.4L204.9 223.6L203.5 223.0L196.4 222.6L189.6 218.4L188.4 215.7L185.3 215.1L180.9 215.7L178.6 214.5L174.5 216.6L171.8 216.4L170.4 217.1L168.6 222.6L166.1 224.3L150.4 226.1L148.4 227.4L137.6 227.4L135.9 226.6L132.3 228.1M87.7 231.2L90.5 233.6L94.8 235.4L98.5 234.4L101.2 232.6L103.2 228.7L113.0 230.1L119.8 227.5L126.4 226.7L132.6 228.2M150.8 464.3L140.1 455.2L137.8 449.2L137.0 449.4L136.9 453.8L130.9 454.1L129.1 452.7L128.6 448.2L121.8 446.1L123.1 445.3L126.1 446.1L125.1 444.5L127.4 443.8L127.0 438.3L127.9 437.0L129.3 437.7L128.0 435.5L126.1 434.6L126.5 433.3L125.6 432.2L124.9 433.6L124.3 433.0L123.7 429.5L121.8 429.1L121.8 426.9L120.8 428.2L118.5 426.9L120.5 425.1L120.9 422.3L124.5 421.2L123.8 419.8L124.1 418.4L125.6 418.0L125.6 411.1L126.5 409.2L129.1 406.9L130.0 409.0L131.5 408.6L130.7 405.4L133.6 402.8L132.5 401.3L132.6 396.2L135.5 397.2L135.9 395.8L137.6 395.0L137.8 392.6L139.2 392.4L137.5 388.1L137.8 385.4L134.5 380.8L135.6 379.8L136.6 374.3L135.2 369.6L135.9 367.8L141.3 365.5L144.2 366.9L147.1 364.0L151.7 363.9L157.6 360.9L161.0 361.1L162.6 359.3L165.6 360.3L172.6 354.5L176.0 353.6L178.5 351.7L182.7 351.7L184.9 347.0L187.8 345.7L191.5 340.0L192.3 337.6L191.7 334.0",
+  "lakes": "M228.0 43.3L231.0 44.6L230.2 45.7L223.4 45.4L223.0 44.3L224.4 39.1L225.6 38.4L228.6 40.0L227.5 40.9L226.3 40.0L226.4 42.5L228.0 43.3ZM204.0 135.5L203.3 142.4L199.2 148.6L195.5 151.9L189.2 154.4L187.1 156.1L183.9 159.9L180.9 166.0L175.0 167.4L172.0 167.2L162.7 161.1L156.7 161.1L152.0 158.2L146.3 157.0L142.0 154.4L143.0 152.8L146.0 153.7L147.1 150.8L150.5 146.8L147.7 143.7L149.6 143.0L149.1 141.4L150.5 139.9L146.7 128.8L146.6 126.0L147.6 124.1L150.1 123.7L153.6 126.0L155.6 125.4L159.8 122.8L161.8 118.9L165.1 116.8L163.9 112.2L159.4 110.6L155.9 112.4L153.6 110.6L152.7 109.1L152.1 99.6L148.7 92.6L147.3 91.4L153.1 88.5L164.0 79.0L169.8 75.4L172.4 80.4L172.2 84.6L173.1 87.6L171.7 90.7L172.6 92.5L169.4 95.8L169.6 97.6L172.5 100.0L179.0 100.7L182.5 102.2L188.0 100.2L193.8 102.2L189.3 104.2L186.3 109.2L185.3 121.0L189.6 127.5L199.8 127.3L202.0 128.3L204.0 135.5Z",
+  "source": "Natural Earth, 1:10m",
+  "labels": [
+   {
+    "t": "Morze Północne",
+    "lon": 3.8,
+    "lat": 52.9,
+    "sea": 1
+   },
+   {
+    "t": "Niemcy",
+    "lon": 7.25,
+    "lat": 52.0
+   },
+   {
+    "t": "Belgia",
+    "lon": 4.6,
+    "lat": 51.05
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "nl-where",
+   "n": 1,
+   "title": "Gdzie leżą Niderlandy i czy to Holandia?",
+   "hook": "Holandia to tylko ich część.",
+   "explain": "Mała, płaska i zatłoczona delta z dwunastoma prowincjami. Dwie z nich nazywają się Holandia.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "nl-where-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Gdzie leżą Niderlandy i czy to Holandia?",
+     "body": "Mały kraj o dwóch nazwach, które prawie wszyscy mylą.",
+     "fields": {
+      "hook": "Holandia to tylko ich część."
+     },
+     "art": "windmill",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-where-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Czy Holandia to to samo?",
+     "body": "Amsterdam, Rotterdam i Haga leżą w Holandii, więc nazwa się przyjęła. W 2020 roku kraj przestał promować się jako Holandia.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Holandia to inna nazwa całego kraju."
+       },
+       {
+        "label": "Fakt",
+        "value": "Holandia to dwie z dwunastu prowincji: Północna i Południowa."
+       }
+      ]
+     },
+     "art": null,
+     "source": "AFAR and IamExpat, Holland vs the Netherlands",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-where-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Rozejrzyj się po mapie",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Amsterdam",
+        "lon": 4.9,
+        "lat": 52.37,
+        "text": "Stolica, w Holandii Północnej."
+       },
+       {
+        "name": "Haga",
+        "lon": 4.3,
+        "lat": 52.07,
+        "text": "Tu, w Holandii Południowej, pracuje rząd. Stolicą i tak jest Amsterdam."
+       },
+       {
+        "name": "Utrecht",
+        "lon": 5.12,
+        "lat": 52.09,
+        "text": "Stare miasto uniwersyteckie w środku kraju."
+       },
+       {
+        "name": "Maastricht",
+        "lon": 5.69,
+        "lat": 50.85,
+        "text": "Na pagórkowatym południu, blisko Belgii i Niemiec."
+       },
+       {
+        "name": "Groningen",
+        "lon": 6.57,
+        "lat": 53.22,
+        "text": "Wielkie miasto północy."
+       }
+      ],
+      "eyebrow": "Pięć miejsc, które warto znać"
+     },
+     "art": null,
+     "source": "AFAR and IamExpat, Holland vs the Netherlands · CIA World Factbook, 'Netherlands' · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-where-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "country_card",
+     "surface": "passport",
+     "title": "Niderlandy w pigułce",
+     "body": "Do Królestwa należą też wyspy na Karaibach, między innymi Saba, Bonaire i Curaçao.",
+     "fields": {
+      "flag": [
+       {
+        "color": "#AE1C28"
+       },
+       {
+        "color": "#FFFFFF"
+       },
+       {
+        "color": "#21468B"
+       }
+      ],
+      "flag_alt": "Flaga Niderlandów: czerwony, biały i niebieski pas",
+      "facts": [
+       {
+        "label": "Stolica",
+        "value": "Amsterdam"
+       },
+       {
+        "label": "Ludność",
+        "value": "Około 18 milionów"
+       },
+       {
+        "label": "Główny język",
+        "value": "Niderlandzki"
+       },
+       {
+        "label": "Drugi urzędowy",
+        "value": "Fryzyjski, we Fryzji"
+       },
+       {
+        "label": "Waluta",
+        "value": "Euro (EUR)"
+       },
+       {
+        "label": "Czas",
+        "value": "UTC+1, latem +2 (jak w Polsce)"
+       },
+       {
+        "label": "Numer kierunkowy",
+        "value": "+31"
+       },
+       {
+        "label": "Gniazdka",
+        "value": "Typy C i F, 230 V"
+       }
+      ]
+     },
+     "art": null,
+     "source": "CIA World Factbook, 'Netherlands' · worldstandards.eu",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-where-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Gdzie jesteś?",
+     "body": "",
+     "fields": {
+      "question": "Jesteś w Maastricht, na południu. Czy to Holandia?",
+      "options": [
+       "Nie",
+       "Tak",
+       "Tylko latem"
+      ],
+      "correct": 0,
+      "explanation": "Nie. Jesteś w Niderlandach, w prowincji Limburgia."
+     },
+     "art": null,
+     "source": "AFAR and IamExpat, Holland vs the Netherlands",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-where-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Bardzo nisko i niezbyt wysoko",
+     "body": "Prawdziwy najwyższy punkt jest daleko: to Mount Scenery na karaibskiej wyspie Saba, ponad 850 m.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "Najwyższy punkt w Europie",
+        "value": "Vaalserberg, 322 m"
+       },
+       {
+        "label": "Najniższy punkt",
+        "value": "Zuidplaspolder, około 7 m poniżej poziomu morza"
+       }
+      ]
+     },
+     "art": null,
+     "source": "CIA World Factbook, 'Netherlands'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-where-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Zbudowane przez rzeki",
+     "body": "Ren i Moza wpadają tu do morza. Przez tysiące lat zostawiały piasek i glinę, aż powstała delta: płaska, mokra i świetna dla rolnictwa.",
+     "fields": {
+      "caption": "Delta rzeki"
+     },
+     "art": "ship",
+     "source": "CIA World Factbook, 'Netherlands' · Wikipedia, 'Geography of the Netherlands'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-where-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "Ile leży poniżej morza?",
+     "body": "",
+     "fields": {
+      "question": "Jaka część kraju leży poniżej poziomu morza?",
+      "unit": "%",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "answer": 26,
+      "explanation": "Około 26%, czyli mniej więcej jedna czwarta. Bez wałów i wydm regularnie zalewałoby około 60%."
+     },
+     "art": null,
+     "source": "Dutch Delta Programme · Wikipedia, 'Geography of the Netherlands'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-where-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "passport",
+     "title": "Pomyśl o wannie",
+     "body": "Duża część kraju działa jak wanna na odwrót: woda jest na zewnątrz.",
+     "fields": {
+      "familiar": "Wanna",
+      "concept": "Pomyśl o wannie",
+      "pairs": [
+       {
+        "familiar": "Ścianki",
+        "real": "Wały i wydmy"
+       },
+       {
+        "familiar": "Suche wnętrze",
+        "real": "Niski teren, na którym mieszkają ludzie"
+       },
+       {
+        "familiar": "Pompa",
+        "real": "Maszyny, które usuwają deszczówkę"
+       }
+      ],
+      "where_it_breaks": "Wannę można zostawić samą sobie. Tutaj pompowanie nigdy się nie kończy."
+     },
+     "art": "dike",
+     "source": "Dutch Delta Programme",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-where-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Prowincja z morza",
+     "body": "Flevoland to najmłodsza prowincja. Większość jej terenu do lat 50. i 60. była dnem morza. Główną część, Flevopolder, często nazywa się największą sztuczną wyspą świata.",
+     "fields": {
+      "value": "1986",
+      "unit": "",
+      "context": "w tym roku dawne morze zostało prowincją"
+     },
+     "art": "dike",
+     "source": "Wikipedia, 'Flevoland' and 'Flevopolder' · Guinness World Records",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-where-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "W poszukiwaniu gór",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Znajomi z Niderlandów zapraszają cię „w góry”. Co pakujesz?",
+      "options": [
+       "Liny do wspinaczki",
+       "Narty",
+       "Zwykłe buty do chodzenia"
+      ],
+      "correct": 2,
+      "reveal": "Najwyższe wzgórze w europejskiej części ma 322 m. To przyjemny spacer, a na szczycie spotykają się trzy kraje."
+     },
+     "art": "bike",
+     "source": "CIA World Factbook, 'Netherlands'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-where-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Dwie nazwy",
+     "body": "",
+     "fields": {
+      "question": "Ile prowincji ma w nazwie słowo „Holandia”?",
+      "options": [
+       "Jedna",
+       "Dwie",
+       "Dwanaście"
+      ],
+      "correct": 1,
+      "explanation": "Dwie z dwunastu: Holandia Północna i Holandia Południowa.",
+      "recall_of": "nl-where-01"
+     },
+     "art": null,
+     "source": "AFAR and IamExpat, Holland vs the Netherlands",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-where-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Małe, płaskie i mokre",
+     "body": "Dlatego cała następna lekcja jest o wodzie.",
+     "fields": {
+      "chain": [
+       "Dwie prowincje o nazwie Holandia, a wszystkich dwanaście",
+       "Delta zbudowana przez wielkie rzeki",
+       "Około jednej czwartej leży poniżej morza",
+       "Część jeszcze niedawno była morzem"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-where-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Dalej: jak się żyje poniżej poziomu morza?",
+     "body": "Dzięki wiatrakom, murom i współpracy.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "nl-water",
+   "n": 2,
+   "title": "Jak się żyje poniżej poziomu morza?",
+   "hook": "Ryby pływają wyżej, niż pasą się krowy.",
+   "explain": "Wały nie wpuszczają wody, pompy ją usuwają, a wszyscy razem za to płacą.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "nl-water-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Jak się żyje poniżej poziomu morza?",
+     "body": "Około jednej czwartej kraju powinno być pod wodą. Dlaczego nie jest?",
+     "fields": {
+      "hook": "Ryby pływają wyżej, niż pasą się krowy."
+     },
+     "art": "dike",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-water-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "atlas",
+     "title": "Morze jest wyżej niż pola",
+     "body": "Kawałek niskiego terenu otoczony wałami to polder.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Morze",
+        "x": 31,
+        "y": 72
+       },
+       {
+        "text": "Powstrzymuje je wał",
+        "x": 45,
+        "y": 30
+       },
+       {
+        "text": "Wiatrak lub pompa podnosi wodę",
+        "x": 59,
+        "y": 28
+       },
+       {
+        "text": "Polder: suchy, ale nisko",
+        "x": 68,
+        "y": 86
+       }
+      ]
+     },
+     "art": "dike",
+     "source": "Wikipedia, 'Geography of the Netherlands' · UNESCO, Kinderdijk",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-water-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "atlas",
+     "title": "Jak zrobić polder",
+     "body": "Najstarsze mają wiele stuleci.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Otocz",
+        "text": "Zbuduj wał wokół jeziora lub mokradła"
+       },
+       {
+        "label": "Osusz",
+        "text": "Wiatraki podnoszą wodę do wyższego kanału"
+       },
+       {
+        "label": "Pompuj dalej",
+        "text": "Deszcz i woda gruntowa nigdy się nie kończą"
+       }
+      ]
+     },
+     "art": "windmill",
+     "source": "UNESCO World Heritage, Kinderdijk · Wikipedia, 'Kinderdijk windmills'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-water-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Wiatraki były maszynami",
+     "body": "19 wiatraków w Kinderdijk nie mieliło mąki. Zbudowano je około 1740 roku do pompowania wody. Dziś robią to pompy elektryczne, ale wiatraki wciąż są sprawne.",
+     "fields": {
+      "caption": "Kinderdijk, na liście UNESCO od 1997 roku"
+     },
+     "art": "windmill",
+     "source": "UNESCO World Heritage, Kinderdijk · Wikipedia, 'Kinderdijk windmills'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-water-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Wiatraki",
+     "body": "",
+     "fields": {
+      "question": "Do czego służyły wiatraki w Kinderdijk?",
+      "options": [
+       "Do mielenia mąki",
+       "Do cięcia drewna",
+       "Do pompowania wody"
+      ],
+      "correct": 2,
+      "explanation": "Do pompowania wody z polderu w górę, w stronę rzeki."
+     },
+     "art": null,
+     "source": "UNESCO World Heritage, Kinderdijk · Wikipedia, 'Kinderdijk windmills'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-water-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Rady wodne",
+     "body": "Od średniowiecza o wały i wodę dbają osobne lokalne rady wodne. Istnieją do dziś, zbierają własny podatek, a ludzie głosują w wyborach do nich.",
+     "fields": {
+      "caption": "Za wał płacą wszyscy"
+     },
+     "art": "ballot",
+     "source": "Springer, Water History (2016) · Wikipedia, 'Water board (Netherlands)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-water-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Noc 1953 roku",
+     "body": "W nocy 31 stycznia sztorm przerzucił morze przez wały na południowym zachodzie. W Niderlandach zginęło 1836 osób. Kraj postanowił: nigdy więcej.",
+     "fields": {
+      "value": "1,836",
+      "unit": "osób",
+      "context": "zginęło w powodzi z 1953 roku"
+     },
+     "art": null,
+     "source": "EBSCO, North Sea flood · Watersnoodmuseum, history of the Delta Works",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-water-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "map",
+     "surface": "atlas",
+     "title": "Mury przeciw morzu",
+     "body": "",
+     "fields": {
+      "pins": [
+       {
+        "name": "Afsluitdijk",
+        "lon": 5.2,
+        "lat": 53.0,
+        "text": "Tama z 1932 roku, długa na 32 km. Zmieniła morze w jezioro."
+       },
+       {
+        "name": "Flevoland",
+        "lon": 5.5,
+        "lat": 52.45,
+        "text": "Nowy ląd, osuszony za tą tamą."
+       },
+       {
+        "name": "Zelandia",
+        "lon": 3.8,
+        "lat": 51.6,
+        "text": "Najbardziej ucierpiała w 1953 roku. Dziś chronią ją tamy i zapory."
+       },
+       {
+        "name": "Zapora Maeslant",
+        "lon": 4.16,
+        "lat": 51.97,
+        "text": "Dwie ogromne bramy, które mogą zamknąć drogę do Rotterdamu. Gotowe w 1997 roku."
+       }
+      ],
+      "eyebrow": "Cztery wielkie budowle"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Afsluitdijk' and 'Delta Works' · Rijkswaterstaat · Map: Natural Earth",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-water-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "passport",
+     "title": "Pomyśl o drzwiach wejściowych",
+     "body": "Najnowsze zapory to drzwi, a nie mury.",
+     "fields": {
+      "familiar": "Drzwi wejściowe",
+      "concept": "Pomyśl o drzwiach wejściowych",
+      "pairs": [
+       {
+        "familiar": "Cały dzień otwarte",
+        "real": "Przepływają statki i pływy"
+       },
+       {
+        "familiar": "Na noc zamknięte",
+        "real": "Bramy zamykają się, gdy nadchodzi wielki sztorm"
+       },
+       {
+        "familiar": "Sprawdź zamek",
+        "real": "Bramy się testuje"
+       }
+      ],
+      "where_it_breaks": "Do drzwi wystarczy jedna osoba. Tu pracują komputery i cały zespół."
+     },
+     "art": "shield",
+     "source": "Rijkswaterstaat, Maeslant barrier",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-water-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Wyłącz pompy",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Co by się stało, gdyby wszystkie pompy stanęły na dobre?",
+      "options": [
+       "Niskie tereny powoli wypełniłaby woda",
+       "Nic, wystarczą wały",
+       "Morze by opadło"
+      ],
+      "correct": 0,
+      "reveal": "Wały zatrzymują morze, ale deszcz i woda gruntowa wciąż napływają. Bez pomp poldery by się wypełniły."
+     },
+     "art": "dike",
+     "source": "Dutch Delta Programme",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-water-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "navy",
+     "title": "Pamiętasz wannę?",
+     "body": "Od polderów powstał nawet czasownik „polderen”. Znaczy: rozmawiać, aż wszyscy się zgodzą.",
+     "fields": {
+      "from": "Lekcja 1",
+      "then": "Około jednej czwartej kraju leży poniżej morza.",
+      "now": "Sąsiedzi musieli współpracować, bo jeden słaby wał mógł zalać wszystkich."
+     },
+     "art": "crowd",
+     "source": null,
+     "checked": false,
+     "kind": "callback"
+    },
+    {
+     "id": "nl-water-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Jak nisko?",
+     "body": "",
+     "fields": {
+      "question": "Jaka mniej więcej część kraju leży poniżej poziomu morza?",
+      "options": [
+       "Jedna dziesiąta",
+       "Jedna czwarta",
+       "Trzy czwarte"
+      ],
+      "correct": 1,
+      "explanation": "Około jednej czwartej. Bez ochrony regularnie zalewałoby około 60%.",
+      "recall_of": "nl-where-07"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Geography of the Netherlands'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-water-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Suche stopy to praca zespołowa",
+     "body": "Gdy zobaczysz mały kanał, poszukaj pompy.",
+     "fields": {
+      "chain": [
+       "Niski teren w pierścieniu wałów",
+       "Wiatraki, potem pompy elektryczne",
+       "Powódź z 1953 roku",
+       "Tamy, zapory i ruchome bramy"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-water-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Dalej: jak mały kraj tak się wzbogacił?",
+     "body": "Dzięki statkom i akcjom. Jest też ciemna strona.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "nl-history",
+   "n": 3,
+   "title": "Jak mały kraj tak się wzbogacił?",
+   "hook": "Statki, akcje i ciemna strona.",
+   "explain": "Republikę wzbogacił handel, a część tego bogactwa pochodziła z niewolnictwa.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "nl-history-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Jak mały kraj tak się wzbogacił?",
+     "body": "Ta historia ma złote i bardzo ciemne strony. W tej lekcji są obie, aż do drugiej wojny światowej.",
+     "fields": {
+      "hook": "Statki, akcje i ciemna strona."
+     },
+     "art": "ship",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-history-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "passport",
+     "title": "Rodzi się kraj",
+     "body": "Holendrzy walczyli z Hiszpanią przez około 80 lat.",
+     "fields": {
+      "events": [
+       {
+        "date": "1581",
+        "event": "Prowincje odrzucają króla Hiszpanii"
+       },
+       {
+        "date": "1602",
+        "event": "Powstaje kompania handlowa VOC"
+       },
+       {
+        "date": "1648",
+        "event": "Hiszpania uznaje niepodległość Niderlandów"
+       }
+      ]
+     },
+     "art": null,
+     "source": "CIA World Factbook, 'Netherlands' · Wikipedia, 'Peace of Münster'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-history-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Akcje dla każdego",
+     "body": "VOC handlowała z Azją. W 1602 roku każdy mógł kupić jej mały kawałek. Wkrótce ludzie handlowali tymi akcjami w Amsterdamie, w miejscu często nazywanym pierwszą giełdą świata.",
+     "fields": {
+      "caption": "VOC, 1602"
+     },
+     "art": "ship",
+     "source": "Euronext · Euronews · World History Encyclopedia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-history-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Szaleństwo na punkcie tulipanów",
+     "body": "Tulipany nie są holenderskie: przybyły z Imperium Osmańskiego. Pewien botanik zasadził je w Lejdzie w 1594 roku. Na początku 1637 niektóre cebulki kosztowały wielokrotność rocznej pensji. Potem ceny runęły.",
+     "fields": {
+      "caption": "Tulipanowa gorączka, 1637"
+     },
+     "art": "tulip",
+     "source": "Wikipedia, 'Tulip mania' · Michigan State University",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-history-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Skąd są tulipany?",
+     "body": "",
+     "fields": {
+      "question": "Skąd tulipany trafiły do Niderlandów?",
+      "options": [
+       "Z Imperium Osmańskiego",
+       "Rosły tam same",
+       "Z Hiszpanii"
+      ],
+      "correct": 0,
+      "explanation": "Z Imperium Osmańskiego, czyli dzisiejszej Turcji. Dzikie tulipany pochodzą z Azji Środkowej."
+     },
+     "art": null,
+     "source": "Michigan State University, origins of the tulip",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-history-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Ludzie, którzy za to zapłacili",
+     "body": "Holenderskie statki przewiozły przez Atlantyk około 600 000 zniewolonych Afrykanów. Holendrzy zniewalali też ludzi w Azji.",
+     "fields": {
+      "value": "600,000",
+      "unit": "ludzi",
+      "context": "mniej więcej tylu wywieziono w niewolę"
+     },
+     "art": null,
+     "source": "Government of the Netherlands, history of slavery · Al Jazeera · The Jakarta Post",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-history-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "passport",
+     "title": "Późny koniec, jeszcze późniejsze przeprosiny",
+     "body": "W Surinamie i na wyspach karaibskich wielu ludzi musiało po zniesieniu niewolnictwa pracować jeszcze dziesięć lat.",
+     "fields": {
+      "events": [
+       {
+        "date": "1863",
+        "event": "Prawo znosi niewolnictwo"
+       },
+       {
+        "date": "1873",
+        "event": "Dla wielu kończy się ono naprawdę"
+       },
+       {
+        "date": "2022",
+        "event": "Premier przeprasza"
+       },
+       {
+        "date": "2023",
+        "event": "Przeprasza też król"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Government of the Netherlands, history of slavery · Al Jazeera",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-history-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Ktoś mówi: „XVII wiek był Złotym Wiekiem”. Która odpowiedź jest najpełniejsza?",
+      "options": [
+       "Tak, wszyscy byli bogaci.",
+       "Nie, nie wydarzyło się nic dobrego.",
+       "Był złoty dla niektórych. Kwitły handel i sztuka, a zniewoleni ludzie zapłacili za to straszną cenę."
+      ],
+      "correct": 2,
+      "reveal": "Prawdziwe jest jedno i drugie, a holenderskie muzea opowiadają dziś o obu stronach."
+     },
+     "art": "scroll",
+     "source": "Government of the Netherlands, history of slavery · Al Jazeera",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-history-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Pod okupacją, 1940–1945",
+     "body": "Niemcy napadły 10 maja 1940 roku, a cztery dni później zbombardowały centrum Rotterdamu. Następnego dnia armia się poddała. Kraj odzyskał wolność 5 maja 1945 roku.",
+     "fields": {
+      "caption": "Rotterdam, maj 1940"
+     },
+     "art": "candle",
+     "source": "Canon of the Netherlands · Wikipedia, 'Netherlands in World War II'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-history-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Troje z czworga",
+     "body": "Zamordowano około trzech czwartych Żydów z Niderlandów, mniej więcej 102 000 osób. Był to najwyższy odsetek w Europie Zachodniej. Była wśród nich Anne Frank.",
+     "fields": {
+      "value": "75",
+      "unit": "%",
+      "context": "holenderskich Żydów zamordowano"
+     },
+     "art": null,
+     "source": "Anne Frank House · WGBH News",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-history-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "4 maja, godzina 20:00",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Jest 4 maja, jesteś w Amsterdamie. O 20:00 wszyscy wokół stają i milkną. Co robisz?",
+      "options": [
+       "Rozmawiam dalej",
+       "Też staję i milknę",
+       "Proszę o rachunek"
+      ],
+      "correct": 1,
+      "reveal": "To Dzień Pamięci. Cały kraj milczy przez dwie minuty. Następnego dnia, 5 maja, jest Dzień Wyzwolenia."
+     },
+     "art": "candle",
+     "source": null,
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-history-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Wielka tama",
+     "body": "",
+     "fields": {
+      "question": "Co zmieniła w 1932 roku tama Afsluitdijk?",
+      "options": [
+       "Połączyła Amsterdam z Anglią",
+       "Zatrzymała powódź z 1953 roku",
+       "Zamieniła morze w jezioro"
+      ],
+      "correct": 2,
+      "explanation": "Odcięła zatokę Zuiderzee, która stała się jeziorem IJsselmeer.",
+      "recall_of": "nl-water-07"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Afsluitdijk'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-history-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Bogactwo o dwóch twarzach",
+     "body": "Obie strony widać w kamienicach nad kanałami i w muzeach.",
+     "fields": {
+      "chain": [
+       "Niepodległość od Hiszpanii",
+       "Handel, akcje i tulipany",
+       "Niewolnictwo do 1863, a w praktyce do 1873 roku",
+       "Wojna i okupacja, 1940–1945"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-history-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Dalej: dlaczego wszyscy jeżdżą na rowerach?",
+     "body": "Nie zawsze tak było.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ],
+   "quiet": true
+  },
+  {
+   "id": "nl-bikes",
+   "n": 4,
+   "title": "Dlaczego wszyscy jeżdżą na rowerach?",
+   "hook": "Rowerów jest więcej niż ludzi.",
+   "explain": "Bezpieczne ulice to był wybór, po protestach z lat 70.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "nl-bikes-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Dlaczego wszyscy jeżdżą na rowerach?",
+     "body": "Wygląda na to, że Holendrzy rodzą się na rowerze. Prawdziwa historia jest o wściekłych rodzicach.",
+     "fields": {
+      "hook": "Rowerów jest więcej niż ludzi."
+     },
+     "art": "bike",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-bikes-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Więcej rowerów niż ludzi",
+     "body": "Około 18 milionów ludzi ma około 23 milionów rowerów: jeden do pracy, jeden na stację i może jeszcze jeden dla dzieci.",
+     "fields": {
+      "value": "23",
+      "unit": "miliony",
+      "context": "rowerów w całym kraju"
+     },
+     "art": "bike",
+     "source": "Euronews (2022) · CIA World Factbook, 'Netherlands'",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-bikes-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Czy zawsze tak jeździli?",
+     "body": "W latach 50. i 60. miasta przebudowywano dla aut i rowerzystów ubywało.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Holendrzy nigdy nie przestali jeździć na rowerach."
+       },
+       {
+        "label": "Fakt",
+        "value": "Auta prawie wygrały. Ludzie wywalczyli ulice z powrotem."
+       }
+      ]
+     },
+     "art": null,
+     "source": "99% Invisible · The Low Countries",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-bikes-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Co rozgniewało ludzi",
+     "body": "W 1971 roku na drogach zginęło ponad 3000 osób. Prawie 500 z nich to dzieci.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "Więcej aut",
+        "value": "Szerokie drogi przez stare miasta"
+       },
+       {
+        "label": "Więcej ofiar",
+        "value": "Ponad 3000 zabitych w ciągu roku"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Cycling in the Netherlands' · The Irish Times",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-bikes-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Lata 60.",
+     "body": "",
+     "fields": {
+      "question": "Co holenderskie miasta budowały w latach 60.?",
+      "options": [
+       "Drogi dla aut",
+       "Tunele dla rowerów",
+       "Kanały"
+      ],
+      "correct": 0,
+      "explanation": "Drogi dla aut, tak jak inne kraje."
+     },
+     "art": null,
+     "source": "99% Invisible",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-bikes-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "atlas",
+     "title": "Jak zmieniły się ulice",
+     "body": "Zbiegło się kilka rzeczy.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Protest",
+        "text": "Rodzice zakładają „Stop de Kindermoord”: dość zabijania dzieci"
+       },
+       {
+        "label": "Kryzys naftowy, 1973",
+        "text": "Niedziele bez aut pokazują, jakie mogą być ulice"
+       },
+       {
+        "label": "Nowe zasady",
+        "text": "Miasta i państwo zaczynają budować bezpieczne ścieżki"
+       }
+      ]
+     },
+     "art": "speech",
+     "source": "The Irish Times · 99% Invisible",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-bikes-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "passport",
+     "title": "Pomyśl o wodzie i rurach",
+     "body": "Ludzie jeżdżą tam, gdzie jest bezpiecznie, tak jak woda płynie tam, gdzie jest rura.",
+     "fields": {
+      "familiar": "Woda i rury",
+      "concept": "Pomyśl o wodzie i rurach",
+      "pairs": [
+       {
+        "familiar": "Zbuduj rurę",
+        "real": "Zbuduj bezpieczną ścieżkę"
+       },
+       {
+        "familiar": "Woda płynie",
+        "real": "Ludzie zaczynają jeździć"
+       },
+       {
+        "familiar": "Dodaj kolejne rury",
+        "real": "Jeździ jeszcze więcej osób"
+       }
+      ],
+      "where_it_breaks": "Rury nie potrzebują kampanii. Ścieżki wymagały protestów, pieniędzy i polityki."
+     },
+     "art": "bike",
+     "source": "99% Invisible",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-bikes-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "navy",
+     "title": "Własna sieć",
+     "body": "Rowery mają własne pasy, światła, a nawet mosty. Sieć ma ponad 32 000 km.",
+     "fields": {
+      "value": "32,000",
+      "unit": "km",
+      "context": "ścieżek rowerowych, co najmniej"
+     },
+     "art": null,
+     "source": "99% Invisible",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-bikes-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "Ile kosztuje telefon?",
+     "body": "",
+     "fields": {
+      "question": "Jedziesz na rowerze z telefonem w ręku. Jak wysoki był za to mandat w 2026 roku?",
+      "unit": "euro",
+      "min": 0,
+      "max": 300,
+      "step": 10,
+      "answer": 170,
+      "explanation": "Około 170 € plus mała opłata. Jazda bez świateł kosztowała około 75 €, a na czerwonym około 120 €. W 2027 roku mandaty miały wzrosnąć."
+     },
+     "art": null,
+     "source": "IamExpat, cycling fines (2026)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-bikes-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Na rowerze jak miejscowi",
+     "body": "Wypożycz rower, ale najpierw poznaj zasady.",
+     "fields": {
+      "topic": "rowery",
+      "dos": [
+       "Trzymać się prawej, żeby szybsi mogli wyprzedzać z lewej",
+       "Przed skrętem wyciągnąć rękę",
+       "Po zmroku włączać światła"
+      ],
+      "donts": [
+       "Trzymać telefon w ręku",
+       "Nagle zatrzymywać się na ścieżce",
+       "Jeździć po chodniku"
+      ],
+      "checked_on": "25 grudnia 2026",
+      "links": []
+     },
+     "art": null,
+     "source": "IamExpat, Dutch bike rules · Expat Energy",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-bikes-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Czerwona ścieżka i dzwonek",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Idziesz przez Amsterdam i oglądasz domy. Z tyłu rozlega się dzwonek, a ścieżka pod twoimi stopami jest czerwona. Co robisz?",
+      "options": [
+       "Staję i robię zdjęcie",
+       "Rozglądam się i schodzę ze ścieżki",
+       "Macham"
+      ],
+      "correct": 1,
+      "reveal": "To ścieżka rowerowa. Spójrz w obie strony i zejdź. Rowery są szybkie i ciche."
+     },
+     "art": "bike",
+     "source": "GOV.UK travel advice, Netherlands",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-bikes-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Współpraca",
+     "body": "",
+     "fields": {
+      "question": "Kto dba o wały w Niderlandach?",
+      "options": [
+       "Rady wodne",
+       "Wojsko",
+       "Każdy rolnik sam"
+      ],
+      "correct": 0,
+      "explanation": "Rady wodne, które działają od średniowiecza.",
+      "recall_of": "nl-water-05"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Water board (Netherlands)'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-bikes-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Rowery to był wybór",
+     "body": "Płaski teren pomaga. Decyzje pomogły bardziej.",
+     "fields": {
+      "chain": [
+       "Auta zapełniły miasta",
+       "Ginęło zbyt wielu ludzi",
+       "Protestowali rodzice i rowerzyści",
+       "Bezpieczne ścieżki, a potem jeździli już wszyscy"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-bikes-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Dalej: co się tam je i świętuje?",
+     "body": "Surowa ryba, ciepłe wafle i morze pomarańczu.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "nl-culture",
+   "n": 5,
+   "title": "Co się tam je i świętuje?",
+   "hook": "Surowa ryba, ciepłe wafle i morze pomarańczu.",
+   "explain": "Proste jedzenie, szczere słowa i jeden bardzo pomarańczowy dzień.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "nl-culture-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Co się tam je i świętuje?",
+     "body": "Załóż coś pomarańczowego i otwórz usta na śledzia.",
+     "fields": {
+      "hook": "Surowa ryba, ciepłe wafle i morze pomarańczu."
+     },
+     "art": "stroopwafel",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-culture-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Stroopwafel: połóż go na kubku",
+     "body": "Dwa cienkie wafle, a między nimi syrop. Pierwsze zrobiono w Goudzie. Najstarszy znany przepis jest z 1840 roku. Połóż wafel na minutę na gorącym kubku, a syrop zmięknie.",
+     "fields": {
+      "caption": "Najlepszy na ciepło"
+     },
+     "art": "stroopwafel",
+     "source": "Wikipedia, 'Stroopwafel' · Tasting Table",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-culture-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Śledź, prawie surowy",
+     "body": "Młodego śledzia lekko się soli i je z cebulą. Nowy sezon zaczyna się mniej więcej w czerwcu. Niektórzy trzymają go za ogon i wsuwają do ust w całości.",
+     "fields": {
+      "caption": "Hollandse Nieuwe"
+     },
+     "art": "herring",
+     "source": "I amsterdam, Dutch foods to try",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-culture-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Dwie strony holenderskiego obiadu",
+     "body": "Rijsttafel powstał w czasach kolonialnych w Indonezji. Kolonizatorzy chcieli spróbować wielu dań podczas jednego posiłku.",
+     "fields": {
+      "mode": "side_by_side",
+      "rows": [
+       {
+        "label": "Z gospodarstwa",
+        "value": "Stamppot: ziemniaki ugniecione z warzywami i kiełbasa"
+       },
+       {
+        "label": "Z kolonii",
+        "value": "Rijsttafel: ryż i wiele małych dań indonezyjskich"
+       }
+      ]
+     },
+     "art": null,
+     "source": "IamExpat, Dutch food · Wikipedia, 'Dutch cuisine'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-culture-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Wafel",
+     "body": "",
+     "fields": {
+      "question": "Co jest w środku stroopwafela?",
+      "options": [
+       "Czekolada",
+       "Ser",
+       "Syrop"
+      ],
+      "correct": 2,
+      "explanation": "Syrop podobny do karmelu, zwany stroop."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Stroopwafel'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-culture-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Dzień Króla: 27 kwietnia",
+     "body": "Urodziny króla to uliczna impreza całego kraju. Każdy może tego dnia bez zezwolenia sprzedawać na ulicy stare rzeczy. Jeśli 27 wypada w niedzielę, świętuje się 26.",
+     "fields": {
+      "caption": "Wszędzie pomarańczowo"
+     },
+     "art": "crown",
+     "source": "Netherlands and You · I amsterdam",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-culture-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Dlaczego pomarańczowy?",
+     "body": "Flaga jest czerwono-biało-niebieska, ale rodzina królewska to dynastia Oranje-Nassau, a oranje znaczy pomarańczowy. Dlatego kibice i imprezowicze ubierają się na pomarańczowo.",
+     "fields": {
+      "caption": "Dynastia Oranje"
+     },
+     "art": "crown",
+     "source": "Netherlands and You",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-culture-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "phrases",
+     "surface": "passport",
+     "title": "Holenderska bezpośredniość",
+     "body": "Holendrzy często mówią dokładnie to, co myślą. Zwykle chodzi o szczerość, nie o niegrzeczność. Dotknij karty, żeby zobaczyć, co znaczą te słowa.",
+     "fields": {
+      "lang": "nl",
+      "cards": [
+       {
+        "phrase": "Gezellig",
+        "say": "che-ZE-lich",
+        "meaning": "Przytulnie, miło, dobrze razem. O kawiarni, wieczorze albo człowieku."
+       },
+       {
+        "phrase": "Eerlijk gezegd...",
+        "say": "EJR-lik che-ZECHT",
+        "meaning": "„Szczerze mówiąc…” Szykuj się na jasną opinię."
+       },
+       {
+        "phrase": "Lekker",
+        "say": "LE-ker",
+        "meaning": "Smaczne. Mówi się tak też o ładnej pogodzie i dobrym śnie."
+       }
+      ]
+     },
+     "art": null,
+     "source": "IamExpat, Dutch directness · Clozemaster",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-culture-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "„Nie podoba mi się twój plan”",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Ktoś z holenderskiego biura mówi: „Moim zdaniem to nie jest dobry pomysł”. Jak to odbierasz?",
+      "options": [
+       "Nie znosi mnie",
+       "Chodzi o plan, więc pytam dlaczego",
+       "To żart"
+      ],
+      "correct": 1,
+      "reveal": "To opinia o planie, nie o tobie. Zapytaj dlaczego i też powiedz, co myślisz."
+     },
+     "art": "speech",
+     "source": "Cultural Atlas, Dutch communication",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-culture-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "„Straż nocna” nie dzieje się w nocy",
+     "body": "Rembrandt skończył swój najsłynniejszy obraz w 1642 roku. Przez ciemny werniks wyglądał jak noc. Wisi w Rijksmuseum w Amsterdamie.",
+     "fields": {
+      "caption": "Rembrandt, 1642"
+     },
+     "art": "paint",
+     "source": "Rijksmuseum",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-culture-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Sezon na tulipany jest krótki",
+     "body": "Ogród Keukenhof jest otwarty tylko przez około osiem tygodni wiosną. Jeśli przyjedziesz w lipcu, pola będą zielone.",
+     "fields": {
+      "caption": "Tylko wiosną"
+     },
+     "art": "tulip",
+     "source": "IamExpat, a brief history of tulips",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-culture-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Plan na lato",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Jadę w sierpniu zobaczyć pola tulipanów”. Co tu jest nie tak?",
+      "options": [
+       "Tulipany rosną tylko w Turcji",
+       "Potrzebne jest zezwolenie",
+       "Tulipany kwitną wiosną"
+      ],
+      "correct": 2,
+      "reveal": "Tulipany kwitną wiosną. W sierpniu zobaczysz inne kwiaty, ale nie pola tulipanów."
+     },
+     "art": "tulip",
+     "source": "IamExpat, a brief history of tulips",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-culture-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Bańka na cebulkach",
+     "body": "",
+     "fields": {
+      "question": "Co stało się z cenami tulipanów w 1637 roku?",
+      "options": [
+       "Runęły",
+       "Ustalił je król",
+       "Nigdy się nie zmieniły"
+      ],
+      "correct": 0,
+      "explanation": "Po szalonym wzroście ceny runęły w lutym 1637 roku.",
+      "recall_of": "nl-history-03"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Tulip mania'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-culture-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Szczere jedzenie, szczerzy ludzie",
+     "body": "Mów, co myślisz, i podziel się ostatnią bitterbal.",
+     "fields": {
+      "chain": [
+       "Śledź, stamppot, stroopwafel",
+       "Dania z Indonezji i kolonialna przeszłość",
+       "Pomarańczowo dla króla",
+       "Proste słowa w dobrej wierze"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-culture-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Dalej: co warto wiedzieć przed wyjazdem?",
+     "body": "Karta przy wejściu, karta przy wyjściu i oczy na ścieżkę.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "nl-travel",
+   "n": 6,
+   "title": "Co warto wiedzieć przed wyjazdem?",
+   "hook": "Przyłóż kartę przy wejściu i nigdy nie zapomnij przy wyjściu.",
+   "explain": "Zasady wjazdu, pociągi, przepisy o narkotykach i kilka zwrotów na pierwszy dzień.",
+   "final": false,
+   "checked": false,
+   "slides": [
+    {
+     "id": "nl-travel-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Co warto wiedzieć przed wyjazdem?",
+     "body": "Zasady się zmieniają. Przy każdej poradzie jest data sprawdzenia, więc przed rezerwacją zajrzyj jeszcze na oficjalne strony.",
+     "fields": {
+      "hook": "Przyłóż kartę przy wejściu i nigdy nie zapomnij przy wyjściu."
+     },
+     "art": "ticket",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-travel-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Wjazd",
+     "body": "Niderlandy są w strefie Schengen, więc z polskim obywatelstwem nie potrzebujesz wizy. Limit 90 dni w ciągu 180 dni dotyczy osób spoza UE. To ich twarz i odciski palców rejestruje się od kwietnia 2026 roku na granicy (EES).",
+     "fields": {
+      "topic": "zasady wjazdu",
+      "dos": [
+       "Mieć ważny dowód osobisty albo paszport",
+       "Zostawić zapas czasu na lotnisku Schiphol"
+      ],
+      "donts": [
+       "Płacić stronom za ETIAS: to pozwolenie dla osób spoza UE i nie miało jeszcze potwierdzonej daty startu",
+       "Zapominać o zasadach dla znajomych z paszportem spoza UE"
+      ],
+      "checked_on": "25 grudnia 2026",
+      "links": [
+       {
+        "label": "UE: EES i ETIAS",
+        "url": "https://travel-europe.europa.eu"
+       },
+       {
+        "label": "Wielka Brytania: zasady Schengen",
+        "url": "https://www.gov.uk/travel-to-eu-schengen-area"
+       }
+      ]
+     },
+     "art": null,
+     "source": "GOV.UK, Schengen rules · France Diplomatie, EES · Visania (November 2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-travel-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Pociągi, tramwaje i autobusy",
+     "body": "Możesz jeździć, przykładając zbliżeniową kartę bankową albo telefon. Nazywa się to OVpay.",
+     "fields": {
+      "topic": "transport",
+      "dos": [
+       "Przyłożyć kartę przy wsiadaniu i jeszcze raz przy wysiadaniu",
+       "Za każdym razem użyć tej samej karty"
+      ],
+      "donts": [
+       "Zapominać przy wyjściu: zapłacisz za dużo. Poprawisz to na ovpay.nl",
+       "Przykładać do czytnika cały portfel"
+      ],
+      "checked_on": "25 grudnia 2026",
+      "links": [
+       {
+        "label": "OVpay",
+        "url": "https://www.ovpay.nl"
+       }
+      ]
+     },
+     "art": null,
+     "source": "9292 · HTM, OVpay · NL Times",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-travel-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Karta nie została przyłożona",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Wysiadasz z tramwaju i nagle pamiętasz: karta przy wyjściu! Co robisz?",
+      "options": [
+       "Nic, teraz jest za darmo",
+       "Poprawiam to na stronie lub w aplikacji OVpay",
+       "Kupuję nową kartę"
+      ],
+      "correct": 1,
+      "reveal": "Brak odbicia przy wyjściu można poprawić w internecie. Przewoźnik HTM podaje, że masz na to 60 dni."
+     },
+     "art": "ticket",
+     "source": "HTM, OVpay",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-travel-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Twoja karta",
+     "body": "",
+     "fields": {
+      "question": "Przy wejściu przykładasz telefon. Czego użyjesz przy wyjściu?",
+      "options": [
+       "Tego samego telefonu",
+       "Karty bankowej",
+       "Dowolnej karty"
+      ],
+      "correct": 0,
+      "explanation": "Tego samego. Telefon i karta liczą się jako dwie różne osoby."
+     },
+     "art": null,
+     "source": "HTM, OVpay",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "nl-travel-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "passport",
+     "title": "Czy narkotyki są legalne?",
+     "body": "Coffeeshopy mogą sprzedawać dorosłym do 5 gramów marihuany, na ścisłych zasadach. W niektórych miastach obsługują tylko mieszkańców kraju.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "W Niderlandach narkotyki są legalne."
+       },
+       {
+        "label": "Fakt",
+        "value": "Są nielegalne. Małe ilości marihuany są tolerowane."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Government of the Netherlands, toleration policy",
+     "checked": true,
+     "kind": "hook",
+     "role": "hook"
+    },
+    {
+     "id": "nl-travel-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "travel_tip",
+     "surface": "atlas",
+     "title": "Jak uniknąć kłopotów",
+     "body": "USA zalecają większą ostrożność z powodu terroryzmu (poziom 2). Dla większości turystów większym ryzykiem jest kradzież. Numer alarmowy to 112.",
+     "fields": {
+      "topic": "bezpieczeństwo",
+      "dos": [
+       "Pilnować torby w pociągach i zatłoczonych miejscach",
+       "Przypinać rower do czegoś solidnego"
+      ],
+      "donts": [
+       "Palić marihuanę na ulicy w starym centrum Amsterdamu: 100 €",
+       "Pływać w kanałach: 160 €",
+       "Mieszać narkotyki z alkoholem"
+      ],
+      "checked_on": "25 grudnia 2026",
+      "links": [
+       {
+        "label": "Porady rządu brytyjskiego",
+        "url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security"
+       },
+       {
+        "label": "Porady rządu USA",
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/netherlands.html"
+       }
+      ]
+     },
+     "art": null,
+     "source": "I amsterdam, rules and regulations · GOV.UK travel advice, Netherlands · US State Department, Netherlands travel advisory (August 2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-travel-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Nieznajomy na rogu",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "W starym centrum ktoś obcy proponuje ci na ulicy narkotyki. Co robisz?",
+      "options": [
+       "Kupuję trochę",
+       "Proszę o zniżkę",
+       "Mówię nie i idę dalej"
+      ],
+      "correct": 2,
+      "reveal": "To nielegalne i nie wiadomo, co jest w środku. Wystarczy wyraźne „nee”."
+     },
+     "art": "shield",
+     "source": "Government of the Netherlands",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-travel-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "atlas",
+     "title": "Zanim przejdziesz, spójrz dwa razy",
+     "body": "Na jednej ulicy często przechodzisz przez trzy rzeczy: ścieżkę rowerową, jezdnię i tory tramwajowe. Przy każdej spójrz w obie strony.",
+     "fields": {
+      "caption": "Rower, auto, tramwaj"
+     },
+     "art": "bike",
+     "source": "GOV.UK travel advice, Netherlands",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-travel-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "phrases",
+     "surface": "passport",
+     "title": "Cztery zwroty, które się przydadzą",
+     "body": "Większość ludzi dobrze mówi po angielsku, ale kilka słów po niderlandzku zawsze cieszy.",
+     "fields": {
+      "lang": "nl",
+      "cards": [
+       {
+        "phrase": "Dank je wel",
+        "say": "dank ju WEL",
+        "meaning": "Dziękuję."
+       },
+       {
+        "phrase": "Alstublieft",
+        "say": "als-tu-BLIFT",
+        "meaning": "Proszę, także przy podawaniu czegoś."
+       },
+       {
+        "phrase": "Mag ik afrekenen?",
+        "say": "mach yk AF-re-ke-ne",
+        "meaning": "Czy mogę zapłacić?"
+       },
+       {
+        "phrase": "Doei!",
+        "say": "DU-i",
+        "meaning": "Cześć! (na pożegnanie)"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "nl-travel-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Deszcz na rowerze",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Masz wypożyczony rower i zaczyna lekko padać. Co robi większość Holendrów?",
+      "options": [
+       "Zostaje w domu",
+       "Zakłada pelerynę i jedzie",
+       "Bierze taksówkę"
+      ],
+      "correct": 1,
+      "reveal": "Pada często, więc życie toczy się dalej. Parasol na rowerze przy tym wietrze to zły pomysł."
+     },
+     "art": "bike",
+     "source": "CIA World Factbook, 'Netherlands'",
+     "checked": false,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-travel-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Ręce na kierownicy",
+     "body": "",
+     "fields": {
+      "question": "Czego nigdy nie robić na rowerze w Niderlandach?",
+      "options": [
+       "Dzwonić dzwonkiem",
+       "Pokazywać ręką skrętu",
+       "Trzymać telefonu w ręku"
+      ],
+      "correct": 2,
+      "explanation": "Telefon w ręku kosztował w 2026 roku około 170 €.",
+      "recall_of": "nl-bikes-08"
+     },
+     "art": null,
+     "source": "IamExpat, cycling fines (2026)",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-travel-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Wszystko gotowe",
+     "body": "Drobiazgi, które robią różnicę.",
+     "fields": {
+      "chain": [
+       "Sprawdź dowód albo paszport",
+       "Ta sama karta przy wejściu i wyjściu",
+       "Pieszo trzymaj się z dala od ścieżki rowerowej",
+       "Marihuana: tolerowana, ale nie legalna",
+       "Mów Niderlandy"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-travel-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "passport",
+     "title": "Finał: gotowi na Niderlandy?",
+     "body": "Żadnych nowych faktów. Tylko ty i siedem sytuacji.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "nl-final",
+   "n": 7,
+   "title": "Gotowi na Niderlandy?",
+   "hook": "Żadnych nowych faktów. Tylko ty i siedem sytuacji.",
+   "explain": "Użyj całej ścieżki, żeby dobrze planować, jeść, rozmawiać i podróżować.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "nl-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "passport",
+     "title": "Gotowi na Niderlandy?",
+     "body": "Siedem sytuacji, w których przyda się wszystko z sześciu lekcji.",
+     "fields": {
+      "hook": "Żadnych nowych faktów. Tylko ty i siedem sytuacji."
+     },
+     "art": "windmill",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "nl-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Kartka do domu",
+     "body": "",
+     "fields": {
+      "question": "Jesteś w Groningen, na północy, i piszesz: „Pozdrowienia z Holandii”. Co powiedzą miejscowi?",
+      "options": [
+       "To nie jest Holandia",
+       "Idealnie",
+       "Holandia jest w Belgii"
+      ],
+      "correct": 0,
+      "explanation": "Groningen to osobna prowincja. Lepiej napisać „Pozdrowienia z Niderlandów”.",
+      "recall_of": "nl-where-02"
+     },
+     "art": null,
+     "source": "AFAR and IamExpat, Holland vs the Netherlands",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Dziecko pyta: „Dlaczego pola nie napełniają się wodą?”. Która odpowiedź jest najlepsza?",
+      "options": [
+       "Morze jest daleko.",
+       "Wały nie wpuszczają morza, a pompy ciągle usuwają deszcz i wodę gruntową.",
+       "Wiatraki wydmuchują wodę."
+      ],
+      "correct": 1,
+      "reveal": "Obejmuje oba zadania: niewpuszczanie wody i jej usuwanie."
+     },
+     "art": "dike",
+     "source": "Wikipedia, 'Geography of the Netherlands'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "marigold",
+     "title": "Najmłodsza prowincja",
+     "body": "",
+     "fields": {
+      "question": "W którym roku Flevoland, dawne morze, stał się prowincją?",
+      "unit": "",
+      "min": 1900,
+      "max": 2020,
+      "step": 1,
+      "answer": 1986,
+      "explanation": "W 1986. Większość terenu osuszono w latach 50. i 60."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Flevoland'",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "W muzeum",
+     "body": "",
+     "fields": {
+      "question": "Przewodnik mówi: „Ten dom zbudowano za pieniądze z Surinamu”. Co jest pewnie częścią tej historii?",
+      "options": [
+       "Niewolnictwo",
+       "Tulipany",
+       "Ser"
+      ],
+      "correct": 0,
+      "explanation": "Surinam był holenderską kolonią, w której niewolnictwo trwało do 1863 roku, a w praktyce do 1873.",
+      "recall_of": "nl-history-06"
+     },
+     "art": null,
+     "source": "Government of the Netherlands, history of slavery · Al Jazeera",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "marigold",
+     "title": "Skąd tyle rowerów?",
+     "body": "",
+     "fields": {
+      "question": "Co najbardziej zmieniło sytuację w latach 70.?",
+      "options": [
+       "Darmowe rowery dla wszystkich",
+       "Ustawa przeciw autom",
+       "Protesty i nowe, bezpieczne ścieżki"
+      ],
+      "correct": 2,
+      "explanation": "Protesty, kryzys naftowy i bezpieczne ścieżki. Sam płaski teren nie wystarczył.",
+      "recall_of": "nl-bikes-05"
+     },
+     "art": null,
+     "source": "99% Invisible",
+     "checked": true,
+     "kind": "recall",
+     "role": "recall"
+    },
+    {
+     "id": "nl-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Pomarańczowy poranek",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Budzisz się w Utrechcie 27 kwietnia. Na ulicy pełno pomarańczowych ubrań i starych zabawek na sprzedaż. Co robisz?",
+      "options": [
+       "Dzwonię na policję",
+       "Zakładam coś pomarańczowego i szukam okazji",
+       "Wyjeżdżam z miasta"
+      ],
+      "correct": 1,
+      "reveal": "To Dzień Króla. Weź drobne i licz się z pełnymi pociągami."
+     },
+     "art": "crown",
+     "source": "I amsterdam, King's Day",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-final-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "marigold",
+     "title": "Koniec jazdy tramwajem",
+     "body": "",
+     "fields": {
+      "mode": "what_would_you_do",
+      "prompt": "Dojeżdżasz na przystanek, drzwi się otwierają. Co robisz przed wyjściem?",
+      "options": [
+       "Dziękuję królowi",
+       "Kupuję bilet",
+       "Jeszcze raz przykładam kartę"
+      ],
+      "correct": 2,
+      "reveal": "Przyłóż kartę przy wyjściu, tę samą co wcześniej."
+     },
+     "art": "ticket",
+     "source": "HTM, OVpay",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "nl-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "navy",
+     "title": "Niderlandy w pięciu krokach",
+     "body": "Jeśli umiesz to wyjaśnić, wiesz więcej niż większość turystów.",
+     "fields": {
+      "chain": [
+       "Niski kraj między rzekami a morzem",
+       "O wodę dbają razem",
+       "Bogactwo z handlu i jego ciemna strona",
+       "Ulice oddane rowerom",
+       "Proste słowa i pomarańczowe imprezy"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "nl-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "marigold",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": "medal",
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "nl-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "navy",
+     "title": "Twoja mapa wiedzy",
+     "body": "Wszystkie poznane hasła i lekcje, w których wracały.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "nl-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "atlas",
+     "title": "Co dalej?",
+     "body": "Kolejne kraje można poznać tak samo.",
+     "fields": {
+      "next": [
+       {
+        "title": "Belgia",
+        "why": "Oddzieliła się od Niderlandów w 1830 roku"
+       },
+       {
+        "title": "Surinam",
+        "why": "Ta sama historia z drugiej strony"
+       },
+       {
+        "title": "Indonezja",
+        "why": "Stąd pochodzi rijsttafel"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "flag": "nl"
+}
