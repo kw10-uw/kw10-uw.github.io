@@ -1470,7 +1470,8 @@ function openLesson(id,start){
   $("jtitle").textContent=lname(L)+" · "+L.title;
   const counts=[1,2,3].map(c=>L.slides.filter(x=>x.chapter===c).length);
   const bar=$("chbar");bar.style.gridTemplateColumns=counts.map(c=>c+"fr").join(" ");bar.innerHTML=counts.map(()=>"<span><i style='width:0'></i></span>").join("");
-  const sc=$("scroller");sc.innerHTML="";
+  /* A new scroller for every lesson: an iPhone can keep showing the old position when the content of a used one is replaced. */
+  const used=$("scroller"),sc=used.cloneNode(false);used.replaceWith(sc);sc.addEventListener("keydown",lessonKeys);
   L.slides.forEach((s,i)=>{const sec=document.createElement("section");sec.className="slide s-"+surfOf(s);if(isQuiz(s))sec.classList.add("ask");sec.dataset.i=i;sec.setAttribute("aria-label",tr("Slide {0} of {1}: {2}",i+1,L.slides.length,s.title));
     sec.innerHTML=(T[s.template]||T.picture)(s,L);sc.appendChild(sec);wireSlide(sec,s,L);});
   sc.querySelectorAll(".slide").forEach(fitSlide);
@@ -1491,7 +1492,7 @@ function nextUp(d=D){const l=d.lessons.find(x=>!S.done[x.id]);S.last=l?{path:d.i
 function goHome(){hush();if(ticker)clearInterval(ticker);if(D){S.prog=S.prog||{};S.prog[D.id]={done:LES().filter(l=>S.done[l.id]).length,total:LES().length};VIEW=fromFeed?{screen:"today"}:{screen:"path",world:D.world};}const d=fromFeed?0:2;fromFeed=false;HOME=null;save();$("journey").hidden=true;$("journey").classList.remove("bare");$("tabs").hidden=false;$("home").hidden=false;renderHome();navTo(d);applyUpdate();}
 
 $("exit").addEventListener("click",()=>navBack(goHome));
-$("scroller").addEventListener("keydown",e=>{const sc=$("scroller");if(["ArrowDown","PageDown"," "].includes(e.key)&&e.target===sc){e.preventDefault();sc.scrollBy({top:sc.clientHeight,behavior:"smooth"});}if(["ArrowUp","PageUp"].includes(e.key)&&e.target===sc){e.preventDefault();sc.scrollBy({top:-sc.clientHeight,behavior:"smooth"});}});
+function lessonKeys(e){const sc=$("scroller");if(["ArrowDown","PageDown"," "].includes(e.key)&&e.target===sc){e.preventDefault();sc.scrollBy({top:sc.clientHeight,behavior:"smooth"});}if(["ArrowUp","PageUp"].includes(e.key)&&e.target===sc){e.preventDefault();sc.scrollBy({top:-sc.clientHeight,behavior:"smooth"});}}
 document.addEventListener("visibilitychange",save);window.addEventListener("pagehide",save);
 
 /* ================= app navigation + install ================= */
@@ -1540,7 +1541,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));HOME=null;save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.29-7819b7c1"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.29-d70985a4"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
