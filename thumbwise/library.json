@@ -350,6 +350,25 @@
         "subtitle": "Małe zwierzęta, wielkie miasta, tajne wiadomości",
         "svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(98 88) rotate(-6) scale(1.4 1.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>"
       }
+    },
+    {
+      "id": "ancient-egypt",
+      "world": "history",
+      "project": null,
+      "title": "Ancient Egypt",
+      "subtitle": "A river, a king, three thousand years",
+      "lessons": 7,
+      "slides": 113,
+      "minutes": 28,
+      "checked": true,
+      "updated": "2026-12-29",
+      "art": "pyramids",
+      "svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle class=\"pulse\" cx=\"166\" cy=\"30\" r=\"16\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 132L143 66L157 136Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M143 66L190 132L157 136Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M8 134L64 22L85 140Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 22L132 134L85 140Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M4 146H196\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M34 112h20M46 94h26M40 126h34M60 76h14M58 110h22\" stroke=\"#C98F4A\" stroke-width=\"3\"/></g>",
+      "pl": {
+        "title": "Starożytny Egipt",
+        "subtitle": "Rzeka, król i trzy tysiące lat",
+        "svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle class=\"pulse\" cx=\"166\" cy=\"30\" r=\"16\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 132L143 66L157 136Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M143 66L190 132L157 136Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M8 134L64 22L85 140Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 22L132 134L85 140Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M4 146H196\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M34 112h20M46 94h26M40 126h34M60 76h14M58 110h22\" stroke=\"#C98F4A\" stroke-width=\"3\"/></g>"
+      }
     }
   ]
 }
