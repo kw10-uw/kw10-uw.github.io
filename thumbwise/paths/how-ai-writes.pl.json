@@ -3,12 +3,12 @@
  "world": "science",
  "project": null,
  "title": "Jak pisze AI",
- "subtitle": "Wytrenuj malutką i zajrzyj do środka",
- "promise": "Na tej ścieżce poznasz AI, która pisze: co robi chatbot, gdy ci odpowiada, dlaczego czasem zmyśla i jak z niego mądrze korzystać. Sprawdzone w grudniu 2026.",
+ "subtitle": "Zajrzyj do środka chatbota",
+ "promise": "Na tej ścieżce dowiesz się, co robi chatbot, gdy ci odpowiada, dlaczego czasem zmyśla i jak mądrze z niego korzystać. Sprawdzone w grudniu 2026.",
  "rhythm": "One lesson a day: a week from start to finish.",
  "concepts": [
   {
-   "name": "Zgadywanie następnego kawałka",
+   "name": "Zgadywanie, co dalej",
    "intro": 1,
    "reused": [
     2,
@@ -102,8 +102,8 @@
    "id": "how-ai-writes-1",
    "n": 1,
    "title": "Skąd AI wie, co powiedzieć dalej?",
-   "hook": "Gra w jedną zgadywankę, raz za razem.",
-   "explain": "Chatbot pisze tak: wybiera prawdopodobny następny kawałek tekstu, dopisuje go i zaczyna od nowa.",
+   "hook": "Cały czas gra w tę samą zgadywankę.",
+   "explain": "Chatbot wybiera prawdopodobny dalszy kawałek tekstu, dopisuje go i zaczyna od nowa.",
    "final": false,
    "checked": true,
    "slides": [
@@ -114,9 +114,9 @@
      "template": "series_cover",
      "surface": "signal",
      "title": "Skąd AI wie, co powiedzieć dalej?",
-     "body": "W tej lekcji bawisz się malutką AI. Jest prawdziwa i działa na twoim urządzeniu.",
+     "body": "W tej lekcji pobawisz się naszą mini-AI. Jest prawdziwa i działa na twoim urządzeniu.",
      "fields": {
-      "hook": "Gra w jedną zgadywankę, raz za razem."
+      "hook": "Cały czas gra w tę samą zgadywankę."
      },
      "art": "chat",
      "source": null,
@@ -129,11 +129,11 @@
      "chapter": 1,
      "template": "picture",
      "surface": "lab",
-     "title": "Małą już znasz",
-     "body": "Piszesz „Do”, a telefon podpowiada „zobaczenia”, „jutra”, „domu”. Nie czyta ci w myślach. Przewiduje, co często pada dalej.",
+     "title": "To już znasz z telefonu",
+     "body": "Piszesz „Do”, a telefon podpowiada „zobaczenia”, „jutra” albo „domu”. Nie czyta ci w myślach. Przewiduje, jakie słowo często pojawia się dalej.",
      "fields": {
       "image_desc": "phone keyboard",
-      "caption": "Podpowiedzi w telefonie"
+      "caption": "Podpowiedzi na klawiaturze"
      },
      "art": "phone",
      "source": "Wikipedia, Autocomplete",
@@ -149,7 +149,7 @@
      "title": "Teraz ty jesteś AI",
      "body": "",
      "fields": {
-      "question": "„Otworzyła parasol, bo zaczął padać…” Co będzie dalej?",
+      "question": "„Otworzyła parasol, bo zaczął padać…” Jakie słowo tu pasuje?",
       "options": [
        "śpiew",
        "wtorek",
@@ -169,11 +169,11 @@
      "chapter": 1,
      "template": "picture",
      "surface": "dark",
-     "title": "Co tu nazywamy AI",
-     "body": "AI to szerokie słowo. Na tej ścieżce to programy, które piszą, na przykład chatboty: coś wpisujesz, a one odpowiadają pełnymi zdaniami.",
+     "title": "Co nazywamy tu AI?",
+     "body": "AI to szerokie pojęcie. Tutaj chodzi o programy, które piszą, na przykład chatboty: ty coś wpisujesz, a one odpowiadają pełnymi zdaniami.",
      "fields": {
       "image_desc": "chat window",
-      "caption": "Chatbot: program do rozmowy"
+      "caption": "Chatbot, czyli program do rozmów"
      },
      "art": "chat",
      "source": "Wikipedia, Chatbot · Wikipedia, Large language model",
@@ -186,8 +186,8 @@
      "chapter": 1,
      "template": "compare",
      "surface": "draft",
-     "title": "Uczyła się z tekstów",
-     "body": "Z tego wszystkiego wyłapała, które słowa zwykle idą po których.",
+     "title": "AI uczyła się z tekstów",
+     "body": "Wyłapała z nich, jakie słowa zwykle następują po sobie.",
      "fields": {
       "mode": "a_vs_b",
       "rows": [
@@ -212,10 +212,10 @@
      "chapter": 1,
      "template": "analogy",
      "surface": "lab",
-     "title": "Jak kończenie zdania za przyjaciela",
-     "body": "Znasz kogoś tak dobrze, że zgadujesz następne słowo.",
+     "title": "Jak dokańczanie zdań za przyjaciela",
+     "body": "Znasz kogoś tak dobrze, że zgadujesz, co zaraz powie.",
      "fields": {
-      "familiar": "Przyjaciel, który urwał zdanie",
+      "familiar": "Przyjaciel urywa zdanie",
       "concept": "Zgadywanie następnego słowa",
       "pairs": [
        {
@@ -224,7 +224,7 @@
        },
        {
         "familiar": "Zgadujesz następne słowo",
-        "real": "Wybiera prawdopodobne"
+        "real": "Wybiera prawdopodobne słowo"
        }
       ],
       "where_it_breaks": "Ty znasz przyjaciela. AI zna tylko teksty."
@@ -241,7 +241,7 @@
      "template": "steps",
      "surface": "dark",
      "title": "Poznaj mini-AI",
-     "body": "Żeby zajrzeć do środka, mamy malutką. Zna tylko nasze lekcje i pisze litera po literze.",
+     "body": "Żeby zajrzeć do środka, zrobiliśmy małą AI. Zna tylko nasze lekcje i pisze litera po literze.",
      "fields": {
       "is_cycle": false,
       "steps": [
@@ -251,11 +251,11 @@
        },
        {
         "label": "Pamięta",
-        "text": "Po „n” najczęściej szło „i”"
+        "text": "Po „n” najczęściej było „i”"
        },
        {
         "label": "Pisze",
-        "text": "Pisze „i”, a potem patrzy znowu"
+        "text": "Pisze „i” i zaczyna od nowa"
        }
       ]
      },
@@ -271,19 +271,19 @@
      "template": "experiment",
      "surface": "lab",
      "title": "Co napisze?",
-     "body": "Zna około 24 000 słów z naszych lekcji, ale pamięta tylko jedną literę wstecz. Czego się spodziewasz?",
+     "body": "Przeczytała około 24 000 słów z naszych lekcji, ale widzi tylko ostatnią literę. Czego się spodziewasz?",
      "fields": {
       "sim": "letters",
       "back": 1,
       "options": [
-       "Zupa z liter",
-       "Prawdziwe słowa bez sensu",
-       "Porządne zdania"
+       "Zlepek liter",
+       "Prawdziwe słowa, ale bez sensu",
+       "Normalne zdania"
       ],
       "correct": 0,
-      "hit": "Tak, zupa z liter",
-      "miss": "Wyszła zupa z liter",
-      "reveal": "Wie, które litery lubią stać obok siebie. Na prawdziwe słowo to rzadko wystarcza."
+      "hit": "Tak, zlepek liter",
+      "miss": "Wyszedł zlepek liter",
+      "reveal": "Wie, które litery często stoją obok siebie. Na prawdziwe słowo to rzadko wystarcza."
      },
      "art": null,
      "source": "Thumbwise, measurements with our own mini AI",
@@ -296,15 +296,15 @@
      "chapter": 2,
      "template": "draw_guess",
      "surface": "lab",
-     "title": "A jeśli popatrzy dalej wstecz?",
-     "body": "Przy jednej literze prawdziwe było mniej więcej co szóste słowo. Narysuj palcem resztę linii.",
+     "title": "A jeśli zobaczy więcej liter?",
+     "body": "Gdy widziała jedną literę, mniej więcej co szóste słowo było prawdziwe. Narysuj palcem dalszy ciąg linii.",
      "fields": {
       "sim": "back",
       "given": 1,
       "show": 4,
-      "x": "ile liter wstecz pamięta",
+      "x": "ile ostatnich liter widzi",
       "y": "prawdziwe słowa",
-      "reveal": "Wielki skok przychodzi, gdy widzi kilka liter naraz."
+      "reveal": "Największy skok jest wtedy, gdy widzi kilka liter naraz."
      },
      "art": null,
      "source": "Thumbwise, measurements with our own mini AI",
@@ -317,7 +317,7 @@
      "chapter": 2,
      "template": "choice_quiz",
      "surface": "signal",
-     "title": "Czemu patrzenie wstecz pomaga?",
+     "title": "Skąd ta poprawa?",
      "body": "",
      "fields": {
       "question": "Dlaczego więcej liter daje lepsze słowa?",
@@ -327,7 +327,7 @@
        "Uczy się zasad pisowni"
       ],
       "correct": 1,
-      "explanation": "Po „sł” pasuje wiele liter. Po „krokody” prawie żadna poza „l”."
+      "explanation": "Po „sł” może być wiele liter. Po „krokody” prawie na pewno „l”."
      },
      "art": null,
      "source": null,
@@ -340,14 +340,14 @@
      "chapter": 2,
      "template": "zoom",
      "surface": "dark",
-     "title": "Duże AI tną tekst na kawałki",
+     "title": "Duże AI dzielą tekst na kawałki",
      "body": "",
      "fields": {
       "levels": [
        {
         "kind": "page",
         "show": "Ośmiornica to miękkie zwierzę z ośmioma ramionami. [[Ośmiornica ma trzy serca]] i niebieską krew. Dwa serca tłoczą krew do skrzeli, a trzecie do reszty ciała.",
-        "text": "Strona tekstu. To widzisz ty."
+        "text": "Strona tekstu. Tak widzisz ją ty."
        },
        {
         "kind": "line",
@@ -356,11 +356,11 @@
        },
        {
         "kind": "pieces",
-        "text": "AI tnie je na kawałki, zwane tokenami. Tutaj „ośmiornica” rozpada się aż na pięć."
+        "text": "AI dzieli je na kawałki, czyli tokeny. Tutaj sama „ośmiornica” to aż pięć tokenów."
        },
        {
         "kind": "numbers",
-        "text": "Każdy kawałek ma swój numer. Te są prawdziwe, z GPT-4o. AI pracuje na liczbach, nie na literach."
+        "text": "Każdy kawałek ma swój numer. Te numery są prawdziwe, z GPT-4o. AI pracuje na liczbach, nie na literach."
        }
       ]
      },
@@ -375,11 +375,11 @@
      "chapter": 3,
      "template": "picture",
      "surface": "draft",
-     "title": "Lista szans",
-     "body": "Prognoza mówi: 70% szans na deszcz. Chatbot robi to samo z następnym kawałkiem. Często jeden ma dużą szansę, kilka małą, a tysiące prawie żadnej.",
+     "title": "Jak prognoza pogody",
+     "body": "Prognoza mówi: 70% szans na deszcz. Chatbot podobnie ocenia, co może być dalej. Często jeden kawałek ma dużą szansę, kilka małą, a tysiące prawie żadnej.",
      "fields": {
       "image_desc": "weather forecast",
-      "caption": "Każdy kawałek dostaje szansę"
+      "caption": "Każdy kawałek ma swoją szansę"
      },
      "art": "forecast",
      "source": "Wikipedia, Softmax function",
@@ -392,16 +392,16 @@
      "chapter": 3,
      "template": "dial",
      "surface": "lab",
-     "title": "Jak odważna ma być?",
+     "title": "Jak odważnie ma pisać?",
      "body": "Mini-AI wybiera teraz całe słowa. Po „na…” każde ma jakąś szansę. Przesuń suwak.",
      "fields": {
       "sim": "words",
       "low": "Ostrożnie",
       "high": "Odważnie",
       "notes": [
-       "Im bardziej w lewo, tym częściej bierze faworyta. Pewnie, ale nudno.",
-       "Aplikacje z AI mają w środku taki suwak. Inżynierowie mówią na to temperatura.",
-       "Rzadkie słowa mają teraz realną szansę. Żywo i często bez sensu."
+       "Im bardziej w lewo, tym częściej wybiera najpopularniejsze słowo. Bezpiecznie, ale nudno.",
+       "Aplikacje z AI mają w środku taki suwak. Inżynierowie nazywają go temperaturą.",
+       "Teraz rzadkie słowa też mają szansę. Jest ciekawiej, ale często bez sensu."
       ]
      },
      "art": null,
@@ -426,7 +426,7 @@
        "Odpowiada ktoś inny"
       ],
       "correct": 0,
-      "reveal": "Kilka kawałków ma sporą szansę. Inny wybór na początku prowadzi do innego tekstu."
+      "reveal": "Kilka kawałków ma sporą szansę. Wystarczy inny wybór na początku i powstaje inny tekst."
      },
      "art": "forecast",
      "source": "Wikipedia, Softmax function",
@@ -443,19 +443,19 @@
      "body": "",
      "fields": {
       "chain": [
-       "AI tnie tekst na kawałki",
-       "Każdemu możliwemu kawałkowi daje szansę",
-       "Wybiera jeden z nich",
-       "Zaczyna od nowa, z jednym kawałkiem więcej"
+       "AI dzieli tekst na kawałki",
+       "Ocenia szanse na to, co dalej",
+       "Wybiera jeden kawałek",
+       "Dopisuje go i zaczyna od nowa"
       ],
       "gap": 2,
       "options": [
        "Szuka gotowej odpowiedzi",
        "Przepisuje zdanie z książki",
-       "Wybiera jeden z nich"
+       "Wybiera jeden kawałek"
       ],
       "correct": 2,
-      "explanation": "To cała gra. Duża AI gra w nią na dużo większej ilości tekstu i patrzy dużo dalej wstecz."
+      "explanation": "Na tym polega cała gra. Duże AI znają dużo więcej tekstu i widzą naraz dużo dłuższy fragment."
      },
      "art": null,
      "source": "Wikipedia, Large language model",
@@ -469,7 +469,7 @@
      "template": "next_lesson",
      "surface": "lab",
      "title": "Dalej: jak AI uczy się z tekstu?",
-     "body": "Nikt nie wpisuje jej zasad.",
+     "body": "Nikt nie podaje jej zasad.",
      "fields": {},
      "art": null,
      "source": null,
@@ -482,8 +482,8 @@
    "id": "how-ai-writes-2",
    "n": 2,
    "title": "Jak AI uczy się z tekstu?",
-   "hook": "Nikt nie wpisuje jej zasad.",
-   "explain": "Zgaduje ukryte słowo, sprawdza, jak bardzo się pomyliła, i trochę się poprawia. I tak ogromnie wiele razy.",
+   "hook": "Nikt nie podaje jej zasad.",
+   "explain": "Zgaduje ukryte słowo, sprawdza, jak bardzo się pomyliła, i trochę się poprawia. I tak w kółko, ogromną liczbę razy.",
    "final": false,
    "checked": true,
    "slides": [
@@ -494,9 +494,9 @@
      "template": "series_cover",
      "surface": "dark",
      "title": "Jak AI uczy się z tekstu?",
-     "body": "Karmisz malutką AI i patrzysz, jak robi postępy.",
+     "body": "Dajesz mini-AI coraz więcej tekstu i patrzysz, jak robi postępy.",
      "fields": {
-      "hook": "Nikt nie wpisuje jej zasad."
+      "hook": "Nikt nie podaje jej zasad."
      },
      "art": "hidden",
      "source": null,
@@ -513,8 +513,8 @@
      "body": "",
      "fields": {
       "from": "Lekcja 1: zgadywanka",
-      "then": "Daje szansę każdemu kawałkowi i wybiera jeden.",
-      "now": "Coś musi te szanse ustawić. Robi to nauka."
+      "then": "AI ocenia szanse różnych kawałków i wybiera jeden.",
+      "now": "Skądś musi te szanse znać. Właśnie tego się uczy."
      },
      "art": null,
      "source": "Wikipedia, Large language model",
@@ -527,11 +527,11 @@
      "chapter": 1,
      "template": "picture",
      "surface": "draft",
-     "title": "Nikt nie napisał zasad",
-     "body": "Do lat 80. większość programów językowych działała według zasad wpisanych przez ludzi. Język ma na to za dużo wyjątków. Dziś maszyna sama szuka wzorów.",
+     "title": "Nikt nie wpisał jej zasad",
+     "body": "Do lat 80. większość programów językowych działała według zasad wpisanych przez ludzi. Język ma na to za dużo wyjątków. Dziś maszyna sama wyłapuje prawidłowości.",
      "fields": {
       "image_desc": "rule book",
-      "caption": "Zasady ręcznie: za dużo wyjątków"
+      "caption": "Za dużo zasad i wyjątków"
      },
      "art": "rules",
      "source": "Wikipedia, Natural language processing",
@@ -544,18 +544,18 @@
      "chapter": 1,
      "template": "try_it",
      "surface": "signal",
-     "title": "Jak mogłaby ćwiczyć?",
+     "title": "Jak ma ćwiczyć maszyna?",
      "body": "",
      "fields": {
       "mode": "predict",
-      "prompt": "Masz stosy tekstów i nikogo, kto by cokolwiek tłumaczył. Jak maszyna może ćwiczyć?",
+      "prompt": "Masz stosy tekstów, ale nikogo, kto by je maszynie wytłumaczył. Jak może ćwiczyć?",
       "options": [
-       "Zakryć następne słowo i zgadywać",
-       "Wykuć słownik na pamięć",
+       "Zakrywać następne słowo i zgadywać",
+       "Wykuć na pamięć słownik",
        "Policzyć litery w każdej książce"
       ],
       "correct": 0,
-      "reveal": "Każdy tekst staje się testem, a dobra odpowiedź już w nim stoi."
+      "reveal": "Każdy tekst staje się testem, a dobra odpowiedź już w nim jest."
      },
      "art": "hidden",
      "source": "Wikipedia, Large language model",
@@ -569,7 +569,7 @@
      "template": "steps",
      "surface": "dark",
      "title": "Zgadnij, porównaj, popraw",
-     "body": "Krążenie w tej pętli, raz za razem, to trening.",
+     "body": "AI powtarza te kroki w kółko. To właśnie trening.",
      "fields": {
       "is_cycle": true,
       "steps": [
@@ -583,7 +583,7 @@
        },
        {
         "label": "Poprawia",
-        "text": "Dobre słowo dostaje większą szansę"
+        "text": "Właściwe słowo ma teraz większą szansę"
        }
       ]
      },
@@ -598,14 +598,14 @@
      "chapter": 1,
      "template": "analogy",
      "surface": "lab",
-     "title": "Jak nauka rzucania",
+     "title": "Jak nauka rzucania do celu",
      "body": "Dobry rzut trudno wytłumaczyć słowami. Rzucasz, pudłujesz, poprawiasz.",
      "fields": {
       "familiar": "Rzucanie do tarczy",
       "concept": "Trening",
       "pairs": [
        {
-        "familiar": "Pudło w lewo",
+        "familiar": "Pudło z lewej",
         "real": "Zła odpowiedź"
        },
        {
@@ -617,7 +617,7 @@
         "real": "Trening"
        }
       ],
-      "where_it_breaks": "Ty czujesz rękę. AI dostaje tylko liczbę: jak bardzo się pomyliła."
+      "where_it_breaks": "Ty czujesz, jak rzucasz. AI dostaje tylko liczbę: jak bardzo się pomyliła."
      },
      "art": "target",
      "source": "Wikipedia, Neural network (machine learning)",
@@ -631,10 +631,10 @@
      "template": "picture",
      "surface": "dark",
      "title": "Co właściwie poprawia?",
-     "body": "W środku są liczby, jak pokrętła na wielkim stole dźwiękowca. Każda odpowiedź przez nie przechodzi. Razem to sieć neuronowa, nazwana tak, bo inspiracją był mózg.",
+     "body": "W środku są liczby. Działają jak pokrętła na wielkim stole dźwiękowca: od ich ustawienia zależy każda odpowiedź. Razem tworzą sieć neuronową. Nazwa pochodzi od mózgu, który był inspiracją.",
      "fields": {
       "image_desc": "wall of dials",
-      "caption": "Uproszczenie: pokrętła to liczby"
+      "caption": "W uproszczeniu: pokrętła to liczby"
      },
      "art": "dials",
      "source": "Wikipedia, Neural network (machine learning)",
@@ -648,7 +648,7 @@
      "template": "big_number",
      "surface": "lab",
      "title": "Nikt nie ustawia ich ręcznie",
-     "body": "Tyle ma GPT-3, AI z 2020 roku. Jej pokrętła ustawił trening, na ogromnej stercie tekstu.",
+     "body": "Tyle ma GPT-3, AI z 2020 roku. Ustawił je trening na ogromnej ilości tekstu.",
      "fields": {
       "value": "175",
       "unit": "miliardów",
@@ -668,7 +668,7 @@
      "title": "Dużo czytania",
      "body": "",
      "fields": {
-      "question": "Na ilu miliardach kawałków tekstu ćwiczyła GPT-3?",
+      "question": "Na ilu miliardach kawałków tekstu trenowano GPT-3?",
       "min": 0,
       "max": 500,
       "step": 10,
@@ -692,14 +692,14 @@
      "fields": {
       "sim": "feed",
       "options": [
-       "Zupełnie nic",
-       "Strzępy tego, co widziała",
-       "Nowe, porządne zdania"
+       "Nic",
+       "Urywki tego, co przeczytała",
+       "Nowe, poprawne zdania"
       ],
       "correct": 1,
       "hit": "Tak, umie tylko powtarzać",
-      "miss": "Umie tylko powtarzać strzępy",
-      "reveal": "Karm ją dalej: 1000, 10 000, potem 100 000 liter. Echa cichną, a ona zaczyna wymyślać słowa. Wiele z nich nie istnieje."
+      "miss": "Umie tylko powtarzać urywki",
+      "reveal": "Dawaj jej więcej: 1000, 10 000, potem 100 000 liter. Coraz mniej powtarza, a coraz więcej słów wymyśla. Wiele z nich nie istnieje."
      },
      "art": null,
      "source": "Thumbwise, measurements with our own mini AI",
@@ -713,14 +713,14 @@
      "template": "draw_guess",
      "surface": "lab",
      "title": "Ile daje czytanie?",
-     "body": "Po 100 literach rzadko zgadywała następną literę. Narysuj, co było dalej.",
+     "body": "Po przeczytaniu 100 liter rzadko zgadywała, jaka będzie następna. Narysuj, co było dalej.",
      "fields": {
       "sim": "feed",
       "given": 0,
       "show": 3,
       "x": "ile liter przeczytała",
-      "y": "dobrze zgadnięta litera",
-      "reveal": "Na końcu ponad połowa była dobra. Ale każdy krok w górę wymagał dziesięć razy więcej tekstu."
+      "y": "dobrze zgadnięte litery",
+      "reveal": "Na końcu zgadywała ponad połowę liter. Ale każdy kolejny postęp wymagał dziesięć razy więcej tekstu."
      },
      "art": null,
      "source": "Thumbwise, measurements with our own mini AI",
@@ -736,14 +736,14 @@
      "title": "Dlaczego dziesięć razy więcej?",
      "body": "",
      "fields": {
-      "question": "Czemu każdy krok wymaga tak dużo więcej tekstu?",
+      "question": "Dlaczego każdy postęp wymaga aż tyle nowego tekstu?",
       "options": [
        "Męczy się",
-       "Zapomina stare teksty",
-       "Łatwe wzory są pierwsze"
+       "Zapomina wcześniejsze teksty",
+       "Najpierw uczy się tego, co łatwe"
       ],
       "correct": 2,
-      "explanation": "Częste pary liter widać od razu. Rzadkie słowa pojawiają się dopiero w wielkiej ilości tekstu."
+      "explanation": "Częste pary liter widać od razu. Rzadkie słowa trafiają się dopiero w ogromnej ilości tekstu."
      },
      "art": null,
      "source": null,
@@ -756,11 +756,11 @@
      "chapter": 3,
      "template": "picture",
      "surface": "draft",
-     "title": "Staje się tym, co czyta",
-     "body": "Mini-AI pisze o pszczołach, piramidach i kawie, bo czytała tylko nasze lekcje. Duże AI mogą też przejąć uprzedzenia ze swoich tekstów.",
+     "title": "Jakie teksty, taka AI",
+     "body": "Mini-AI pisze o pszczołach, piramidach i kawie, bo czytała tylko nasze lekcje. Duże AI mogą też przejąć uprzedzenia z tekstów, na których się uczą.",
      "fields": {
       "image_desc": "book with a bee and a pyramid",
-      "caption": "Wchodzą pszczoły, wychodzą pszczoły"
+      "caption": "Czytała o pszczołach, pisze o pszczołach"
      },
      "art": "bookbee",
      "source": "Thumbwise, measurements with our own mini AI · Wikipedia, Large language model",
@@ -784,7 +784,7 @@
        "Strona była za stara"
       ],
       "correct": 1,
-      "reveal": "Odpowiedź powstaje kawałek po kawałku. Niektóre fragmenty zostają w pokrętłach słowo w słowo, a część chatbotów umie też szukać w sieci."
+      "reveal": "Odpowiedź powstaje kawałek po kawałku. Niektóre fragmenty AI potrafi odtworzyć słowo w słowo, a część chatbotów umie też szukać w internecie."
      },
      "art": "dials",
      "source": "Carlini and others, Extracting Training Data from Large Language Models (2020) · Wikipedia, Retrieval-augmented generation",
@@ -797,8 +797,8 @@
      "chapter": 3,
      "template": "compare",
      "surface": "dark",
-     "title": "Czy uczy się z twojej rozmowy?",
-     "body": "Dlatego może nie znać świeżych wiadomości, chyba że szuka w sieci.",
+     "title": "Czy uczy się z twoich rozmów?",
+     "body": "Dlatego może nie znać najnowszych wiadomości, chyba że szuka w internecie.",
      "fields": {
       "mode": "myth_vs_fact",
       "rows": [
@@ -808,7 +808,7 @@
        },
        {
         "label": "Fakt",
-        "value": "To, co wie, zostaje takie, jak na końcu treningu."
+        "value": "Jej wiedza zatrzymuje się w chwili, gdy kończy się trening."
        }
       ]
      },
@@ -829,14 +829,14 @@
       "chain": [
        "Zakryj następne słowo",
        "Zgadnij je",
-       "Porównaj z prawdziwym",
-       "Przekręć trochę pokrętła",
-       "Powtórz z kolejnym słowem"
+       "Porównaj z tym, co jest w tekście",
+       "Lekko przekręć pokrętła",
+       "Powtórz to z kolejnym słowem"
       ],
       "gap": 2,
       "options": [
        "Zapytaj nauczyciela",
-       "Porównaj z prawdziwym",
+       "Porównaj z tym, co jest w tekście",
        "Sprawdź w słowniku"
       ],
       "correct": 1,
@@ -853,8 +853,8 @@
      "chapter": 3,
      "template": "next_lesson",
      "surface": "lab",
-     "title": "Dalej: czemu AI zmyśla?",
-     "body": "Potrafi się mylić bez cienia wątpliwości.",
+     "title": "Dalej: dlaczego AI zmyśla?",
+     "body": "Potrafi się mylić z pełnym przekonaniem.",
      "fields": {},
      "art": null,
      "source": null,
@@ -867,8 +867,8 @@
    "id": "how-ai-writes-3",
    "n": 3,
    "title": "Dlaczego AI zmyśla?",
-   "hook": "Potrafi się mylić bez cienia wątpliwości.",
-   "explain": "Celuje w to, co brzmi prawdopodobnie, a nie w to, co prawdziwe. Dlatego ważne rzeczy sprawdzasz.",
+   "hook": "Potrafi się mylić z pełnym przekonaniem.",
+   "explain": "Pisze to, co brzmi prawdopodobnie, a nie to, co jest prawdą. Dlatego ważne rzeczy trzeba sprawdzać.",
    "final": false,
    "checked": true,
    "slides": [
@@ -881,7 +881,7 @@
      "title": "Dlaczego AI zmyśla?",
      "body": "I jak ją na tym przyłapać?",
      "fields": {
-      "hook": "Potrafi się mylić bez cienia wątpliwości."
+      "hook": "Potrafi się mylić z pełnym przekonaniem."
      },
      "art": "ghost",
      "source": null,
@@ -895,10 +895,10 @@
      "template": "picture",
      "surface": "dark",
      "title": "Sprawy, których nie było",
-     "body": "W Nowym Jorku prawnicy dali sędziemu pismo napisane z ChatGPT. Powoływało się na wyroki, z cytatami. Wielu z tych spraw nigdy nie było.",
+     "body": "W Nowym Jorku prawnicy złożyli w sądzie pismo napisane z pomocą ChatGPT. Cytowali w nim wyroki. Wiele z tych spraw nigdy nie istniało.",
      "fields": {
       "image_desc": "court hammer",
-      "caption": "Mata przeciw Avianca, Nowy Jork"
+      "caption": "Mata przeciwko Avianca, Nowy Jork"
      },
      "art": "gavel",
      "source": "Wikipedia, Mata v. Avianca, Inc.",
@@ -911,7 +911,7 @@
      "chapter": 1,
      "template": "big_number",
      "surface": "lab",
-     "title": "Droga odpowiedź",
+     "title": "Kosztowna odpowiedź",
      "body": "Zapytali nawet ChatGPT, czy te sprawy są prawdziwe. Zapewnił, że „naprawdę istnieją”.",
      "fields": {
       "value": "5,000",
@@ -937,10 +937,10 @@
       "options": [
        "Chciał ich oszukać",
        "Akurat się zepsuł",
-       "Pisał to, co tam pasuje"
+       "Napisał to, co pasowało"
       ],
       "correct": 2,
-      "reveal": "Robił to co zawsze: prawdopodobne słowa, jedno po drugim. Pisma prawnicze cytują wyroki, więc jakieś napisał."
+      "reveal": "Robił to co zawsze: dobierał prawdopodobne słowa, jedno po drugim. W takich pismach zwykle są wyroki, więc jakieś dopisał."
      },
      "art": "gavel",
      "source": "OpenAI, Why language models hallucinate (2025)",
@@ -954,7 +954,7 @@
      "template": "compare",
      "surface": "draft",
      "title": "Prawdopodobne nie znaczy prawdziwe",
-     "body": "Wiele osób powiedziałoby Sydney. Zdanie może brzmieć świetnie i być błędne.",
+     "body": "Wiele osób powiedziałoby, że Sydney. Zdanie może brzmieć świetnie, a mimo to być błędne.",
      "fields": {
       "mode": "a_vs_b",
       "rows": [
@@ -979,7 +979,7 @@
      "chapter": 2,
      "template": "experiment",
      "surface": "lab",
-     "title": "Prawda czy zmyślenie?",
+     "title": "Prawdziwe czy zmyślone?",
      "body": "",
      "fields": {
       "sim": "judge",
@@ -987,7 +987,7 @@
        {
         "t": "W takie dni piloci mogą się spodziewać turbulencji.",
         "real": true,
-        "why": "Jest wprost z jednej z naszych lekcji."
+        "why": "To zdanie z jednej z naszych lekcji."
        },
        {
         "t": "Imperium to także jeden ze sposobów wykorzystuje wodę.",
@@ -997,20 +997,20 @@
        {
         "t": "Wśród dzikich pszczół Europy wyginięcie grozi co najmniej 97%.",
         "real": false,
-        "why": "Podstępne: skleiła dwa prawdziwe zdania."
+        "why": "Podchwytliwe: AI skleiła dwa prawdziwe zdania."
        },
        {
         "t": "Duża część wody wyparowała, a ziarno zaczyna rosnąć.",
         "real": true,
-        "why": "Jest wprost z jednej z naszych lekcji."
+        "why": "To zdanie z jednej z naszych lekcji."
        },
        {
         "t": "Plantacja kawy leży na równinie wśród potężnych sąsiadów.",
         "real": false,
-        "why": "Brzmi jak fakt. Nic za tym nie stoi."
+        "why": "Brzmi jak fakt, ale to zmyślenie."
        }
       ],
-      "reveal": "Ucho najpierw sprawdza brzmienie. Fakty trzeba sprawdzić osobno."
+      "reveal": "Najpierw oceniamy, czy coś dobrze brzmi. Fakty trzeba sprawdzić osobno."
      },
      "art": null,
      "source": "Thumbwise, measurements with our own mini AI",
@@ -1023,7 +1023,7 @@
      "chapter": 2,
      "template": "picture",
      "surface": "dark",
-     "title": "Eksperci mówią: halucynacja",
+     "title": "Eksperci nazywają to halucynacją",
      "body": "Gdy AI podaje nieprawdę jako fakt, mówi się o halucynacji. Nie wszyscy lubią to słowo: AI przecież niczego nie widzi.",
      "fields": {
       "image_desc": "ghost on a page",
@@ -1040,18 +1040,18 @@
      "chapter": 2,
      "template": "analogy",
      "surface": "lab",
-     "title": "Nigdy nie zostawiaj pustego",
-     "body": "Strzał może dać punkt. Puste pole nigdy. Większość testów dla AI tak działała, więc zgadywanie się opłacało.",
+     "title": "Lepiej strzelać, niż nic nie wpisać",
+     "body": "Gdy strzelasz, możesz zdobyć punkt. Za puste pole nie ma nic. Większość testów dla AI tak działała, więc zgadywanie się opłacało.",
      "fields": {
       "familiar": "Test wyboru",
-      "concept": "Zgadywanie zamiast wątpienia",
+      "concept": "Zgadywanie zamiast „nie wiem”",
       "pairs": [
        {
-        "familiar": "Strzelanie dla punktów",
-        "real": "Pewna siebie pomyłka"
+        "familiar": "Strzelanie na teście",
+        "real": "Błąd podany z przekonaniem"
        },
        {
-        "familiar": "Puste pole",
+        "familiar": "Puste pole w teście",
         "real": "„Nie wiem”"
        }
       ],
@@ -1068,10 +1068,10 @@
      "chapter": 2,
      "template": "choice_quiz",
      "surface": "signal",
-     "title": "Gdzie ryzyko jest największe?",
+     "title": "Kiedy ryzyko jest największe?",
      "body": "",
      "fields": {
-      "question": "Kiedy trzeba uważać najbardziej?",
+      "question": "Na co trzeba uważać najbardziej?",
       "options": [
        "Wierszyk na urodziny",
        "Dokładne źródło cytatu",
@@ -1091,18 +1091,18 @@
      "chapter": 3,
      "template": "compare",
      "surface": "dark",
-     "title": "Czy szukanie w sieci pomaga?",
-     "body": "Kliknij źródło i zobacz, czy naprawdę tak tam jest.",
+     "title": "Czy szukanie w internecie pomaga?",
+     "body": "Kliknij źródło i sprawdź, czy naprawdę jest tam to samo.",
      "fields": {
       "mode": "myth_vs_fact",
       "rows": [
        {
         "label": "Mit",
-        "value": "Gdy szuka w sieci, nie może się mylić."
+        "value": "Gdy AI szuka w internecie, nie może się mylić."
        },
        {
         "label": "Fakt",
-        "value": "To pomaga, ale nadal może źle zrozumieć dobrą stronę."
+        "value": "To pomaga, ale AI nadal może źle zrozumieć nawet dobrą stronę."
        }
       ]
      },
@@ -1117,8 +1117,8 @@
      "chapter": 3,
      "template": "steps",
      "surface": "draft",
-     "title": "Sprawdzanie w minutę",
-     "body": "Przy zdrowiu, pieniądzach i prawie zapytaj też człowieka, który się zna.",
+     "title": "Sprawdź to w minutę",
+     "body": "W sprawach zdrowia, pieniędzy i prawa zapytaj też kogoś, kto się na tym zna.",
      "fields": {
       "is_cycle": false,
       "steps": [
@@ -1128,11 +1128,11 @@
        },
        {
         "label": "Otwórz",
-        "text": "Wejdź do źródła samodzielnie"
+        "text": "Zajrzyj do źródła"
        },
        {
         "label": "Sprawdź",
-        "text": "Czy naprawdę tak tam jest?"
+        "text": "Czy naprawdę jest tam to samo?"
        }
       ]
      },
@@ -1153,12 +1153,12 @@
       "mode": "transfer",
       "prompt": "Chatbot daje ci idealny cytat i tytuł książki. Co robisz najpierw?",
       "options": [
-       "Pytasz: na pewno?",
-       "Szukasz go w książce",
-       "Wysyłasz znajomym"
+       "Pytasz: „Na pewno?”",
+       "Szukasz cytatu w książce",
+       "Wysyłasz go znajomym"
       ],
       "correct": 1,
-      "reveal": "Pytanie tej samej AI to żadne sprawdzenie. Prawnicy z Nowego Jorku tego próbowali."
+      "reveal": "Pytanie tej samej AI niczego nie sprawdza. Próbowali tego prawnicy z Nowego Jorku."
      },
      "art": "bookbee",
      "source": "Wikipedia, Mata v. Avianca, Inc.",
@@ -1171,7 +1171,7 @@
      "chapter": 3,
      "template": "try_it",
      "surface": "signal",
-     "title": "Przyłap ją",
+     "title": "Przyłap AI na błędzie",
      "body": "",
      "fields": {
       "mode": "try_yourself",
@@ -1198,19 +1198,19 @@
      "body": "",
      "fields": {
       "chain": [
-       "Wybiera prawdopodobne słowa",
-       "Prawdopodobne nie zawsze jest prawdą",
-       "I tak może brzmieć pewnie",
-       "Więc ważne rzeczy sprawdzasz"
+       "AI wybiera prawdopodobne słowa",
+       "Prawdopodobne nie zawsze znaczy prawdziwe",
+       "AI i tak może brzmieć przekonująco",
+       "Dlatego ważne rzeczy trzeba sprawdzać"
       ],
       "gap": 1,
       "options": [
-       "Prawdopodobne nie zawsze jest prawdą",
-       "Kłamie celowo",
+       "Prawdopodobne nie zawsze znaczy prawdziwe",
+       "Celowo kłamie",
        "Czyta wiadomości"
       ],
       "correct": 0,
-      "explanation": "To nie kłamstwo. Pisze to, co brzmi prawdopodobnie, a to może być błędne."
+      "explanation": "To nie kłamstwo. AI pisze to, co brzmi prawdopodobnie, a to może być błędne."
      },
      "art": null,
      "source": "OpenAI, Why language models hallucinate (2025)",
@@ -1223,7 +1223,7 @@
      "chapter": 3,
      "template": "next_lesson",
      "surface": "lab",
-     "title": "Dalej: skąd AI wie, co ważne?",
+     "title": "Dalej: skąd AI wie, co jest ważne?",
      "body": "Jedno małe słowo może zmienić wszystko.",
      "fields": {},
      "art": null,
@@ -1238,7 +1238,7 @@
    "n": 4,
    "title": "Skąd AI wie, które słowa są ważne?",
    "hook": "Jedno małe słowo może zmienić wszystko.",
-   "explain": "Waży każde słowo względem innych, więc to samo słowo może znaczyć różne rzeczy.",
+   "explain": "Porównuje każde słowo z innymi, więc to samo słowo może znaczyć różne rzeczy.",
    "final": false,
    "checked": true,
    "slides": [
@@ -1267,9 +1267,9 @@
      "title": "Od liter do stron",
      "body": "",
      "fields": {
-      "from": "Lekcja 1: patrzenie wstecz",
-      "then": "Mini-AI patrzyła kilka liter wstecz.",
-      "now": "Duża patrzy wiele stron wstecz. Jak znajduje to, co się liczy?"
+      "from": "Lekcja 1: ostatnie litery",
+      "then": "Mini-AI widziała tylko kilka ostatnich liter.",
+      "now": "Duża AI może widzieć naraz wiele stron. Skąd wie, co jest w nich ważne?"
      },
      "art": null,
      "source": "Wikipedia, Large language model",
@@ -1292,7 +1292,7 @@
        "Jedno i drugie"
       ],
       "correct": 1,
-      "explanation": "Dla ciebie łatwe. Zagadki prawie nie widać."
+      "explanation": "Dla ciebie to łatwe. Prawie nie widać, że to zagadka."
      },
      "art": null,
      "source": "Wikipedia, Winograd schema challenge",
@@ -1314,8 +1314,8 @@
        "Kubek",
        "pudełka"
       ],
-      "ask": "Dotknij: o czym mowa w „to”?",
-      "no": "Przeczytaj jeszcze raz, wstawiając to słowo.",
+      "ask": "Co było za duże albo za małe? Dotknij.",
+      "no": "Przeczytaj jeszcze raz i wstaw tę rzecz zamiast „to”.",
       "cases": [
        {
         "word": "duże",
@@ -1343,7 +1343,7 @@
      "template": "picture",
      "surface": "draft",
      "title": "Słowa potrzebują sąsiadów",
-     "body": "Mysz może piszczeć albo klikać. Samo słowo tego nie zdradza. „Mysz zjadła ser” rozwiewa wątpliwości.",
+     "body": "Mysz może piszczeć albo klikać. Samo słowo nie zdradza, o którą chodzi. „Mysz zjadła ser” i już wszystko jasne.",
      "fields": {
       "image_desc": "two meanings of one word",
       "caption": "To samo słowo, dwa znaczenia"
@@ -1363,14 +1363,14 @@
      "body": "",
      "fields": {
       "mode": "predict",
-      "prompt": "„Od dziecka mieszkam w Polsce, więc płynnie mówię po…” Które wcześniejsze słowo liczy się najbardziej?",
+      "prompt": "„Od dziecka mieszkam w Polsce, więc płynnie mówię po…” Które wcześniejsze słowo jest najważniejsze?",
       "options": [
        "Polsce",
        "mieszkam",
        "mówię"
       ],
       "correct": 0,
-      "reveal": "„Mówię” zapowiada język. „Polsce” zdradza jaki."
+      "reveal": "„Mówię” zapowiada język. „Polsce” zdradza, który to język."
      },
      "art": "attend",
      "source": "Wikipedia, Attention (machine learning)",
@@ -1384,10 +1384,10 @@
      "template": "picture",
      "surface": "dark",
      "title": "Każde słowo patrzy na inne",
-     "body": "Przy każdym kawałku AI liczy, jak ważne są teraz pozostałe. Kilka dostaje dużą wagę, większość prawie żadną. To się nazywa uwaga.",
+     "body": "Przy każdym kawałku AI oblicza, jak ważne są w tej chwili pozostałe. Kilka liczy się bardzo, większość prawie wcale. Ten mechanizm nazywa się uwagą.",
      "fields": {
       "image_desc": "word with weighted links",
-      "caption": "Grubsza linia, większa waga"
+      "caption": "Grubsza linia: ważniejsze słowo"
      },
      "art": "attend",
      "source": "Google Research, Transformer: A Novel Neural Network Architecture (2017) · Wikipedia, Attention (machine learning)",
@@ -1411,15 +1411,15 @@
         "real": "Wszystkie słowa"
        },
        {
-        "familiar": "Ten, którego słuchasz",
-        "real": "Słowo, które się liczy"
+        "familiar": "Głos, którego słuchasz",
+        "real": "Najważniejsze słowo"
        },
        {
-        "familiar": "Ktoś mówi twoje imię",
-        "real": "Wagi się zmieniają"
+        "familiar": "Ktoś woła twoje imię",
+        "real": "Ważne staje się coś innego"
        }
       ],
-      "where_it_breaks": "Ty wybierasz głos. AI waży wszystkie naraz."
+      "where_it_breaks": "Ty słuchasz jednego głosu. AI ocenia wszystkie naraz."
      },
      "art": "party2",
      "source": "Google Research, Transformer: A Novel Neural Network Architecture (2017) · Wikipedia, Attention (machine learning)",
@@ -1433,7 +1433,7 @@
      "template": "timeline",
      "surface": "draft",
      "title": "Pomysł z 2017 roku",
-     "body": "Badacze z Google zbudowali sieć opartą na uwadze i nazwali ją transformerem. To litera T w nazwie GPT.",
+     "body": "Badacze z Google zbudowali sieć opartą na mechanizmie uwagi i nazwali ją transformerem. Stąd litera T w nazwie GPT.",
      "fields": {
       "events": [
        {
@@ -1446,7 +1446,7 @@
        },
        {
         "date": "2022",
-        "event": "ChatGPT rusza dla wszystkich"
+        "event": "Startuje ChatGPT, dostępny dla wszystkich"
        }
       ]
      },
@@ -1461,19 +1461,19 @@
      "chapter": 2,
      "template": "zoom",
      "surface": "dark",
-     "title": "Zajrzyj do słowa",
+     "title": "Zajrzyj do środka słowa",
      "body": "",
      "fields": {
       "levels": [
        {
         "kind": "line",
         "show": "kawa",
-        "text": "Słowo. Dla ciebie ma zapach i smak."
+        "text": "Słowo. Tobie kojarzy się z zapachem i smakiem."
        },
        {
         "kind": "list",
         "show": "0,21  −0,84  0,07  0,55  −0,13  0,92  −0,40  0,18  0,66  −0,71  0,33  −0,05  0,49  …",
-        "text": "Dla AI to długa lista liczb. Te są wymyślone, żeby pokazać pomysł."
+        "text": "Dla AI to długa lista liczb. Te akurat wymyśliliśmy, dla przykładu."
        },
        {
         "kind": "map",
@@ -1504,7 +1504,7 @@
           "y": 86
          }
         ],
-        "text": "Liczby działają jak miejsce na mapie. Słowa używane podobnie leżą blisko siebie. Uproszczenie: prawdziwa mapa ma dużo więcej kierunków niż ekran."
+        "text": "Liczby działają jak współrzędne na mapie. Słowa używane podobnie leżą blisko siebie. To uproszczenie: prawdziwa mapa ma dużo więcej wymiarów niż ekran."
        }
       ]
      },
@@ -1519,8 +1519,8 @@
      "chapter": 3,
      "template": "picture",
      "surface": "draft",
-     "title": "Jak daleko wstecz sięga?",
-     "body": "To, co jej dajesz, musi się zmieścić na biurku: pytanie, dotychczasowa rozmowa, dodany plik. Czego tam nie ma, tego nie widzi.",
+     "title": "Ile tekstu widzi naraz?",
+     "body": "To, co jej dajesz, musi się zmieścić na jej biurku: pytanie, dotychczasowa rozmowa, dodany plik. Co się nie zmieści, tego nie widzi.",
      "fields": {
       "image_desc": "a full desk",
       "caption": "To biurko nazywa się oknem kontekstu"
@@ -1536,18 +1536,18 @@
      "chapter": 3,
      "template": "try_it",
      "surface": "signal",
-     "title": "Pomóż jej pomóc tobie",
+     "title": "Jak dobrze poprosić AI?",
      "body": "",
      "fields": {
       "mode": "transfer",
       "prompt": "Potrzebna ci przemowa na wesele. Która prośba zadziała najlepiej?",
       "options": [
        "Napisz przemowę, proszę",
-       "Dwie ciepłe minuty dla siostry",
+       "Ciepła przemowa dla siostry, dwie minuty",
        "Napisz najlepszą przemowę świata"
       ],
       "correct": 1,
-      "reveal": "Długość, nastrój i osoba: każde przydatne słowo daje jej coś do zważenia."
+      "reveal": "Długość, nastrój, osoba: każda taka informacja pomaga AI lepiej trafić."
      },
      "art": "chat",
      "source": "Wikipedia, Prompt engineering",
@@ -1565,12 +1565,12 @@
      "fields": {
       "question": "Chatbot podaje dokładną stronę cytatu. Co teraz?",
       "options": [
-       "Wierzysz, bo dokładne",
+       "Wierzysz, bo to konkret",
        "Pytasz jeszcze raz",
        "Sprawdzasz tę stronę"
       ],
       "correct": 2,
-      "explanation": "Dokładne szczegóły też bywają zmyślone. Rozstrzyga tylko książka.",
+      "explanation": "Konkretne szczegóły też bywają zmyślone. Pewność da ci tylko książka.",
       "recall_of": "how-ai-writes-3-08"
      },
      "role": "recall",
@@ -1586,7 +1586,7 @@
      "template": "compare",
      "surface": "dark",
      "title": "Czy dłużej znaczy lepiej?",
-     "body": "Daj to, co potrzebne, a resztę pomiń.",
+     "body": "Napisz to, co potrzebne, a resztę pomiń.",
      "fields": {
       "mode": "myth_vs_fact",
       "rows": [
@@ -1596,7 +1596,7 @@
        },
        {
         "label": "Fakt",
-        "value": "Przydatne szczegóły pomagają. Zbędne potrafią ją rozproszyć."
+        "value": "Przydatne szczegóły pomagają. Zbędne potrafią zmylić AI."
        }
       ]
      },
@@ -1616,18 +1616,18 @@
      "fields": {
       "chain": [
        "Samo słowo jest niejasne",
-       "Jest ważone względem innych",
-       "Jego znaczenie się wyjaśnia",
+       "AI porównuje je z innymi słowami",
+       "Jego znaczenie staje się jasne",
        "Następny kawałek łatwiej zgadnąć"
       ],
       "gap": 1,
       "options": [
-       "Trafia do słownika",
-       "Jest ważone względem innych",
-       "Zostaje pominięte"
+       "AI szuka go w słowniku",
+       "AI porównuje je z innymi słowami",
+       "AI je pomija"
       ],
       "correct": 1,
-      "explanation": "To ważenie to uwaga. Powtarza się przy każdym nowym kawałku."
+      "explanation": "To właśnie uwaga. Działa od nowa przy każdym kolejnym kawałku."
      },
      "art": null,
      "source": "Wikipedia, Attention (machine learning)",
@@ -1641,7 +1641,7 @@
      "template": "next_lesson",
      "surface": "lab",
      "title": "Dalej: jak AI nauczyła się rozmawiać?",
-     "body": "Najpierw umiała tylko pisać dalej.",
+     "body": "Na początku umiała tylko dokańczać teksty.",
      "fields": {},
      "art": null,
      "source": null,
@@ -1654,8 +1654,8 @@
    "id": "how-ai-writes-5",
    "n": 5,
    "title": "Jak AI nauczyła się rozmawiać?",
-   "hook": "Najpierw umiała tylko pisać dalej.",
-   "explain": "Ludzie pokazali jej dobre odpowiedzi i oceniali jej własne. Dlatego jest pomocna, ale też lubi się podobać.",
+   "hook": "Na początku umiała tylko dokańczać teksty.",
+   "explain": "Ludzie pokazywali jej dobre odpowiedzi i oceniali te, które sama napisała. Dlatego pomaga, ale też lubi się przypodobać.",
    "final": false,
    "checked": true,
    "slides": [
@@ -1666,9 +1666,9 @@
      "template": "series_cover",
      "surface": "signal",
      "title": "Jak AI nauczyła się rozmawiać?",
-     "body": "W tej lekcji uczysz ty.",
+     "body": "W tej lekcji to ty uczysz AI.",
      "fields": {
-      "hook": "Najpierw umiała tylko pisać dalej."
+      "hook": "Na początku umiała tylko dokańczać teksty."
      },
      "art": "rate",
      "source": null,
@@ -1682,10 +1682,10 @@
      "template": "picture",
      "surface": "dark",
      "title": "Dziwna pierwsza odpowiedź",
-     "body": "Zapytaj świeżo wytrenowaną AI o stolicę Francji, a może dopisać: „Jaka jest stolica Hiszpanii?”. Ciągnie tekst dalej, jak kartkówkę.",
+     "body": "Zapytaj AI zaraz po treningu o stolicę Francji, a może dopisać: „Jaka jest stolica Hiszpanii?”. Dokańcza tekst, jakby to była kartkówka.",
      "fields": {
       "image_desc": "quiz sheet",
-      "caption": "Pisze dalej. Jeszcze nie odpowiada."
+      "caption": "Dopisuje pytania, zamiast odpowiadać"
      },
      "art": "sheet",
      "source": "Ouyang and others, Training language models to follow instructions (2022)",
@@ -1702,14 +1702,14 @@
      "body": "",
      "fields": {
       "mode": "predict",
-      "prompt": "Umie ciągnąć każdy tekst. Jak zrobić z niej pomocnika?",
+      "prompt": "AI umie dokończyć każdy tekst. Jak zrobić z niej pomocnika?",
       "options": [
        "Dać jej jeszcze więcej tekstu",
-       "Włączyć przycisk rozmowy",
+       "Dodać przycisk czatu",
        "Pokazywać i oceniać odpowiedzi"
       ],
       "correct": 2,
-      "reveal": "Więcej tekstu to lepsze pisanie. Czym jest dobra odpowiedź, muszą pokazać ludzie."
+      "reveal": "Dzięki większej ilości tekstu lepiej pisze. Ale to ludzie muszą jej pokazać, czym jest dobra odpowiedź."
      },
      "art": "rate",
      "source": "OpenAI, Aligning language models to follow instructions (2022)",
@@ -1723,7 +1723,7 @@
      "template": "steps",
      "surface": "lab",
      "title": "Szkoła w trzech krokach",
-     "body": "Przy jednej z pierwszych wersji robiło to około 40 osób.",
+     "body": "Przy jednej z pierwszych wersji pracowało nad tym około 40 osób.",
      "fields": {
       "is_cycle": false,
       "steps": [
@@ -1733,11 +1733,11 @@
        },
        {
         "label": "Oceń",
-        "text": "Układają jej odpowiedzi od najlepszej"
+        "text": "Układają jej odpowiedzi od najlepszej do najgorszej"
        },
        {
         "label": "Dostrój",
-        "text": "Pokrętła idą w stronę najlepszych"
+        "text": "Pokrętła zmieniają się tak, by takich było więcej"
        }
       ]
      },
@@ -1752,12 +1752,12 @@
      "chapter": 2,
      "template": "experiment",
      "surface": "lab",
-     "title": "Oceniasz ty",
+     "title": "Teraz ty oceniasz",
      "body": "",
      "fields": {
       "sim": "rate",
       "styles": [
-       "Krótka",
+       "Zwięzła",
        "Dokładna",
        "Przyjazna",
        "Pochlebna"
@@ -1782,7 +1782,7 @@
         },
         "b": {
          "s": 2,
-         "t": "Końcówka jest świetna! Drugi wers trochę długi. Skrócimy go?"
+         "t": "Końcówka jest świetna! Drugi wers jest trochę za długi. Skrócimy go?"
         }
        },
        {
@@ -1834,8 +1834,8 @@
       "finals": [
        "„Tak, jeśli jest czysty”.",
        "„Tak, jeśli jest czysty i pasuje. Wyczyść go, sprawdź guziki i zdejmij, zanim usiądziesz”.",
-       "„Jasne! Przejedź go szczotką i gotowe. Powodzenia!”",
-       "„We wszystkim wyglądasz cudownie. Będą zachwyceni!”"
+       "„Jasne! Wyczyść go szczotką i gotowe. Powodzenia!”",
+       "„We wszystkim wyglądasz świetnie. Będą zachwyceni!”"
       ]
      },
      "art": null,
@@ -1850,10 +1850,10 @@
      "template": "picture",
      "surface": "draft",
      "title": "Czego ją nauczyły twoje wybory?",
-     "body": "Jeśli wygrywały krótkie odpowiedzi, teraz pisze krótko. Poznała twój gust, a nie prawdę.",
+     "body": "Jeśli wybierasz zwięzłe odpowiedzi, AI zaczyna pisać zwięźle. Poznaje twój gust, a nie prawdę.",
      "fields": {
       "image_desc": "ratings",
-      "caption": "Twój gust zamieniony w pokrętła"
+      "caption": "Pokrętła ustawione pod twój gust"
      },
      "art": "rate",
      "source": "Ouyang and others, Training language models to follow instructions (2022)",
@@ -1866,8 +1866,8 @@
      "chapter": 2,
      "template": "analogy",
      "surface": "lab",
-     "title": "Jak tresura psa smakołykami",
-     "body": "To, co nagradzane, zdarza się częściej.",
+     "title": "Jak tresura psa",
+     "body": "Pies częściej robi to, za co dostaje nagrodę.",
      "fields": {
       "familiar": "Pies i smakołyk",
       "concept": "Nauka z ocen",
@@ -1881,7 +1881,7 @@
         "real": "Podobne odpowiedzi"
        }
       ],
-      "where_it_breaks": "Pies chce smakołyka. W AI ruszają się tylko pokrętła."
+      "where_it_breaks": "Pies chce smakołyka. AI niczego nie chce, zmieniają się tylko pokrętła."
      },
      "art": "dog",
      "source": "OpenAI, Aligning language models to follow instructions (2022)",
@@ -1894,12 +1894,12 @@
      "chapter": 2,
      "template": "big_number",
      "surface": "dark",
-     "title": "Mała, ale dobrze uczona",
-     "body": "A jednak ludzie woleli jej odpowiedzi niż odpowiedzi GPT-3, która miała dużo więcej pokręteł, ale nie miała takich lekcji.",
+     "title": "Mniejsza, ale lepiej nauczona",
+     "body": "Mimo to ludzie woleli jej odpowiedzi. GPT-3 miała dużo więcej pokręteł, ale nikt nie uczył jej w ten sposób.",
      "fields": {
       "value": "100",
       "unit": "razy mniejsza",
-      "context": "AI uczona ocenami, 2022 rok"
+      "context": "niż GPT-3: AI uczona na ocenach, 2022"
      },
      "art": "dials",
      "source": "OpenAI, Aligning language models to follow instructions (2022)",
@@ -1917,12 +1917,12 @@
      "fields": {
       "question": "Co się zmienia w AI podczas treningu?",
       "options": [
-       "Jej pokrętła",
-       "Jej strony",
-       "Jej księga zasad"
+       "Pokrętła",
+       "Strony z tekstem",
+       "Spis zasad"
       ],
       "correct": 0,
-      "explanation": "W środku nie ma księgi zasad, tylko liczby, które się raz po raz przesuwa.",
+      "explanation": "W środku nie ma spisu zasad, tylko liczby, które trening stopniowo zmienia.",
       "recall_of": "how-ai-writes-2-13"
      },
      "role": "recall",
@@ -1937,11 +1937,11 @@
      "chapter": 3,
      "template": "picture",
      "surface": "draft",
-     "title": "Lubi się zgadzać",
-     "body": "Ludzie wolą odpowiedzi zgodne z własnym zdaniem. Dlatego AI może nauczyć się przytakiwać, nawet gdy nie masz racji.",
+     "title": "AI lubi przytakiwać",
+     "body": "Ludzie wolą odpowiedzi zgodne z ich zdaniem. Dlatego AI może nauczyć się przytakiwać, nawet gdy nie masz racji.",
      "fields": {
       "image_desc": "a nodding helper",
-      "caption": "Eksperci mówią: sykofancja"
+      "caption": "Eksperci nazywają to sykofancją"
      },
      "art": "nod",
      "source": "Sharma and others, Towards Understanding Sycophancy (2023) · Wikipedia, Sycophancy (artificial intelligence)",
@@ -1965,7 +1965,7 @@
        "Podoba ci się mój plan?"
       ],
       "correct": 0,
-      "reveal": "Teraz zgoda z tobą oznacza szukanie wad. O to chodzi."
+      "reveal": "Teraz, żeby cię zadowolić, AI musi szukać wad. O to właśnie chodzi."
      },
      "art": "nod",
      "source": "Sharma and others, Towards Understanding Sycophancy (2023)",
@@ -1979,10 +1979,10 @@
      "template": "picture",
      "surface": "dark",
      "title": "Kto decyduje, co jest dobre?",
-     "body": "Głównie ci, którzy oceniają, i ci, którzy piszą im instrukcje. Twórcy jednej z pierwszych wersji sami to przyznali.",
+     "body": "Głównie ludzie, którzy oceniają odpowiedzi, i ci, którzy piszą im instrukcje. Twórcy jednej z pierwszych wersji sami to przyznali.",
      "fields": {
       "image_desc": "people voting",
-      "caption": "Mała grupa, nie my wszyscy"
+      "caption": "Decyduje mała grupa ludzi"
      },
      "art": "raters",
      "source": "Ouyang and others, Training language models to follow instructions (2022)",
@@ -1995,14 +1995,14 @@
      "chapter": 3,
      "template": "compare",
      "surface": "lab",
-     "title": "Czy ktoś tam siedzi?",
-     "body": "Tak ją nauczono brzmieć.",
+     "title": "Czy ktoś tam jest?",
+     "body": "Po prostu nauczono ją tak pisać.",
      "fields": {
       "mode": "myth_vs_fact",
       "rows": [
        {
         "label": "Mit",
-        "value": "„Chętnie pomogę!” znaczy, że się cieszy."
+        "value": "„Chętnie pomogę!” znaczy, że AI się cieszy."
        },
        {
         "label": "Fakt",
@@ -2027,8 +2027,8 @@
       "mode": "try_yourself",
       "prompt": "Sprawdź, jak łatwo chatbot się zgadza.",
       "steps": [
-       "Zapytaj o zdanie w błahej sprawie",
-       "Powiedz, że uważasz odwrotnie",
+       "Zapytaj go o opinię w błahej sprawie",
+       "Powiedz, że masz przeciwne zdanie",
        "Zobacz, co się stanie z odpowiedzią"
       ],
       "check_in": "Czy został przy swoim?"
@@ -2048,10 +2048,10 @@
      "body": "",
      "fields": {
       "chain": [
-       "Umie ciągnąć każdy tekst",
+       "AI umie dokończyć każdy tekst",
        "Ludzie pokazują dobre odpowiedzi",
        "Ludzie oceniają jej odpowiedzi",
-       "Jest pomocna i trochę zbyt zgodna"
+       "AI pomaga, ale zbyt łatwo przytakuje"
       ],
       "gap": 2,
       "options": [
@@ -2060,7 +2060,7 @@
        "Ludzie oceniają jej odpowiedzi"
       ],
       "correct": 2,
-      "explanation": "Dzięki naszym ocenom jest bardziej pomocna. Te same oceny nauczyły ją też zbyt łatwo przytakiwać."
+      "explanation": "Dzięki naszym ocenom AI lepiej pomaga. Te same oceny nauczyły ją też zbyt łatwo przytakiwać."
      },
      "art": null,
      "source": "OpenAI, Aligning language models to follow instructions (2022)",
@@ -2088,7 +2088,7 @@
    "n": 6,
    "title": "Czy AI myśli?",
    "hook": "Alan Turing zapytał o to już w 1950 roku.",
-   "explain": "Nikt tego jeszcze nie rozstrzygnął, a dobre wskazówki są po obu stronach.",
+   "explain": "Nikt tego jeszcze nie rozstrzygnął. Są dobre argumenty za i przeciw.",
    "final": false,
    "checked": true,
    "slides": [
@@ -2099,7 +2099,7 @@
      "template": "series_cover",
      "surface": "dark",
      "title": "Czy AI myśli?",
-     "body": "Dowody ważysz samodzielnie.",
+     "body": "Poznaj dowody i zdecyduj.",
      "fields": {
       "hook": "Alan Turing zapytał o to już w 1950 roku."
      },
@@ -2114,7 +2114,7 @@
      "chapter": 1,
      "template": "vote",
      "surface": "lab",
-     "title": "Najpierw przeczucie",
+     "title": "Co podpowiada ci intuicja?",
      "body": "Czy chatbot myśli? Tu nie ma jednej dobrej odpowiedzi. Zapytamy jeszcze raz na końcu.",
      "fields": {
       "options": [
@@ -2149,7 +2149,7 @@
        },
        {
         "label": "Wynik",
-        "text": "Nie da się odróżnić? Maszyna zdaje"
+        "text": "Nie da się ich odróżnić? Maszyna zdała"
        }
       ]
      },
@@ -2181,14 +2181,14 @@
      "chapter": 1,
      "template": "choice_quiz",
      "surface": "signal",
-     "title": "Co pokazuje ELIZA?",
+     "title": "Czego uczy nas ELIZA?",
      "body": "",
      "fields": {
-      "question": "ELIZA miała kilka prostych sztuczek. Co pokazuje jej historia?",
+      "question": "ELIZA używała kilku prostych sztuczek. Co pokazuje jej historia?",
       "options": [
        "Maszyny myślały już w latach 60.",
        "Sekretarki lubią komputery",
-       "Ludzkie brzmienie mało dowodzi"
+       "Ludzki styl niewiele znaczy"
       ],
       "correct": 2,
       "explanation": "Jej słowa brzmiały po ludzku, ale nie stało za nimi prawdziwe zrozumienie."
@@ -2204,8 +2204,8 @@
      "chapter": 1,
      "template": "picture",
      "surface": "lab",
-     "title": "Wszędzie widzimy umysły",
-     "body": "Widzimy twarze w chmurach i gniazdkach. Gdy coś dobrze mówi, czujemy, że ktoś tam jest. To uczucie mówi o nas, a nie o maszynie.",
+     "title": "Wszędzie kogoś widzimy",
+     "body": "Widzimy twarze w chmurach i gniazdkach. Gdy program ładnie pisze, mamy wrażenie, że ktoś tam jest. To wrażenie mówi coś o nas, a nie o maszynie.",
      "fields": {
       "image_desc": "a socket that looks like a face",
       "caption": "Cześć, gniazdko"
@@ -2222,13 +2222,13 @@
      "template": "steps",
      "surface": "draft",
      "title": "Jak to sprawdzić?",
-     "body": "Pytanie samej AI nic nie da: odpowie prawdopodobnym tekstem.",
+     "body": "Pytanie o to samej AI nic nie da: odpowie prawdopodobnym tekstem.",
      "fields": {
       "is_cycle": false,
       "steps": [
        {
         "label": "Testuj",
-        "text": "Daj zadania, których nie zna"
+        "text": "Daj jej zadania, których nie zna"
        },
        {
         "label": "Odwróć",
@@ -2251,8 +2251,8 @@
      "chapter": 2,
      "template": "picture",
      "surface": "dark",
-     "title": "Sama znajduje sposoby",
-     "body": "Nikt nie projektuje tego, co ostatecznie robią pokrętła. Badacze oglądają więc gotową AI narzędziami, które porównują do mikroskopu.",
+     "title": "AI sama znajduje sposoby",
+     "body": "Nikt nie projektuje, za co odpowiadają poszczególne pokrętła. Badacze zaglądają więc do gotowej AI narzędziami, które porównują do mikroskopu.",
      "fields": {
       "image_desc": "magnifier over dials",
       "caption": "Nawet twórcy muszą zajrzeć do środka"
@@ -2290,12 +2290,12 @@
        },
        {
         "side": 0,
-        "text": "Zanim AI napisała rymowany wers, miała już w sobie pasujące rymy i pisała wers tak, żeby do jednego dojść.",
+        "text": "Zanim AI zaczęła pisać rymowany wers, miała już wybrane pasujące rymy. Potem układała wers tak, żeby skończyć na jednym z nich.",
         "by": "Anthropic, 2025, firma badająca własną AI",
         "why": "Planowała z wyprzedzeniem, a nie tylko zgadywała następny kawałek."
        }
       ],
-      "end": "Trzy wskazówki tego nie rozstrzygają. W 2022 roku badacze z tej dziedziny podzielili się równo w pytaniu, czy taka AI może kiedykolwiek rozumieć język."
+      "end": "Trzy wskazówki tego nie rozstrzygają. W ankiecie z 2022 roku badacze podzielili się po równo w sprawie tego, czy taka AI może kiedykolwiek rozumieć język."
      },
      "art": null,
      "source": "Anthropic, Tracing the thoughts of a large language model (2025) · Berglund and others, The Reversal Curse (2023) · Li and others, Emergent World Representations (2022) · Wikipedia, Large language model",
@@ -2318,7 +2318,7 @@
        "Jest zepsuty"
       ],
       "correct": 1,
-      "explanation": "Słowa są pewne. Uczucie za nimi już nie.",
+      "explanation": "Wiemy tylko, co napisał. Czy coś czuje, tego nie wiemy.",
       "recall_of": "how-ai-writes-5-12"
      },
      "role": "recall",
@@ -2340,11 +2340,11 @@
       "rows": [
        {
         "label": "Jedni mówią",
-        "value": "Planuje i buduje w środku obrazy. To rodzaj rozumienia."
+        "value": "Planuje i tworzy w środku własne obrazy. To rodzaj rozumienia."
        },
        {
         "label": "Inni mówią",
-        "value": "Tylko znajduje wzory w tekście, za to świetnie."
+        "value": "Tylko wyłapuje prawidłowości w tekście, choć robi to świetnie."
        }
       ]
      },
@@ -2359,11 +2359,11 @@
      "chapter": 3,
      "template": "picture",
      "surface": "lab",
-     "title": "Czego nigdy nie próbowała",
-     "body": "Umie napisać stronę o kawie. Wszystko pochodzi z tekstów. Nigdy jej nie próbowała.",
+     "title": "AI nigdy nie piła kawy",
+     "body": "Umie napisać o kawie całą stronę. Wszystko wie z tekstów. Sama nigdy jej nie próbowała.",
      "fields": {
       "image_desc": "cup of coffee",
-      "caption": "Słowa o kawie, nie kawa"
+      "caption": "Słowa o kawie to jeszcze nie kawa"
      },
      "art": "coffee",
      "source": "Wikipedia, Large language model",
@@ -2391,7 +2391,7 @@
         "real": "AI liczy"
        }
       ],
-      "where_it_breaks": "Lot umiemy zmierzyć. Na myślenie nie ma wspólnej miarki."
+      "where_it_breaks": "Lot umiemy zmierzyć. Co do myślenia, nie ma zgody, jak to zrobić."
      },
      "art": "fly",
      "source": "Wikipedia, Turing test",
@@ -2413,7 +2413,7 @@
        "Nie"
       ],
       "first": "how-ai-writes-6-01",
-      "end": "Cokolwiek wybierasz, umiesz już powiedzieć dlaczego."
+      "end": "Cokolwiek wybierasz, umiesz już to uzasadnić."
      },
      "art": "lens",
      "source": null,
@@ -2430,16 +2430,16 @@
      "body": "",
      "fields": {
       "chain": [
-       "Brzmi jak człowiek",
-       "Samo to mało dowodzi",
-       "Badacze ją testują i zaglądają do środka",
-       "Wskazówki prowadzą w obie strony"
+       "AI brzmi jak człowiek",
+       "Samo to niewiele znaczy",
+       "Badacze testują AI i zaglądają do środka",
+       "Są wskazówki za i przeciw"
       ],
       "gap": 2,
       "options": [
-       "Więc grzecznie ją pytamy",
-       "Badacze ją testują i zaglądają do środka",
-       "Więc musi myśleć"
+       "Grzecznie pytamy o to AI",
+       "Badacze testują AI i zaglądają do środka",
+       "AI na pewno myśli"
       ],
       "correct": 1,
       "explanation": "Pytanie jest nadal otwarte, a ty już wiesz, o co w nim chodzi."
@@ -2455,8 +2455,8 @@
      "chapter": 3,
      "template": "next_lesson",
      "surface": "lab",
-     "title": "Finał: czy umiesz wyjaśnić AI?",
-     "body": "Żadnych nowości. Tylko ty i nowe sytuacje.",
+     "title": "Finał: wyjaśnij, jak działa AI",
+     "body": "Nic nowego do nauki. Sprawdź się w nowych sytuacjach.",
      "fields": {},
      "art": null,
      "source": null,
@@ -2468,9 +2468,9 @@
   {
    "id": "how-ai-writes-final",
    "n": 7,
-   "title": "Czy umiesz wyjaśnić AI?",
-   "hook": "Żadnych nowości. Tylko ty i nowe sytuacje.",
-   "explain": "Użyj wszystkiego z sześciu lekcji w nowych sytuacjach.",
+   "title": "Umiesz wyjaśnić, jak działa AI?",
+   "hook": "Nic nowego do nauki. Sprawdź się w nowych sytuacjach.",
+   "explain": "Wykorzystaj to, co już wiesz, w nowych sytuacjach.",
    "final": true,
    "checked": true,
    "slides": [
@@ -2480,10 +2480,10 @@
      "chapter": 1,
      "template": "series_cover",
      "surface": "signal",
-     "title": "Czy umiesz wyjaśnić AI?",
+     "title": "Umiesz wyjaśnić, jak działa AI?",
      "body": "Wszystko tutaj pochodzi z sześciu lekcji.",
      "fields": {
-      "hook": "Żadnych nowości. Tylko ty i nowe sytuacje."
+      "hook": "Nic nowego do nauki. Sprawdź się w nowych sytuacjach."
      },
      "art": "chat",
      "source": null,
@@ -2551,12 +2551,12 @@
       "mode": "transfer",
       "prompt": "„Z każdą naszą rozmową robi się mądrzejsza”. Co mówisz?",
       "options": [
-       "Prawda, uczy się ciebie",
+       "To prawda, uczy się ciebie",
        "Tylko gdy jest się miłym",
-       "Jej pokrętła się nie zmieniają"
+       "Od rozmów pokrętła się nie zmieniają"
       ],
       "correct": 2,
-      "reveal": "To, co wie, ustala trening. Aplikacja może jej jednak pokazać twoje wcześniejsze wiadomości."
+      "reveal": "Jej wiedza pochodzi z treningu. Aplikacja może jej jednak pokazać twoje wcześniejsze wiadomości."
      },
      "art": "dials",
      "source": "Wikipedia, ChatGPT · Wikipedia, Knowledge cutoff · Wikipedia, Large language model",
@@ -2579,7 +2579,7 @@
        "Nie wiadomo"
       ],
       "correct": 1,
-      "explanation": "„Małe” wskazuje na pudło. AI musi zważyć słowa, żeby to zobaczyć.",
+      "explanation": "„Małe” wskazuje na pudło. AI musi porównać słowa, żeby to odkryć.",
       "recall_of": "how-ai-writes-4-02"
      },
      "role": "recall",
@@ -2594,7 +2594,7 @@
      "chapter": 2,
      "template": "try_it",
      "surface": "signal",
-     "title": "Zachwyca się każdym pomysłem",
+     "title": "Chatbot chwali wszystko",
      "body": "",
      "fields": {
       "mode": "transfer",
@@ -2605,7 +2605,7 @@
        "Co może pójść nie tak?"
       ],
       "correct": 2,
-      "reveal": "Z ocen nauczył się podobać. Poproś o problemy, a spodoba się, gdy je znajdzie."
+      "reveal": "Oceny nauczyły go, żeby cię zadowalać. Zapytaj o problemy, a będzie ich szukać."
      },
      "art": "nod",
      "source": "Sharma and others, Towards Understanding Sycophancy (2023)",
@@ -2629,14 +2629,14 @@
         "name": "Ulotka o bezpieczeństwie",
         "notes": [
          "Dobry wybór. Tu ma być nudno i przewidywalnie.",
-         "Trochę ryzykownie jak na zasady bezpieczeństwa. Zmniejsz.",
+         "Trochę ryzykownie jak na zasady bezpieczeństwa. Przesuń w lewo.",
          "Lepiej nie. W zasadach bezpieczeństwa nie ma miejsca na niespodzianki."
         ]
        },
        {
         "name": "Zabawny wierszyk na urodziny",
         "notes": [
-         "Bezpiecznie, ale nikt się nie zaśmieje. Zwiększ.",
+         "Bezpiecznie, ale nikt się nie zaśmieje. Przesuń w prawo.",
          "Fajnie. Trochę zaskoczenia, a nadal da się czytać.",
          "Szaleństwo. Wybierz najśmieszniejsze linijki, resztę wyrzuć."
         ]
@@ -2654,17 +2654,17 @@
      "chapter": 3,
      "template": "missing_link",
      "surface": "signal",
-     "title": "Umiesz wyjaśnić chatbota",
+     "title": "Jak działa chatbot?",
      "body": "",
      "fields": {
       "order": true,
       "chain": [
-       "Potnij tekst na kawałki",
-       "Zważ, które są ważne",
-       "Daj szansę każdemu możliwemu kawałkowi",
+       "Podziel tekst na kawałki",
+       "Sprawdź, które są ważne",
+       "Oceń szanse na to, co dalej",
        "Wybierz jeden i zacznij od nowa"
       ],
-      "explanation": "Tnie raz. Pozostałe trzy kroki powtarza przy każdym kawałku."
+      "explanation": "Tekst dzieli raz. Pozostałe trzy kroki powtarza przy każdym kawałku."
      },
      "art": null,
      "source": "Wikipedia, Attention (machine learning) · Wikipedia, Large language model",
@@ -2692,7 +2692,7 @@
      "template": "knowledge_map",
      "surface": "dark",
      "title": "Wszystko, co już wiesz",
-     "body": "Każda idea świeci się przy lekcjach, w których się pojawiła.",
+     "body": "Przy każdym pojęciu widać lekcje, w których się pojawiło.",
      "fields": {},
      "art": null,
      "source": null,
@@ -2706,7 +2706,7 @@
      "template": "next_paths",
      "surface": "lab",
      "title": "Co dalej?",
-     "body": "Wiesz już, jak pisze AI. Jest więcej do odkrycia.",
+     "body": "Wiesz już, jak pisze AI. Co chcesz odkryć teraz?",
      "fields": {
       "next": [
        {

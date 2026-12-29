@@ -87,7 +87,7 @@
       "art": "speech",
       "pl": {
         "title": "Nauka",
-        "tagline": "Obstaw, sprawdź i zobacz, co się stanie"
+        "tagline": "Zgadnij, sprawdź i zobacz, co się stanie"
       }
     }
   ],
@@ -395,7 +395,7 @@
       "svg": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"86\" rx=\"16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"62\" y=\"48\" width=\"76\" height=\"42\" rx=\"9\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"84\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><circle cx=\"116\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><path d=\"M88 79q12 7 24 0\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"74\" cy=\"105\" r=\"6\" fill=\"#FF5B3A\"/><circle cx=\"94\" cy=\"105\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"108\" y=\"101\" width=\"28\" height=\"8\" rx=\"4.0\" fill=\"#14181F\"/><path d=\"M100 34V18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"14\" r=\"6\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 120v18M138 120v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 78H30M152 78h18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
       "pl": {
         "title": "Jak pisze AI",
-        "subtitle": "Wytrenuj malutką i zajrzyj do środka",
+        "subtitle": "Zajrzyj do środka chatbota",
         "svg": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"86\" rx=\"16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"62\" y=\"48\" width=\"76\" height=\"42\" rx=\"9\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"84\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><circle cx=\"116\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><path d=\"M88 79q12 7 24 0\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"74\" cy=\"105\" r=\"6\" fill=\"#FF5B3A\"/><circle cx=\"94\" cy=\"105\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"108\" y=\"101\" width=\"28\" height=\"8\" rx=\"4.0\" fill=\"#14181F\"/><path d=\"M100 34V18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"14\" r=\"6\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 120v18M138 120v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 78H30M152 78h18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
       }
     }
