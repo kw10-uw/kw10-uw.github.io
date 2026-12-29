@@ -1,0 +1,2791 @@
+{
+ "id": "bees",
+ "world": "animals",
+ "project": null,
+ "title": "Pszczoły",
+ "subtitle": "Małe zwierzęta, wielkie miasta, tajne wiadomości",
+ "promise": "Na tej ścieżce poznasz życie pszczół: jak ul działa bez szefa, jak pszczoła tańcem pokazuje drogę, jak nektar zmienia się w miód i które pszczoły naprawdę mają kłopoty.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Pszczoły, krewne os",
+   "intro": 1,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Pszczoły samotnice",
+   "intro": 1,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Królowa, robotnice, trutnie",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Praca, która zmienia się z wiekiem",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Wiadomości zapisane w zapachu",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Taniec wywijany",
+   "intro": 3,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Rój, który głosuje",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Od nektaru do miodu",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Wosk i sześciokąty",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Zapylanie",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Zapylanie przez bzyczenie",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Kilka zagrożeń naraz",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "bees-1",
+   "n": 1,
+   "title": "Czym właściwie jest pszczoła?",
+   "hook": "Większość pszczół żyje samotnie, bez królowej.",
+   "explain": "Pszczoły to krewne os, ale karmią młode pyłkiem, a nie mięsem. Większość z około 20 000 gatunków żyje samotnie.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Czym właściwie jest pszczoła?",
+     "body": "Pszczoła miodna jest sławna, ale wcale nie typowa. Poznaj resztę rodziny.",
+     "fields": {
+      "hook": "Większość pszczół żyje samotnie, bez królowej."
+     },
+     "art": "bee",
+     "source": "US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dwie krewne, dwa menu dla młodych",
+     "body": "Pszczoły i osy są spokrewnione. Bardzo różni je to, czym karmią młode.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Pszczoła: pyłek dla młodych",
+        "x": 18,
+        "y": 85
+       },
+       {
+        "text": "Osa: owady dla młodych",
+        "x": 76,
+        "y": 86
+       }
+      ]
+     },
+     "art": "bee-wasp",
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "Wegetarianka w rodzinie",
+     "body": "Pszczoły żywią się pyłkiem i nektarem, czyli słodkim płynem z kwiatów.",
+     "fields": {
+      "familiar": "Wegetarianka w rodzinie mięsożerców",
+      "concept": "Pszczoły wśród os",
+      "pairs": [
+       {
+        "familiar": "Rodzina mięsożerców",
+        "real": "Osy"
+       },
+       {
+        "familiar": "Wegetarianka",
+        "real": "Pszczoły"
+       },
+       {
+        "familiar": "Nowe menu",
+        "real": "Pyłek i nektar"
+       }
+      ],
+      "where_it_breaks": "Człowiek sam wybiera dietę. Pszczoły prawdopodobnie wyewoluowały z os i nikt niczego nie wybierał."
+     },
+     "art": null,
+     "source": "US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important? · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "Bardzo stara rodzina",
+     "body": "Pierwsze pszczoły prawdopodobnie wyewoluowały z os. Jedno z badań umieszcza ich początek na dawnym superkontynencie, czyli olbrzymim lądzie.",
+     "fields": {
+      "value": "120",
+      "unit": "milionów lat",
+      "context": "Według badania pszczoły są jeszcze starsze"
+     },
+     "art": "bee",
+     "source": "Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Kto to jest?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Małe zwierzę w paski łapie muchę i zanosi ją do domu, żeby nakarmić młode. Kto to najpewniej jest?",
+      "options": [
+       "Pszczoła miodna",
+       "Osa",
+       "Pszczoła samotnica"
+      ],
+      "correct": 1,
+      "reveal": "Osy karmią młode owadami, a pszczoły pyłkiem. Patrz więc na jedzenie, nie na paski."
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Większość pszczół żyje samotnie",
+     "body": "Pszczoły społeczne mieszkają razem z królową, która składa jaja. Pozostałe gatunki to samotnice: żyją w pojedynkę.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Wszystkie gatunki pszczół",
+        "value": "Około 20 000"
+       },
+       {
+        "label": "Gatunki społeczne",
+        "value": "Może 1200"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dom pod twoimi stopami",
+     "body": "Pszczoła samotnica potrafi sama wykopać gniazdo. Składa jaja w małych komorach wzdłuż tunelu.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Wejście",
+        "x": 50,
+        "y": 33
+       },
+       {
+        "text": "Tunel",
+        "x": 50,
+        "y": 60
+       },
+       {
+        "text": "Komora dla młodych",
+        "x": 24,
+        "y": 51
+       }
+      ]
+     },
+     "art": "ground-nest",
+     "source": "National Wildlife Federation, Bees · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Goła ziemia nie jest pusta",
+     "body": "Większość pszczół kopie tunele w gołej, nasłonecznionej ziemi. Niektóre robią to inaczej: murarki budują z błota.",
+     "fields": {
+      "image_desc": "Flowers over the ground",
+      "caption": "Na górze jedzenie, pod ziemią domy"
+     },
+     "art": "meadow",
+     "source": "US Forest Service, Bee Pollination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Ile gatunków żyje razem?",
+     "body": "",
+     "fields": {
+      "question": "Pszczół jest około 20 000 gatunków. Ile z nich żyje w koloniach?",
+      "min": 0,
+      "max": 20000,
+      "answer": 1200,
+      "unit": "gatunków",
+      "explanation": "Może 1200, czyli mniej więcej 6 na każde 100. Reszta to samotnice."
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Pszczoła miodna z góry",
+     "body": "To robotnica pszczoły miodnej. Przynosi pyłek do domu w koszyczkach na nogach.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Głowa z dużymi oczami złożonymi",
+        "x": 50,
+        "y": 15
+       },
+       {
+        "text": "Dwie pary skrzydeł",
+        "x": 84,
+        "y": 43
+       },
+       {
+        "text": "Koszyczek z pyłkiem",
+        "x": 18,
+        "y": 78
+       }
+      ]
+     },
+     "art": "body",
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Włoski jak małe piórka",
+     "body": "Każdy gatunek pszczoły ma choć trochę rozgałęzionych włosków. Pszczoły są zwykle owłosione, bo noszą pyłek, a jego część się do nich przykleja.",
+     "fields": {
+      "image_desc": "Pollen grains on branched hairs",
+      "caption": "Ziarna pyłku na rozgałęzionych włoskach"
+     },
+     "art": "hairs",
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Pszczela rodzina",
+     "body": "",
+     "fields": {
+      "question": "Co mają wszystkie pszczoły?",
+      "options": [
+       "Kolonię z królową",
+       "Koszyczki na pyłek",
+       "Rozgałęzione włoski"
+      ],
+      "correct": 2,
+      "explanation": "Wszystkie pszczoły mają trochę rozgałęzionych włosków. Większość nie ma kolonii, a samce pszczoły miodnej, czyli trutnie, nie mają koszyczków na pyłek."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dwa rodzaje żądeł",
+     "body": "Żądło robotnicy pszczoły miodnej ma zadziory, jakby małe haczyki. Inne gatunki pszczół i osy mają żądło gładkie. U królowej pszczoły miodnej zadziorów jest mniej i są krótsze.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Robotnica miodna: zadziory",
+        "x": 36,
+        "y": 60
+       },
+       {
+        "text": "Inne gatunki pszczół: gładkie",
+        "x": 76,
+        "y": 60
+       }
+      ]
+     },
+     "art": "sting",
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Użądlenie może kosztować życie",
+     "body": "Żądło robotnicy z zadziorami zostaje w skórze. Kiedy pszczoła się odrywa, jej ciało się rozrywa. Ryzykuje tak, żeby bronić swojej kolonii.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Każda pszczoła może użądlić i lubi to robić."
+       },
+       {
+        "label": "Fakt",
+        "value": "Żądło mają tylko samice i używają go tylko wtedy, gdy czują się zagrożone."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Znajdź błąd",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„To samiec pszczoły miodnej. Uważaj, jego żądło ma zadziory!”. Co tu się nie zgadza?",
+      "options": [
+       "Samce nie mają żądła",
+       "Jego żądło jest gładkie",
+       "Żadna pszczoła miodna nie ma zadziorów"
+      ],
+      "correct": 0,
+      "reveal": "Żądło mają tylko samice pszczół. U robotnic pszczoły miodnej, a to samice, jest ono z zadziorami."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już wiesz, czym jest pszczoła",
+     "body": "To krewna osy, która karmi młode pyłkiem i zwykle żyje sama.",
+     "fields": {
+      "chain": [
+       "Pszczoły prawdopodobnie wyewoluowały z os",
+       "Karmią młode pyłkiem, nie owadami",
+       "Wszystkie mają trochę rozgałęzionych włosków",
+       "Większość z około 20 000 gatunków żyje samotnie",
+       "Żądlić mogą tylko samice"
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important? · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: kto tu rządzi?",
+     "body": "Królowa nie wydaje rozkazów.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-2",
+   "n": 2,
+   "title": "Kto rządzi w ulu?",
+   "hook": "Królowa nie wydaje rozkazów.",
+   "explain": "Nikt nie rozdziela pracy. Robotnice z wiekiem zmieniają zajęcia, a zapachy mówią im, że królowa jest na miejscu albo że w pobliżu czai się coś groźnego.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Kto rządzi w ulu?",
+     "body": "Jedna pszczoła składa jaja. Tysiące innych budują, karmią i zbierają. Kto więc decyduje?",
+     "fields": {
+      "hook": "Królowa nie wydaje rozkazów."
+     },
+     "art": "hive",
+     "source": "University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Trzy rodzaje pszczół miodnych",
+     "body": "To duża kolonia późną wiosną albo latem. Trutnie to samce. Nie mają żądła ani koszyczków na pyłek.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Robotnice: do około 60 000",
+        "x": 18,
+        "y": 45
+       },
+       {
+        "text": "Królowa: zwykle tylko jedna",
+        "x": 50,
+        "y": 40
+       },
+       {
+        "text": "Trutnie: kilkaset",
+        "x": 82,
+        "y": 45
+       }
+      ]
+     },
+     "art": "castes",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Nietypowy sposób na życie",
+     "body": "Ul pełen pszczół to wyjątek, a nie reguła.",
+     "fields": {
+      "from": "Lekcja 1: większość pszczół żyje samotnie",
+      "then": "Na 20 000 gatunków pszczół może 1200 to gatunki społeczne.",
+      "now": "Pszczoła miodna jest jednym z nich. Tysiące robotnic dzielą jedno gniazdo i jedną królową."
+     },
+     "art": null,
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "Prawdziwa praca królowej",
+     "body": "Robotnice karmią ją i cały czas są przy niej. W ciągu życia może złożyć ponad milion jaj.",
+     "fields": {
+      "value": "1,500",
+      "unit": "jaj dziennie",
+      "context": "Tyle najwyżej składa w szczycie sezonu"
+     },
+     "art": "castes",
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Jak myślisz?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Jedne robotnice sprzątają ul, inne karmią larwy, jeszcze inne latają po jedzenie. Kto mówi każdej pszczole, co ma robić?",
+      "options": [
+       "Królowa",
+       "Najstarsze robotnice",
+       "Nikt"
+      ],
+      "correct": 2,
+      "reveal": "Nikt. Królowa składa jaja i wysyła sygnały chemiczne, ale nie decyduje, kto co robi. Mrówki i termity też radzą sobie bez szefa."
+     },
+     "art": null,
+     "source": "University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Te same geny, inne jedzenie",
+     "body": "Geny robotnic i królowych się nie różnią. Larwa samicy, która po trzecim dniu nadal dostaje dużo mleczka pszczelego, staje się królową.",
+     "fields": {
+      "image_desc": "A white bee larva curled up in a wax cell",
+      "caption": "Larwa: robotnica czy przyszła królowa?"
+     },
+     "art": "larva",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Jedzenie dla młodych",
+     "body": "",
+     "fields": {
+      "question": "Osy karmią młode owadami. Czym karmią je pszczoły?",
+      "options": [
+       "Liśćmi",
+       "Pyłkiem",
+       "Mniejszymi pszczołami"
+      ],
+      "correct": 1,
+      "explanation": "Pszczoły to wegetariańskie krewne os. Ich młode rosną na pyłku, nie na owadach.",
+      "recall_of": "bees-1"
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "forest",
+     "title": "Praca robotnicy zmienia się z wiekiem",
+     "body": "Najmłodsze robotnice są karmicielkami. Zbieranie jedzenia na zewnątrz to ostatnie zajęcie w ich życiu.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Karmicielka",
+        "text": "Trzyma się blisko rosnących młodych"
+       },
+       {
+        "label": "Budowniczka",
+        "text": "Zaczyna wytwarzać wosk, buduje i naprawia plastry"
+       },
+       {
+        "label": "Zbieraczka",
+        "text": "Lata po nektar, pyłek i wodę"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "jobs",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "Jak światło w oknie",
+     "body": "Królowa wysyła sygnały chemiczne. Mówią one kolonii, że jest na miejscu. Nie decyduje jednak, kto co robi.",
+     "fields": {
+      "familiar": "Światło w oknie",
+      "concept": "Zapach królowej",
+      "pairs": [
+       {
+        "familiar": "Światło się pali",
+        "real": "Czuć jej zapach"
+       },
+       {
+        "familiar": "Ktoś jest w domu",
+        "real": "Królowa jest w ulu"
+       }
+      ],
+      "where_it_breaks": "Światło zostaje w oknie. Zapachem królowej przesiąka każda pszczoła."
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Zapach, który ostrzega",
+     "body": "Pszczoły mają też zapach alarmowy. Kiedy któreś go wydzielą, inne wiedzą, że może grozić niebezpieczeństwo.",
+     "fields": {
+      "image_desc": "A bee giving off a scent, drawn as waves",
+      "caption": "Ostrzeżenie wysłane zapachem"
+     },
+     "art": "scent",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Znajdź błąd",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„Królowa zapachem wysyła każdą robotnicę do pracy”. Co tu się nie zgadza?",
+      "options": [
+       "Jej zapach nie rozdziela pracy",
+       "Królowa nie ma zapachu",
+       "Robotnice całe życie robią to samo"
+      ],
+      "correct": 0,
+      "reveal": "Jej zapach mówi, że jest na miejscu. Nie decyduje, kto co robi. A robotnice zmieniają zajęcia: zaczynają jako karmicielki, kończą jako zbieraczki."
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Kiedy królowa ma kłopoty",
+     "body": "W nagłym wypadku robotnice mogą też wybrać młode larwy robotnic i wychować z nich królowe.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Królowa słabnie",
+        "value": "Robotnice wychowują nową królową"
+       },
+       {
+        "label": "Kolonia nie ma królowej",
+        "value": "Kilka robotnic zaczyna składać niezapłodnione jaja"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Urodzona jesienią",
+     "body": "Latem robotnica żyje około sześciu tygodni.",
+     "fields": {
+      "question": "Do ilu miesięcy może żyć robotnica wychowana jesienią?",
+      "min": 1,
+      "max": 12,
+      "answer": 6,
+      "unit": "miesięcy",
+      "explanation": "Robotnice wychowane jesienią mogą żyć nawet sześć miesięcy, dużo dłużej niż ich letnie siostry."
+     },
+     "art": null,
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Jeden ul, bardzo różne życie",
+     "body": "To, jak długo żyje pszczoła miodna, zależy od jej roli. Robotnica letnia żyje około 6 tygodni, a jesienna do 6 miesięcy.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Królowa",
+        "value": "Może żyć kilka lat"
+       },
+       {
+        "label": "Truteń",
+        "value": "Ginie zaraz po kopulacji"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Wejdź w rolę pszczelarza",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Otwierasz ul i widzisz, że kilka robotnic składa jaja. Jakie jest najlepsze wyjaśnienie?",
+      "options": [
+       "Królowa kazała im pomóc",
+       "Kolonia straciła królową",
+       "Są za stare, żeby zbierać jedzenie"
+      ],
+      "correct": 1,
+      "reveal": "Kiedy w kolonii nie ma królowej, kilku robotnicom rozwijają się jajniki i zaczynają składać jaja. Te jaja są niezapłodnione."
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "Już wiesz, kto rządzi w ulu",
+     "body": "Nikt nie rozdziela pracy, a wszystko i tak jest zrobione.",
+     "fields": {
+      "chain": [
+       "Królowa składa jaja, ale nie wydaje rozkazów",
+       "Królową robi z niej jedzenie, nie geny",
+       "Robotnice z wiekiem zmieniają zajęcia",
+       "Zapachy niosą wieści: królowa jest, coś grozi",
+       "Gdy królowa słabnie, robotnice wychowują nową"
+      ]
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: droga pokazana tańcem",
+     "body": "Zbieraczka tańczy trasę po ciemku.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-3",
+   "n": 3,
+   "title": "Jak pszczoła pokazuje drogę?",
+   "hook": "Zbieraczka tańczy trasę po ciemku.",
+   "explain": "Kąt tańca pokazuje kierunek względem słońca, a czas jego trwania odległość. Tym samym tańcem rój wybiera nowy dom.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Jak pszczoła pokazuje drogę?",
+     "body": "Jeden krótki taniec mówi, w którą stronę lecieć i jak daleko.",
+     "fields": {
+      "hook": "Zbieraczka tańczy trasę po ciemku."
+     },
+     "art": "dance",
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Bieg, kołysanie, pętla",
+     "body": "Jest zupełnie ciemno. Pszczoła biegnie prosto i kołysze odwłokiem, a potem zatacza pętlę. Inne idą za nią, żeby odczytać wiadomość.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Bieg z kołysaniem",
+        "x": 50,
+        "y": 50
+       },
+       {
+        "text": "Pętla",
+        "x": 8,
+        "y": 45
+       },
+       {
+        "text": "Druga pętla",
+        "x": 92,
+        "y": 45
+       }
+      ]
+     },
+     "art": "dance",
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Człowiek, który odczytał taniec",
+     "body": "Powszechnie uważa się, że to von Frisch zrozumiał, co znaczy taniec pszczół. Nagrodę dostał w dziedzinie fizjologii lub medycyny.",
+     "fields": {
+      "value": "1973",
+      "unit": "Nagroda Nobla",
+      "context": "Von Frisch nagrodzony za tę pracę"
+     },
+     "art": "bee",
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Królowa",
+     "body": "",
+     "fields": {
+      "question": "Co królowa pszczół miodnych robi dla kolonii?",
+      "options": [
+       "Prowadzi poszukiwania jedzenia",
+       "Składa jaja",
+       "Przynosi nektar z kwiatów"
+      ],
+      "correct": 1,
+      "explanation": "Składa jaja i nie lata po jedzenie. Robią to robotnice, więc to im potrzebne są wskazówki.",
+      "recall_of": "bees-2"
+     },
+     "art": null,
+     "source": "Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Zacznij od słońca",
+     "body": "Gdzie są kwiaty? Odpowiedzią pszczoły jest kąt, liczony od kierunku słońca.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ul",
+        "x": 52,
+        "y": 86
+       },
+       {
+        "text": "Słońce",
+        "x": 52,
+        "y": 16
+       },
+       {
+        "text": "Kwiaty",
+        "x": 14,
+        "y": 48
+       },
+       {
+        "text": "Kąt między nimi",
+        "x": 42,
+        "y": 68
+       }
+      ]
+     },
+     "art": "angle",
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Jak mapa na ścianie",
+     "body": "Na większości map ściennych góra oznacza północ. W tańcu pszczoły kierunek prosto w górę oznacza słońce.",
+     "fields": {
+      "familiar": "Mapa na ścianie",
+      "concept": "Taniec pszczoły",
+      "pairs": [
+       {
+        "familiar": "Góra to północ",
+        "real": "Góra to słońce"
+       },
+       {
+        "familiar": "Linia na mapie",
+        "real": "Bieg z kołysaniem"
+       }
+      ],
+      "where_it_breaks": "Na mapę się patrzy. Taniec odbywa się w całkowitej ciemności."
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Ten sam kąt, tylko w środku",
+     "body": "W ulu nie da się wskazać słońca. Pszczoła korzysta z grawitacji: odchyla się od pionu o taki sam kąt, jaki dzieli kwiaty od słońca.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Prosto w górę: słońce",
+        "x": 54,
+        "y": 20
+       },
+       {
+        "text": "Jej bieg: kwiaty",
+        "x": 24,
+        "y": 56
+       },
+       {
+        "text": "Ten sam kąt co na zewnątrz",
+        "x": 45,
+        "y": 65
+       }
+      ]
+     },
+     "art": "wall-angle",
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Odczytaj ten taniec",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Jesteś pszczołą i idziesz za tancerką. Jej bieg odchyla się o 40 stopni w prawo od pionu. Dokąd lecisz?",
+      "options": [
+       "Prosto w stronę słońca",
+       "40 stopni na lewo od słońca",
+       "40 stopni na prawo od słońca"
+      ],
+      "correct": 2,
+      "reveal": "Kierunek prosto w górę oznacza słońce. Dlatego 40 stopni w prawo od pionu to 40 stopni na prawo od słońca."
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dwie wiadomości w jednym biegu",
+     "body": "Kierunek to dopiero połowa wiadomości. Drugą połowę niesie czas biegu z kołysaniem.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Kąt biegu",
+        "value": "W którą stronę lecieć"
+       },
+       {
+        "label": "Czas biegu",
+        "value": "Jak daleko lecieć"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Jak daleko jest jedzenie?",
+     "body": "",
+     "fields": {
+      "question": "Bieg z kołysaniem trwa 2,5 sekundy. Jak daleko mniej więcej jest jedzenie?",
+      "min": 0,
+      "max": 5000,
+      "answer": 2625,
+      "unit": "metrów",
+      "explanation": "Około 2625 metrów. Im dłużej trwa bieg, tym dalej jest jedzenie, i to mniej więcej w tym samym tempie."
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Nie wszystkich to przekonało",
+     "body": "Niektórzy twierdzili, że główną wskazówką jest zapach kwiatów. Von Frisch też kiedyś tak myślał. Dziś najczęściej przyjmuje się, że pszczoły lecą tam, gdzie wskazuje taniec.",
+     "fields": {
+      "image_desc": "Flower scent on a bee's body",
+      "caption": "Zapach też się liczy"
+     },
+     "art": "scent",
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Tańca trzeba się trochę nauczyć",
+     "body": "W badaniu opisanym w 2023 roku pięć kolonii rosło bez doświadczonych zbieraczek. Ich tańce trochę się poprawiły, ale wciąż pokazywały jedzenie dalej, niż było.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Kolonie w różnym wieku",
+        "value": "Około 3,5 kołysania na bieg"
+       },
+       {
+        "label": "Młode pszczoły bez doświadczonych zbieraczek",
+        "value": "Bliżej 5 kołysań na bieg"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Stare pszczoły, nowe zadanie",
+     "body": "Ten sam taniec może też wskazać nowy dom.",
+     "fields": {
+      "from": "Lekcja 2: praca zmienia się z wiekiem",
+      "then": "Starsze, doświadczone robotnice latają po jedzenie.",
+      "now": "Kiedy rój szuka domu, jego najstarsze pszczoły zostają zwiadowczyniami i tańcem pokazują znalezione miejsca."
+     },
+     "art": null,
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · Cornell University, Swarm bees use 'stop' signals to make decisions · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "forest",
+     "title": "Rój wybiera dom",
+     "body": "Około dwóch trzecich robotnic odlatuje ze starą królową i siada na gałęzi. Wtedy ruszają zwiadowczynie.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Szukanie",
+        "text": "Kilkaset zwiadowczyń znajduje od 10 do 20 miejsc"
+       },
+       {
+        "label": "Taniec",
+        "text": "Dla lepszego miejsca zwiadowczynie tańczą dłużej"
+       },
+       {
+        "label": "Sygnał stop",
+        "text": "Bzyknięcie i uderzenie głową zniechęcają tancerkę"
+       },
+       {
+        "label": "Decyzja",
+        "text": "Wystarczy dość pszczół w jednym miejscu"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "swarm",
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · Cornell University, Swarm bees use 'stop' signals to make decisions",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Nowy dom",
+     "body": "",
+     "fields": {
+      "question": "Co rozstrzyga, który dom wybierze rój?",
+      "options": [
+       "W jednym miejscu jest już dość pszczół",
+       "Stara królowa wskazuje ulubione",
+       "Zawsze wygrywa pierwsze znalezione"
+      ],
+      "correct": 0,
+      "explanation": "Najlepsze miejsce ma najżywsze tańce, więc najszybciej zyskuje poparcie. Kiedy odwiedza je dość pszczół, wybór jest gotowy."
+     },
+     "art": null,
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już umiesz odczytać taniec",
+     "body": "Kąt, czas i grupa, która decyduje razem.",
+     "fields": {
+      "chain": [
+       "Prosto w górę na plastrze oznacza słońce",
+       "Kąt biegu pokazuje kierunek",
+       "Czas biegu pokazuje odległość",
+       "Pomaga zapach, a wprawa poprawia taniec",
+       "Tym samym tańcem rój wybiera dom"
+      ]
+     },
+     "art": "dance",
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · Cornell University, Swarm bees use 'stop' signals to make decisions · NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: jak pszczoły robią miód",
+     "body": "Na początku to rzadka, słodka woda.",
+     "fields": {},
+     "art": null,
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-4",
+   "n": 4,
+   "title": "Jak pszczoły robią miód?",
+   "hook": "Na początku to rzadka, słodka woda.",
+   "explain": "Pszczoły dodają enzymy i suszą nektar, aż ma za mało wody, żeby się zepsuć. Potem trzymają go w komórkach, na które idzie niewiele wosku.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Jak pszczoły robią miód?",
+     "body": "Pszczoły rozbijają cukier, suszą płyn i zamykają go woskiem.",
+     "fields": {
+      "hook": "Na początku to rzadka, słodka woda."
+     },
+     "art": "jar",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Nektar to głównie woda",
+     "body": "Reszta to przede wszystkim rozpuszczony cukier. Bywa go bardzo różnie, ale zwykle od 25 do 50%.",
+     "fields": {
+      "value": "~70",
+      "unit": "%",
+      "context": "nektaru to zwykle woda"
+     },
+     "art": "water",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Żołądek do noszenia",
+     "body": "Zbieraczka trzyma nektar w wolu miodowym. Pełne wole może ważyć więcej niż połowa samej pszczoły bez ładunku.",
+     "fields": {
+      "image_desc": "A bee cut open, with the honey stomach inside",
+      "caption": "Wole miodowe w ciele pszczoły"
+     },
+     "art": "stomach",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "forest",
+     "title": "Miód to praca na kilka etatów",
+     "body": "Pszczoły na zewnątrz zbierają. Pszczoły w środku kończą robotę.",
+     "fields": {
+      "from": "Lekcja 2: praca zmienia się z wiekiem",
+      "then": "Najmłodsze robotnice są karmicielkami. Zbieranie jedzenia to ostatnie zajęcie robotnicy.",
+      "now": "Zbieraczki przynoszą nektar. W ulu inne pszczoły go przerabiają i zamykają."
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Królowa",
+     "body": "",
+     "fields": {
+      "question": "Co oprócz jaj królowa wytwarza dla kolonii?",
+      "options": [
+       "Wosk na nowe komórki",
+       "Zapachy, a jeden z nich mówi, że jest na miejscu",
+       "Codzienną listę zadań"
+      ],
+      "correct": 1,
+      "explanation": "Wytwarza kilka ważnych zapachów, zwanych feromonami. Nie ma działających gruczołów woskowych.",
+      "recall_of": "bees-2"
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Cztery kroki do miodu",
+     "body": "Obserwuj dwie zmiany: rodzaj cukru i ilość wody.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Rozbicie",
+        "text": "Enzym rozbija sacharozę na prostsze cukry"
+       },
+       {
+        "label": "Do komórki",
+        "text": "Nektar trafia do woskowych komórek"
+       },
+       {
+        "label": "Suszenie",
+        "text": "Ruch skrzydeł pomaga wodzie parować"
+       },
+       {
+        "label": "Zamknięcie",
+        "text": "Woskowe wieczko zamyka komórkę"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "comb",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Enzym działa jak nożyczki",
+     "body": "Sacharoza to cukier złożony z dwóch mniejszych. Enzym pszczół, inwertaza, rozcina ją na dwa.",
+     "fields": {
+      "familiar": "Rozcinanie dwóch papierowych ludzików",
+      "concept": "Rozbijanie sacharozy",
+      "pairs": [
+       {
+        "familiar": "Dwa ludziki za ręce",
+        "real": "Sacharoza"
+       },
+       {
+        "familiar": "Nożyczki",
+        "real": "Enzym"
+       },
+       {
+        "familiar": "Dwa osobne ludziki",
+        "real": "Glukoza i fruktoza"
+       }
+      ],
+      "where_it_breaks": "Ty tniesz raz. W nektarze par jest mnóstwo, a pszczoły wciąż dodają enzym."
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Skrzydła, które suszą nektar",
+     "body": "Pszczoły wachlują skrzydłami, żeby powietrze krążyło w ulu, a woda szybciej parowała. Z definicji miód ma mniej niż 18,6% wody.",
+     "fields": {
+      "image_desc": "A bee fanning its wings beside the comb",
+      "caption": "Wachlowanie przy plastrze"
+     },
+     "art": "fan",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Ile ładunków nektaru?",
+     "body": "",
+     "fields": {
+      "question": "Ile pszczelich ładunków nektaru trzeba na około pół kilo miodu?",
+      "min": 0,
+      "max": 100000,
+      "answer": 50000,
+      "unit": "ładunków",
+      "explanation": "Na 0,45 kg miodu (jeden funt) trzeba około 50 000 ładunków."
+     },
+     "art": null,
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Pod woskowym wieczkiem",
+     "body": "Wieczko nie przepuszcza powietrza. Miód w środku ma tak mało wody, że mikroby nie mogą w nim rosnąć.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Zamknięte woskiem",
+        "x": 30,
+        "y": 24
+       },
+       {
+        "text": "Jeszcze otwarte",
+        "x": 60,
+        "y": 58
+       }
+      ]
+     },
+     "art": "capped",
+     "source": "NC State University News, How Do Bees Make Honey?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A gdyby został wodnisty?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Wyobraź sobie, że pszczoły zamykają komórkę za wcześnie, kiedy płyn jest jeszcze wodnisty. Co może pójść źle?",
+      "options": [
+       "Drożdże mogą rosnąć i zacznie się fermentacja",
+       "Płyn zmieni się w wosk",
+       "Nic: wystarczy sam wosk"
+      ],
+      "correct": 0,
+      "reveal": "Gotowy miód jest zbyt stężony, żeby rosły w nim drożdże i inne mikroby. Wodnisty nektar nie ma tej ochrony, więc może sfermentować."
+     },
+     "art": null,
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Letni miód to zimowe jedzenie",
+     "body": "Zimą nie ma kwiatów. Żeby ją przetrwać, kolonia potrzebuje co najmniej od 10 do 20 kg miodu.",
+     "fields": {
+      "image_desc": "A winter cluster of bees, with snow outside",
+      "caption": "Zima: zamiast kwiatów zapasy"
+     },
+     "art": "cluster",
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Wosk jest drogi",
+     "body": "Żeby zrobić 1 gram wosku, pszczoła musi zjeść około 8 gramów miodu. Mniej wosku to więcej jedzenia.",
+     "fields": {
+      "value": "~8",
+      "unit": "razy",
+      "context": "tyle miodu zjada w porównaniu z wagą wosku"
+     },
+     "art": "comb",
+     "source": "NPR, What Is It About Bees And Hexagons?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dlaczego sześć boków?",
+     "body": "Pszczoły mogłyby użyć innych kształtów. W 1999 roku matematyk Thomas Hales udowodnił, że budowla z sześciokątów jest najbardziej zwarta. Powinna więc wymagać mniej wosku.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Pięciokąty, ośmiokąty",
+        "value": "Zostawiają luki"
+       },
+       {
+        "label": "Trójkąty, kwadraty, sześciokąty",
+        "value": "Pasują bez luk"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NPR, What Is It About Bees And Hexagons?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A teraz ułóż podłogę",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Chcesz ułożyć podłogę z równych płytek: jeden kształt, równe boki i równe kąty, żadnych luk. Który kształt się nie nada?",
+      "options": [
+       "Trójkąty",
+       "Sześciokąty",
+       "Pięciokąty"
+      ],
+      "correct": 2,
+      "reveal": "Pięciokąty zostawiają luki. Trójkąty, kwadraty i sześciokąty pasują. Sześciokąty prawdopodobnie potrzebują też trochę mniej ścianek, a to ważne, kiedy wosk jest drogi."
+     },
+     "art": null,
+     "source": "NPR, What Is It About Bees And Hexagons?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już wiesz, jak powstaje miód",
+     "body": "Wystarczy usunąć większość wody i letni nektar może przetrwać do zimy.",
+     "fields": {
+      "chain": [
+       "Zbieraczki przynoszą wodnisty nektar",
+       "Enzym rozbija jego sacharozę",
+       "Wachlowanie pomaga go wysuszyć",
+       "Za mało wody: mikroby nie mogą rosnąć",
+       "Trzymają go sześciokąty, prawdopodobnie z oszczędnością wosku"
+      ]
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · NPR, What Is It About Bees And Hexagons? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: po co kwiatom pszczoły?",
+     "body": "Kwiat nie pójdzie do drugiego kwiatu.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-5",
+   "n": 5,
+   "title": "Po co kwiatom pszczoły?",
+   "hook": "Kwiat nie pójdzie do drugiego kwiatu.",
+   "explain": "Kwiaty płacą jedzeniem, a pszczoły przenoszą pyłek, który się do nich przykleja. Jedne i drugie ewoluowały razem: stąd ukryte wzory, sygnały elektryczne, a nawet bzyczenie.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Po co kwiatom pszczoły?",
+     "body": "Kwiaty dają jedzenie. Pszczoły noszą pyłek. Części sygnałów między nimi nie widzimy.",
+     "fields": {
+      "hook": "Kwiat nie pójdzie do drugiego kwiatu."
+     },
+     "art": "pollinate",
+     "source": "US Forest Service, Visual Cues · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Pyłek łapie okazję",
+     "body": "Kwiat stoi w miejscu, ale pszczoła może się ruszać. Pyłek przykleja się do jej ciała, a ona niesie go dalej. Takie wizyty pomagają zapylać kwiaty.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Części z pyłkiem",
+        "x": 18,
+        "y": 25
+       },
+       {
+        "text": "Pszczoła z pyłkiem",
+        "x": 51,
+        "y": 20
+       },
+       {
+        "text": "Inny kwiat",
+        "x": 77,
+        "y": 20
+       }
+      ]
+     },
+     "art": "pollinate",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato) · National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Pamiętasz te pierzaste włoski?",
+     "body": "Teraz widać, dlaczego są ważne dla kwiatu.",
+     "fields": {
+      "from": "Lekcja 1: włoski jak małe piórka",
+      "then": "Każdy gatunek pszczoły ma choć trochę rozgałęzionych włosków.",
+      "now": "Pszczoły są zwykle owłosione, bo muszą nosić pyłek. Dla kwiatu włochaty gość to dobry transport."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Obiad dla kuriera",
+     "body": "Pszczoły żywią się nektarem i pyłkiem. Kwiat daje posiłek, a część pyłku odlatuje razem z gościem.",
+     "fields": {
+      "familiar": "Kurier, który dostaje obiad",
+      "concept": "Pszczoła na kwiecie",
+      "pairs": [
+       {
+        "familiar": "Kurier",
+        "real": "Pszczoła"
+       },
+       {
+        "familiar": "Darmowy obiad",
+        "real": "Nektar i pyłek"
+       },
+       {
+        "familiar": "Paczka",
+        "real": "Pyłek na jej ciele"
+       }
+      ],
+      "where_it_breaks": "Kurier bierze paczkę celowo. Część pyłku po prostu przykleja się do pszczoły."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Taniec",
+     "body": "",
+     "fields": {
+      "question": "Pszczoła miodna znalazła dobre kwiaty. Jak pokazuje innym kierunek?",
+      "options": [
+       "Kątem swojego biegu",
+       "Czasem swojego biegu",
+       "Liczbą pszczół, które patrzą"
+      ],
+      "correct": 0,
+      "explanation": "Kąt pokazuje kierunek, liczony od słońca. Czas biegu pokazuje odległość.",
+      "recall_of": "bees-3"
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Wzór, którego nie widzimy",
+     "body": "U wielu kwiatów zapylanych przez pszczoły płatki przy środku słabo odbijają ultrafiolet. My tego wzoru nie widzimy. Pszczoły widzą i trafiają dzięki niemu do środka.",
+     "fields": {
+      "image_desc": "The same flower twice: as our eyes see it, and with its ultraviolet pattern",
+      "caption": "Ten sam kwiat bez ultrafioletu i z nim"
+     },
+     "art": "ultraviolet",
+     "source": "US Forest Service, Bee Pollination · US Forest Service, Visual Cues",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Kwiaty mają słabe pola elektryczne",
+     "body": "Rośliny mają zwykle ładunek ujemny. Pszczoły w locie zbierają ładunek dodatni.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Kwiat: zwykle ujemny",
+        "x": 11,
+        "y": 34
+       },
+       {
+        "text": "Pszczoła w locie: dodatnia",
+        "x": 89,
+        "y": 54
+       }
+      ]
+     },
+     "art": "electric",
+     "source": "University of Bristol, Floral signs go electric (2013)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "forest",
+     "title": "Wizyta zostawia ślad",
+     "body": "Trzmiele odróżniają pola elektryczne kwiatów. Czy taka zmiana może powiedzieć następnej pszczole, że ktoś tu przed chwilą był? Takie pytanie padło w 2013 roku w komunikacie uniwersytetu.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Lot",
+        "text": "Pszczoła zbiera ładunek dodatni"
+       },
+       {
+        "label": "Lądowanie",
+        "text": "Stan elektryczny kwiatu się zmienia"
+       },
+       {
+        "label": "Potem",
+        "text": "Zmiana trwa kilka minut"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "bumblebee",
+     "source": "University of Bristol, Floral signs go electric (2013)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Kwiat, którym trzeba potrząsnąć",
+     "body": "Kwiaty pomidora nie dają nektaru, a pyłek chowają za maleńkimi otworkami. Niektóre pszczoły mięśniami ciała wprawiają kwiat w drgania i wytrząsają go. To zapylanie przez bzyczenie.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Pyłek w środku, małe otworki",
+        "x": 52,
+        "y": 45
+       },
+       {
+        "text": "Pszczoła potrząsa kwiatem",
+        "x": 38,
+        "y": 76
+       }
+      ]
+     },
+     "art": "tomato",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Bzyczenie to nic rzadkiego",
+     "body": "Mniej więcej połowa gatunków pszczół używa takich drgań, kiedy zbiera jedzenie. Pszczoła miodna tego nie potrafi.",
+     "fields": {
+      "value": "20,000",
+      "unit": "gatunków roślin",
+      "context": "Co najmniej tyle pszczoły zapylają przez bzyczenie"
+     },
+     "art": "tomato",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Niewłaściwy gość",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego pszczoły miodne słabo pasują do kwiatów pomidora?",
+      "options": [
+       "Nie mają włosków, które zatrzymują pyłek",
+       "Nektar jest dla nich za głęboko",
+       "Nie potrafią wytrząsnąć pyłku"
+      ],
+      "correct": 2,
+      "explanation": "Pszczoły miodne nie umieją wprawić kwiatu w drgania. Kwiaty pomidora w ogóle nie dają nektaru, a rozgałęzione włoski ma każdy gatunek pszczoły."
+     },
+     "art": null,
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato) · National Wildlife Federation, Bees",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Bardzo stara współpraca",
+     "body": "Pszczoły rozprzestrzeniały się i tworzyły nowe gatunki razem z roślinami kwitnącymi. Niektóre kwiaty otwierają się tylko dla pszczół o odpowiedniej wielkości i wadze.",
+     "fields": {
+      "image_desc": "A bee flying over a meadow with several kinds of flower",
+      "caption": "Kształt niektórych kwiatów ewoluował razem z zapylaczami"
+     },
+     "art": "meadow",
+     "source": "US Forest Service, Bee Pollination · US Forest Service, Visual Cues · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dużo upraw, mniejszy udział",
+     "body": "Spośród najważniejszych roślin uprawnych 87 zależy od zapylania przez zwierzęta, a 28 nie. Mimo to większość plonów pochodzi z tych, które nie zależą.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Uprawy, które od niego nie zależą",
+        "value": "60% światowej produkcji"
+       },
+       {
+        "label": "Uprawy, które od niego zależą",
+        "value": "35% światowej produkcji"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Klein et al. 2007, Importance of pollinators in changing landscapes for world crops",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Zboża nie potrzebują pszczół",
+     "body": "Najważniejsze zboża i trzcina cukrowa to trawy. Pyłek przenosi wiatr albo rośliny zapylają się same. Zwierzęta nie mają tu nic do roboty.",
+     "fields": {
+      "image_desc": "A cereal plant with wind and pollen grains around it",
+      "caption": "Zboże, wiatr i pyłek"
+     },
+     "art": "wheat",
+     "source": "Klein et al. 2007, Importance of pollinators in changing landscapes for world crops",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Znajdź błąd",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "„35% produkcji żywności pochodzi z upraw zależnych od zapylaczy. Bez nich zniknęłoby więc 35% jedzenia”. Co tu się nie zgadza?",
+      "options": [
+       "Zboża najbardziej potrzebują zapylaczy",
+       "„Zależy” może znaczyć „daje większy plon”",
+       "Zapylacze są niezbędne każdej uprawie"
+      ],
+      "correct": 1,
+      "reveal": "Uprawy zależą od zapylaczy w różnym stopniu. Dla 13 upraw są niezbędne. Z 57 najważniejszych pojedynczych upraw 39 daje dzięki zwierzętom większy plon. Mniejszy plon to nie to samo co żaden."
+     },
+     "art": null,
+     "source": "Klein et al. 2007, Importance of pollinators in changing landscapes for world crops",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "Już wiesz, po co kwiatom pszczoły",
+     "body": "Jedzenie za transport: ta współpraca rozwijała się bardzo długo.",
+     "fields": {
+      "chain": [
+       "Kwiaty dają nektar, pyłek albo jedno i drugie",
+       "Pyłek klei się do włochatych pszczół, a one go niosą",
+       "Ukryte wzory prowadzą pszczoły do środka",
+       "Trzmiele wyczuwają pola elektryczne kwiatów",
+       "Niektóre kwiaty oddają cały pyłek dopiero przy bzyczeniu"
+      ]
+     },
+     "art": null,
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato) · National Wildlife Federation, Bees · US Forest Service, Visual Cues · University of Bristol, Floral signs go electric (2013) · University of Rochester News Center, Why are bees important? · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: czy pszczoły naprawdę znikają?",
+     "body": "To zależy, o które pszczoły pytasz.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-6",
+   "n": 6,
+   "title": "Czy pszczoły naprawdę znikają?",
+   "hook": "To zależy, o które pszczoły pytasz.",
+   "explain": "Pszczelarze potrafią odtworzyć stracone rodziny pszczół miodnych, ale wiele dzikich gatunków ma kłopoty, i to z kilku powodów naraz.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Czy pszczoły naprawdę znikają?",
+     "body": "Pszczoły miodne i dzikie to dwie zupełnie różne historie.",
+     "fields": {
+      "hook": "To zależy, o które pszczoły pytasz."
+     },
+     "art": "bumblebee",
+     "source": "IUCN, European Red List pollinator update, 11 October 2025 · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Słynny cytat bez solidnych dowodów",
+     "body": "Może znasz to ostrzeżenie podpisane nazwiskiem Einsteina. Strona Quote Investigator szukała dowodów.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Einstein powiedział, że bez pszczół ludziom zostałyby cztery lata."
+       },
+       {
+        "label": "Fakt",
+        "value": "Nie ma na to solidnych dowodów. Najstarsza znana wersja pochodzi chyba z 1965 roku. Einstein zmarł w 1955."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Quote Investigator, the Einstein bee quotation",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Kolonii pszczół miodnych przybyło",
+     "body": "Przybyło ich w Azji, Afryce, Ameryce Południowej i Oceanii. W Ameryce Północnej i Europie w tym czasie ubyło. Ludzi przybywało jeszcze szybciej: o 144%.",
+     "fields": {
+      "value": "+85",
+      "unit": "%",
+      "context": "hodowlanych kolonii pszczół miodnych na świecie, 1961–2017"
+     },
+     "art": "comb",
+     "source": "Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Nagłe straty w 2006 roku",
+     "body": "Pod koniec 2006 roku pszczelarze zaczęli bić na alarm: kolonie pszczół miodnych nagle ginęły. Zgłaszali straty od 30 do 90%. Jednej przyczyny nie znaleziono; chyba działa kilka naraz.",
+     "fields": {
+      "image_desc": "A beekeeper's hive",
+      "caption": "Co działo się w ulach?"
+     },
+     "art": "beehive-box",
+     "source": "USDA Agricultural Research Service, Colony Collapse Disorder overview",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Rój",
+     "body": "",
+     "fields": {
+      "question": "Kto odlatuje, kiedy rój pszczół miodnych opuszcza dom?",
+      "options": [
+       "Tylko trutnie",
+       "Stara królowa i wiele robotnic",
+       "Wszystkie pszczoły z kolonii"
+      ],
+      "correct": 1,
+      "explanation": "Stara królowa odlatuje z około dwiema trzecimi robotnic. Jedna kolonia może się więc podzielić. Pszczelarze też z tego korzystają.",
+      "recall_of": "bees-3"
+     },
+     "art": null,
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Jak pszczelarze odrabiają straty",
+     "body": "Po 2006 roku straty w USA były wysokie. A jednak według raportu z 2018 roku kolonii było tyle samo albo więcej. Tamtejsi pszczelarze odrabiają straty głównie wiosennym dzieleniem kolonii.",
+     "fields": {
+      "familiar": "Dzielenie rośliny w ogrodzie",
+      "concept": "Dzielenie kolonii",
+      "pairs": [
+       {
+        "familiar": "Jedna duża roślina",
+        "real": "Kolonia macierzysta"
+       },
+       {
+        "familiar": "Dzieli ją ogrodnik",
+        "real": "Dzieli ją pszczelarz"
+       },
+       {
+        "familiar": "Dwie lub trzy rośliny",
+        "real": "Dwie lub trzy kolonie"
+       }
+      ],
+      "where_it_breaks": "Roślina nie potrzebuje królowej. Pszczelarze czasem kupują królowe."
+     },
+     "art": null,
+     "source": "USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Mały wróg: roztocz Varroa",
+     "body": "Zdrowie pszczół miodnych wciąż budzi niepokój. Roztocz Varroa żeruje na dorosłych pszczołach i larwach i roznosi wiele wirusów. Zakażone pszczoły mogą mieć uszkodzone skrzydła.",
+     "fields": {
+      "image_desc": "A varroa mite seen from above",
+      "caption": "Roztocz Varroa w wielkim powiększeniu"
+     },
+     "art": "mite",
+     "source": "USDA Agricultural Research Service, Varroosis · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "forest",
+     "title": "Większość pszczół nie ma czego dzielić",
+     "body": "Pszczelarz może podzielić kolonię pszczół miodnych. Większość gatunków pszczół żyje jednak samotnie.",
+     "fields": {
+      "from": "Lekcja 1: większość pszczół żyje samotnie",
+      "then": "Pszczoła samotnica potrafi sama wykopać gniazdo.",
+      "now": "Nie ma kolonii, którą można podzielić. I nikt jej nie uwzględnia, kiedy liczy kolonie pszczół miodnych."
+     },
+     "art": null,
+     "source": "US Forest Service, Bee Pollination · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018) · University of Rochester News Center, Why are bees important? · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Dzikie pszczoły Europy",
+     "body": "",
+     "fields": {
+      "question": "Eksperci ocenili 1928 gatunków dzikich pszczół w Europie. Ilu grozi wyginięcie?",
+      "min": 0,
+      "max": 1000,
+      "answer": 172,
+      "unit": "gatunków",
+      "explanation": "Co najmniej 172, podaje Europejska Czerwona Lista z 2025 roku. To według szacunków 10%."
+     },
+     "art": null,
+     "source": "IUCN, European Red List pollinator update, 11 October 2025",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Ostrożnie z tym wzrostem",
+     "body": "W 2014 roku o 57% gatunków dzikich pszczół w Europie było za mało danych. Dlatego trudno wprost porównać te dwie liczby.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Zagrożone w 2014 roku",
+        "value": "77 gatunków"
+       },
+       {
+        "label": "Zagrożone w 2025 roku",
+        "value": "Co najmniej 172 gatunki"
+       }
+      ]
+     },
+     "art": null,
+     "source": "IUCN, European Red List pollinator update, 11 October 2025",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Kilka zagrożeń naraz",
+     "body": "Główne zagrożenie dla dzikich pszczół w Europie to utrata siedlisk. Dokładać się mogą pestycydy i choroby.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Utrata siedlisk",
+        "x": 17,
+        "y": 21
+       },
+       {
+        "text": "Pestycydy",
+        "x": 83,
+        "y": 21
+       },
+       {
+        "text": "Choroby",
+        "x": 17,
+        "y": 80
+       }
+      ]
+     },
+     "art": "threats",
+     "source": "Do managed bees have negative effects on wild bees?: A systematic review · IUCN, European Red List pollinator update, 11 October 2025 · National Wildlife Federation, Bees · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Unia ograniczyła trzy pestycydy",
+     "body": "Neonikotynoidy zwalczają szkodliwe owady. Unia zakazała używania trzech z nich na zewnątrz. Wolno tylko w stałych szklarniach. Środki na chwasty szkodzą inaczej: przez nie rośnie mniej gatunków kwiatów.",
+     "fields": {
+      "image_desc": "A spray bottle next to a flower",
+      "caption": "Jedne środki działają na owady, inne na rośliny"
+     },
+     "art": "spray",
+     "source": "European Commission, Neonicotinoids · IUCN, European Red List pollinator update, 11 October 2025",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Ul na ratunek dzikim pszczołom?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Znajoma chce pomóc dzikim pszczołom, więc planuje kupić ul pszczół miodnych. Jaka odpowiedź jest najuczciwsza?",
+      "options": [
+       "Świetnie: więcej pszczół miodnych to więcej dzikich",
+       "Stop: udowodniono, że ule wybijają dzikie pszczoły",
+       "Ostrożnie: może im to zaszkodzić, ale badania się różnią"
+      ],
+      "correct": 2,
+      "reveal": "W przeglądzie badań o pszczołach hodowlanych 53% prac o konkurencji wykazało szkody dla dzikich pszczół, ale wyniki bardzo się różniły. Pszczoły hodowlane mogą też przenosić choroby. Skala wpływu wciąż jest niepewna."
+     },
+     "art": null,
+     "source": "Do managed bees have negative effects on wild bees?: A systematic review · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Ogród dobry dla dzikich pszczół",
+     "body": "Pomyśl o dwóch potrzebach: jedzeniu i miejscu na gniazdo.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Różnorodność",
+        "text": "Różne kwiaty na różne pory"
+       },
+       {
+        "label": "Rodzime rośliny",
+        "text": "Mogą dać jedzenie i dom"
+       },
+       {
+        "label": "Goła ziemia",
+        "text": "Większość pszczół gniazduje w słońcu, w gołej ziemi"
+       },
+       {
+        "label": "Trochę chwastów",
+        "text": "Lekko zachwaszczony ogród jest w porządku"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "meadow",
+     "source": "US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dziesięć minut przy kwiatach",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "W ciepły, suchy dzień poobserwuj kwiaty przez dziesięć minut. Ile różnych rodzajów gości naliczysz?",
+      "materials": [
+       "Kwiaty na dworze",
+       "Minutnik",
+       "Kartka i ołówek"
+      ],
+      "steps": [
+       "Masz alergię na użądlenia? Patrz przez okno.",
+       "Usiądź kilka kroków dalej, z dala od gniazd i uli.",
+       "Ustaw minutnik na dziesięć minut.",
+       "Zaznacz każdy nowy rodzaj gościa.",
+       "Tylko patrz: nie dotykaj i nie zasłaniaj drogi."
+      ],
+      "reveal": "Nie musisz znać nazw. Zwróć uwagę na wielkość, kolor i włoski. Pszczoły są zwykle owłosione. Pszczoły i osy mogą użądlić, więc zachowaj odstęp.",
+      "check_in": "Ile rodzajów udało się naliczyć?"
+     },
+     "art": "meadow",
+     "source": "National Wildlife Federation, Bees · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "Już wiesz, które pszczoły potrzebują pomocy",
+     "body": "Pszczelarze potrafią odtworzyć stracone kolonie pszczół miodnych. Wiele dzikich gatunków ma kłopoty z kilku powodów naraz.",
+     "fields": {
+      "chain": [
+       "Kolonii miodnych przybyło na świecie, ale nie wszędzie",
+       "Pszczelarze odrabiają straty dzieleniem kolonii",
+       "Samotnice nie mają kolonii do podziału",
+       "W Europie zagrożone są co najmniej 172 dzikie gatunki",
+       "Najważniejsza jest utrata siedlisk, ale nie tylko ona"
+      ]
+     },
+     "art": "threats",
+     "source": "Do managed bees have negative effects on wild bees?: A systematic review · IUCN, European Red List pollinator update, 11 October 2025 · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018) · University of Rochester News Center, Why are bees important? · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: umiesz opowiedzieć o pszczole?",
+     "body": "Żadnych nowości. Tylko ty i wszystko, co już wiesz.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-final",
+   "n": 7,
+   "title": "Umiesz opowiedzieć o pszczole?",
+   "hook": "Żadnych nowości. Tylko ty i wszystko, co już wiesz.",
+   "explain": "Użyj każdej z tych wiadomości w nowej sytuacji.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Umiesz opowiedzieć o pszczole?",
+     "body": "Sześć nowych sytuacji, po jednej z każdej lekcji. A na koniec cały obraz.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i wszystko, co już wiesz."
+     },
+     "art": "bee",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 1: pszczoła kopie",
+     "body": "",
+     "fields": {
+      "question": "Pszczoła sama kopie gniazdo w nasłonecznionej ziemi. Kto to najpewniej jest?",
+      "options": [
+       "Zagubiona robotnica pszczoły miodnej",
+       "Pszczoła samotnica",
+       "Królowa miodna, która zakłada ul"
+      ],
+      "correct": 1,
+      "explanation": "Większość pszczół to samotnice i większość kopie gniazda w gołej, nasłonecznionej ziemi. Przy królowej pszczół miodnych zawsze są robotnice.",
+      "recall_of": "bees-1"
+     },
+     "art": null,
+     "source": "US Forest Service, Bee Pollination · University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dwie tancerki",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Dwie pszczoły tańczą w tej samej chwili. Obie biegną prosto w dół. Bieg Anny trwa 1 sekundę, a Belli 3 sekundy. Gdzie są kwiaty Belli w porównaniu z kwiatami Anny?",
+      "options": [
+       "Bliżej, w tym samym kierunku",
+       "Tak samo daleko, w przeciwnym kierunku",
+       "Dalej, w tym samym kierunku"
+      ],
+      "correct": 2,
+      "reveal": "Prosto w dół znaczy: dokładnie w stronę przeciwną do słońca, więc kierunek jest ten sam. Im dłużej trwa bieg, tym dalej jest jedzenie.",
+      "recall_of": "bees-3"
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 4: to jeszcze nie miód",
+     "body": "",
+     "fields": {
+      "question": "Komórka jest pełna, ale płyn wciąż jest wodnisty. Co pszczoły muszą zrobić, zanim ją zamkną?",
+      "options": [
+       "Jeszcze go podsuszyć",
+       "Dodać trochę pyłku",
+       "Dolać nektaru"
+      ],
+      "correct": 0,
+      "explanation": "Wachlowanie skrzydłami pomaga wodzie parować. Gotowy miód ma mniej niż 18,6% wody, za mało, żeby rosły w nim mikroby.",
+      "recall_of": "bees-4"
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pomidory w szklarni",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Ogrodnik trzyma w szklarni z pomidorami tylko pszczoły miodne. Dużo pyłku zostaje w kwiatach. Co pomogłoby najbardziej?",
+      "options": [
+       "Drugi ul pszczół miodnych",
+       "Pszczoły, które potrafią potrząsać kwiatami",
+       "Pszczoły, które piją tylko nektar"
+      ],
+      "correct": 1,
+      "reveal": "Pyłek pomidora siedzi za maleńkimi otworkami, a pszczoły miodne nie umieją go wytrząsnąć. Potrafi to mniej więcej połowa gatunków pszczół. Kwiaty pomidora nie dają nektaru.",
+      "recall_of": "bees-5"
+     },
+     "art": "tomato",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-05",
+     "order": 5,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Ul bez królowej",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Ul traci królową. Ktoś mówi: „Teraz nikt nie powie robotnicom, co mają robić!”. Która odpowiedź jest najlepsza?",
+      "options": [
+       "Tak: praca stanie, aż nowa królowa wyda rozkazy",
+       "Nie: teraz rozkazy wydają trutnie",
+       "Nie: składała jaja, ale nigdy nie rozdzielała pracy"
+      ],
+      "correct": 2,
+      "reveal": "Królowa składa jaja, a jej zapach mówi, że jest na miejscu. Nie decyduje, kto co robi. W nagłym wypadku robotnice mogą wychować nową królową z młodej larwy robotnicy.",
+      "recall_of": "bees-2"
+     },
+     "art": "castes",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Straszny nagłówek",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Nagłówek głosi: „Pszczoły znikają wszędzie”. Która odpowiedź jest najuczciwsza?",
+      "options": [
+       "To zależy: pszczoły miodne i dzikie to różne historie",
+       "Prawda: kolonii miodnych ubywa na każdym kontynencie",
+       "Fałsz: więcej uli to bezpieczne dzikie pszczoły"
+      ],
+      "correct": 0,
+      "reveal": "Hodowlanych kolonii pszczół miodnych przybyło na świecie o 85% od 1961 do 2017 roku, ale w Ameryce Północnej i Europie ubyło. Wśród dzikich pszczół Europy wyginięcie grozi co najmniej 172 gatunkom.",
+      "recall_of": "bees-6"
+     },
+     "art": "threats",
+     "source": "IUCN, European Red List pollinator update, 11 October 2025 · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "Cała pszczoła w pięciu krokach",
+     "body": "I jedno zmartwienie: w Europie zagrożone są co najmniej 172 gatunki dzikich pszczół.",
+     "fields": {
+      "chain": [
+       "Pszczoły karmią młode pyłkiem, a większość żyje samotnie",
+       "Kolonia pszczół miodnych działa bez szefa",
+       "Taniec pokazuje kierunek i odległość",
+       "Nektar traci wodę i staje się miodem",
+       "Kwiaty karmią pszczoły, a pszczoły noszą pyłek"
+      ]
+     },
+     "art": null,
+     "source": "IUCN, European Red List pollinator update, 11 October 2025 · NC State Extension, The Honey Bee Dance Language · NC State University News, How Do Bees Make Honey? · US Forest Service, Bee Pollination · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Rochester News Center, Why are bees important? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "forest",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "bees-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każde hasło świeci się przy lekcjach, w których się pojawiło.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "bees-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "forest",
+     "title": "Co dalej?",
+     "body": "Pszczołę już znasz. Inne zwierzęta też potrafią zaskoczyć.",
+     "fields": {
+      "next": [
+       {
+        "title": "Ośmiornice",
+        "why": "Zostaw ul i poznaj zupełnie inne zwierzę"
+       },
+       {
+        "title": "Mrówki",
+        "why": "Kolejna społeczność bez szefa"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Colorado Boulder, Can leaderless societies get stuff done? (2026)",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "bee": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(98 88) rotate(-6) scale(1.4 1.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "bee-wasp": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(52 66) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M100 20V140\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><g transform=\"translate(146 100) scale(.95)\"><ellipse cx=\"-8\" cy=\"-26\" rx=\"8\" ry=\"30\" transform=\"rotate(-50 -8 -26)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-48 10C-42-12-22-12-10 2C-20 18-38 24-48 10Z\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-36-4C-38 4-36 12-32 16M-23-6C-26 2-26 8-23 13\" stroke=\"#4A3422\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-10 2L0 1M-48 10L-58 16\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"13\" cy=\"0\" rx=\"14\" ry=\"11\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"35\" cy=\"2\" r=\"10\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"38\" cy=\"0\" r=\"4\" fill=\"#4A3422\"/><path d=\"M38-7C42-18 48-20 52-18M8 11L2 32M14 12L16 34M20 9L30 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(0 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(60 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(120 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(180 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(240 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(300 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"136\" r=\"5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M136 138c8-10 26-10 32 0c-8 8-24 8-32 0ZM170 138l8-6M170 138l8 6M142 146l-4 8M152 146v8M162 145l4 8\" fill=\"#6FA35A\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "body": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 58) rotate(0) scale(1.8)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"27.0\" rx=\"15\" ry=\"21.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 21H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-13 31H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-9 14L-36 38M9 14L36 38\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-37\" cy=\"39\" r=\"8\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"39\" r=\"8\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g>",
+  "hairs": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 150C40 118 160 118 190 150Z\" fill=\"#E08A1E\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><path d=\"M45 128V38M45 54l-11-9M45 54l11-9M45 72l-11-9M45 72l11-9M45 90l-11-9M45 90l11-9\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><path d=\"M100 128V22M100 38l-11-9M100 38l11-9M100 56l-11-9M100 56l11-9M100 74l-11-9M100 74l11-9\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><path d=\"M155 128V38M155 54l-11-9M155 54l11-9M155 72l-11-9M155 72l11-9M155 90l-11-9M155 90l11-9\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><g class=\"bob\" fill=\"#F7D34C\" stroke=\"#6B4A2C\" stroke-width=\"3\"><circle cx=\"60\" cy=\"50\" r=\"9\"/><circle cx=\"30\" cy=\"66\" r=\"9\"/><circle cx=\"116\" cy=\"42\" r=\"9\"/><circle cx=\"84\" cy=\"66\" r=\"9\"/><circle cx=\"140\" cy=\"60\" r=\"9\"/><circle cx=\"172\" cy=\"76\" r=\"9\"/></g></g>",
+  "ground-nest": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M4 54H196V154H4Z\" fill=\"#B98350\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M4 54c8-14 14-14 18 0c6-20 12-18 16 0M160 54c6-18 12-18 16 0c4-14 10-12 14 0\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"6\"/><path d=\"M100 54V136M100 82H56M100 104H146M100 134H62\" stroke=\"#4A3422\" stroke-width=\"15\" fill=\"none\"/><ellipse cx=\"48\" cy=\"82\" rx=\"17\" ry=\"13\" fill=\"#6B4A2C\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"85\" r=\"8\" fill=\"#F7D34C\"/><ellipse cx=\"48\" cy=\"77\" rx=\"7\" ry=\"3\" fill=\"#fff\"/><ellipse cx=\"156\" cy=\"104\" rx=\"17\" ry=\"13\" fill=\"#6B4A2C\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"156\" cy=\"107\" r=\"8\" fill=\"#F7D34C\"/><ellipse cx=\"156\" cy=\"99\" rx=\"7\" ry=\"3\" fill=\"#fff\"/><ellipse cx=\"52\" cy=\"134\" rx=\"17\" ry=\"13\" fill=\"#6B4A2C\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"137\" r=\"8\" fill=\"#F7D34C\"/><ellipse cx=\"52\" cy=\"129\" rx=\"7\" ry=\"3\" fill=\"#fff\"/><path d=\"M80 54c6-12 34-12 40 0\" fill=\"#D7A671\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"53\" rx=\"9\" ry=\"5\" fill=\"#4A3422\"/><g class=\"bob\"><g transform=\"translate(110 26) rotate(0) scale(0.4 0.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "sting": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><text x=\"50\" y=\"22\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Miodna</text><text x=\"152\" y=\"22\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Inne</text><path d=\"M34 34H66V92L78 82L68 106L80 98L62 126L50 152L38 126L20 98L32 106L22 82L34 92Z\" fill=\"#C97B2E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M136 34H168V92L152 152L136 92Z\" fill=\"#C97B2E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M50 44V126M152 44V126\" stroke=\"#4A3422\" stroke-width=\"4\"/></g>",
+  "castes": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 50) rotate(0) scale(1.1)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"41.0\" rx=\"14\" ry=\"35.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-12 30H12\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-12 48H12\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(36 70) rotate(0) scale(0.8)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"26.0\" rx=\"13\" ry=\"20.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-11 20H11\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-11 30H11\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(164 68)\"><g transform=\"translate(0 0) rotate(0) scale(1.0)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"28.0\" rx=\"19\" ry=\"22.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-16 22H16\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-16 32H16\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><circle cx=\"-7\" cy=\"-19\" r=\"7\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"7\" cy=\"-19\" r=\"7\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M86 8L90-2L100 6L110-2L114 8Z\" transform=\"translate(0 6) scale(1 .8)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "hive": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M34 156V20C34 8 166 8 166 20V156Z\" fill=\"#8B5E3C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 146V48C58 30 142 30 142 48V146Z\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 40V96C64 108 80 108 80 96V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><path d=\"M84 40V116C84 128 100 128 100 116V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><path d=\"M104 40V120C104 132 120 132 120 120V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><path d=\"M122 40V94C122 106 138 106 138 94V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><g><g transform=\"translate(100 136) rotate(0) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(18 60) rotate(-10) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(182 96) rotate(190) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g></g>",
+  "comb": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g stroke=\"currentColor\" stroke-width=\"4\"><polygon points=\"37.8,40.0 17.0,52.0 -3.8,40.0 -3.8,16.0 17.0,4.0 37.8,16.0\" fill=\"#E08A1E\"/><polygon points=\"79.4,40.0 58.6,52.0 37.8,40.0 37.8,16.0 58.6,4.0 79.4,16.0\" fill=\"#F2B430\"/><polygon points=\"120.9,40.0 100.1,52.0 79.4,40.0 79.4,16.0 100.1,4.0 120.9,16.0\" fill=\"#F2B430\"/><polygon points=\"162.5,40.0 141.7,52.0 120.9,40.0 120.9,16.0 141.7,4.0 162.5,16.0\" fill=\"#F2B430\"/><polygon points=\"204.1,40.0 183.3,52.0 162.5,40.0 162.5,16.0 183.3,4.0 204.1,16.0\" fill=\"#E08A1E\"/><polygon points=\"58.6,76.0 37.8,88.0 17.0,76.0 17.0,52.0 37.8,40.0 58.6,52.0\" fill=\"#F2B430\"/><polygon points=\"100.1,76.0 79.4,88.0 58.6,76.0 58.6,52.0 79.4,40.0 100.1,52.0\" fill=\"#E08A1E\"/><polygon points=\"141.7,76.0 120.9,88.0 100.1,76.0 100.1,52.0 120.9,40.0 141.7,52.0\" fill=\"#F2B430\"/><polygon points=\"183.3,76.0 162.5,88.0 141.7,76.0 141.7,52.0 162.5,40.0 183.3,52.0\" fill=\"#F2B430\"/><polygon points=\"37.8,112.0 17.0,124.0 -3.8,112.0 -3.8,88.0 17.0,76.0 37.8,88.0\" fill=\"#F2B430\"/><polygon points=\"79.4,112.0 58.6,124.0 37.8,112.0 37.8,88.0 58.6,76.0 79.4,88.0\" fill=\"#F2B430\"/><polygon points=\"120.9,112.0 100.1,124.0 79.4,112.0 79.4,88.0 100.1,76.0 120.9,88.0\" fill=\"#E08A1E\"/><polygon points=\"162.5,112.0 141.7,124.0 120.9,112.0 120.9,88.0 141.7,76.0 162.5,88.0\" fill=\"#F2B430\"/><polygon points=\"204.1,112.0 183.3,124.0 162.5,112.0 162.5,88.0 183.3,76.0 204.1,88.0\" fill=\"#F2B430\"/><polygon points=\"58.6,148.0 37.8,160.0 17.0,148.0 17.0,124.0 37.8,112.0 58.6,124.0\" fill=\"#F2B430\"/><polygon points=\"100.1,148.0 79.4,160.0 58.6,148.0 58.6,124.0 79.4,112.0 100.1,124.0\" fill=\"#F2B430\"/><polygon points=\"141.7,148.0 120.9,160.0 100.1,148.0 100.1,124.0 120.9,112.0 141.7,124.0\" fill=\"#F2B430\"/><polygon points=\"183.3,148.0 162.5,160.0 141.7,148.0 141.7,124.0 162.5,112.0 183.3,124.0\" fill=\"#E08A1E\"/></g><g class=\"bob\"><g transform=\"translate(112 78) rotate(-10) scale(0.6 0.6)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "shapes": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"22\" cy=\"40\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"40\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"66\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"22\" cy=\"92\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"92\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"27\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"53\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"79\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"27\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"53\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"79\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"160.6,47.2 148.0,54.5 135.4,47.2 135.4,32.8 148.0,25.5 160.6,32.7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"185.7,47.2 173.1,54.5 160.6,47.2 160.6,32.8 173.1,25.5 185.7,32.7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"173.1,69.0 160.6,76.2 148.0,69.0 148.0,54.5 160.6,47.2 173.1,54.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"198.2,69.0 185.7,76.2 173.1,69.0 173.1,54.5 185.7,47.2 198.2,54.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"160.6,90.8 148.0,98.0 135.4,90.8 135.4,76.2 148.0,69.0 160.6,76.2\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"185.7,90.8 173.1,98.0 160.6,90.8 160.6,76.2 173.1,69.0 185.7,76.2\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"37\" y=\"138\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">Luki</text><text x=\"136\" y=\"138\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">Bez luk</text></g>",
+  "larva": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"162.4,116.0 100.0,152.0 37.6,116.0 37.6,44.0 100.0,8.0 162.4,44.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"146.8,107.0 100.0,134.0 53.2,107.0 53.2,53.0 100.0,26.0 146.8,53.0\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M124 62C100 38 64 56 70 86C76 114 116 118 126 96\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"32\"/><path d=\"M124 62C100 38 64 56 70 86C76 114 116 118 126 96\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"24\"/><path d=\"M102 40v16M74 56l13 9M60 86l18-3M78 114l9-14M106 112l-2-17\" stroke=\"#CDBFA5\" stroke-width=\"3\"/><circle cx=\"126\" cy=\"60\" r=\"3\" fill=\"#1B2A33\"/></g>",
+  "scent": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(70 96) rotate(0) scale(1 1)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g class=\"pulse\" fill=\"none\" stroke=\"#E77FA6\" stroke-width=\"6\"><path d=\"M136 64c10-10 10-20 0-30M154 74c16-16 16-36 0-54M172 84c22-22 22-54 0-78\"/></g></g>",
+  "jobs": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"65.7,68.0 38.0,84.0 10.3,68.0 10.3,36.0 38.0,20.0 65.7,36.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M50 44C40 34 24 42 27 54C30 66 46 66 50 58\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"13\"/><path d=\"M50 44C40 34 24 42 27 54C30 66 46 66 50 58\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"8\"/><polygon points=\"99.9,50.0 86.0,58.0 72.1,50.0 72.1,34.0 86.0,26.0 99.9,34.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"127.6,50.0 113.7,58.0 99.9,50.0 99.9,34.0 113.7,26.0 127.6,34.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"113.7,74.0 99.9,82.0 86.0,74.0 86.0,58.0 99.9,50.0 113.7,58.0\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(0 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(60 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(120 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(180 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(240 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(300 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"50\" r=\"10\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 112H176M162 100L178 112L162 124\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"38\" cy=\"112\" r=\"9\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"112\" r=\"9\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"112\" r=\"9\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"38\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">Młoda</text><text x=\"156\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">Stara</text></g>",
+  "cluster": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 34) rotate(90) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(62 52) rotate(60) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(138 52) rotate(120) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(46 84) rotate(0) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(154 84) rotate(180) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(66 116) rotate(-50) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(134 116) rotate(230) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(100 128) rotate(-90) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(84 72) rotate(40) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(118 76) rotate(140) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(100 98) rotate(0) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g fill=\"none\" stroke=\"#5FA9C9\" stroke-width=\"4\"><path d=\"M18 14v20M8 24h20M11 17l14 14M25 17L11 31M182 14v20M172 24h20M175 17l14 14M189 17l-14 14M18 126v20M8 136h20M11 129l14 14M25 129l-14 14M182 126v20M172 136h20M175 129l14 14M189 129l-14 14\"/></g></g>",
+  "dance": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M92 146C-14 150-10 20 92 18M108 146C214 150 210 20 108 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M3 82l12 14 10-15M175 81l10 15 12-14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 148q-16-8 0-16t0-16t0-16t0-16t0-16t0-16t0-16t0-14\" fill=\"none\" stroke=\"#E0452C\" stroke-width=\"7\"/><g class=\"wig\"><g transform=\"translate(100 72) rotate(0) scale(0.9)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"27.0\" rx=\"15\" ry=\"21.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 21H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-13 31H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "angle": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 150H188\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"26\" r=\"17\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 2v-1M78 26h-7M130 26h7M86 44l-5 5M122 44l5 5\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 146V52\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"7 8\"/><path d=\"M104 146L34 88\" stroke=\"#E0452C\" stroke-width=\"6\"/><path d=\"M104 104A42 42 0 0 0 72 119\" fill=\"none\" stroke=\"#E0452C\" stroke-width=\"5\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(0 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(60 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(120 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(180 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(240 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(300 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"28\" cy=\"78\" r=\"6\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M86 150V130C86 112 122 112 122 130V150Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M88 132H120\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"143\" r=\"4\" fill=\"#4A3422\"/></g>",
+  "wall-angle": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g stroke=\"#C98F4A\" stroke-width=\"3\" fill=\"#F2C75C\"><polygon points=\"34.3,30.0 17.0,40.0 -0.3,30.0 -0.3,10.0 17.0,0.0 34.3,10.0\"/><polygon points=\"68.9,30.0 51.6,40.0 34.3,30.0 34.3,10.0 51.6,0.0 68.9,10.0\"/><polygon points=\"103.5,30.0 86.2,40.0 68.9,30.0 68.9,10.0 86.2,0.0 103.5,10.0\"/><polygon points=\"138.1,30.0 120.8,40.0 103.5,30.0 103.5,10.0 120.8,0.0 138.1,10.0\"/><polygon points=\"172.7,30.0 155.4,40.0 138.1,30.0 138.1,10.0 155.4,0.0 172.7,10.0\"/><polygon points=\"207.3,30.0 190.0,40.0 172.7,30.0 172.7,10.0 190.0,0.0 207.3,10.0\"/><polygon points=\"51.6,60.0 34.3,70.0 17.0,60.0 17.0,40.0 34.3,30.0 51.6,40.0\"/><polygon points=\"86.2,60.0 68.9,70.0 51.6,60.0 51.6,40.0 68.9,30.0 86.2,40.0\"/><polygon points=\"120.8,60.0 103.5,70.0 86.2,60.0 86.2,40.0 103.5,30.0 120.8,40.0\"/><polygon points=\"155.4,60.0 138.1,70.0 120.8,60.0 120.8,40.0 138.1,30.0 155.4,40.0\"/><polygon points=\"190.0,60.0 172.7,70.0 155.4,60.0 155.4,40.0 172.7,30.0 190.0,40.0\"/><polygon points=\"34.3,90.0 17.0,100.0 -0.3,90.0 -0.3,70.0 17.0,60.0 34.3,70.0\"/><polygon points=\"68.9,90.0 51.6,100.0 34.3,90.0 34.3,70.0 51.6,60.0 68.9,70.0\"/><polygon points=\"103.5,90.0 86.2,100.0 68.9,90.0 68.9,70.0 86.2,60.0 103.5,70.0\"/><polygon points=\"138.1,90.0 120.8,100.0 103.5,90.0 103.5,70.0 120.8,60.0 138.1,70.0\"/><polygon points=\"172.7,90.0 155.4,100.0 138.1,90.0 138.1,70.0 155.4,60.0 172.7,70.0\"/><polygon points=\"207.3,90.0 190.0,100.0 172.7,90.0 172.7,70.0 190.0,60.0 207.3,70.0\"/><polygon points=\"51.6,120.0 34.3,130.0 17.0,120.0 17.0,100.0 34.3,90.0 51.6,100.0\"/><polygon points=\"86.2,120.0 68.9,130.0 51.6,120.0 51.6,100.0 68.9,90.0 86.2,100.0\"/><polygon points=\"120.8,120.0 103.5,130.0 86.2,120.0 86.2,100.0 103.5,90.0 120.8,100.0\"/><polygon points=\"155.4,120.0 138.1,130.0 120.8,120.0 120.8,100.0 138.1,90.0 155.4,100.0\"/><polygon points=\"190.0,120.0 172.7,130.0 155.4,120.0 155.4,100.0 172.7,90.0 190.0,100.0\"/><polygon points=\"34.3,150.0 17.0,160.0 -0.3,150.0 -0.3,130.0 17.0,120.0 34.3,130.0\"/><polygon points=\"68.9,150.0 51.6,160.0 34.3,150.0 34.3,130.0 51.6,120.0 68.9,130.0\"/><polygon points=\"103.5,150.0 86.2,160.0 68.9,150.0 68.9,130.0 86.2,120.0 103.5,130.0\"/><polygon points=\"138.1,150.0 120.8,160.0 103.5,150.0 103.5,130.0 120.8,120.0 138.1,130.0\"/><polygon points=\"172.7,150.0 155.4,160.0 138.1,150.0 138.1,130.0 155.4,120.0 172.7,130.0\"/><polygon points=\"207.3,150.0 190.0,160.0 172.7,150.0 172.7,130.0 190.0,120.0 207.3,130.0\"/></g><path d=\"M108 140V20M100 30L108 18L116 30\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M108 140L46 88\" stroke=\"#E0452C\" stroke-width=\"7\"/><path d=\"M108 98A42 42 0 0 0 76 113\" fill=\"none\" stroke=\"#E0452C\" stroke-width=\"5\"/><g transform=\"translate(74 111) rotate(-50) scale(0.7)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"27.0\" rx=\"15\" ry=\"21.0\" fill=\"#F2B430\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M-13 21H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-13 31H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g></g>",
+  "swarm": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 34C50 20 120 36 200 18\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"16\"/><path d=\"M58 34C54 90 78 142 102 146C130 140 148 88 142 30Z\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(78 52) rotate(60) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(104 48) rotate(100) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(126 54) rotate(40) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(74 80) rotate(-60) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(102 76) rotate(90) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(128 82) rotate(-120) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(86 106) rotate(70) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(114 108) rotate(-90) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(100 130) rotate(100) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g class=\"bob\"><g transform=\"translate(26 90) rotate(0) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(174 74) rotate(200) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(168 124) rotate(10) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g></g>",
+  "stomach": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 84C16 42 70 38 100 54V116C70 130 18 126 12 84Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"122\" cy=\"84\" rx=\"32\" ry=\"34\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"84\" r=\"22\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"174\" cy=\"78\" rx=\"6\" ry=\"9\" fill=\"#F6EBDD\"/><path d=\"M176 64C180 48 188 44 194 46M184 98L194 118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M164 92H92\" stroke=\"#FFFBF2\" stroke-width=\"5\"/><circle cx=\"74\" cy=\"86\" r=\"23\" fill=\"#FCE9A8\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle class=\"pulse\" cx=\"74\" cy=\"90\" r=\"13\" fill=\"#F0A02C\"/><path d=\"M40 88C32 76 24 96 34 100\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"7\"/><path d=\"M52 88H42\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g>",
+  "water": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g><path d=\"M20 40H84V136C84 148 20 148 20 136Z\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 110H84V136C84 148 20 148 20 136Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M116 40H180V136C180 148 116 148 116 136Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M116 40H180V58H116Z\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"52\" y=\"28\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Nektar</text><text x=\"148\" y=\"28\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Miód</text></g></g>",
+  "fan": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"42.2,56.5 24.0,67.0 5.8,56.5 5.8,35.5 24.0,25.0 42.2,35.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"78.6,56.5 60.4,67.0 42.2,56.5 42.2,35.5 60.4,25.0 78.6,35.5\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"60.4,88.0 42.2,98.5 24.0,88.0 24.0,67.0 42.2,56.5 60.4,67.0\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"96.7,88.0 78.6,98.5 60.4,88.0 60.4,67.0 78.6,56.5 96.7,67.0\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"42.2,119.5 24.0,130.0 5.8,119.5 5.8,98.5 24.0,88.0 42.2,98.5\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"78.6,119.5 60.4,130.0 42.2,119.5 42.2,98.5 60.4,88.0 78.6,98.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"shake\"><g transform=\"translate(128 92) rotate(0) scale(0.8 0.8)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"#5FA9C9\" stroke-width=\"5\"><path d=\"M70 28c8-8 12 6 20-2M104 18c8-8 12 6 20-2M150 24c8-8 12 6 20-2\"/></g></g>",
+  "capped": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"70.6,54.5 42.0,71.0 13.4,54.5 13.4,21.5 42.0,5.0 70.6,21.5\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"127.7,54.5 99.2,71.0 70.6,54.5 70.6,21.5 99.2,5.0 127.7,21.5\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"184.9,54.5 156.3,71.0 127.7,54.5 127.7,21.5 156.3,5.0 184.9,21.5\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"99.2,104.0 70.6,120.5 42.0,104.0 42.0,71.0 70.6,54.5 99.2,71.0\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"156.3,104.0 127.7,120.5 99.2,104.0 99.2,71.0 127.7,54.5 156.3,71.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"70.6,153.5 42.0,170.0 13.4,153.5 13.4,120.5 42.0,104.0 70.6,120.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"127.7,153.5 99.2,170.0 70.6,153.5 70.6,120.5 99.2,104.0 127.7,120.5\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"184.9,153.5 156.3,170.0 127.7,153.5 127.7,120.5 156.3,104.0 184.9,120.5\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><g stroke=\"#C98F4A\" stroke-width=\"3\"><path d=\"M34 36h14M92 36h14M148 36h14M62 86h14\"/></g></g>",
+  "jar": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"52\" y=\"12\" width=\"96\" height=\"24\" rx=\"6\" fill=\"#C94F24\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 36H142C158 46 158 60 158 70V132C158 152 42 152 42 132V70C42 60 42 46 58 36Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M56 62V122\" stroke=\"#FCE9A8\" stroke-width=\"7\"/><path d=\"M70 74H130V120H70Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><polygon points=\"113.0,104.5 100.0,112.0 87.0,104.5 87.0,89.5 100.0,82.0 113.0,89.5\" fill=\"#E08A1E\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g>",
+  "pollinate": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M50 118V156\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><path d=\"M4 46C10 92 28 120 50 120C72 120 90 92 96 46C80 50 74 62 70 74C62 60 38 60 30 74C26 62 20 50 4 46Z\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 118V156\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><path d=\"M108 46C114 92 132 120 154 120C176 120 194 92 200 46C184 50 178 62 174 74C166 60 142 60 134 74C130 62 124 50 108 46Z\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 78V44M64 78V44\" stroke=\"#F7D34C\" stroke-width=\"5\"/><ellipse cx=\"36\" cy=\"40\" rx=\"5\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"64\" cy=\"40\" rx=\"5\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 88V38\" stroke=\"#6FA35A\" stroke-width=\"7\"/><circle cx=\"154\" cy=\"34\" r=\"7\" fill=\"#6FA35A\" stroke=\"currentColor\" stroke-width=\"4\"/><g fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"147\" cy=\"27\" r=\"4\"/><circle cx=\"160\" cy=\"26\" r=\"4\"/></g><g class=\"bob\"><g transform=\"translate(102 34) rotate(-6) scale(0.5 0.5)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g fill=\"#F7D34C\"><circle cx=\"98\" cy=\"50\" r=\"4\"/><circle cx=\"88\" cy=\"50\" r=\"4\"/><circle cx=\"108\" cy=\"50\" r=\"4\"/></g></g>",
+  "ultraviolet": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(0 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(45 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(90 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(135 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(180 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(225 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(270 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(315 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"72\" r=\"14\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 14V134\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(0 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(45 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(90 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(135 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(180 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(225 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(270 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(315 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"72\" r=\"14\" fill=\"#2B1B4D\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(0 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(45 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(90 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(135 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(180 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(225 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(270 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(315 150 72)\" fill=\"#4B2E83\"/><circle cx=\"150\" cy=\"72\" r=\"13\" fill=\"#2B1B4D\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"50\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">Nasze oczy</text><text x=\"150\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">Z UV</text></g>",
+  "electric": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M62 96V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(0 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(60 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(120 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(180 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(240 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(300 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"96\" r=\"13\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"22\" cy=\"54\" r=\"11\" fill=\"#2F6DA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M17 54h10\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"108\" cy=\"122\" r=\"11\" fill=\"#2F6DA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M103 122h10\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"20\" cy=\"128\" r=\"11\" fill=\"#2F6DA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M15 128h10\" stroke=\"#fff\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(142 48) rotate(-8) scale(-0.8 0.8)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><circle cx=\"178\" cy=\"86\" r=\"11\" fill=\"#E0452C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M173 86h10M178 81v10\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"140\" cy=\"92\" r=\"11\" fill=\"#E0452C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M135 92h10M140 87v10\" stroke=\"#fff\" stroke-width=\"4\"/><path class=\"flick\" d=\"M104 58l-10 10 10 2-10 12\" fill=\"none\" stroke=\"#F7D34C\" stroke-width=\"5\"/></g>",
+  "tomato": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M20 12C60 10 90 22 104 44\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><g><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(0 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(72 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(144 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(216 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(288 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M92 48H116L110 98C108 104 100 104 98 98Z\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"shake\"><g transform=\"translate(80 122) rotate(-14) scale(0.8 0.8)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g class=\"rise\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"122\" cy=\"106\" r=\"4\"/><circle cx=\"132\" cy=\"120\" r=\"4\"/><circle cx=\"120\" cy=\"124\" r=\"4\"/><circle cx=\"140\" cy=\"104\" r=\"4\"/></g><path d=\"M150 78q8 8 0 16M164 70q14 16 0 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "wheat": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M100 156V40\" stroke=\"#C98F4A\" stroke-width=\"7\"/><ellipse cx=\"85\" cy=\"52\" rx=\"9\" ry=\"17\" transform=\"rotate(-32 85 52)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"115\" cy=\"52\" rx=\"9\" ry=\"17\" transform=\"rotate(32 115 52)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"85\" cy=\"76\" rx=\"9\" ry=\"17\" transform=\"rotate(-32 85 76)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"115\" cy=\"76\" rx=\"9\" ry=\"17\" transform=\"rotate(32 115 76)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"85\" cy=\"100\" rx=\"9\" ry=\"17\" transform=\"rotate(-32 85 100)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"115\" cy=\"100\" rx=\"9\" ry=\"17\" transform=\"rotate(32 115 100)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"30\" rx=\"9\" ry=\"18\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M12 44H52c14 0 14-18 2-18M8 72H44M12 100H58c14 0 12 18 0 18\" fill=\"none\" stroke=\"#5FA9C9\" stroke-width=\"6\"/><g class=\"bob\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"146\" cy=\"46\" r=\"4\"/><circle cx=\"164\" cy=\"60\" r=\"4\"/><circle cx=\"152\" cy=\"82\" r=\"4\"/><circle cx=\"178\" cy=\"84\" r=\"4\"/><circle cx=\"168\" cy=\"106\" r=\"4\"/></g></g>",
+  "bumblebee": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(100 88) scale(1.4)\"><ellipse cx=\"-10\" cy=\"-34\" rx=\"13\" ry=\"24\" transform=\"rotate(-24 -10 -34)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"10\" cy=\"-32\" rx=\"10\" ry=\"19\" transform=\"rotate(14 10 -32)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-52 4C-52-30-6-34 4-24V30C-8 40-50 36-52 4Z\" fill=\"#33302E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-28-24C-36-6-36 14-28 32L-14 34C-22 14-22-8-13-28Z\" fill=\"#F2B430\"/><path d=\"M-52 4C-52-8-47-15-40-20C-46-4-46 12-39 28C-47 22-52 14-52 4Z\" fill=\"#FFFBF2\"/><circle cx=\"14\" cy=\"4\" r=\"25\" fill=\"#33302E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M22-19C38-14 40 18 24 27C32 10 32-6 22-19Z\" fill=\"#F2B430\"/><circle cx=\"46\" cy=\"10\" r=\"13\" fill=\"#33302E\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"8\" rx=\"4\" ry=\"6\" fill=\"#F6EBDD\"/><path d=\"M50-2C54-13 60-15 64-12M44-3C46-15 52-19 57-18M2 30L-4 42M14 31L14 44M26 26L32 39\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "mite": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0 6)\"><path d=\"M30 60C24 48 22 40 10 40M26 78H6M30 98C24 108 22 116 10 118M170 60C176 48 178 40 190 40M174 78H194M170 98C176 108 178 116 190 118M66 30C60 18 56 14 48 12M134 30C140 18 144 14 152 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"80\" rx=\"80\" ry=\"56\" fill=\"#B8442A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M42 58C70 34 130 34 158 58\" fill=\"none\" stroke=\"#E58A6E\" stroke-width=\"7\"/><path d=\"M46 104q8-8 16 0M76 118q8-8 16 0M108 118q8-8 16 0M138 104q8-8 16 0M100 24V8M90 26L84 12M110 26l6-14\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g></g>",
+  "beehive-box": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M26 30H174L182 46H18Z\" fill=\"#8FA3AD\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"32\" y=\"46\" width=\"136\" height=\"42\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"32\" y=\"88\" width=\"136\" height=\"46\" fill=\"#F7D9A0\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M22 134H178M44 136V154M156 136V154\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"120\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#4A3422\"/><rect x=\"84\" y=\"62\" width=\"32\" height=\"8\" rx=\"4\" fill=\"#4A3422\"/><g class=\"bob\"><g transform=\"translate(58 112) rotate(0) scale(0.4 0.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g class=\"bob\"><g transform=\"translate(152 20) rotate(-8) scale(-0.3 0.3)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "meadow": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 118C50 100 140 104 200 120V160H0Z\" fill=\"#7FB069\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 66V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(0 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(72 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(144 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(216 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(288 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"66\" r=\"8\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M92 86V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(0 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(72 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(144 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(216 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(288 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"92\" cy=\"86\" r=\"7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M164 72V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(0 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(72 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(144 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(216 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(288 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"164\" cy=\"72\" r=\"8\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M128 112V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(0 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(72 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(144 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(216 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(288 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"128\" cy=\"112\" r=\"5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(112 30) rotate(-8) scale(1.5)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g></g>",
+  "spray": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M70 56H112V146C112 154 70 154 70 146Z\" transform=\"translate(-34 0)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 56V38H74V56M40 38H28M74 42H94V30H46C40 30 40 38 40 38\" fill=\"#C94F24\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 88H68V120H46Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><g class=\"pulse\" fill=\"#8FC3D6\"><circle cx=\"108\" cy=\"30\" r=\"5\"/><circle cx=\"122\" cy=\"20\" r=\"5\"/><circle cx=\"124\" cy=\"40\" r=\"5\"/><circle cx=\"140\" cy=\"30\" r=\"5\"/><circle cx=\"142\" cy=\"52\" r=\"5\"/><circle cx=\"158\" cy=\"38\" r=\"5\"/></g><path d=\"M156 96V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(0 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(60 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(120 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(180 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(240 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(300 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"156\" cy=\"96\" r=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "threats": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 82)\"><g transform=\"translate(4 2) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><circle cx=\"34\" cy=\"34\" r=\"27\" fill=\"#8FA3AD\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 46V30L28 22L36 30V46ZM38 46V26H48V46Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"166\" cy=\"34\" r=\"27\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M160 50V34H174V50ZM163 34V26H171M156 24l-6-3M156 29h-7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"34\" cy=\"128\" r=\"27\" fill=\"#E9A08A\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"34\" cy=\"128\" rx=\"14\" ry=\"10\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M18 122l-5-3M18 134l-5 3M50 122l5-3M50 134l5 3\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g>"
+ }
+}

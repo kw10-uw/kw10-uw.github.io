@@ -1,0 +1,2791 @@
+{
+ "id": "bees",
+ "world": "animals",
+ "project": null,
+ "title": "Bees",
+ "subtitle": "Small animals, busy cities, hidden messages",
+ "promise": "After this path you can explain how a hive works without a boss, how a bee dances directions, how nectar becomes honey, and which bees are really in trouble.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Bees, relatives of wasps",
+   "intro": 1,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Solitary bees",
+   "intro": 1,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Queen, workers, drones",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Jobs that change with age",
+   "intro": 2,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Messages in scent",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "The waggle dance",
+   "intro": 3,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "A swarm that votes",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Nectar into honey",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Wax and hexagons",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Pollination",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Buzz pollination",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Several pressures at once",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "bees-1",
+   "n": 1,
+   "title": "What is a bee, really?",
+   "hook": "Most bees live alone, without a queen.",
+   "explain": "Bees are relatives of wasps that feed their young pollen instead of meat. Most of the 20,000 or so species live alone.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "What is a bee, really?",
+     "body": "The honeybee is famous, but it is not typical. Meet the other bees.",
+     "fields": {
+      "hook": "Most bees live alone, without a queen."
+     },
+     "art": "bee",
+     "source": "US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Two relatives, two baby foods",
+     "body": "Bees and wasps are related. A big difference is what they feed their young.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Bee: pollen for the young",
+        "x": 18,
+        "y": 85
+       },
+       {
+        "text": "Wasp: insects for the young",
+        "x": 76,
+        "y": 86
+       }
+      ]
+     },
+     "art": "bee-wasp",
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "The vegetarian in the family",
+     "body": "Bees live on pollen and on nectar, the sweet liquid in flowers.",
+     "fields": {
+      "familiar": "A vegetarian in a meat-eating family",
+      "concept": "Bees among the wasps",
+      "pairs": [
+       {
+        "familiar": "Meat-eating family",
+        "real": "Wasps"
+       },
+       {
+        "familiar": "The vegetarian",
+        "real": "Bees"
+       },
+       {
+        "familiar": "The new menu",
+        "real": "Pollen and nectar"
+       }
+      ],
+      "where_it_breaks": "A person chooses a diet. Bees probably evolved from wasps; nobody chose."
+     },
+     "art": null,
+     "source": "US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important? · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "A very old family",
+     "body": "The first bees probably evolved from wasps. One study places their start on an ancient supercontinent, a giant block of land.",
+     "fields": {
+      "value": "120",
+      "unit": "million years",
+      "context": "Bees are even older than this, the study says"
+     },
+     "art": "bee",
+     "source": "Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Who is this?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A small striped animal catches a fly and takes it home to feed its young. What is it most likely to be?",
+      "options": [
+       "A honeybee",
+       "A wasp",
+       "A bee that lives alone"
+      ],
+      "correct": 1,
+      "reveal": "Wasps feed insects to their young. Bees give theirs pollen, so look at the food, not the stripes."
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Most bees live alone",
+     "body": "Social bees share a colony with a queen who lays the eggs. The other species are solitary: they live alone.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "All bee species",
+        "value": "About 20,000"
+       },
+       {
+        "label": "Social species",
+        "value": "Maybe 1,200"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "A home under your feet",
+     "body": "A solitary bee can dig her nest all by herself. She lays her eggs in small rooms along a tunnel.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Way in",
+        "x": 50,
+        "y": 33
+       },
+       {
+        "text": "Tunnel",
+        "x": 50,
+        "y": 60
+       },
+       {
+        "text": "Room for the young",
+        "x": 24,
+        "y": 51
+       }
+      ]
+     },
+     "art": "ground-nest",
+     "source": "National Wildlife Federation, Bees · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Bare soil is not empty",
+     "body": "Most bees dig their tunnels in bare, sunny ground. Some do it differently: mason bees build with mud.",
+     "fields": {
+      "image_desc": "Flowers over the ground",
+      "caption": "Food above, homes in the ground below"
+     },
+     "art": "meadow",
+     "source": "US Forest Service, Bee Pollination",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Quick check: how many are social?",
+     "body": "",
+     "fields": {
+      "question": "Of about 20,000 bee species, how many live in colonies?",
+      "min": 0,
+      "max": 20000,
+      "answer": 1200,
+      "unit": "species",
+      "explanation": "Maybe 1,200, so roughly 6 in every 100 species. The rest are solitary."
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "A honeybee from above",
+     "body": "This is a worker honeybee. She brings pollen home in baskets on her legs.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Head with large compound eyes",
+        "x": 50,
+        "y": 15
+       },
+       {
+        "text": "Two pairs of wings",
+        "x": 84,
+        "y": 43
+       },
+       {
+        "text": "Pollen basket",
+        "x": 18,
+        "y": 78
+       }
+      ]
+     },
+     "art": "body",
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Hairs like tiny feathers",
+     "body": "Every kind of bee has some hairs that split into branches. Bees tend to be hairy because they carry pollen, and some of it sticks to them.",
+     "fields": {
+      "image_desc": "Pollen grains on branched hairs",
+      "caption": "Pollen grains on branched hairs"
+     },
+     "art": "hairs",
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the bee family",
+     "body": "",
+     "fields": {
+      "question": "Which of these do all bees have?",
+      "options": [
+       "A colony with a queen",
+       "Pollen baskets",
+       "Branched hairs"
+      ],
+      "correct": 2,
+      "explanation": "All bees have some branched hairs. Most have no colony, and male honeybees, called drones, have no pollen baskets."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Two kinds of sting",
+     "body": "A worker honeybee's sting has barbs, like small hooks. Other kinds of bee, and wasps, have a smooth one. A honeybee queen has fewer, shorter barbs.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Worker honeybee: barbs",
+        "x": 36,
+        "y": 60
+       },
+       {
+        "text": "Other kinds of bee: smooth",
+        "x": 76,
+        "y": 60
+       }
+      ]
+     },
+     "art": "sting",
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "A sting can cost a life",
+     "body": "A worker honeybee's barbed sting stays in your skin. As she pulls away, she is torn apart. She takes that risk to protect her colony.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Any bee can sting, and likes to."
+       },
+       {
+        "label": "Fact",
+        "value": "Only females have a sting, and they use it only when threatened."
+       }
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“That is a male honeybee. Careful, his sting has barbs!” What is wrong?",
+      "options": [
+       "Males have no sting",
+       "His sting is smooth",
+       "No honeybee sting has barbs"
+      ],
+      "correct": 0,
+      "reveal": "Only female bees have a sting. Worker honeybees, which are female, have barbed ones."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now know what a bee is",
+     "body": "A relative of wasps that raises its young on pollen, and usually lives alone.",
+     "fields": {
+      "chain": [
+       "Bees probably evolved from wasps",
+       "They feed their young pollen, not insects",
+       "All bees have some branched hairs",
+       "Most of about 20,000 species live alone",
+       "Only females can sting"
+      ]
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important? · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: who is in charge?",
+     "body": "The queen does not give orders.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-2",
+   "n": 2,
+   "title": "Who is in charge of a beehive?",
+   "hook": "The queen does not give orders.",
+   "explain": "Nobody hands out the work. Workers move to new jobs as they age, and scents tell them the queen is there or danger is near.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Who is in charge of a beehive?",
+     "body": "One bee lays the eggs. Thousands of others build, feed and collect. So who decides?",
+     "fields": {
+      "hook": "The queen does not give orders."
+     },
+     "art": "hive",
+     "source": "University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Three kinds of honeybee",
+     "body": "This is a big colony in late spring or summer. Drones are the males. They have no sting and no pollen baskets.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Workers: up to about 60,000",
+        "x": 18,
+        "y": 45
+       },
+       {
+        "text": "Queen: normally just one",
+        "x": 50,
+        "y": 40
+       },
+       {
+        "text": "Drones: several hundred",
+        "x": 82,
+        "y": 45
+       }
+      ]
+     },
+     "art": "castes",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "An unusual way to live",
+     "body": "A hive full of bees is the exception, not the rule.",
+     "fields": {
+      "from": "Lesson 1: most bees live alone",
+      "then": "Of 20,000 bee species, perhaps 1,200 are social.",
+      "now": "The honeybee is one of the social ones. Thousands of workers share one nest and one queen."
+     },
+     "art": null,
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "forest",
+     "title": "The queen's real job",
+     "body": "Workers feed her and stay around her all the time. Over her whole life, she may lay more than a million eggs.",
+     "fields": {
+      "value": "1,500",
+      "unit": "eggs a day",
+      "context": "The most a queen may lay in peak season"
+     },
+     "art": "castes",
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What do you think?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Some workers clean the hive, some feed the larvae, some fly out for food. Who tells each bee what to do?",
+      "options": [
+       "The queen",
+       "The oldest workers",
+       "Nobody"
+      ],
+      "correct": 2,
+      "reveal": "Nobody does. The queen lays eggs and gives off chemical signals, but she does not decide who does which job. Ants and termites also live without a central boss."
+     },
+     "art": null,
+     "source": "University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Same genes, different food",
+     "body": "Workers and queens do not differ in their genes. A female larva that still gets plenty of royal jelly after day three becomes a queen.",
+     "fields": {
+      "image_desc": "A white bee larva curled up in a wax cell",
+      "caption": "A larva: worker or future queen?"
+     },
+     "art": "larva",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: baby food",
+     "body": "",
+     "fields": {
+      "question": "Wasps feed insects to their young. What do bees use instead?",
+      "options": [
+       "Leaves",
+       "Pollen",
+       "Smaller bees"
+      ],
+      "correct": 1,
+      "explanation": "Bees are vegetarian relatives of wasps. They raise their young on pollen, not on insects.",
+      "recall_of": "bees-1"
+     },
+     "art": null,
+     "source": "University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "forest",
+     "title": "A worker's job changes with age",
+     "body": "The youngest workers are nurses. Collecting food outside is the last job of their lives.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Nurse",
+        "text": "Stays close to the growing young"
+       },
+       {
+        "label": "Builder",
+        "text": "Begins making wax to build and repair comb"
+       },
+       {
+        "label": "Forager",
+        "text": "Flies out for nectar, pollen and water"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "jobs",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "Like a light in the window",
+     "body": "The queen gives off chemical signals. They show the colony that she is here. But she does not decide who does what.",
+     "fields": {
+      "familiar": "A light in the window",
+      "concept": "The queen's scent",
+      "pairs": [
+       {
+        "familiar": "The light is on",
+        "real": "Her scent is there"
+       },
+       {
+        "familiar": "Someone is home",
+        "real": "The queen is here"
+       }
+      ],
+      "where_it_breaks": "A light stays in the window. Every bee takes on the queen's smell."
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A smell that means danger",
+     "body": "Bees also have an alarm scent. When some bees give it off, others know that there may be danger.",
+     "fields": {
+      "image_desc": "A bee giving off a scent, drawn as waves",
+      "caption": "A warning sent by smell"
+     },
+     "art": "scent",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“The queen uses her scent to send each worker to a job.” What is wrong?",
+      "options": [
+       "Her scent does not give out jobs",
+       "The queen has no scent",
+       "Workers keep one job for life"
+      ],
+      "correct": 0,
+      "reveal": "Her scent shows that she is present. It does not decide who does what. Workers do change jobs: they start as nurses and end as foragers."
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "When the queen is in trouble",
+     "body": "In an emergency, workers can also choose young worker larvae and raise them as queens.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "She seems to be failing",
+        "value": "Workers raise a new queen"
+       },
+       {
+        "label": "The colony has no queen",
+        "value": "Several workers begin to lay unfertilised eggs"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Born in autumn",
+     "body": "A worker in summer lives for about six weeks.",
+     "fields": {
+      "question": "Up to how many months can a worker raised in autumn live?",
+      "min": 1,
+      "max": 12,
+      "answer": 6,
+      "unit": "months",
+      "explanation": "Workers raised in autumn may live as long as six months, far longer than their summer sisters."
+     },
+     "art": null,
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "One hive, very different lives",
+     "body": "How long a honeybee lives depends on its role. A summer worker lives about 6 weeks, an autumn worker up to 6 months.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Queen",
+        "value": "Can live for several years"
+       },
+       {
+        "label": "Drone",
+        "value": "Dies as soon as he mates"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Be the beekeeper",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You open a hive and see that several workers are laying eggs. What is the best explanation?",
+      "options": [
+       "The queen told them to help",
+       "The colony has lost its queen",
+       "They are too old to collect food"
+      ],
+      "correct": 1,
+      "reveal": "When a colony has no queen, the ovaries of several workers develop and they start to lay. Their eggs are unfertilised."
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "You now know who is in charge",
+     "body": "Nobody hands out the work, and still it gets done.",
+     "fields": {
+      "chain": [
+       "The queen lays eggs but gives no orders",
+       "Food, not genes, makes her a queen",
+       "Workers change jobs as they age",
+       "Scents carry news: queen here, danger near",
+       "If the queen fails, workers raise another"
+      ]
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: directions by dance",
+     "body": "A forager dances the way, in the dark.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-3",
+   "n": 3,
+   "title": "How does a bee give directions?",
+   "hook": "A forager dances the way, in the dark.",
+   "explain": "The angle of the waggle run shows the direction from the sun, its length shows the distance, and swarms use the same dance to choose a home.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "How does a bee give directions?",
+     "body": "One short dance says which way to fly, and how far.",
+     "fields": {
+      "hook": "A forager dances the way, in the dark."
+     },
+     "art": "dance",
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Run, waggle, loop",
+     "body": "It is pitch black. She runs straight ahead, wagging her back end, then loops. Other bees follow her to get the message.",
+     "fields": {
+      "labels": [
+       {
+        "text": "The waggle run",
+        "x": 50,
+        "y": 50
+       },
+       {
+        "text": "A loop",
+        "x": 8,
+        "y": 45
+       },
+       {
+        "text": "Another loop",
+        "x": 92,
+        "y": 45
+       }
+      ]
+     },
+     "art": "dance",
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "The man who read the dance",
+     "body": "The scientist von Frisch is widely credited with working out what the dance means. The prize was in Physiology or Medicine.",
+     "fields": {
+      "value": "1973",
+      "unit": "Nobel Prize",
+      "context": "Von Frisch is honoured for this work"
+     },
+     "art": "bee",
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the queen",
+     "body": "",
+     "fields": {
+      "question": "What does a honeybee queen do for her colony?",
+      "options": [
+       "She leads the search for food",
+       "She lays the eggs",
+       "She brings flowers' nectar home"
+      ],
+      "correct": 1,
+      "explanation": "She lays eggs and does not fly out for food. Workers do that, so directions matter to them.",
+      "recall_of": "bees-2"
+     },
+     "art": null,
+     "source": "Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Start with the sun",
+     "body": "Which way are the flowers? The bee's answer is an angle, measured from the direction of the sun.",
+     "fields": {
+      "labels": [
+       {
+        "text": "The hive",
+        "x": 52,
+        "y": 86
+       },
+       {
+        "text": "The sun",
+        "x": 52,
+        "y": 16
+       },
+       {
+        "text": "The flowers",
+        "x": 14,
+        "y": 48
+       },
+       {
+        "text": "The angle between them",
+        "x": 42,
+        "y": 68
+       }
+      ]
+     },
+     "art": "angle",
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Like a map on a wall",
+     "body": "On most wall maps, up stands for north. In the bee's dance, straight up stands for the sun.",
+     "fields": {
+      "familiar": "A map on a wall",
+      "concept": "The waggle dance",
+      "pairs": [
+       {
+        "familiar": "Up means north",
+        "real": "Up means the sun"
+       },
+       {
+        "familiar": "A line you draw",
+        "real": "The waggle run"
+       }
+      ],
+      "where_it_breaks": "You look at a map. The dance happens in the pitch dark."
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "The same angle, indoors",
+     "body": "Inside, she cannot point at the sun. She uses gravity: her angle from straight up matches the flowers' angle from the sun.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Straight up: the sun",
+        "x": 54,
+        "y": 20
+       },
+       {
+        "text": "Her run: the flowers",
+        "x": 24,
+        "y": 56
+       },
+       {
+        "text": "The same angle as outside",
+        "x": 45,
+        "y": 65
+       }
+      ]
+     },
+     "art": "wall-angle",
+     "source": "NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Read this dance",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You are a bee following a dancer. Her waggle run points 40 degrees to the right of straight up. Which way do you fly?",
+      "options": [
+       "Straight towards the sun",
+       "40 degrees to the left of the sun",
+       "40 degrees to the right of the sun"
+      ],
+      "correct": 2,
+      "reveal": "Straight up stands for the sun. So 40 degrees right of straight up means 40 degrees right of the sun."
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Two messages in one run",
+     "body": "Direction is only half of the message. The time she spends on the waggle run gives the other half.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Angle of the run",
+        "value": "Which way to fly"
+       },
+       {
+        "label": "Duration of the run",
+        "value": "How far to fly"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "How far is the food?",
+     "body": "",
+     "fields": {
+      "question": "Her waggle run lasts 2.5 seconds. About how far away is the food?",
+      "min": 0,
+      "max": 5000,
+      "answer": 2625,
+      "unit": "metres",
+      "explanation": "About 2,625 metres. The longer the run lasts, the further the food, and the two grow roughly in step."
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Not everyone was convinced",
+     "body": "Some argued that flower scent is the main clue. Von Frisch once thought so too. The most accepted view now: recruits go where the dance points.",
+     "fields": {
+      "image_desc": "Flower scent on a bee's body",
+      "caption": "Scent matters too"
+     },
+     "art": "scent",
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Dancing is partly learned",
+     "body": "A study reported in 2023 raised five colonies without experienced foragers. Their dances improved in some ways, but kept signalling food as further away than it was.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Colonies of mixed ages",
+        "value": "About 3.5 wags per run"
+       },
+       {
+        "label": "Young bees with no experienced foragers",
+        "value": "Closer to 5 wags per run"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Old bees, new task",
+     "body": "The same dance can also point to a new home.",
+     "fields": {
+      "from": "Lesson 2: jobs that change with age",
+      "then": "Older, experienced workers fly out to find food.",
+      "now": "When a swarm needs a home, its oldest bees become scouts and dance for the places they find."
+     },
+     "art": null,
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · Cornell University, Swarm bees use 'stop' signals to make decisions · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "forest",
+     "title": "A swarm chooses a home",
+     "body": "About two-thirds of the workers leave with the old queen and gather on a branch. Then the scouts get to work.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Search",
+        "text": "Several hundred scouts find 10 to 20 places"
+       },
+       {
+        "label": "Dance",
+        "text": "Scouts keep dancing longer for a better place"
+       },
+       {
+        "label": "Stop signal",
+        "text": "A buzz and head butt discourage a dancer"
+       },
+       {
+        "label": "Decide",
+        "text": "Enough bees at one place settles it"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "swarm",
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · Cornell University, Swarm bees use 'stop' signals to make decisions",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the new home",
+     "body": "",
+     "fields": {
+      "question": "What settles a swarm's choice of a new home?",
+      "options": [
+       "Enough bees are visiting one place",
+       "The old queen picks her favourite",
+       "The first place found always wins"
+      ],
+      "correct": 0,
+      "explanation": "The best place gets the liveliest dances, so its support grows fastest. When enough bees visit it, it is chosen."
+     },
+     "art": null,
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You can now read a dance",
+     "body": "An angle, a length of time, and a group that decides together.",
+     "fields": {
+      "chain": [
+       "Straight up on the comb stands for the sun",
+       "The angle of the waggle run shows the direction",
+       "Its duration shows the distance",
+       "Scent helps, and practice improves the dance",
+       "Swarms use the same dance to choose a home"
+      ]
+     },
+     "art": "dance",
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · Cornell University, Swarm bees use 'stop' signals to make decisions · NC State Extension, The Honey Bee Dance Language · Science News, Honeybees waggle to communicate. But to do it well, they need dance lessons",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: how bees make honey",
+     "body": "It starts as thin, sugary water.",
+     "fields": {},
+     "art": null,
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-4",
+   "n": 4,
+   "title": "How do bees make honey?",
+   "hook": "It starts as thin, sugary water.",
+   "explain": "Bees add enzymes and dry nectar until it has too little water to spoil, then store it in wax cells that use little material.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "How do bees make honey?",
+     "body": "Bees split the sugar, dry the liquid and seal it in wax.",
+     "fields": {
+      "hook": "It starts as thin, sugary water."
+     },
+     "art": "jar",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Nectar is mostly water",
+     "body": "The rest is mainly dissolved sugar. The amount varies a lot, but it is usually 25 to 50%.",
+     "fields": {
+      "value": "~70",
+      "unit": "%",
+      "context": "of nectar is usually water"
+     },
+     "art": "water",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "A stomach for carrying",
+     "body": "A forager stores nectar in her honey stomach. When full, it can weigh more than half as much as the bee herself without her load.",
+     "fields": {
+      "image_desc": "A bee cut open, with the honey stomach inside",
+      "caption": "The honey stomach, inside the bee"
+     },
+     "art": "stomach",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "forest",
+     "title": "Honey needs more than one job",
+     "body": "The bees outside collect. The bees inside finish the work.",
+     "fields": {
+      "from": "Lesson 2: jobs change with age",
+      "then": "The youngest workers are nurses. Collecting food outside is a worker's last job.",
+      "now": "Foragers collect the nectar. In the hive, processor bees work on it and seal it."
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Delaware / MAAREC, The Colony and Its Organization · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the queen",
+     "body": "",
+     "fields": {
+      "question": "Besides eggs, what does the queen make for the colony?",
+      "options": [
+       "Wax for new cells",
+       "Scents, one of which shows she is there",
+       "A daily list of jobs"
+      ],
+      "correct": 1,
+      "explanation": "She makes several important scents, called pheromones. She has no working wax glands.",
+      "recall_of": "bees-2"
+     },
+     "art": null,
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Four steps to honey",
+     "body": "Watch two things change: the kind of sugar, and the amount of water.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Split",
+        "text": "An enzyme breaks sucrose into simpler sugars"
+       },
+       {
+        "label": "Store",
+        "text": "Nectar goes into wax cells"
+       },
+       {
+        "label": "Dry",
+        "text": "Moving wings help the water evaporate"
+       },
+       {
+        "label": "Seal",
+        "text": "A wax cap closes the cell"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "comb",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "An enzyme works like scissors",
+     "body": "Sucrose is one sugar made of two smaller ones. The bees' enzyme, invertase, cuts it in two.",
+     "fields": {
+      "familiar": "Cutting apart two paper dolls",
+      "concept": "Splitting sucrose",
+      "pairs": [
+       {
+        "familiar": "Two dolls holding hands",
+        "real": "Sucrose"
+       },
+       {
+        "familiar": "The scissors",
+        "real": "The enzyme"
+       },
+       {
+        "familiar": "Two separate dolls",
+        "real": "Glucose and fructose"
+       }
+      ],
+      "where_it_breaks": "You cut once. Nectar holds huge numbers of pairs, and bees keep adding enzyme."
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Wings that dry the nectar",
+     "body": "Bees fan their wings to move air through the hive, so water evaporates faster. By definition, honey has less than 18.6% water.",
+     "fields": {
+      "image_desc": "A bee fanning its wings beside the comb",
+      "caption": "Fanning beside the comb"
+     },
+     "art": "fan",
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "How many loads of nectar?",
+     "body": "",
+     "fields": {
+      "question": "How many bee loads of nectar make about half a kilo of honey?",
+      "min": 0,
+      "max": 100000,
+      "answer": 50000,
+      "unit": "loads",
+      "explanation": "It takes about 50,000 loads to make one pound of honey, which is 0.45 kg."
+     },
+     "art": null,
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Closed with a wax lid",
+     "body": "The lid is airtight. The honey inside has so little water that microbes cannot grow in it.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Closed with wax",
+        "x": 30,
+        "y": 24
+       },
+       {
+        "text": "Still open",
+        "x": 60,
+        "y": 58
+       }
+      ]
+     },
+     "art": "capped",
+     "source": "NC State University News, How Do Bees Make Honey?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What if it stays watery?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Imagine bees seal a cell too early, while the liquid is still watery. What could go wrong?",
+      "options": [
+       "Yeast could grow and ferment it",
+       "The liquid would turn into wax",
+       "Nothing: wax alone protects it"
+      ],
+      "correct": 0,
+      "reveal": "Finished honey is too concentrated for yeasts and other microbes to grow. Watery nectar lacks that protection, so it could ferment."
+     },
+     "art": null,
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Summer honey is winter food",
+     "body": "In winter there are no flowers. To survive it, a colony needs at least 10 to 20 kg of honey.",
+     "fields": {
+      "image_desc": "A winter cluster of bees, with snow outside",
+      "caption": "Winter: no flowers, only stores"
+     },
+     "art": "cluster",
+     "source": "University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Wax is expensive",
+     "body": "To make 1 gram of wax, a bee must eat about 8 grams of honey. Less wax means more food left.",
+     "fields": {
+      "value": "~8",
+      "unit": "times",
+      "context": "the weight of the wax, eaten as honey"
+     },
+     "art": "comb",
+     "source": "NPR, What Is It About Bees And Hexagons?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Why six sides?",
+     "body": "Bees could use other shapes. In 1999, mathematician Thomas Hales proved that a hexagon structure is the more compact one. So it should need less wax.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Pentagons, octagons",
+        "value": "Leave gaps"
+       },
+       {
+        "label": "Triangles, squares, hexagons",
+        "value": "Fit without gaps"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NPR, What Is It About Bees And Hexagons?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Now tile a floor",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You want to cover a floor with equal tiles, all one shape with equal sides and equal corners. You want no gaps. Which shape fails?",
+      "options": [
+       "Triangles",
+       "Hexagons",
+       "Pentagons"
+      ],
+      "correct": 2,
+      "reveal": "Pentagons leave gaps. Triangles, squares and hexagons all fit. Hexagons probably also need slightly less wall, which matters when wax is expensive."
+     },
+     "art": null,
+     "source": "NPR, What Is It About Bees And Hexagons?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now know how honey is made",
+     "body": "Take out most of the water, and summer nectar can last until winter.",
+     "fields": {
+      "chain": [
+       "Foragers carry watery nectar home",
+       "An enzyme splits its sucrose",
+       "Fanning helps to dry it",
+       "Too little water: microbes cannot grow",
+       "Wax hexagons store it, probably saving a little wax"
+      ]
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · NPR, What Is It About Bees And Hexagons? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: why do flowers need bees?",
+     "body": "A flower can't walk to its partner.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-5",
+   "n": 5,
+   "title": "Why do flowers need bees?",
+   "hook": "A flower can't walk to its partner.",
+   "explain": "Flowers pay with food, bees carry pollen that sticks to them, and the two evolved together: hidden patterns, electric signals, even buzzing.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Why do flowers need bees?",
+     "body": "Flowers offer food. Bees carry pollen. Some of the signals between them are invisible to us.",
+     "fields": {
+      "hook": "A flower can't walk to its partner."
+     },
+     "art": "pollinate",
+     "source": "US Forest Service, Visual Cues · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "How pollen gets a ride",
+     "body": "A flower stays where it is, but a bee can move. Pollen sticks to her body, and she carries it along. Visits like this help to pollinate flowers.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Parts that hold pollen",
+        "x": 18,
+        "y": 25
+       },
+       {
+        "text": "Bee carrying pollen",
+        "x": 51,
+        "y": 20
+       },
+       {
+        "text": "Another flower",
+        "x": 77,
+        "y": 20
+       }
+      ]
+     },
+     "art": "pollinate",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato) · National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Remember those feathery hairs?",
+     "body": "Now you can see why they matter to a flower.",
+     "fields": {
+      "from": "Lesson 1: hairs like tiny feathers",
+      "then": "Every kind of bee has some hairs that split into branches.",
+      "now": "Bees tend to be hairy because they need to carry pollen. For a flower, a hairy visitor is good transport."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Lunch for the courier",
+     "body": "Bees live on nectar and pollen. The flower provides a meal, and some pollen leaves with the guest.",
+     "fields": {
+      "familiar": "A courier paid with lunch",
+      "concept": "A bee visiting a flower",
+      "pairs": [
+       {
+        "familiar": "The courier",
+        "real": "The bee"
+       },
+       {
+        "familiar": "The free lunch",
+        "real": "Nectar and pollen"
+       },
+       {
+        "familiar": "The parcel",
+        "real": "Pollen on her body"
+       }
+      ],
+      "where_it_breaks": "A courier takes the parcel on purpose. Some pollen simply sticks to the bee."
+     },
+     "art": null,
+     "source": "National Wildlife Federation, Bees · US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the dance",
+     "body": "",
+     "fields": {
+      "question": "A honeybee finds good flowers. How does she show others the direction?",
+      "options": [
+       "By the angle of her waggle run",
+       "By how long her waggle run lasts",
+       "By the number of bees watching"
+      ],
+      "correct": 0,
+      "explanation": "The angle shows the direction, measured from the sun. The duration of the run shows the distance.",
+      "recall_of": "bees-3"
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A pattern we cannot see",
+     "body": "In many bee-pollinated flowers, petals reflect little ultraviolet light near the centre. Our eyes miss this pattern. Bees can detect it, and it guides them to the middle.",
+     "fields": {
+      "image_desc": "The same flower twice: as our eyes see it, and with its ultraviolet pattern",
+      "caption": "Same flower, without and with ultraviolet"
+     },
+     "art": "ultraviolet",
+     "source": "US Forest Service, Bee Pollination · US Forest Service, Visual Cues",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Flowers have weak electric fields",
+     "body": "Plants usually carry a negative electric charge. Bees pick up a positive charge as they fly through the air.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Flower: usually negative",
+        "x": 11,
+        "y": 34
+       },
+       {
+        "text": "Flying bee: positive",
+        "x": 89,
+        "y": 54
+       }
+      ]
+     },
+     "art": "electric",
+     "source": "University of Bristol, Floral signs go electric (2013)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "forest",
+     "title": "A visit leaves a trace",
+     "body": "Bumblebees can tell flowers' electric fields apart. Could the change tell the next bee that someone was just here? A 2013 university report raised that question.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Fly",
+        "text": "The bee gains a positive charge"
+       },
+       {
+        "label": "Land",
+        "text": "The flower's electric state changes"
+       },
+       {
+        "label": "After",
+        "text": "The change lasts for several minutes"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "bumblebee",
+     "source": "University of Bristol, Floral signs go electric (2013)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "A flower you have to shake",
+     "body": "Tomato flowers make no nectar. Their pollen sits behind tiny openings. Some bees use their body muscles to vibrate the flower and shake it out: buzz pollination.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Pollen inside, tiny openings",
+        "x": 52,
+        "y": 45
+       },
+       {
+        "text": "Bee shaking the flower",
+        "x": 38,
+        "y": 76
+       }
+      ]
+     },
+     "art": "tomato",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Buzzing is not rare",
+     "body": "About half of all bee species use vibration like this when they collect food. The honeybee cannot do it.",
+     "fields": {
+      "value": "20,000",
+      "unit": "plant species",
+      "context": "At least this many are pollinated by buzzing"
+     },
+     "art": "tomato",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the wrong visitor",
+     "body": "",
+     "fields": {
+      "question": "Why are honeybees a poor match for tomato flowers?",
+      "options": [
+       "They have no hairs to hold pollen",
+       "The nectar is too deep for them",
+       "They cannot shake the pollen out"
+      ],
+      "correct": 2,
+      "explanation": "Honeybees cannot vibrate a flower. Tomato flowers make no nectar at all, and every kind of bee has some branched hairs."
+     },
+     "art": null,
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato) · National Wildlife Federation, Bees",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "A very old partnership",
+     "body": "Bees spread and formed new species in partnership with flowering plants. Some flowers open only for bees of the right size and weight.",
+     "fields": {
+      "image_desc": "A bee flying over a meadow with several kinds of flower",
+      "caption": "Some flower shapes co-evolved with their pollinators"
+     },
+     "art": "meadow",
+     "source": "US Forest Service, Bee Pollination · US Forest Service, Visual Cues · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Many crops, smaller share",
+     "body": "Of the leading food crops, 87 depend on animal pollination and 28 do not. Yet most of what we grow comes from crops that do not.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Crops that do not depend on it",
+        "value": "60% of world production"
+       },
+       {
+        "label": "Crops that depend on it",
+        "value": "35% of world production"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Klein et al. 2007, Importance of pollinators in changing landscapes for world crops",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Cereals do not need bees",
+     "body": "The leading cereals and sugar cane are grasses. Wind moves their pollen, or they pollinate themselves. Animal pollination plays no part.",
+     "fields": {
+      "image_desc": "A cereal plant with wind and pollen grains around it",
+      "caption": "A cereal, wind and pollen"
+     },
+     "art": "wheat",
+     "source": "Klein et al. 2007, Importance of pollinators in changing landscapes for world crops",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“35% of food production comes from crops that depend on pollinators. So without pollinators, 35% of our food would vanish.” What is wrong?",
+      "options": [
+       "Cereals need pollinators most of all",
+       "“Depend” can mean “produce more with”",
+       "Pollinators are essential for every crop"
+      ],
+      "correct": 1,
+      "reveal": "Crops depend on pollinators to different degrees. Pollinators are essential for 13 crops. Of 57 leading single crops, 39 produce more with pollinating animals. A smaller harvest is not the same as no harvest."
+     },
+     "art": null,
+     "source": "Klein et al. 2007, Importance of pollinators in changing landscapes for world crops",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "You now know why flowers need bees",
+     "body": "Food in return for transport, in a partnership that evolved over a very long time.",
+     "fields": {
+      "chain": [
+       "Flowers offer nectar, pollen or both",
+       "Pollen sticks to hairy bees, and they carry it",
+       "Hidden patterns guide bees to the centre",
+       "Bumblebees can sense flowers' electric fields",
+       "Some flowers need a buzz to release all their pollen"
+      ]
+     },
+     "art": null,
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato) · National Wildlife Federation, Bees · US Forest Service, Visual Cues · University of Bristol, Floral signs go electric (2013) · University of Rochester News Center, Why are bees important? · Washington State University, Bees likely evolved from ancient supercontinent (2023)",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: are bees really disappearing?",
+     "body": "The answer depends on which bee you mean.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-6",
+   "n": 6,
+   "title": "Are bees really disappearing?",
+   "hook": "The answer depends on which bee you mean.",
+   "explain": "Beekeepers can replace lost honeybee colonies, but many wild species are in trouble from several causes at once.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Are bees really disappearing?",
+     "body": "Honeybees and wild bees have two very different stories.",
+     "fields": {
+      "hook": "The answer depends on which bee you mean."
+     },
+     "art": "bumblebee",
+     "source": "IUCN, European Red List pollinator update, 11 October 2025 · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "dark",
+     "title": "A famous quote without solid evidence",
+     "body": "You may have seen this warning with Einstein's name on it. The website Quote Investigator looked for proof.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Einstein said that without bees, people would have four years left."
+       },
+       {
+        "label": "Fact",
+        "value": "There is no solid evidence for it. The earliest known version seems to be from 1965. He died in 1955."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Quote Investigator, the Einstein bee quotation",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "More honeybee colonies, not fewer",
+     "body": "Numbers rose in Asia, Africa, South America and Oceania. In North America and Europe, they fell over those years. The human population grew even faster: by 144%.",
+     "fields": {
+      "value": "+85",
+      "unit": "%",
+      "context": "managed honeybee colonies worldwide, from 1961 to 2017"
+     },
+     "art": "comb",
+     "source": "Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "forest",
+     "title": "The sudden losses of 2006",
+     "body": "In late 2006, beekeepers became alarmed: honeybee colonies were dying suddenly. They reported losses of 30 to 90%. No single cause was found; several factors seem to work together.",
+     "fields": {
+      "image_desc": "A beekeeper's hive",
+      "caption": "What was happening inside the hives?"
+     },
+     "art": "beehive-box",
+     "source": "USDA Agricultural Research Service, Colony Collapse Disorder overview",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the swarm",
+     "body": "",
+     "fields": {
+      "question": "When a honeybee swarm leaves home, who goes?",
+      "options": [
+       "Only the drones",
+       "The old queen and many workers",
+       "Every bee in the colony"
+      ],
+      "correct": 1,
+      "explanation": "The old queen leaves with about two-thirds of the workers. So one colony can divide. Next: beekeepers use division too.",
+      "recall_of": "bees-3"
+     },
+     "art": null,
+     "source": "Cornell University, Honeybee democracies offer useful insights (2010) · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "How beekeepers replace lost colonies",
+     "body": "US losses were high after 2006. Yet a 2018 report found colony numbers stable or growing. Beekeepers there replace losses mainly by splitting colonies in spring.",
+     "fields": {
+      "familiar": "Dividing a garden plant",
+      "concept": "Splitting a colony",
+      "pairs": [
+       {
+        "familiar": "One big plant",
+        "real": "The parent colony"
+       },
+       {
+        "familiar": "The gardener divides it",
+        "real": "The beekeeper splits it"
+       },
+       {
+        "familiar": "Two or three plants",
+        "real": "Two or three colonies"
+       }
+      ],
+      "where_it_breaks": "A plant needs no queen. Beekeepers may buy queens."
+     },
+     "art": null,
+     "source": "USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "A small enemy: the varroa mite",
+     "body": "Honeybee health is still a concern. The varroa mite feeds on adult bees and larvae, and spreads many viruses. Infected bees can come out with damaged wings.",
+     "fields": {
+      "image_desc": "A varroa mite seen from above",
+      "caption": "The varroa mite, drawn very large"
+     },
+     "art": "mite",
+     "source": "USDA Agricultural Research Service, Varroosis · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "forest",
+     "title": "Most bees have no colony to split",
+     "body": "Beekeepers can divide a honeybee colony. Most kinds of bee live alone.",
+     "fields": {
+      "from": "Lesson 1: most bees live alone",
+      "then": "A solitary bee can dig her nest all by herself.",
+      "now": "She has no colony to split. And a count of honeybee colonies does not include her."
+     },
+     "art": null,
+     "source": "US Forest Service, Bee Pollination · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018) · University of Rochester News Center, Why are bees important? · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "bees-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Europe's wild bees",
+     "body": "",
+     "fields": {
+      "question": "Experts assessed 1,928 wild bee species in Europe. How many risk extinction?",
+      "min": 0,
+      "max": 1000,
+      "answer": 172,
+      "unit": "species",
+      "explanation": "At least 172, says the 2025 update of the European Red List. It puts the share at an estimated 10%."
+     },
+     "art": null,
+     "source": "IUCN, European Red List pollinator update, 11 October 2025",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Read this rise with care",
+     "body": "In 2014, 57% of Europe's wild bee species had too little data to judge. So the two numbers are hard to compare directly.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Threatened in 2014",
+        "value": "77 species"
+       },
+       {
+        "label": "Threatened in 2025",
+        "value": "At least 172 species"
+       }
+      ]
+     },
+     "art": null,
+     "source": "IUCN, European Red List pollinator update, 11 October 2025",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Several pressures at once",
+     "body": "Habitat loss is the main threat to Europe's wild bees. Pesticides and disease can add to it.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Habitat loss",
+        "x": 17,
+        "y": 21
+       },
+       {
+        "text": "Pesticides",
+        "x": 83,
+        "y": 21
+       },
+       {
+        "text": "Disease",
+        "x": 17,
+        "y": 80
+       }
+      ]
+     },
+     "art": "threats",
+     "source": "Do managed bees have negative effects on wild bees?: A systematic review · IUCN, European Red List pollinator update, 11 October 2025 · National Wildlife Federation, Bees · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "The EU limited three pesticides",
+     "body": "Neonicotinoids are used against harmful insects. The EU has banned outdoor use of three. Only permanent greenhouses are still allowed. Weedkillers matter differently: they reduce the variety of flowers.",
+     "fields": {
+      "image_desc": "A spray bottle next to a flower",
+      "caption": "Some sprays target insects, others plants"
+     },
+     "art": "spray",
+     "source": "European Commission, Neonicotinoids · IUCN, European Red List pollinator update, 11 October 2025",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A hive to save wild bees?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A friend wants to help wild bees, so she plans to buy a hive of honeybees. What is the fairest answer?",
+      "options": [
+       "Great: more honeybees means more wild bees",
+       "Stop: it is proven that hives wipe out wild bees",
+       "Careful: it may harm them, but studies disagree"
+      ],
+      "correct": 2,
+      "reveal": "In a review of studies on managed bees, 53% of those on competition reported harm to wild bees, but results varied a lot. Managed bees may also pass on diseases. The size of the effect is still uncertain."
+     },
+     "art": null,
+     "source": "Do managed bees have negative effects on wild bees?: A systematic review · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "A garden that suits wild bees",
+     "body": "Think of two needs: food, and a place to nest.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Variety",
+        "text": "Different flowers for different times"
+       },
+       {
+        "label": "Native plants",
+        "text": "They can give food and a home"
+       },
+       {
+        "label": "Bare soil",
+        "text": "Most bees nest in sunny, bare ground"
+       },
+       {
+        "label": "Some weeds",
+        "text": "A slightly weedy garden is fine"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "meadow",
+     "source": "US Forest Service, Bee Pollination · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "bees-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Ten minutes by the flowers",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "On a warm, dry day, watch some flowers for ten minutes. How many different kinds of visitor can you count?",
+      "materials": [
+       "Some flowers outdoors",
+       "A timer",
+       "Paper and a pencil"
+      ],
+      "steps": [
+       "Allergic to stings? Watch from indoors.",
+       "Sit a few steps away, far from any nest or hive.",
+       "Set the timer for ten minutes.",
+       "Make a mark for each new kind of visitor.",
+       "Look only: do not touch or block them."
+      ],
+      "reveal": "You do not need their names. Notice size, colour and hair. Bees tend to be hairy. Bees and wasps can sting, so keep your distance.",
+      "check_in": "How many kinds did you count?"
+     },
+     "art": "meadow",
+     "source": "National Wildlife Federation, Bees · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark",
+     "title": "You now know which bees need help",
+     "body": "Beekeepers can replace lost honeybee colonies. Many wild species are in trouble, from several causes at once.",
+     "fields": {
+      "chain": [
+       "Honeybee colonies rose worldwide, but not everywhere",
+       "Beekeepers replace losses by splitting colonies",
+       "Solitary wild bees have no colony to split",
+       "In Europe, at least 172 wild species are at risk",
+       "Habitat loss comes first, but not alone"
+      ]
+     },
+     "art": "threats",
+     "source": "Do managed bees have negative effects on wild bees?: A systematic review · IUCN, European Red List pollinator update, 11 October 2025 · USDA Economic Research Service, U.S. Honey Bee Colony Numbers Are Stable (2018) · University of Rochester News Center, Why are bees important? · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: can you explain the bee?",
+     "body": "No new lesson. Just you and everything you know.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "bees-final",
+   "n": 7,
+   "title": "Can you explain the bee?",
+   "hook": "No new lesson. Just you and everything you know.",
+   "explain": "Use every idea on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "bees-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Can you explain the bee?",
+     "body": "Six new situations, one from each lesson. Then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and everything you know."
+     },
+     "art": "bee",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "bees-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 1: a bee digging",
+     "body": "",
+     "fields": {
+      "question": "A bee digs a nest alone in sunny soil. What is she most likely?",
+      "options": [
+       "A lost honeybee worker",
+       "A solitary bee",
+       "A honeybee queen starting a hive"
+      ],
+      "correct": 1,
+      "explanation": "Most bees are solitary, and most dig nests in sunny, bare ground. A honeybee queen always has workers around her.",
+      "recall_of": "bees-1"
+     },
+     "art": null,
+     "source": "US Forest Service, Bee Pollination · University of Delaware / MAAREC, The Colony and Its Organization · University of Rochester News Center, Why are bees important?",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: two dancers",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Two bees dance at the same moment. Both waggle runs point straight down. Anna's lasts 1 second, Bella's lasts 3 seconds. Where are Bella's flowers, compared with Anna's?",
+      "options": [
+       "Closer, in the same direction",
+       "Just as far, in the opposite direction",
+       "Further away, in the same direction"
+      ],
+      "correct": 2,
+      "reveal": "Straight down means directly away from the sun, so the direction is the same. The longer the run lasts, the further away the food is.",
+      "recall_of": "bees-3"
+     },
+     "art": null,
+     "source": "NC State Extension, The Honey Bee Dance Language",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 4: not honey yet",
+     "body": "",
+     "fields": {
+      "question": "A cell is full but still watery. What must bees do before sealing it?",
+      "options": [
+       "Dry it further",
+       "Mix in some pollen",
+       "Add a layer of nectar"
+      ],
+      "correct": 0,
+      "explanation": "Fanning wings help the water evaporate. Finished honey has less than 18.6% water, too little for microbes to grow.",
+      "recall_of": "bees-4"
+     },
+     "art": null,
+     "source": "NC State University News, How Do Bees Make Honey? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "bees-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: the tomato greenhouse",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A grower keeps only honeybees in a tomato greenhouse. Much of the pollen stays inside the flowers. What would help most?",
+      "options": [
+       "A second hive of honeybees",
+       "Bees that can shake flowers",
+       "Bees that only drink nectar"
+      ],
+      "correct": 1,
+      "reveal": "Tomato pollen sits behind tiny openings, and honeybees cannot vibrate a flower to get it out. About half of all bee species can use vibration. Tomato flowers make no nectar.",
+      "recall_of": "bees-5"
+     },
+     "art": "tomato",
+     "source": "Buzz-Pollinated Crops: A Global Review and Meta-analysis (tomato)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-05",
+     "order": 5,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Explain it: the lost queen",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A hive loses its queen. A friend says: “Now nobody can tell the workers what to do!” Which answer is best?",
+      "options": [
+       "Right: the work stops until a new queen gives orders",
+       "Wrong: the drones now give the orders",
+       "Wrong: she laid eggs, but never gave out the jobs"
+      ],
+      "correct": 2,
+      "reveal": "The queen lays eggs, and her scent shows that she is there. She does not decide who does what. In an emergency, workers can raise a new queen from a young worker larva.",
+      "recall_of": "bees-2"
+     },
+     "art": "castes",
+     "source": "University of Arkansas Extension, Basic Beekeeping 4: Bee Biology · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Delaware / MAAREC, The Colony and Its Organization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Explain it: the scary headline",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A headline says: “Bees are vanishing everywhere.” Which reply is fairest?",
+      "options": [
+       "It depends: honeybees and wild bees have different stories",
+       "True: honeybee colonies are falling on every continent",
+       "False: more honeybee hives mean wild bees are safe"
+      ],
+      "correct": 0,
+      "reveal": "Managed honeybee colonies rose 85% worldwide from 1961 to 2017, but fell in North America and Europe. Among Europe's wild bees, at least 172 species are at risk of extinction.",
+      "recall_of": "bees-6"
+     },
+     "art": "threats",
+     "source": "IUCN, European Red List pollinator update, 11 October 2025 · Uptrend in global managed honey bee colonies and production, 1961–2017, Scientific Reports 2022",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "bees-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "The whole bee in five steps",
+     "body": "And the open worry: in Europe, at least 172 wild bee species are at risk.",
+     "fields": {
+      "chain": [
+       "Bees raise their young on pollen, and most live alone",
+       "A honeybee colony works without a boss",
+       "A dance shows direction and distance",
+       "Nectar loses water and becomes honey",
+       "Flowers feed bees, and bees carry pollen"
+      ]
+     },
+     "art": null,
+     "source": "IUCN, European Red List pollinator update, 11 October 2025 · NC State Extension, The Honey Bee Dance Language · NC State University News, How Do Bees Make Honey? · US Forest Service, Bee Pollination · University of Colorado Boulder, Can leaderless societies get stuff done? (2026) · University of Rochester News Center, Why are bees important? · University of Sussex LASI, How Bees Make Honey",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "bees-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "forest",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "bees-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "bees-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "forest",
+     "title": "Where next?",
+     "body": "You know the bee. Other animals have their own surprises.",
+     "fields": {
+      "next": [
+       {
+        "title": "Octopuses",
+        "why": "Leave the hive and meet a very different animal"
+       },
+       {
+        "title": "Ants",
+        "why": "Another society without a central boss"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Colorado Boulder, Can leaderless societies get stuff done? (2026)",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "bee": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(98 88) rotate(-6) scale(1.4 1.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "bee-wasp": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(52 66) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M100 20V140\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><g transform=\"translate(146 100) scale(.95)\"><ellipse cx=\"-8\" cy=\"-26\" rx=\"8\" ry=\"30\" transform=\"rotate(-50 -8 -26)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-48 10C-42-12-22-12-10 2C-20 18-38 24-48 10Z\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-36-4C-38 4-36 12-32 16M-23-6C-26 2-26 8-23 13\" stroke=\"#4A3422\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-10 2L0 1M-48 10L-58 16\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"13\" cy=\"0\" rx=\"14\" ry=\"11\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"35\" cy=\"2\" r=\"10\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"38\" cy=\"0\" r=\"4\" fill=\"#4A3422\"/><path d=\"M38-7C42-18 48-20 52-18M8 11L2 32M14 12L16 34M20 9L30 28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(0 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(60 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(120 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(180 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(240 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"124\" rx=\"6\" ry=\"9\" transform=\"rotate(300 36 136)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"136\" r=\"5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M136 138c8-10 26-10 32 0c-8 8-24 8-32 0ZM170 138l8-6M170 138l8 6M142 146l-4 8M152 146v8M162 145l4 8\" fill=\"#6FA35A\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "body": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 58) rotate(0) scale(1.8)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"27.0\" rx=\"15\" ry=\"21.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 21H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-13 31H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-9 14L-36 38M9 14L36 38\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-37\" cy=\"39\" r=\"8\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"39\" r=\"8\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g>",
+  "hairs": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 150C40 118 160 118 190 150Z\" fill=\"#E08A1E\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><path d=\"M45 128V38M45 54l-11-9M45 54l11-9M45 72l-11-9M45 72l11-9M45 90l-11-9M45 90l11-9\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><path d=\"M100 128V22M100 38l-11-9M100 38l11-9M100 56l-11-9M100 56l11-9M100 74l-11-9M100 74l11-9\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><path d=\"M155 128V38M155 54l-11-9M155 54l11-9M155 72l-11-9M155 72l11-9M155 90l-11-9M155 90l11-9\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"4\"/><g class=\"bob\" fill=\"#F7D34C\" stroke=\"#6B4A2C\" stroke-width=\"3\"><circle cx=\"60\" cy=\"50\" r=\"9\"/><circle cx=\"30\" cy=\"66\" r=\"9\"/><circle cx=\"116\" cy=\"42\" r=\"9\"/><circle cx=\"84\" cy=\"66\" r=\"9\"/><circle cx=\"140\" cy=\"60\" r=\"9\"/><circle cx=\"172\" cy=\"76\" r=\"9\"/></g></g>",
+  "ground-nest": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M4 54H196V154H4Z\" fill=\"#B98350\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M4 54c8-14 14-14 18 0c6-20 12-18 16 0M160 54c6-18 12-18 16 0c4-14 10-12 14 0\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"6\"/><path d=\"M100 54V136M100 82H56M100 104H146M100 134H62\" stroke=\"#4A3422\" stroke-width=\"15\" fill=\"none\"/><ellipse cx=\"48\" cy=\"82\" rx=\"17\" ry=\"13\" fill=\"#6B4A2C\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"85\" r=\"8\" fill=\"#F7D34C\"/><ellipse cx=\"48\" cy=\"77\" rx=\"7\" ry=\"3\" fill=\"#fff\"/><ellipse cx=\"156\" cy=\"104\" rx=\"17\" ry=\"13\" fill=\"#6B4A2C\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"156\" cy=\"107\" r=\"8\" fill=\"#F7D34C\"/><ellipse cx=\"156\" cy=\"99\" rx=\"7\" ry=\"3\" fill=\"#fff\"/><ellipse cx=\"52\" cy=\"134\" rx=\"17\" ry=\"13\" fill=\"#6B4A2C\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"137\" r=\"8\" fill=\"#F7D34C\"/><ellipse cx=\"52\" cy=\"129\" rx=\"7\" ry=\"3\" fill=\"#fff\"/><path d=\"M80 54c6-12 34-12 40 0\" fill=\"#D7A671\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"53\" rx=\"9\" ry=\"5\" fill=\"#4A3422\"/><g class=\"bob\"><g transform=\"translate(110 26) rotate(0) scale(0.4 0.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "sting": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><text x=\"50\" y=\"22\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Honeybee</text><text x=\"152\" y=\"22\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Other bees</text><path d=\"M34 34H66V92L78 82L68 106L80 98L62 126L50 152L38 126L20 98L32 106L22 82L34 92Z\" fill=\"#C97B2E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M136 34H168V92L152 152L136 92Z\" fill=\"#C97B2E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M50 44V126M152 44V126\" stroke=\"#4A3422\" stroke-width=\"4\"/></g>",
+  "castes": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 50) rotate(0) scale(1.1)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"41.0\" rx=\"14\" ry=\"35.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-12 30H12\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-12 48H12\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(36 70) rotate(0) scale(0.8)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"26.0\" rx=\"13\" ry=\"20.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-11 20H11\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-11 30H11\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(164 68)\"><g transform=\"translate(0 0) rotate(0) scale(1.0)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"28.0\" rx=\"19\" ry=\"22.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-16 22H16\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-16 32H16\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><circle cx=\"-7\" cy=\"-19\" r=\"7\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"7\" cy=\"-19\" r=\"7\" fill=\"#7A2E1B\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M86 8L90-2L100 6L110-2L114 8Z\" transform=\"translate(0 6) scale(1 .8)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "hive": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M34 156V20C34 8 166 8 166 20V156Z\" fill=\"#8B5E3C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 146V48C58 30 142 30 142 48V146Z\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 40V96C64 108 80 108 80 96V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><path d=\"M84 40V116C84 128 100 128 100 116V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><path d=\"M104 40V120C104 132 120 132 120 120V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><path d=\"M122 40V94C122 106 138 106 138 94V40Z\" fill=\"#F2B430\" stroke=\"#F6EBDD\" stroke-width=\"2.5\"/><g><g transform=\"translate(100 136) rotate(0) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(18 60) rotate(-10) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(182 96) rotate(190) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g></g>",
+  "comb": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g stroke=\"currentColor\" stroke-width=\"4\"><polygon points=\"37.8,40.0 17.0,52.0 -3.8,40.0 -3.8,16.0 17.0,4.0 37.8,16.0\" fill=\"#E08A1E\"/><polygon points=\"79.4,40.0 58.6,52.0 37.8,40.0 37.8,16.0 58.6,4.0 79.4,16.0\" fill=\"#F2B430\"/><polygon points=\"120.9,40.0 100.1,52.0 79.4,40.0 79.4,16.0 100.1,4.0 120.9,16.0\" fill=\"#F2B430\"/><polygon points=\"162.5,40.0 141.7,52.0 120.9,40.0 120.9,16.0 141.7,4.0 162.5,16.0\" fill=\"#F2B430\"/><polygon points=\"204.1,40.0 183.3,52.0 162.5,40.0 162.5,16.0 183.3,4.0 204.1,16.0\" fill=\"#E08A1E\"/><polygon points=\"58.6,76.0 37.8,88.0 17.0,76.0 17.0,52.0 37.8,40.0 58.6,52.0\" fill=\"#F2B430\"/><polygon points=\"100.1,76.0 79.4,88.0 58.6,76.0 58.6,52.0 79.4,40.0 100.1,52.0\" fill=\"#E08A1E\"/><polygon points=\"141.7,76.0 120.9,88.0 100.1,76.0 100.1,52.0 120.9,40.0 141.7,52.0\" fill=\"#F2B430\"/><polygon points=\"183.3,76.0 162.5,88.0 141.7,76.0 141.7,52.0 162.5,40.0 183.3,52.0\" fill=\"#F2B430\"/><polygon points=\"37.8,112.0 17.0,124.0 -3.8,112.0 -3.8,88.0 17.0,76.0 37.8,88.0\" fill=\"#F2B430\"/><polygon points=\"79.4,112.0 58.6,124.0 37.8,112.0 37.8,88.0 58.6,76.0 79.4,88.0\" fill=\"#F2B430\"/><polygon points=\"120.9,112.0 100.1,124.0 79.4,112.0 79.4,88.0 100.1,76.0 120.9,88.0\" fill=\"#E08A1E\"/><polygon points=\"162.5,112.0 141.7,124.0 120.9,112.0 120.9,88.0 141.7,76.0 162.5,88.0\" fill=\"#F2B430\"/><polygon points=\"204.1,112.0 183.3,124.0 162.5,112.0 162.5,88.0 183.3,76.0 204.1,88.0\" fill=\"#F2B430\"/><polygon points=\"58.6,148.0 37.8,160.0 17.0,148.0 17.0,124.0 37.8,112.0 58.6,124.0\" fill=\"#F2B430\"/><polygon points=\"100.1,148.0 79.4,160.0 58.6,148.0 58.6,124.0 79.4,112.0 100.1,124.0\" fill=\"#F2B430\"/><polygon points=\"141.7,148.0 120.9,160.0 100.1,148.0 100.1,124.0 120.9,112.0 141.7,124.0\" fill=\"#F2B430\"/><polygon points=\"183.3,148.0 162.5,160.0 141.7,148.0 141.7,124.0 162.5,112.0 183.3,124.0\" fill=\"#E08A1E\"/></g><g class=\"bob\"><g transform=\"translate(112 78) rotate(-10) scale(0.6 0.6)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "shapes": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"22\" cy=\"40\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"40\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"37\" cy=\"66\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"22\" cy=\"92\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"92\" r=\"15\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"27\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"53\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"79\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"27\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"53\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"79\" width=\"26\" height=\"26\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"160.6,47.2 148.0,54.5 135.4,47.2 135.4,32.8 148.0,25.5 160.6,32.7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"185.7,47.2 173.1,54.5 160.6,47.2 160.6,32.8 173.1,25.5 185.7,32.7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"173.1,69.0 160.6,76.2 148.0,69.0 148.0,54.5 160.6,47.2 173.1,54.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"198.2,69.0 185.7,76.2 173.1,69.0 173.1,54.5 185.7,47.2 198.2,54.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"160.6,90.8 148.0,98.0 135.4,90.8 135.4,76.2 148.0,69.0 160.6,76.2\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"185.7,90.8 173.1,98.0 160.6,90.8 160.6,76.2 173.1,69.0 185.7,76.2\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"37\" y=\"138\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">Gaps</text><text x=\"136\" y=\"138\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">No gaps</text></g>",
+  "larva": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"162.4,116.0 100.0,152.0 37.6,116.0 37.6,44.0 100.0,8.0 162.4,44.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"146.8,107.0 100.0,134.0 53.2,107.0 53.2,53.0 100.0,26.0 146.8,53.0\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M124 62C100 38 64 56 70 86C76 114 116 118 126 96\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"32\"/><path d=\"M124 62C100 38 64 56 70 86C76 114 116 118 126 96\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"24\"/><path d=\"M102 40v16M74 56l13 9M60 86l18-3M78 114l9-14M106 112l-2-17\" stroke=\"#CDBFA5\" stroke-width=\"3\"/><circle cx=\"126\" cy=\"60\" r=\"3\" fill=\"#1B2A33\"/></g>",
+  "scent": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(70 96) rotate(0) scale(1 1)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g class=\"pulse\" fill=\"none\" stroke=\"#E77FA6\" stroke-width=\"6\"><path d=\"M136 64c10-10 10-20 0-30M154 74c16-16 16-36 0-54M172 84c22-22 22-54 0-78\"/></g></g>",
+  "jobs": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"65.7,68.0 38.0,84.0 10.3,68.0 10.3,36.0 38.0,20.0 65.7,36.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M50 44C40 34 24 42 27 54C30 66 46 66 50 58\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"13\"/><path d=\"M50 44C40 34 24 42 27 54C30 66 46 66 50 58\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"8\"/><polygon points=\"99.9,50.0 86.0,58.0 72.1,50.0 72.1,34.0 86.0,26.0 99.9,34.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"127.6,50.0 113.7,58.0 99.9,50.0 99.9,34.0 113.7,26.0 127.6,34.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"113.7,74.0 99.9,82.0 86.0,74.0 86.0,58.0 99.9,50.0 113.7,58.0\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(0 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(60 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(120 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(180 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(240 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"168\" cy=\"30\" rx=\"11\" ry=\"16\" transform=\"rotate(300 168 50)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"50\" r=\"10\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 112H176M162 100L178 112L162 124\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"38\" cy=\"112\" r=\"9\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"112\" r=\"9\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"112\" r=\"9\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"38\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">Young</text><text x=\"156\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"16\" fill=\"currentColor\">Old</text></g>",
+  "cluster": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 34) rotate(90) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(62 52) rotate(60) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(138 52) rotate(120) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(46 84) rotate(0) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(154 84) rotate(180) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(66 116) rotate(-50) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(134 116) rotate(230) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(100 128) rotate(-90) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(84 72) rotate(40) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(118 76) rotate(140) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(100 98) rotate(0) scale(1.1)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g fill=\"none\" stroke=\"#5FA9C9\" stroke-width=\"4\"><path d=\"M18 14v20M8 24h20M11 17l14 14M25 17L11 31M182 14v20M172 24h20M175 17l14 14M189 17l-14 14M18 126v20M8 136h20M11 129l14 14M25 129l-14 14M182 126v20M172 136h20M175 129l14 14M189 129l-14 14\"/></g></g>",
+  "dance": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M92 146C-14 150-10 20 92 18M108 146C214 150 210 20 108 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M3 82l12 14 10-15M175 81l10 15 12-14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 148q-16-8 0-16t0-16t0-16t0-16t0-16t0-16t0-16t0-14\" fill=\"none\" stroke=\"#E0452C\" stroke-width=\"7\"/><g class=\"wig\"><g transform=\"translate(100 72) rotate(0) scale(0.9)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"27.0\" rx=\"15\" ry=\"21.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 21H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-13 31H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "angle": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 150H188\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"26\" r=\"17\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 2v-1M78 26h-7M130 26h7M86 44l-5 5M122 44l5 5\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 146V52\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"7 8\"/><path d=\"M104 146L34 88\" stroke=\"#E0452C\" stroke-width=\"6\"/><path d=\"M104 104A42 42 0 0 0 72 119\" fill=\"none\" stroke=\"#E0452C\" stroke-width=\"5\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(0 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(60 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(120 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(180 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(240 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"28\" cy=\"64\" rx=\"7\" ry=\"10\" transform=\"rotate(300 28 78)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"28\" cy=\"78\" r=\"6\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M86 150V130C86 112 122 112 122 130V150Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M88 132H120\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"143\" r=\"4\" fill=\"#4A3422\"/></g>",
+  "wall-angle": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g stroke=\"#C98F4A\" stroke-width=\"3\" fill=\"#F2C75C\"><polygon points=\"34.3,30.0 17.0,40.0 -0.3,30.0 -0.3,10.0 17.0,0.0 34.3,10.0\"/><polygon points=\"68.9,30.0 51.6,40.0 34.3,30.0 34.3,10.0 51.6,0.0 68.9,10.0\"/><polygon points=\"103.5,30.0 86.2,40.0 68.9,30.0 68.9,10.0 86.2,0.0 103.5,10.0\"/><polygon points=\"138.1,30.0 120.8,40.0 103.5,30.0 103.5,10.0 120.8,0.0 138.1,10.0\"/><polygon points=\"172.7,30.0 155.4,40.0 138.1,30.0 138.1,10.0 155.4,0.0 172.7,10.0\"/><polygon points=\"207.3,30.0 190.0,40.0 172.7,30.0 172.7,10.0 190.0,0.0 207.3,10.0\"/><polygon points=\"51.6,60.0 34.3,70.0 17.0,60.0 17.0,40.0 34.3,30.0 51.6,40.0\"/><polygon points=\"86.2,60.0 68.9,70.0 51.6,60.0 51.6,40.0 68.9,30.0 86.2,40.0\"/><polygon points=\"120.8,60.0 103.5,70.0 86.2,60.0 86.2,40.0 103.5,30.0 120.8,40.0\"/><polygon points=\"155.4,60.0 138.1,70.0 120.8,60.0 120.8,40.0 138.1,30.0 155.4,40.0\"/><polygon points=\"190.0,60.0 172.7,70.0 155.4,60.0 155.4,40.0 172.7,30.0 190.0,40.0\"/><polygon points=\"34.3,90.0 17.0,100.0 -0.3,90.0 -0.3,70.0 17.0,60.0 34.3,70.0\"/><polygon points=\"68.9,90.0 51.6,100.0 34.3,90.0 34.3,70.0 51.6,60.0 68.9,70.0\"/><polygon points=\"103.5,90.0 86.2,100.0 68.9,90.0 68.9,70.0 86.2,60.0 103.5,70.0\"/><polygon points=\"138.1,90.0 120.8,100.0 103.5,90.0 103.5,70.0 120.8,60.0 138.1,70.0\"/><polygon points=\"172.7,90.0 155.4,100.0 138.1,90.0 138.1,70.0 155.4,60.0 172.7,70.0\"/><polygon points=\"207.3,90.0 190.0,100.0 172.7,90.0 172.7,70.0 190.0,60.0 207.3,70.0\"/><polygon points=\"51.6,120.0 34.3,130.0 17.0,120.0 17.0,100.0 34.3,90.0 51.6,100.0\"/><polygon points=\"86.2,120.0 68.9,130.0 51.6,120.0 51.6,100.0 68.9,90.0 86.2,100.0\"/><polygon points=\"120.8,120.0 103.5,130.0 86.2,120.0 86.2,100.0 103.5,90.0 120.8,100.0\"/><polygon points=\"155.4,120.0 138.1,130.0 120.8,120.0 120.8,100.0 138.1,90.0 155.4,100.0\"/><polygon points=\"190.0,120.0 172.7,130.0 155.4,120.0 155.4,100.0 172.7,90.0 190.0,100.0\"/><polygon points=\"34.3,150.0 17.0,160.0 -0.3,150.0 -0.3,130.0 17.0,120.0 34.3,130.0\"/><polygon points=\"68.9,150.0 51.6,160.0 34.3,150.0 34.3,130.0 51.6,120.0 68.9,130.0\"/><polygon points=\"103.5,150.0 86.2,160.0 68.9,150.0 68.9,130.0 86.2,120.0 103.5,130.0\"/><polygon points=\"138.1,150.0 120.8,160.0 103.5,150.0 103.5,130.0 120.8,120.0 138.1,130.0\"/><polygon points=\"172.7,150.0 155.4,160.0 138.1,150.0 138.1,130.0 155.4,120.0 172.7,130.0\"/><polygon points=\"207.3,150.0 190.0,160.0 172.7,150.0 172.7,130.0 190.0,120.0 207.3,130.0\"/></g><path d=\"M108 140V20M100 30L108 18L116 30\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M108 140L46 88\" stroke=\"#E0452C\" stroke-width=\"7\"/><path d=\"M108 98A42 42 0 0 0 76 113\" fill=\"none\" stroke=\"#E0452C\" stroke-width=\"5\"/><g transform=\"translate(74 111) rotate(-50) scale(0.7)\"><path d=\"M-10-8L-28-20M-11 0L-32 2M-9 8L-26 22M10-8L28-20M11 0L32 2M9 8L26 22\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"27.0\" rx=\"15\" ry=\"21.0\" fill=\"#F2B430\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M-13 21H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><path d=\"M-13 31H13\" stroke=\"#4A3422\" stroke-width=\"6\"/><ellipse cx=\"-19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(28 -19 27)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"19\" cy=\"27\" rx=\"6\" ry=\"18\" transform=\"rotate(-28 19 27)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"-26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(66 -26 10)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"26\" cy=\"10\" rx=\"8\" ry=\"25\" transform=\"rotate(-66 26 10)\" fill=\"#DCEBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"0\" r=\"13\" fill=\"#E08A1E\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-18\" r=\"9\" fill=\"#4A3422\" stroke=\"#1B2A33\" stroke-width=\"4\"/><ellipse cx=\"-6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><ellipse cx=\"6\" cy=\"-18\" rx=\"3\" ry=\"5\" fill=\"#C98F4A\"/><path d=\"M-4-26L-10-36M4-26L10-36\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g></g>",
+  "swarm": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 34C50 20 120 36 200 18\" fill=\"none\" stroke=\"#6B4A2C\" stroke-width=\"16\"/><path d=\"M58 34C54 90 78 142 102 146C130 140 148 88 142 30Z\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(78 52) rotate(60) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(104 48) rotate(100) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(126 54) rotate(40) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(74 80) rotate(-60) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(102 76) rotate(90) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(128 82) rotate(-120) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(86 106) rotate(70) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(114 108) rotate(-90) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g transform=\"translate(100 130) rotate(100) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g><g class=\"bob\"><g transform=\"translate(26 90) rotate(0) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(174 74) rotate(200) scale(0.9)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g><g class=\"bob\"><g transform=\"translate(168 124) rotate(10) scale(0.8)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g></g>",
+  "stomach": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 84C16 42 70 38 100 54V116C70 130 18 126 12 84Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"122\" cy=\"84\" rx=\"32\" ry=\"34\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"168\" cy=\"84\" r=\"22\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"174\" cy=\"78\" rx=\"6\" ry=\"9\" fill=\"#F6EBDD\"/><path d=\"M176 64C180 48 188 44 194 46M184 98L194 118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M164 92H92\" stroke=\"#FFFBF2\" stroke-width=\"5\"/><circle cx=\"74\" cy=\"86\" r=\"23\" fill=\"#FCE9A8\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle class=\"pulse\" cx=\"74\" cy=\"90\" r=\"13\" fill=\"#F0A02C\"/><path d=\"M40 88C32 76 24 96 34 100\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"7\"/><path d=\"M52 88H42\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g>",
+  "water": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g><path d=\"M20 40H84V136C84 148 20 148 20 136Z\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 110H84V136C84 148 20 148 20 136Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M116 40H180V136C180 148 116 148 116 136Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M116 40H180V58H116Z\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"52\" y=\"28\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Nectar</text><text x=\"148\" y=\"28\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"18\" fill=\"currentColor\">Honey</text></g></g>",
+  "fan": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"42.2,56.5 24.0,67.0 5.8,56.5 5.8,35.5 24.0,25.0 42.2,35.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"78.6,56.5 60.4,67.0 42.2,56.5 42.2,35.5 60.4,25.0 78.6,35.5\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"60.4,88.0 42.2,98.5 24.0,88.0 24.0,67.0 42.2,56.5 60.4,67.0\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"96.7,88.0 78.6,98.5 60.4,88.0 60.4,67.0 78.6,56.5 96.7,67.0\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"42.2,119.5 24.0,130.0 5.8,119.5 5.8,98.5 24.0,88.0 42.2,98.5\" fill=\"#FCE9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"78.6,119.5 60.4,130.0 42.2,119.5 42.2,98.5 60.4,88.0 78.6,98.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"shake\"><g transform=\"translate(128 92) rotate(0) scale(0.8 0.8)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"#5FA9C9\" stroke-width=\"5\"><path d=\"M70 28c8-8 12 6 20-2M104 18c8-8 12 6 20-2M150 24c8-8 12 6 20-2\"/></g></g>",
+  "capped": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"70.6,54.5 42.0,71.0 13.4,54.5 13.4,21.5 42.0,5.0 70.6,21.5\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"127.7,54.5 99.2,71.0 70.6,54.5 70.6,21.5 99.2,5.0 127.7,21.5\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"184.9,54.5 156.3,71.0 127.7,54.5 127.7,21.5 156.3,5.0 184.9,21.5\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"99.2,104.0 70.6,120.5 42.0,104.0 42.0,71.0 70.6,54.5 99.2,71.0\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"156.3,104.0 127.7,120.5 99.2,104.0 99.2,71.0 127.7,54.5 156.3,71.0\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"70.6,153.5 42.0,170.0 13.4,153.5 13.4,120.5 42.0,104.0 70.6,120.5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"127.7,153.5 99.2,170.0 70.6,153.5 70.6,120.5 99.2,104.0 127.7,120.5\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><polygon points=\"184.9,153.5 156.3,170.0 127.7,153.5 127.7,120.5 156.3,104.0 184.9,120.5\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><g stroke=\"#C98F4A\" stroke-width=\"3\"><path d=\"M34 36h14M92 36h14M148 36h14M62 86h14\"/></g></g>",
+  "jar": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"52\" y=\"12\" width=\"96\" height=\"24\" rx=\"6\" fill=\"#C94F24\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 36H142C158 46 158 60 158 70V132C158 152 42 152 42 132V70C42 60 42 46 58 36Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M56 62V122\" stroke=\"#FCE9A8\" stroke-width=\"7\"/><path d=\"M70 74H130V120H70Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><polygon points=\"113.0,104.5 100.0,112.0 87.0,104.5 87.0,89.5 100.0,82.0 113.0,89.5\" fill=\"#E08A1E\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g>",
+  "pollinate": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M50 118V156\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><path d=\"M4 46C10 92 28 120 50 120C72 120 90 92 96 46C80 50 74 62 70 74C62 60 38 60 30 74C26 62 20 50 4 46Z\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 118V156\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><path d=\"M108 46C114 92 132 120 154 120C176 120 194 92 200 46C184 50 178 62 174 74C166 60 142 60 134 74C130 62 124 50 108 46Z\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 78V44M64 78V44\" stroke=\"#F7D34C\" stroke-width=\"5\"/><ellipse cx=\"36\" cy=\"40\" rx=\"5\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"64\" cy=\"40\" rx=\"5\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 88V38\" stroke=\"#6FA35A\" stroke-width=\"7\"/><circle cx=\"154\" cy=\"34\" r=\"7\" fill=\"#6FA35A\" stroke=\"currentColor\" stroke-width=\"4\"/><g fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"147\" cy=\"27\" r=\"4\"/><circle cx=\"160\" cy=\"26\" r=\"4\"/></g><g class=\"bob\"><g transform=\"translate(102 34) rotate(-6) scale(0.5 0.5)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g fill=\"#F7D34C\"><circle cx=\"98\" cy=\"50\" r=\"4\"/><circle cx=\"88\" cy=\"50\" r=\"4\"/><circle cx=\"108\" cy=\"50\" r=\"4\"/></g></g>",
+  "ultraviolet": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(0 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(45 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(90 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(135 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(180 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(225 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(270 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(315 50 72)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"72\" r=\"14\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 14V134\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"6 7\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(0 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(45 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(90 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(135 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(180 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(225 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(270 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"42\" rx=\"16\" ry=\"23\" transform=\"rotate(315 150 72)\" fill=\"#B9A5E6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"72\" r=\"14\" fill=\"#2B1B4D\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(0 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(45 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(90 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(135 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(180 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(225 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(270 150 72)\" fill=\"#4B2E83\"/><ellipse cx=\"150\" cy=\"51\" rx=\"8\" ry=\"11\" transform=\"rotate(315 150 72)\" fill=\"#4B2E83\"/><circle cx=\"150\" cy=\"72\" r=\"13\" fill=\"#2B1B4D\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"50\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">Our eyes</text><text x=\"150\" y=\"146\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"17\" fill=\"currentColor\">With UV</text></g>",
+  "electric": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M62 96V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(0 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(60 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(120 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(180 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(240 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"62\" cy=\"69\" rx=\"14\" ry=\"21\" transform=\"rotate(300 62 96)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"96\" r=\"13\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"22\" cy=\"54\" r=\"11\" fill=\"#2F6DA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M17 54h10\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"108\" cy=\"122\" r=\"11\" fill=\"#2F6DA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M103 122h10\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"20\" cy=\"128\" r=\"11\" fill=\"#2F6DA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M15 128h10\" stroke=\"#fff\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(142 48) rotate(-8) scale(-0.8 0.8)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><circle cx=\"178\" cy=\"86\" r=\"11\" fill=\"#E0452C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M173 86h10M178 81v10\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"140\" cy=\"92\" r=\"11\" fill=\"#E0452C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M135 92h10M140 87v10\" stroke=\"#fff\" stroke-width=\"4\"/><path class=\"flick\" d=\"M104 58l-10 10 10 2-10 12\" fill=\"none\" stroke=\"#F7D34C\" stroke-width=\"5\"/></g>",
+  "tomato": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M20 12C60 10 90 22 104 44\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><g><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(0 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(72 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(144 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(216 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 46C86 20 92 4 104 0C116 4 122 20 104 46Z\" transform=\"rotate(288 104 46)\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M92 48H116L110 98C108 104 100 104 98 98Z\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"shake\"><g transform=\"translate(80 122) rotate(-14) scale(0.8 0.8)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g class=\"rise\" fill=\"#FBE3A0\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"122\" cy=\"106\" r=\"4\"/><circle cx=\"132\" cy=\"120\" r=\"4\"/><circle cx=\"120\" cy=\"124\" r=\"4\"/><circle cx=\"140\" cy=\"104\" r=\"4\"/></g><path d=\"M150 78q8 8 0 16M164 70q14 16 0 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "wheat": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M100 156V40\" stroke=\"#C98F4A\" stroke-width=\"7\"/><ellipse cx=\"85\" cy=\"52\" rx=\"9\" ry=\"17\" transform=\"rotate(-32 85 52)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"115\" cy=\"52\" rx=\"9\" ry=\"17\" transform=\"rotate(32 115 52)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"85\" cy=\"76\" rx=\"9\" ry=\"17\" transform=\"rotate(-32 85 76)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"115\" cy=\"76\" rx=\"9\" ry=\"17\" transform=\"rotate(32 115 76)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"85\" cy=\"100\" rx=\"9\" ry=\"17\" transform=\"rotate(-32 85 100)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"115\" cy=\"100\" rx=\"9\" ry=\"17\" transform=\"rotate(32 115 100)\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"30\" rx=\"9\" ry=\"18\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M12 44H52c14 0 14-18 2-18M8 72H44M12 100H58c14 0 12 18 0 18\" fill=\"none\" stroke=\"#5FA9C9\" stroke-width=\"6\"/><g class=\"bob\" fill=\"#F7D34C\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"146\" cy=\"46\" r=\"4\"/><circle cx=\"164\" cy=\"60\" r=\"4\"/><circle cx=\"152\" cy=\"82\" r=\"4\"/><circle cx=\"178\" cy=\"84\" r=\"4\"/><circle cx=\"168\" cy=\"106\" r=\"4\"/></g></g>",
+  "bumblebee": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(100 88) scale(1.4)\"><ellipse cx=\"-10\" cy=\"-34\" rx=\"13\" ry=\"24\" transform=\"rotate(-24 -10 -34)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"10\" cy=\"-32\" rx=\"10\" ry=\"19\" transform=\"rotate(14 10 -32)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-52 4C-52-30-6-34 4-24V30C-8 40-50 36-52 4Z\" fill=\"#33302E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-28-24C-36-6-36 14-28 32L-14 34C-22 14-22-8-13-28Z\" fill=\"#F2B430\"/><path d=\"M-52 4C-52-8-47-15-40-20C-46-4-46 12-39 28C-47 22-52 14-52 4Z\" fill=\"#FFFBF2\"/><circle cx=\"14\" cy=\"4\" r=\"25\" fill=\"#33302E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M22-19C38-14 40 18 24 27C32 10 32-6 22-19Z\" fill=\"#F2B430\"/><circle cx=\"46\" cy=\"10\" r=\"13\" fill=\"#33302E\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"50\" cy=\"8\" rx=\"4\" ry=\"6\" fill=\"#F6EBDD\"/><path d=\"M50-2C54-13 60-15 64-12M44-3C46-15 52-19 57-18M2 30L-4 42M14 31L14 44M26 26L32 39\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "mite": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0 6)\"><path d=\"M30 60C24 48 22 40 10 40M26 78H6M30 98C24 108 22 116 10 118M170 60C176 48 178 40 190 40M174 78H194M170 98C176 108 178 116 190 118M66 30C60 18 56 14 48 12M134 30C140 18 144 14 152 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"100\" cy=\"80\" rx=\"80\" ry=\"56\" fill=\"#B8442A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M42 58C70 34 130 34 158 58\" fill=\"none\" stroke=\"#E58A6E\" stroke-width=\"7\"/><path d=\"M46 104q8-8 16 0M76 118q8-8 16 0M108 118q8-8 16 0M138 104q8-8 16 0M100 24V8M90 26L84 12M110 26l6-14\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g></g>",
+  "beehive-box": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M26 30H174L182 46H18Z\" fill=\"#8FA3AD\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"32\" y=\"46\" width=\"136\" height=\"42\" fill=\"#FFFBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"32\" y=\"88\" width=\"136\" height=\"46\" fill=\"#F7D9A0\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M22 134H178M44 136V154M156 136V154\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"76\" y=\"120\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#4A3422\"/><rect x=\"84\" y=\"62\" width=\"32\" height=\"8\" rx=\"4\" fill=\"#4A3422\"/><g class=\"bob\"><g transform=\"translate(58 112) rotate(0) scale(0.4 0.4)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><g class=\"bob\"><g transform=\"translate(152 20) rotate(-8) scale(-0.3 0.3)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "meadow": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 118C50 100 140 104 200 120V160H0Z\" fill=\"#7FB069\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 66V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(0 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(72 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(144 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(216 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"36\" cy=\"50\" rx=\"9\" ry=\"12\" transform=\"rotate(288 36 66)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"66\" r=\"8\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M92 86V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(0 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(72 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(144 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(216 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"92\" cy=\"72\" rx=\"8\" ry=\"11\" transform=\"rotate(288 92 86)\" fill=\"#8E7CC3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"92\" cy=\"86\" r=\"7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M164 72V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(0 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(72 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(144 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(216 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"164\" cy=\"56\" rx=\"9\" ry=\"12\" transform=\"rotate(288 164 72)\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"164\" cy=\"72\" r=\"8\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M128 112V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(0 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(72 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(144 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(216 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"128\" cy=\"101\" rx=\"6\" ry=\"8\" transform=\"rotate(288 128 112)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"128\" cy=\"112\" r=\"5\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(112 30) rotate(-8) scale(1.5)\"><path d=\"M-3-6L-12-20L4-14L12-20L5-6\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse rx=\"17\" ry=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M-7-7V7M1-8V8\" stroke=\"#4A3422\" stroke-width=\"4\"/><circle cx=\"14\" r=\"6\" fill=\"#4A3422\"/></g></g></g>",
+  "spray": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M70 56H112V146C112 154 70 154 70 146Z\" transform=\"translate(-34 0)\" fill=\"#5FA9C9\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 56V38H74V56M40 38H28M74 42H94V30H46C40 30 40 38 40 38\" fill=\"#C94F24\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 88H68V120H46Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><g class=\"pulse\" fill=\"#8FC3D6\"><circle cx=\"108\" cy=\"30\" r=\"5\"/><circle cx=\"122\" cy=\"20\" r=\"5\"/><circle cx=\"124\" cy=\"40\" r=\"5\"/><circle cx=\"140\" cy=\"30\" r=\"5\"/><circle cx=\"142\" cy=\"52\" r=\"5\"/><circle cx=\"158\" cy=\"38\" r=\"5\"/></g><path d=\"M156 96V156\" fill=\"none\" stroke=\"#2E8F6A\" stroke-width=\"8\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(0 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(60 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(120 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(180 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(240 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"156\" cy=\"77\" rx=\"10\" ry=\"15\" transform=\"rotate(300 156 96)\" fill=\"#E77FA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"156\" cy=\"96\" r=\"9\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "threats": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(100 82)\"><g transform=\"translate(4 2) rotate(0) scale(0.7 0.7)\"><ellipse cx=\"-6\" cy=\"-30\" rx=\"15\" ry=\"27\" transform=\"rotate(-24 -6 -30)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"16\" cy=\"-28\" rx=\"12\" ry=\"22\" transform=\"rotate(14 16 -28)\" fill=\"#DCEBF2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-58 4C-50-22-14-24 2-16V24C-16 32-48 28-58 4Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-40-12C-46 0-44 14-38 20L-28 24C-34 10-34-4-29-18ZM-18-20C-24-4-24 12-18 27L-7 27C-13 12-13-4-7-19Z\" fill=\"#4A3422\"/><path d=\"M-58 4L-70 6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"14\" cy=\"4\" r=\"21\" fill=\"#E08A1E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"43\" cy=\"6\" r=\"14\" fill=\"#4A3422\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"4\" rx=\"5\" ry=\"7\" fill=\"#F6EBDD\"/><path d=\"M48-7C52-18 58-20 64-18M43-8C44-20 50-26 56-26M6 24L0 38M16 25L16 40M26 21L32 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><circle cx=\"34\" cy=\"34\" r=\"27\" fill=\"#8FA3AD\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 46V30L28 22L36 30V46ZM38 46V26H48V46Z\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"166\" cy=\"34\" r=\"27\" fill=\"#8FC3D6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M160 50V34H174V50ZM163 34V26H171M156 24l-6-3M156 29h-7\" fill=\"#FFFBF2\" stroke=\"#1B2A33\" stroke-width=\"4\"/><circle cx=\"34\" cy=\"128\" r=\"27\" fill=\"#E9A08A\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"34\" cy=\"128\" rx=\"14\" ry=\"10\" fill=\"#B8442A\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M18 122l-5-3M18 134l-5 3M50 122l5-3M50 134l5 3\" stroke=\"#1B2A33\" stroke-width=\"4\"/></g>"
+ }
+}
