@@ -1,0 +1,2653 @@
+{
+ "id": "utm-links",
+ "world": "work",
+ "project": null,
+ "title": "UTM links",
+ "subtitle": "Tag, name, compare and clean campaign links",
+ "promise": "After this path you can build a UTM link by hand, write a naming rule that keeps reports clean, explain why two tools show different numbers, and repair messy tags in a data warehouse. Checked in December 2026.",
+ "rhythm": "One lesson a day: five lessons and a short final, about 25 minutes in all.",
+ "concepts": [
+  {
+   "name": "Query string",
+   "intro": 1,
+   "reused": [
+    3,
+    6
+   ]
+  },
+  {
+   "name": "The five parameters",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    6
+   ]
+  },
+  {
+   "name": "Naming convention",
+   "intro": 2,
+   "reused": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Default channel groups",
+   "intro": 2,
+   "reused": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Auto-tagging and click ids",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Direct traffic",
+   "intro": 3,
+   "reused": [
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Internal links",
+   "intro": 3,
+   "reused": [
+    6
+   ]
+  },
+  {
+   "name": "Attribution models",
+   "intro": 4,
+   "reused": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Attribution windows",
+   "intro": 4,
+   "reused": [
+    6
+   ]
+  },
+  {
+   "name": "Mapping table",
+   "intro": 5,
+   "reused": [
+    6
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "utm-links-1",
+   "n": 1,
+   "title": "What does a UTM link actually do?",
+   "hook": "Five little labels at the end of a link. The page ignores them.",
+   "explain": "A UTM is a label you write on a link yourself. The page looks the same, and analytics files the visit under whatever the label says.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "utm-links-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "title": "What does a UTM link actually do?",
+     "body": "We follow one link from an online candle shop. The shop is made up. When a slide says analytics, it means Google Analytics 4, unless it says otherwise. By the end you can read and write these links yourself.",
+     "fields": {
+      "hook": "Some links carry small labels. Who are the labels for?"
+     },
+     "art": "link",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "utm-links-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "ink",
+     "title": "500 visits, but which came from the email?",
+     "body": "Yesterday the candle shop had 500 visits. That day it sent a newsletter, and a blog wrote about it. Everyone opened the same page. If the links carry no information about where they were placed, the answer can get lost.",
+     "fields": {
+      "image_desc": "An open envelope with a link inside, next to the number 500 and a question mark.",
+      "caption": "Did the newsletter bring anybody?"
+     },
+     "art": "envelope",
+     "role": "hook",
+     "source": "Google Analytics Help, Understand (direct) / (none) traffic",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "utm-links-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Put a label on the link",
+     "body": "The shop can write a short note on each link before sending it out. Such notes are called UTM labels. When someone clicks, analytics reads the note and knows which link brought the visit.",
+     "fields": {
+      "familiar": "A label on a parcel",
+      "concept": "UTM labels on a link",
+      "pairs": [
+       {
+        "familiar": "The parcel",
+        "real": "The visit"
+       },
+       {
+        "familiar": "The label you write",
+        "real": "The UTM labels"
+       },
+       {
+        "familiar": "Sorting by label",
+        "real": "Analytics filing the visit"
+       }
+      ],
+      "where_it_breaks": "A parcel needs its label to arrive. A link works without UTM labels."
+     },
+     "art": "parcel",
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Two links that open the same page",
+     "body": "Both links lead to the spring sale. The second one also says three things: this link was in the newsletter, it was sent by email, and it belongs to the spring sale.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Link without labels",
+        "value": "example.com/spring"
+       },
+       {
+        "label": "Link with UTM labels",
+        "value": "example.com/spring?utm_source=newsletter&utm_medium=email&utm_campaign=spring-sale"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what does the visitor get?",
+     "body": "",
+     "fields": {
+      "question": "The shop adds UTM labels to its link. What does the visitor normally see?",
+      "options": [
+       "A special page for newsletter readers",
+       "The same page as without the labels",
+       "A message that the visit is tracked"
+      ],
+      "correct": 1,
+      "explanation": "The same page. The labels are meant for analytics, which uses them to record which link brought the visit."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "ink",
+     "title": "Three characters hold the labels together",
+     "body": "The part after the question mark is called the query string. UTM labels go there. If the address already has a question mark, as in example.com/candles?color=red, add your labels with & instead.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "?",
+        "text": "The page address ends, the labels start"
+       },
+       {
+        "label": "=",
+        "text": "Connects a label name with its value"
+       },
+       {
+        "label": "&",
+        "text": "Separates one label from the next"
+       }
+      ]
+     },
+     "art": "link",
+     "source": "Google Analytics Help, URL builders · IETF, RFC 3986: URI syntax",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "The three labels you always use",
+     "body": "Google advises using these three every time you add labels to a link. These are the values from the candle shop's newsletter. A campaign is one marketing effort with one goal, such as a sale.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "utm_source: where the link was placed",
+        "value": "newsletter"
+       },
+       {
+        "label": "utm_medium: what kind of link it is",
+        "value": "email"
+       },
+       {
+        "label": "utm_campaign: which campaign it belongs to",
+        "value": "spring-sale"
+       }
+      ]
+     },
+     "art": "tag",
+     "source": "Google Analytics Help, URL builders · Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Choose the correct ending",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The candle shop also announces the spring sale in a Facebook post. Which ending belongs on that link? The campaign label is left out here, to keep it short.",
+      "options": [
+       "&utm_source=facebook?utm_medium=social",
+       "?utm_source=social&utm_medium=facebook",
+       "?utm_source=facebook&utm_medium=social"
+      ],
+      "correct": 2,
+      "reveal": "The labels start after one question mark and are separated by &. Facebook is the place, so it is the source. Social is the kind of link, so it is the medium. The others mix up the characters or the values."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders · Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Two more labels, for finer detail",
+     "body": "Together with the first three, these make the five classic UTM labels. Use them when you need the detail. Google's own list is longer: utm_id, for example, holds a campaign's ID.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "utm_content: which version or link was clicked",
+        "value": "top-button or bottom-button, for two buttons in one email"
+       },
+       {
+        "label": "utm_term: which paid keyword",
+        "value": "soy-candles, for an ad shown to people who search for soy candles"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders · Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "ink",
+     "title": "What happens after the click",
+     "body": "Analytics is a small piece of code on the shop's page. It collects the address of each page a visitor opens, labels included. The page itself would react to a label only if somebody programmed it to.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Click",
+        "text": "The browser opens the whole address, with labels"
+       },
+       {
+        "label": "Page",
+        "text": "The spring sale page opens as usual"
+       },
+       {
+        "label": "Analytics",
+        "text": "Its code collects the address with the labels"
+       },
+       {
+        "label": "Report",
+        "text": "The visit counts for newsletter, email, spring-sale"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Avoid sending PII · Google Analytics Help, URL builders · Wikipedia, Query string",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Now the question has an answer",
+     "body": "",
+     "fields": {
+      "question": "120 of 500 visits came through the newsletter link. What percentage is that?",
+      "min": 0,
+      "max": 100,
+      "answer": 24,
+      "unit": "%",
+      "explanation": "120 divided by 500 is 24%. Without labels on the link, the shop could not separate these visits so easily. (The numbers are invented.)"
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "A label is not proof",
+     "body": "You can write the values by hand, and so can anybody else. If a colleague pastes the newsletter link into a Facebook post, visits from Facebook will also be labelled newsletter.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "The label proves where the visitor came from."
+       },
+       {
+        "label": "Fact",
+        "value": "The label shows what somebody wrote in the link. It can be wrong."
+       }
+      ]
+     },
+     "art": "tag",
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A customer shares your link",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A customer opens the newsletter link, copies the full address from the browser and sends it to a friend in a chat. The friend clicks. Which labels does analytics receive?",
+      "options": [
+       "Newsletter and email",
+       "The name of the chat app",
+       "No labels at all"
+      ],
+      "correct": 0,
+      "reveal": "Newsletter and email. The labels are part of the address, so they are copied with it. That is why the newsletter can get visits from people who never received it. The number is useful, but it is not exact."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "desk",
+     "title": "Why are they called UTM?",
+     "body": "UTM stands for Urchin Tracking Module. Urchin was a program for website statistics. Google bought the company that made it, and Google Analytics grew out of it. The labels kept the old name.",
+     "fields": {
+      "value": "2005",
+      "unit": "April",
+      "context": "Google buys Urchin Software Corp."
+     },
+     "art": null,
+     "source": "Wikipedia, UTM parameters · Wikipedia, Urchin (software)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "ink",
+     "title": "Everyone who clicks can read your labels",
+     "body": "The labels are visible in the address bar. Never put a customer's name, email address or phone number in them. Google does not allow such personal data in analytics. Also avoid internal notes, such as utm_campaign=last-chance-weak-sales.",
+     "fields": {
+      "image_desc": "An eye looking at a browser address bar with the UTM labels highlighted.",
+      "caption": "Labels are public, so keep them neutral"
+     },
+     "art": "eye",
+     "source": "Google Analytics Help, Avoid sending PII · Wikipedia, Query string",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "title": "Try it yourself: read five real links",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Find out how other shops label the links in their emails. You only need your own inbox.",
+      "materials": [
+       "Five marketing emails from different shops",
+       "A browser"
+      ],
+      "steps": [
+       "Open one email and click its main button. Do not use the unsubscribe link.",
+       "On the page that opens, look for utm_ after the question mark in the address.",
+       "Write down the source, medium and campaign. If there are no labels, write that down too.",
+       "Repeat with the other four emails and compare: do the shops use the same word for medium?"
+      ],
+      "check_in": "Which label was the hardest to understand?"
+     },
+     "art": "envelope",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "title": "You now understand what a UTM does",
+     "body": "A UTM is a label you write on a link yourself. The page looks the same, and analytics files the visit under whatever the label says.",
+     "fields": {
+      "chain": [
+       "You write labels after the question mark in a link",
+       "Source is the place, medium is the kind of link, campaign is the marketing effort",
+       "The page opens as usual, and analytics collects the address with the labels",
+       "The report shows what the label says, even if the label is wrong"
+      ]
+     },
+     "art": "tag",
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "utm-links-1-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: how to name your UTMs",
+     "body": "Analytics repeats exactly what you write. In the next lesson you will see how one capital letter can split a campaign in two, and how a short naming rule prevents it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "utm-links-2",
+   "n": 2,
+   "title": "How do you name UTMs so reports stay clean?",
+   "hook": "Facebook and facebook are two different sources.",
+   "explain": "Analytics takes your words literally, so one short list of fixed, lowercase values beats clever names.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "utm-links-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "title": "How to name UTMs for clean reports",
+     "body": "The candle shop from lesson 1 now has more people writing links, and its report is getting messy. In this lesson you will see why that happens and write a naming rule that prevents it.",
+     "fields": {
+      "hook": "Facebook and facebook are two different sources."
+     },
+     "art": "twins",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "utm-links-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "ink",
+     "title": "Analytics repeats what you write",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: A label is not proof",
+      "then": "The label shows what somebody wrote in the link. It can be wrong.",
+      "now": "Two people can also write the same thing in two ways. Analytics then shows two different values."
+     },
+     "art": "tag",
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "utm-links-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "One capital letter makes a second source",
+     "body": "Values are case sensitive, which means that capital and small letters count as different. So Facebook and facebook become two sources. Other small differences count too: SpringSale and Spring_Sale are two campaigns.",
+     "fields": {
+      "image_desc": "Two almost identical name tags, one reading Facebook and one reading facebook.",
+      "caption": "Two values, although you meant one"
+     },
+     "art": "twins",
+     "source": "Google Analytics Help, Import campaign data · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "One campaign, split over four rows",
+     "body": "The spring sale posts on Facebook brought 100 visits. Four people wrote the links, each in their own way. The report shows four rows, and none of them gives the total. The numbers are invented.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "facebook, spring-sale",
+        "value": "40 visits"
+       },
+       {
+        "label": "Facebook, spring-sale",
+        "value": "25 visits"
+       },
+       {
+        "label": "facebook, Spring_Sale",
+        "value": "20 visits"
+       },
+       {
+        "label": "facebook, SpringSale",
+        "value": "15 visits"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "How much does the top row hide?",
+     "body": "",
+     "fields": {
+      "question": "40, 25, 20 and 15 visits. What percentage is not in row one?",
+      "min": 0,
+      "max": 100,
+      "answer": 60,
+      "unit": "%",
+      "explanation": "The total is 100 visits and the first row shows 40. The other 60 are in the rows with different spelling."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Source is the place, medium the type",
+     "body": "These two are easy to mix up. Ask two questions. Where was the link placed? That is the source. What type of link is it? That is the medium. One place can have several types.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Link in the newsletter",
+        "value": "source: newsletter, medium: email"
+       },
+       {
+        "label": "Ordinary Facebook post",
+        "value": "source: facebook, medium: social"
+       },
+       {
+        "label": "Paid Facebook ad",
+        "value": "source: facebook, medium: paid-social"
+       }
+      ]
+     },
+     "art": "tag",
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: source or medium?",
+     "body": "",
+     "fields": {
+      "question": "A newsletter link says utm_source=email. What would you improve?",
+      "options": [
+       "Put a question mark before the word email",
+       "Name the place, for example newsletter",
+       "Remove the source, because medium is enough"
+      ],
+      "correct": 1,
+      "explanation": "Email is a type of link, so it belongs in medium. The source should name the place: newsletter.",
+      "recall_of": "utm-links-1-07"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Analytics sorts visits into channels",
+     "body": "Analytics has a ready-made set of groups, such as Email and Paid Social. They are called default channel groups. Fixed rules read your labels, mainly source and medium, and choose the group. You cannot change these rules.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Label",
+        "text": "The link says utm_medium=email"
+       },
+       {
+        "label": "Rule",
+        "text": "A medium of email means the Email channel"
+       },
+       {
+        "label": "Channel",
+        "text": "The visit is counted under Email"
+       }
+      ]
+     },
+     "art": "drawers",
+     "source": "Google Analytics Help, Default channel group",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Which channel does each link get?",
+     "body": "Paid Social needs a social site as the source and a medium such as cpc, ppc or a word starting with paid. If no rule recognises your labels, the visit goes to Unassigned.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "newsletter + email",
+        "value": "Email"
+       },
+       {
+        "label": "facebook + social",
+        "value": "Organic Social"
+       },
+       {
+        "label": "facebook + paid-social",
+        "value": "Paid Social"
+       },
+       {
+        "label": "newsletter + mailing",
+        "value": "Unassigned"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Default channel group",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Two newsletters, two spellings",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "The candle shop sent two newsletters. The first link says utm_medium=email, the second says utm_medium=Email. What will the reports show?",
+      "options": [
+       "One channel and one medium",
+       "The second newsletter in Unassigned",
+       "One channel, Email, but two different mediums"
+      ],
+      "correct": 2,
+      "reveal": "One channel, two mediums. Channel rules ignore capital letters, so both visits count as Email. The medium report shows values as written, so email and Email are separate rows. A clean channel report can hide messy labels."
+     },
+     "art": null,
+     "source": "Google Analytics Help, Default channel group · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "ink",
+     "title": "What happens when a label is missing",
+     "body": "Somebody tags a link with a source and a medium but forgets the campaign. Analytics has no campaign name to show, so it shows (not set). If you add one label, add all the ones you need.",
+     "fields": {
+      "value": "(not set)",
+      "unit": "in the report",
+      "context": "The placeholder for information that analytics never received"
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders · Google Analytics Help, What (not set) means",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "desk",
+     "title": "Four rules for clean names",
+     "body": "A naming convention is a short set of rules that everyone follows. The candle shop needs only four. A link cannot contain a plain space. It has to be replaced with a code, such as +, so avoid it.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Lowercase",
+        "text": "Write facebook, not Facebook"
+       },
+       {
+        "label": "No spaces",
+        "text": "Write spring-sale, not spring sale"
+       },
+       {
+        "label": "One separator",
+        "text": "Choose hyphens or underscores, never both"
+       },
+       {
+        "label": "Fixed list",
+        "text": "Take source and medium from a list"
+       }
+      ]
+     },
+     "art": "sheet",
+     "source": "Google Analytics Help, How traffic source dimensions are updated · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "What to fix and what to leave open",
+     "body": "Sources and mediums repeat, so give them a fixed list. Campaigns are new each time, so agree on a pattern instead. This is the candle shop's version. Yours can differ, as long as everyone uses the same one.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Source: only from the list",
+        "value": "newsletter, facebook, instagram"
+       },
+       {
+        "label": "Medium: only from the list",
+        "value": "email, social, paid-social"
+       },
+       {
+        "label": "Campaign: a pattern, name and year",
+        "value": "spring-sale-2027, christmas-2027"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Check a link before it goes out",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "The rules: lowercase, hyphens, and a medium from the list: email, social, paid-social. A colleague tags a Facebook ad: source facebook, medium paid-social, campaign Spring_Sale_2027. What needs fixing?",
+      "options": [
+       "The campaign",
+       "The medium",
+       "The source",
+       "Nothing"
+      ],
+      "correct": 0,
+      "reveal": "The campaign should be spring-sale-2027. It has capital letters and underscores, so it would become a separate row next to the correct name. The source and the medium follow the rules."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "ink",
+     "title": "When the ad platform fills in the name",
+     "body": "Some ad platforms can write the labels for you. This is called a dynamic tag, and it prevents typing errors. But it copies the platform's own campaign name. If that name is messy, your report is messy too.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "You write",
+        "text": "utm_campaign={{campaign.name}}"
+       },
+       {
+        "label": "Platform",
+        "text": "Replaces the brackets with its campaign name"
+       },
+       {
+        "label": "Report",
+        "text": "Shows that name exactly as it was written"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Import campaign data · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "title": "Try it yourself: count the variants",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Find out how many ways your own data spells one source. Choose a source you use often, such as Facebook.",
+      "materials": [
+       "Your analytics report, or a warehouse table with sources"
+      ],
+      "steps": [
+       "List all sources from the last 90 days with their visits. In SQL, use GROUP BY on the source column.",
+       "Mark every value that means the same place, for example facebook, Facebook and fb.",
+       "Count the variants and add up their visits.",
+       "Choose one lowercase value and write it down as the first line of your fixed list."
+      ],
+      "check_in": "How many variants did you find?"
+     },
+     "art": "sheet",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "title": "You now understand clean UTM names",
+     "body": "Analytics takes your words literally, so one short list of fixed, lowercase values beats clever names.",
+     "fields": {
+      "chain": [
+       "Every different spelling becomes a separate value in the report",
+       "Source names the place, medium names the type of link",
+       "Channel rules read your labels, and unknown ones go to Unassigned",
+       "Lowercase, no spaces, one separator and a fixed list keep one campaign in one row"
+      ]
+     },
+     "art": "broom",
+     "source": "Google Analytics Help, Default channel group · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "utm-links-2-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: where UTMs belong",
+     "body": "Now you can write a clean label. In the next lesson you will learn which links should have one, and why links inside your own site should not.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "utm-links-3",
+   "n": 3,
+   "title": "Where do UTMs belong, and where do they do harm?",
+   "hook": "The wrong link to tag is one on your own site.",
+   "explain": "Tag every link you place outside your own site, and never one inside it.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "utm-links-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "tag",
+     "title": "Where tags help, and where they harm",
+     "body": "Today: which links should carry UTM tags, which one never should, what Google Ads does by itself, and how to notice a tag that got lost on the way.",
+     "fields": {
+      "hook": "One tagged link on your own site can hide your best ad."
+     },
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "utm-links-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "ink",
+     "art": "banner",
+     "role": "hook",
+     "title": "The banner that took the credit",
+     "body": "Somebody clicks a paid ad for the candle shop. On the homepage they click the spring sale banner, which a colleague has tagged. They buy a candle. Now the report can credit the banner instead of the ad.",
+     "fields": {
+      "image_desc": "The candle shop's homepage in a browser window, with a spring sale banner that has a paper tag hanging from it.",
+      "caption": "A tagged banner on the shop's own homepage"
+     },
+     "source": "Google Analytics Help, Get started with attribution",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "utm-links-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Tag the links that lead to you",
+     "body": "Ask two questions about a link. Did you place it, and does it sit outside your own site? Two times yes means: tag it.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Messages you send",
+        "value": "Links in emails and text messages"
+       },
+       {
+        "label": "Places you post",
+        "value": "Social posts, your profile page, a partner's blog"
+       },
+       {
+        "label": "Ads you pay for",
+        "value": "Paid ads outside Google. Google Ads has its own tag, more on that soon."
+       },
+       {
+        "label": "Things people hold or download",
+        "value": "QR codes on a poster, links inside a PDF"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Manual tagging and auto-tagging · Google Analytics Help, URL builders · Google Analytics Help, Understand (direct) / (none) traffic · Klaviyo Help, Understanding UTM tracking",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "A label should tell the truth",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: a UTM is a label you write",
+      "then": "You write the label yourself, and analytics files the visit under whatever the label says.",
+      "now": "A label on your own homepage button says that the visitor came from your homepage. In truth, something else brought them there."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "utm-links-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: which link stays untagged?",
+     "body": "",
+     "fields": {
+      "question": "Four links lead to the shop's spring page. Which one gets no tags?",
+      "options": [
+       "The link in a text message",
+       "The QR code on a poster",
+       "The link on a partner's blog",
+       "The button on the shop's own homepage"
+      ],
+      "correct": 3,
+      "explanation": "The homepage button is inside the shop's own site. The other three bring people in from outside, so there a tag is useful."
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "desk",
+     "art": "banner",
+     "title": "How a tag inside your site misleads",
+     "body": "Analytics cannot know that the banner is yours. It reads the tags in the address and sees one more campaign click. Follow one customer of the candle shop.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Ad",
+        "text": "The customer clicks a paid ad and arrives"
+       },
+       {
+        "label": "Banner",
+        "text": "They click your tagged homepage banner"
+       },
+       {
+        "label": "New tags",
+        "text": "Analytics reads the banner's tags as a campaign"
+       },
+       {
+        "label": "Order",
+        "text": "The last campaign click is now the banner"
+       }
+      ]
+     },
+     "source": "Google Analytics Help, Get started with attribution · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "title": "What exactly can the wrong tag change?",
+     "body": "Google's own help page shows this case: a customer arrives through an ad, then clicks a tagged link inside the site. The visit stays with the ad. What comes later may not.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Who brought the visit?",
+        "value": "Still the ad. The tags present when the visit starts give the visit its source."
+       },
+       {
+        "label": "Which click gets the order?",
+        "value": "Possibly the banner. With the last click rule, the last campaign click before the order gets all the credit."
+       },
+       {
+        "label": "Who gets the next direct visit?",
+        "value": "The banner. A visit without a known source takes over the last tags."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, About Analytics sessions · Google Analytics Help, Get started with attribution · Google Analytics Help, Scopes of traffic-source dimensions",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "banner",
+     "title": "A colleague wants to tag the banner",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A colleague wants to know if the homepage banner works. They plan to add utm_source=homepage to its link. What do you suggest?",
+      "options": [
+       "Good idea, but write homepage in lowercase",
+       "Leave the link untagged and count banner clicks another way",
+       "Add all five tags, so nothing is missing",
+       "Use utm_source=direct instead"
+      ],
+      "correct": 1,
+      "reveal": "Leave it untagged. By default, Analytics does not treat a move between your own pages as a new source, so the ad keeps its credit. Ask your developer to record banner clicks as a separate event, meaning a logged action."
+     },
+     "source": "Google Analytics Help, Identify unwanted referrals",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "art": "link",
+     "title": "Google Ads adds its own tag",
+     "body": "After an ad click, Google Ads can add a code called gclid to the address: example.com/?gclid=123xyz. This is auto-tagging. In Google Analytics it comes before your UTMs, so your UTMs are the backup.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Both there",
+        "text": "Source and medium come from the gclid"
+       },
+       {
+        "label": "gclid fails",
+        "text": "Analytics can fall back on your UTMs"
+       },
+       {
+        "label": "UTM missing",
+        "text": "The gap shows up as (not set)"
+       }
+      ]
+     },
+     "source": "Google Ads Help, About auto-tagging · Google Analytics Help, Manual tagging and auto-tagging",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: which tag wins?",
+     "body": "",
+     "fields": {
+      "question": "An ad link has a working gclid and utm_source=spring-ads. Which source does Analytics use?",
+      "options": [
+       "The one that comes from the gclid",
+       "spring-ads, because you wrote it yourself",
+       "Both, so the visit is counted twice"
+      ],
+      "correct": 0,
+      "explanation": "When both are there, Analytics takes source and medium from auto-tagging. Your UTMs can be used if the gclid cannot be."
+     },
+     "art": null,
+     "source": "Google Analytics Help, Manual tagging and auto-tagging",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "desk",
+     "title": "What becomes of a link without tags?",
+     "body": "Analytics has to guess from what the browser tells it. Links pasted into private messages often look direct too: dark social. A returning visitor who comes direct keeps the last known source, for 90 days by default.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Link on a blog or news site",
+        "value": "Referral: Analytics shows the name of that site"
+       },
+       {
+        "label": "Link in a PDF, or a typed address",
+        "value": "Direct: (direct) / (none), so no known source"
+       },
+       {
+        "label": "Link in an email or a chat",
+        "value": "Often direct, because the browser may not say where the click happened"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, About Analytics sessions · Google Analytics Help, Identify unwanted referrals · Google Analytics Help, Understand (direct) / (none) traffic · Wikipedia, Dark social media · Wikipedia, HTTP referer",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "ink",
+     "art": "envelope",
+     "title": "Your email tool can add the tags",
+     "body": "In Klaviyo, a tool for emails and text messages, one setting adds UTMs for you. With the option Message type, email links get utm_medium=email and text message links get utm_medium=sms. The campaign tag is optional, so switch it on.",
+     "fields": {
+      "image_desc": "An open envelope with a link inside. A paper tag reading utm_medium=email is tied to the link.",
+      "caption": "The tool ties the tag on for you"
+     },
+     "source": "Google Analytics Help, URL builders · Klaviyo Help, Understanding UTM tracking",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "desk",
+     "art": "detour",
+     "title": "Tags can get lost on the way",
+     "body": "A redirect sends the visitor on from one address to another. Tags can disappear at that moment, and short links can lose them too. The visit may then look direct. So test your own link before launch.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Click",
+        "text": "Open the finished link from the real message"
+       },
+       {
+        "label": "Wait",
+        "text": "Let every redirect finish"
+       },
+       {
+        "label": "Read",
+        "text": "Look for utm_ in the address bar"
+       },
+       {
+        "label": "Fix",
+        "text": "Tags gone? Link straight to the page"
+       }
+      ]
+     },
+     "source": "Google Ads Help, About auto-tagging · Google Analytics Help, Understand (direct) / (none) traffic",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "art": "receipt",
+     "title": "When the payment page looks like a source",
+     "body": "Some shops send customers to another company's page to pay. When customers return, Analytics can list that company as the source. The fix is a setting called List unwanted referrals: add the payment page's domain there.",
+     "fields": {
+      "image_desc": "A shop receipt, with an arrow going from the shop to a payment page and back to the shop.",
+      "caption": "Out to pay, then back to the shop"
+     },
+     "source": "Google Analytics Help, Identify unwanted referrals",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "twins",
+     "role": "recall",
+     "title": "Remember this one?",
+     "body": "",
+     "fields": {
+      "question": "Two partner links say CandleBlog and candleblog. How many sources will the report show?",
+      "options": [
+       "One, because capital letters are ignored",
+       "None, because both become direct",
+       "Two, because capital letters count"
+      ],
+      "correct": 2,
+      "explanation": "Two. The values in a tag are case sensitive, so one partner ends up in two rows. Lowercase everywhere prevents it.",
+      "recall_of": "utm-links-2-09"
+     },
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "link",
+     "title": "Follow one of your links",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "This week, click one live link from your own ads or emails and check whether its tags arrive with you.",
+      "materials": [
+       "One live ad or marketing email",
+       "A web browser"
+      ],
+      "steps": [
+       "Click the link in the real email or ad, not in a draft.",
+       "Wait until the page has fully loaded, then read the whole address.",
+       "Look for utm_source, utm_medium and utm_campaign, or a gclid if it is a Google ad.",
+       "Then click a banner on your own homepage. If you see utm_ in the address now, ask for those tags to be removed."
+      ],
+      "check_in": "Did the tags reach the final page?"
+     },
+     "source": "Google Ads Help, About auto-tagging · Google Analytics Help, Understand (direct) / (none) traffic",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "tag",
+     "title": "You now know where tags belong",
+     "body": "Tag every link you place outside your own site, and never one inside it.",
+     "fields": {
+      "chain": [
+       "A tag says what brought a visitor to your site",
+       "So it belongs on links outside your site: emails, posts, partners, posters",
+       "On your own pages, a tag can move the credit away from the real source",
+       "Google Ads adds a gclid, and your UTMs are the backup",
+       "Tags can get lost on the way, so click your own link before launch"
+      ]
+     },
+     "source": "Google Analytics Help, Get started with attribution · Google Analytics Help, Manual tagging and auto-tagging · Google Analytics Help, URL builders · Google Analytics Help, Understand (direct) / (none) traffic",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "utm-links-3-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: why the numbers do not match",
+     "body": "Your tags are now in the right places. Yet the ad platform still reports more orders than analytics. Next lesson: how both can be right.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "utm-links-4",
+   "n": 4,
+   "title": "Why don't UTM numbers match the ad platform?",
+   "hook": "Three tools, three totals, and none of them has to be broken.",
+   "explain": "Two tools can both be right because they count different things, so compare trends inside one tool.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "utm-links-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "ink",
+     "art": "receipt",
+     "title": "One order, three different reports",
+     "body": "Today: why the ad platform, the email tool and analytics show different numbers of orders, and how to compare them without fooling yourself.",
+     "fields": {
+      "hook": "Three tools report on the same order. Who gets the credit?"
+     },
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "utm-links-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "desk",
+     "role": "hook",
+     "title": "Six days in the life of one order",
+     "body": "A customer of the candle shop needs two nudges before buying. It is one person and one order. Now three tools try to explain why it happened.",
+     "fields": {
+      "events": [
+       {
+        "date": "Day 1",
+        "event": "Clicks a Google ad"
+       },
+       {
+        "date": "Day 5",
+        "event": "Clicks a link in an email"
+       },
+       {
+        "date": "Day 6",
+        "event": "Orders one candle"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Get started with attribution",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "utm-links-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "art": "receipt",
+     "title": "Each tool tells its own story",
+     "body": "Both the ad platform and the email tool claim the whole order. Neither is lying. Each looks only at its own clicks. Here Analytics is set to give credit to the last click.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Google Analytics, last click",
+        "value": "The email gets the order. It was the last click before the purchase."
+       },
+       {
+        "label": "Google Ads",
+        "value": "The ad gets the order. There was an ad click 5 days earlier."
+       },
+       {
+        "label": "Klaviyo, the email tool",
+        "value": "The email gets the order. There was an email click 1 day earlier."
+       }
+      ]
+     },
+     "source": "Google Ads Help, About conversion windows · Google Analytics Help, Get started with attribution · Klaviyo Help, Understanding message attribution",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "desk",
+     "title": "Who made the goal happen?",
+     "body": "Deciding who gets the credit for an order is called attribution. The rule that decides is the attribution model. A football goal after several passes raises the same question.",
+     "fields": {
+      "familiar": "A goal after several passes",
+      "concept": "Credit for an order",
+      "pairs": [
+       {
+        "familiar": "The passes",
+        "real": "Clicks before the order"
+       },
+       {
+        "familiar": "The goal",
+        "real": "The order"
+       },
+       {
+        "familiar": "Rule for counting assists",
+        "real": "The attribution model"
+       }
+      ],
+      "where_it_breaks": "Everyone in the stadium sees every pass. Each marketing tool sees only some clicks."
+     },
+     "art": "ball",
+     "source": "Google Analytics Help, Get started with attribution",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Your turn: add up the claims",
+     "body": "",
+     "fields": {
+      "question": "Ten customers buy exactly like this. How many orders do both platforms claim together?",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "answer": 20,
+      "unit": "orders",
+      "explanation": "20. Google Ads claims 10 and the email tool claims the same 10. The shop still has only 10 orders."
+     },
+     "art": null,
+     "source": "Google Ads Help, About conversion windows · Klaviyo Help, Understanding message attribution",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "ink",
+     "title": "Three ways to share the credit",
+     "body": "Google Analytics offers three models. The first is the default, but reports by session always use the second. Older guides also mention first click, linear, time decay and position-based. Those were removed in November 2023.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Data-driven",
+        "value": "Splits the credit between clicks, based on patterns in your own data"
+       },
+       {
+        "label": "Paid and organic last click",
+        "value": "All credit to the last channel that was clicked"
+       },
+       {
+        "label": "Google paid channels last click",
+        "value": "All credit to the last Google Ads click, if there was one"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Ads Help, Understand your conversion data · Google Analytics Help, About Analytics sessions · Google Analytics Help, Get started with attribution · Google Analytics Help, Select attribution settings",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: who gets this order?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Monday: a customer clicks your email. Wednesday: they click a Google ad. Friday: they type example.com and buy. The model is paid and organic last click. Who gets the credit?",
+      "options": [
+       "The email",
+       "Direct, because it was the last visit",
+       "The Google ad",
+       "Each gets a third"
+      ],
+      "correct": 2,
+      "reveal": "The Google ad. The Friday visit was direct, meaning no known source. Direct gets credit only when every visit before the order was direct. So the credit goes to the last click before it: the ad on Wednesday."
+     },
+     "art": null,
+     "source": "Google Analytics Help, Get started with attribution",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "art": "clocks",
+     "title": "How far back does each tool look?",
+     "body": "Each tool forgets a click after some days. That period is called the attribution window. These are the usual starting values. Your account may have others, so look them up.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Klaviyo",
+        "value": "5 days after an email click, an email open or a text message click"
+       },
+       {
+        "label": "Google Ads",
+        "value": "30 days after an ad click"
+       },
+       {
+        "label": "Google Analytics",
+        "value": "90 days for most important actions, such as an order"
+       }
+      ]
+     },
+     "source": "Google Ads Help, About conversion windows · Google Analytics Help, Select attribution settings · Klaviyo Help, Understanding message attribution",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "clocks",
+     "title": "Quick check: a slow decision",
+     "body": "",
+     "fields": {
+      "question": "Ad click 1 May, order 10 June, default windows. Who can credit the ad?",
+      "options": [
+       "Only Google Ads",
+       "Only Google Analytics",
+       "Both of them",
+       "Neither of them"
+      ],
+      "correct": 1,
+      "explanation": "40 days passed. That is longer than the 30 days in Google Ads, but within the 90 days in Google Analytics."
+     },
+     "source": "Google Ads Help, About conversion windows · Google Analytics Help, Select attribution settings",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "desk",
+     "art": "eye",
+     "title": "Credit without any click",
+     "body": "A UTM works only when somebody clicks the link. Some tools also count people who only looked. Analytics cannot learn about those from a UTM.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Google Ads: ad seen, not clicked",
+        "value": "A later order is a view-through conversion. It has its own column and also counts in All conversions, but not in Conversions."
+       },
+       {
+        "label": "Klaviyo: email opened, not clicked",
+        "value": "A later order can still be credited to the email."
+       }
+      ]
+     },
+     "source": "Google Ads Help, Understand your conversion data · Klaviyo Help, Understanding UTM tracking",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "ink",
+     "title": "A click is not a visit",
+     "body": "Somebody clicks the same ad three times in ten minutes. That is three clicks, but one visit. Analytics calls a visit a session, and starts a new one only when the previous one has ended.",
+     "fields": {
+      "value": "30",
+      "unit": "minutes",
+      "context": "without activity, and Analytics ends the visit by default"
+     },
+     "art": null,
+     "source": "Google Analytics Help, About Analytics sessions",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "art": "shield",
+     "title": "What Safari removes, and what it keeps",
+     "body": "This is about Private Browsing in Safari, when somebody moves from one website to another. Users can also switch the same protection on for normal browsing.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Codes that identify a person or click",
+        "value": "Known ones are removed before the page opens"
+       },
+       {
+        "label": "Campaign tags",
+        "value": "Safari lets them through in the address"
+       },
+       {
+        "label": "Scripts from other companies",
+        "value": "They see the address without any tags. If your analytics counts as such a script, it misses your UTMs there."
+       }
+      ]
+     },
+     "source": "WebKit, Private Browsing 2.0",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "desk",
+     "title": "Some visits lose their source",
+     "body": "",
+     "fields": {
+      "from": "Lesson 3: tags can get lost",
+      "then": "A redirect or a short link can drop the tags, and the visit may then look direct.",
+      "now": "Ad blockers can have the same result. The ad platform counted the click, but analytics shows a direct visit. One more reason for a gap."
+     },
+     "art": null,
+     "source": "Google Analytics Help, Understand (direct) / (none) traffic",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "utm-links-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "banner",
+     "role": "recall",
+     "title": "Remember this one?",
+     "body": "",
+     "fields": {
+      "question": "Analytics suddenly credits many orders to a source called homepage-banner. What probably happened?",
+      "options": [
+       "Somebody tagged a link on the shop's own site",
+       "An attribution window ran out",
+       "Safari removed the campaign tags"
+      ],
+      "correct": 0,
+      "explanation": "A tag on your own banner looks like a new campaign click. It can take the credit from the ad that brought the visitor.",
+      "recall_of": "utm-links-3-04"
+     },
+     "source": "Google Analytics Help, Get started with attribution",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "art": "sheet",
+     "title": "Compare trends, not totals",
+     "body": "In March Google Ads shows 40 orders and Analytics 32. In April they show 50 and 40. The totals differ, but both grew by 25 percent. That growth is the useful answer.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Pick",
+        "text": "Choose one tool for each question"
+       },
+       {
+        "label": "Write down",
+        "text": "Note its model and its window"
+       },
+       {
+        "label": "Compare",
+        "text": "Two finished months, same tool"
+       },
+       {
+        "label": "Never add",
+        "text": "Platform totals can contain the same order"
+       }
+      ]
+     },
+     "source": "Google Ads Help, Understand your conversion data · Google Analytics Help, About Analytics sessions · Klaviyo Help, Understanding UTM tracking",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "ink",
+     "art": "sheet",
+     "title": "One campaign, every tool",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "This week, take one campaign and write down what each tool says about it, and by which rules it counts.",
+      "materials": [
+       "One finished campaign",
+       "Access to your ad platform, email tool and analytics",
+       "A small table"
+      ],
+      "steps": [
+       "Make one row per tool and write down its number of orders for the same dates.",
+       "Next to it, write the attribution model and the window from the tool's settings.",
+       "Note whether it counts people who only saw the ad or opened the email.",
+       "Note which day it uses: the click or the order. The main columns in Google Ads use the day of the click.",
+       "Now explain the biggest gap in one sentence."
+      ],
+      "check_in": "Which rule explains your biggest gap?"
+     },
+     "source": "Google Ads Help, Understand your conversion data · Klaviyo Help, Understanding UTM tracking",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "clocks",
+     "title": "You now understand why the numbers differ",
+     "body": "Two tools can both be right because they count different things, so compare trends inside one tool.",
+     "fields": {
+      "chain": [
+       "One order can follow several clicks",
+       "Each tool gives the credit by its own model",
+       "Each tool looks back a different number of days",
+       "Some tools count views and opens, and some visits lose their tags",
+       "So compare one tool with itself over time, and never add the totals"
+      ]
+     },
+     "source": "Google Analytics Help, Get started with attribution · Google Analytics Help, Select attribution settings",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "utm-links-4-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: clean tags for a whole team",
+     "body": "You can now explain a gap between two tools. Next lesson: how to stop messy tags before launch, and how to repair the old ones in your data warehouse.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "utm-links-5",
+   "n": 5,
+   "title": "How do you keep UTMs clean for a whole team?",
+   "hook": "Nobody remembers a naming rule on a Friday afternoon.",
+   "explain": "Prevent the mess with one builder, repair the rest with one mapping table, and keep the raw values as they came in.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "utm-links-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "broom",
+     "title": "Keeping UTMs clean for a whole team",
+     "body": "Today: one shared link builder that prevents most of the mess, and one small table in the data warehouse that repairs the rest.",
+     "fields": {
+      "hook": "Everyone knew the naming rule. The report still shows four Facebooks."
+     },
+     "source": "Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "utm-links-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "ink",
+     "art": "twins",
+     "role": "hook",
+     "title": "A rule in people's heads is not enough",
+     "body": "In the candle shop's spring sale report, Facebook appears as Facebook, facebook, fb and fb-ads. Four people built the links, and each of them wrote the source a little differently.",
+     "fields": {
+      "value": "4",
+      "unit": "rows in the report",
+      "context": "for visits from one single place"
+     },
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "hook"
+    },
+    {
+     "id": "utm-links-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "desk",
+     "art": "sheet",
+     "title": "One shared sheet builds every link",
+     "body": "The person building a link picks “facebook” from a list and never types it. A spreadsheet can do this if you limit what its cells accept. A link builder tool can do it too.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Page and campaign: typed in",
+        "x": 35,
+        "y": 17
+       },
+       {
+        "text": "Source and medium: picked from dropdowns",
+        "x": 50,
+        "y": 17
+       },
+       {
+        "text": "Finished link: made by the sheet",
+        "x": 65,
+        "y": 17
+       }
+      ]
+     },
+     "source": "Google Analytics Help, URL builders · Wikipedia, Data cleansing · Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "role": "recall",
+     "title": "Lesson 2: place or type of link?",
+     "body": "",
+     "fields": {
+      "question": "Your sheet's dropdown for medium offers four values. Which one does not belong there?",
+      "options": [
+       "email",
+       "cpc",
+       "facebook",
+       "sms"
+      ],
+      "correct": 2,
+      "explanation": "Facebook is a place, so it belongs in the source list. Medium is the type of link, such as email or a paid click.",
+      "recall_of": "utm-links-2-06"
+     },
+     "art": null,
+     "source": "Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "art": "eye",
+     "title": "Test every link before launch",
+     "body": "Test the real thing: send yourself the email, or open the ad preview. A link can look right in the sheet and still lose its tags on the way to the page.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Click",
+        "text": "Open the link the way a customer would"
+       },
+       {
+        "label": "Read",
+        "text": "Check the tags in the address bar"
+       },
+       {
+        "label": "Arrive",
+        "text": "Find your own visit in analytics"
+       }
+      ]
+     },
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "ink",
+     "art": "sheet",
+     "title": "A source that is not on the list",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The candle shop's first podcast ad goes out today. “podcast” is not in the source dropdown, and your colleague needs the link within the hour. What should they do?",
+      "options": [
+       "Type “podcast” into the link by hand, just this once",
+       "Pick “newsletter”, because it is the closest value",
+       "Ask the owner of the list to add it, then pick it"
+      ],
+      "correct": 2,
+      "reveal": "Give the list one owner, and one stand-in for days off. A new value goes into the list first and into links second. Then the next person finds “podcast” in the dropdown and does not invent “Podcasts” or “pod”."
+     },
+     "source": "Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "desk",
+     "art": "warehouse",
+     "title": "Old links keep their old names",
+     "body": "The sheet only helps with links you make from now on. Earlier visits are already stored with whatever people typed. If your analytics data is exported to a data warehouse such as BigQuery, you can repair them there.",
+     "fields": {
+      "image_desc": "A warehouse with stored boxes that carry old labels.",
+      "caption": "Every visit is stored with its label"
+     },
+     "source": "Google Analytics Help, BigQuery Export schema",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "The export keeps source in two places",
+     "body": "The Google Analytics export stores the source in collected_traffic_source and in session_traffic_source_last_click. Both can hold messy spellings, so clean whichever one your report uses. The first also has sources taken from referrals.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "On each event, such as a page view",
+        "value": "manual_source: the source collected with that event"
+       },
+       {
+        "label": "On the whole session, meaning one visit",
+        "value": "manual_campaign.source: the source of the last clicked campaign"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, BigQuery Export schema",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "broom",
+     "title": "How far do LOWER and TRIM get you?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "LOWER makes text lowercase. TRIM removes spaces at both ends. You run LOWER(TRIM(source)) on “Facebook”, “facebook ”, “FB” and “fb”. How many different values are left?",
+      "options": [
+       "Four",
+       "Two",
+       "One"
+      ],
+      "correct": 1,
+      "reveal": "Two: facebook and fb. The functions repair capital letters and stray spaces. They cannot know that fb is a short name for facebook. For that, somebody has to write it down."
+     },
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "ink",
+     "art": "map",
+     "title": "A small table translates the rest",
+     "body": "This is a mapping table. Each row says: when you see this value, read it as that one. The correct spelling gets a row too. Somebody who knows the campaigns has to write it.",
+     "fields": {
+      "labels": [
+       {
+        "text": "facebook → facebook",
+        "x": 8,
+        "y": 18
+       },
+       {
+        "text": "fb → facebook",
+        "x": 8,
+        "y": 40
+       },
+       {
+        "text": "fb-ads → facebook",
+        "x": 8,
+        "y": 63
+       },
+       {
+        "text": "fbook → facebook",
+        "x": 8,
+        "y": 84
+       }
+      ]
+     },
+     "source": "Wikipedia, Data cleansing",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "The whole repair in four lines",
+     "body": "COALESCE writes “unmapped” next to values missing from the table. Write variants in lowercase, and each only once: with two rows for fb, every fb visit would be counted twice.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "SELECT",
+        "text": "COALESCE(m.clean, 'unmapped') AS clean_source, SUM(v.visits)"
+       },
+       {
+        "label": "FROM",
+        "text": "visits v LEFT JOIN source_map m"
+       },
+       {
+        "label": "ON",
+        "text": "m.variant = LOWER(TRIM(v.source))"
+       },
+       {
+        "label": "GROUP BY",
+        "text": "clean_source"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Data cleansing",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "desk",
+     "title": "Never overwrite the raw values",
+     "body": "Say somebody mapped insta to facebook by mistake. If you kept the raw values, you correct one row and old reports follow. If you overwrote them, nobody can tell the two apart any more.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Once the names are clean, the old values can go."
+       },
+       {
+        "label": "Fact",
+        "value": "Keep the raw values, and clean them each time you read them."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Import campaign data · Wikipedia, Data cleansing",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "receipt",
+     "title": "Advertising costs meet visits",
+     "body": "",
+     "fields": {
+      "question": "Costs are saved under “Facebook”, visits under “facebook”. You join on source. What matches?",
+      "options": [
+       "Nothing: the two spellings differ",
+       "The visits, because the word is the same",
+       "Only visits that ended in an order"
+      ],
+      "correct": 0,
+      "explanation": "The values must be identical. The report would show costs with no visits. Run both tables through the same mapping before you join them."
+     },
+     "source": "Google Analytics Help, Import campaign data",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "utm-links-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "ink",
+     "title": "An id survives a new name",
+     "body": "The candle shop renames its ad campaign after the emails went out. The old name stays in the emailed links. A campaign number, sent as utm_id and saved with the costs, still connects the two.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Joining on the name",
+        "value": "spring-sale and easter-sale: no match"
+       },
+       {
+        "label": "Joining on the id",
+        "value": "101 and 101: match"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Google Analytics Help, Import campaign data · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "utm-links-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "art": "clocks",
+     "title": "First touch or last touch? Store both",
+     "body": "First touch answers: what brings us new customers? Last touch answers: what brought them to the shop this time? Give each its own column, and say which one a report uses.",
+     "fields": {
+      "from": "Lesson 4: who gets the credit",
+      "then": "Ad click on day 1, email click on day 5, order on day 6. Two tools claim it.",
+      "now": "In your warehouse, keep the first source and the latest source of each customer next to the order."
+     },
+     "source": "Google Analytics Help, Scopes of traffic-source dimensions",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "utm-links-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "art": "map",
+     "title": "Try it yourself: map your messiest values",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Build your first mapping table from real data. Ten rows are enough to start.",
+      "materials": [
+       "A list of all sources from your warehouse or analytics report",
+       "An empty spreadsheet"
+      ],
+      "steps": [
+       "List every source with its number of visits.",
+       "Pick the ten messiest values: odd spellings, short names, words nobody recognises.",
+       "In column one, write each messy value in lowercase, without extra spaces, only once. In column two, write the clean value.",
+       "Ask a colleague about any value you are unsure of. Do not guess.",
+       "Note how many rows your report loses after the clean-up."
+      ],
+      "check_in": "How many names did your worst source have?"
+     },
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "shield",
+     "title": "You can keep a whole team's UTMs clean",
+     "body": "Prevent the mess with one builder, repair the rest with one mapping table, and keep the raw values as they came in.",
+     "fields": {
+      "chain": [
+       "One shared builder with dropdowns, and one person who owns the list",
+       "A test click before every launch",
+       "LOWER and TRIM fix capital letters and spaces",
+       "A mapping table translates the names a function cannot recognise",
+       "Raw values stay untouched, so every mistake can be corrected later"
+      ]
+     },
+     "source": "Wikipedia, Data cleansing · Wikipedia, UTM parameters",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "utm-links-5-17",
+     "order": 17,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "ink",
+     "title": "Next: can you run UTMs on your own?",
+     "body": "You have seen all the parts. In the final you use them in new situations.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "utm-links-final",
+   "n": 6,
+   "title": "Can you run UTMs on your own?",
+   "hook": "No new facts. Just you and new situations.",
+   "explain": "Name, place, compare and repair UTM links in situations you have not seen before.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "utm-links-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "desk",
+     "art": "tag",
+     "title": "Run UTM links on your own",
+     "body": "Three questions about earlier lessons and four situations from the candle shop. About three minutes.",
+     "fields": {
+      "hook": "No new facts. Just you and new situations."
+     },
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "utm-links-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "twins",
+     "role": "recall",
+     "title": "Three spellings of one medium",
+     "body": "",
+     "fields": {
+      "question": "A report contains Email, email and e-mail. How many mediums does it count?",
+      "options": [
+       "One: it understands they mean the same",
+       "Two: only the hyphen makes a difference",
+       "Three: every spelling is its own value"
+      ],
+      "correct": 2,
+      "explanation": "Three. Analytics takes your words literally, and capital letters count too. Pick one spelling and put it on a fixed list.",
+      "recall_of": "utm-links-2-09"
+     },
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "link",
+     "title": "A partner writes about your sale",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A partner's blog will link to your spring sale page. You may choose the link they use. Which tags do you put on it?",
+      "options": [
+       "None: it is not your website",
+       "source=partner-blog, medium=referral, campaign=spring-sale",
+       "source=referral, medium=partner-blog, campaign=spring-sale"
+      ],
+      "correct": 1,
+      "reveal": "The source is the place, the medium is the type of link. Without tags, analytics can still show the blog as a referral, but nothing tells you the visit belonged to the spring sale."
+     },
+     "source": "Google Analytics Help, Identify unwanted referrals · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "ink",
+     "art": "tag",
+     "title": "A tag on the shop's own blog",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "The shop's own blog is part of its site. A post there links to a candle with utm_source=blog. A customer clicks your ad, reads the post, clicks the link and buys. What can go wrong?",
+      "options": [
+       "The blog can get credit that belongs to the ad",
+       "The product page will not open",
+       "The customer is counted as two people"
+      ],
+      "correct": 0,
+      "reveal": "The tag looks like a new campaign click. When credit goes to the last click, your own blog can take it from the ad you paid for. Use tags on links outside your site, never on links inside it."
+     },
+     "source": "Google Analytics Help, Get started with attribution",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "art": "qr",
+     "role": "recall",
+     "title": "A poster in a shop window",
+     "body": "",
+     "fields": {
+      "question": "A poster's QR code opens example.com/spring without tags. Where are those visits filed?",
+      "options": [
+       "Under poster",
+       "Under email",
+       "Under direct, with no source"
+      ],
+      "correct": 2,
+      "explanation": "Nothing tells analytics about the poster, so new visitors land in direct. Put the tags in the link before you make the QR code.",
+      "recall_of": "utm-links-3-04"
+     },
+     "source": "Google Analytics Help, Understand (direct) / (none) traffic",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "desk",
+     "art": "receipt",
+     "title": "40 orders or 32 orders?",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "For the same campaign and the same week, the ad platform reports 40 orders and analytics reports 32. Your manager asks which tool is broken. What do you answer?",
+      "options": [
+       "Analytics is broken: it is missing 8 orders",
+       "Maybe neither: they give credit by different rules",
+       "Neither: add them up, it was 72 orders"
+      ],
+      "correct": 1,
+      "reveal": "Each tool has its own rules and its own time window, so a gap of up to 20 percent is normal. If it grows much bigger, check that your tags arrive. Compare trends inside one tool."
+     },
+     "source": "Google Ads Help, About conversion windows · Google Ads Help, Understand your conversion data · Google Analytics Help, Get started with attribution · Klaviyo Help, Understanding message attribution",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "ink",
+     "role": "recall",
+     "title": "What is left for the mapping table?",
+     "body": "",
+     "fields": {
+      "question": "You run LOWER(TRIM(source)) on “NL”, “nl ”, “News”, “newsletter”. How many values are left?",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "answer": 3,
+      "unit": "values",
+      "explanation": "Three: nl, news and newsletter. Capital letters and spaces are gone. A mapping table has to say that all three mean newsletter.",
+      "recall_of": "utm-links-5-08"
+     },
+     "art": null,
+     "source": "Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "utm-links-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "draft",
+     "art": "tag",
+     "title": "The campaign got a new name",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The cost table says christmas-gifts. The links already sent out say winter-sale. Both carry the campaign id 204. How do you connect costs and visits?",
+      "options": [
+       "Join on the id",
+       "Join on the name, after LOWER and TRIM",
+       "Overwrite the old name in the raw data"
+      ],
+      "correct": 0,
+      "reveal": "The id stayed the same, so it connects both. LOWER and TRIM cannot turn one name into another. Overwriting raw data would hide what the links really said. A mapping table can still give the report one clean name."
+     },
+     "source": "Google Analytics Help, Import campaign data · Google Analytics Help, URL builders",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "desk",
+     "art": "shield",
+     "title": "You can now run UTMs yourself",
+     "body": "Name, place, compare and repair: four jobs that keep campaign reports honest.",
+     "fields": {
+      "chain": [
+       "A UTM is a label you write on a link yourself",
+       "Fixed, lowercase names keep one campaign in one row",
+       "Tag links outside your site, never links inside it",
+       "Two tools can disagree and both be right",
+       "One builder prevents the mess, one mapping table repairs it, and raw values stay"
+      ]
+     },
+     "source": "Google Analytics Help, URL builders · Wikipedia, Data cleansing",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "utm-links-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "signal",
+     "art": "medal",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "utm-links-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "ink",
+     "title": "Your knowledge map",
+     "body": "Every idea you met, and the lessons where it came back.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "utm-links-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "draft",
+     "title": "Where next?",
+     "body": "Two paths that go on from here.",
+     "fields": {
+      "next": [
+       {
+        "title": "Client portals on warehouse data",
+        "why": "Show clients the numbers you have just learned to clean"
+       },
+       {
+        "title": "How AI writes",
+        "why": "A different kind of guessing: how a machine picks the next word"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "ball": "<g class=\"bob\"><circle cx=\"104\" cy=\"74\" r=\"44\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 54l19 14-7 22H92l-7-22Z\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M104 54V32M123 68l22-7M116 90l12 20M92 90l-12 20M85 68l-22-7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M22 142q22-6 34-26M44 146q14-4 22-16\" fill=\"none\" stroke=\"#FF7A1A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 146h96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "link": "<g class=\"bob\"><rect x=\"20\" y=\"58\" width=\"88\" height=\"44\" rx=\"22\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"36\" y=\"74\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFF3DE\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"92\" y=\"58\" width=\"88\" height=\"44\" rx=\"22\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"108\" y=\"74\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFF3DE\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M76 58h20M76 102h20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M92 30l-6-14M110 28l4-15M92 128l-6 14M110 130l4 15\" fill=\"none\" stroke=\"#FFC94A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tag": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>",
+  "envelope": "<g class=\"bob\"><rect x=\"26\" y=\"36\" width=\"148\" height=\"96\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M28 42l72 52 72-52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"wig\"><path d=\"M126 98l16-16h36v38h-36Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"143\" cy=\"101\" r=\"4\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"153\" y=\"93\" width=\"18\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/><rect x=\"153\" y=\"105\" width=\"12\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/></g>",
+  "parcel": "<path d=\"M30 54l70-28 70 28v64l-70 28-70-28Z\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 54l70 28 70-28M100 82v64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 40l70 28v18l-14-6V73\" fill=\"#F4D9A8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"44\" y=\"86\" width=\"40\" height=\"26\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"51\" y=\"93\" width=\"26\" height=\"5\" rx=\"2.5\" fill=\"#1D1B2E\"/><rect x=\"51\" y=\"102\" width=\"16\" height=\"5\" rx=\"2.5\" fill=\"#FF7A1A\"/></g>",
+  "twins": "<g class=\"bob\"><rect x=\"14\" y=\"34\" width=\"84\" height=\"92\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"14\" y=\"34\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"56\" y=\"92\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"30\" fill=\"#1D1B2E\">Aa</text><rect x=\"36\" y=\"106\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/></g><g class=\"bob\"><rect x=\"104\" y=\"34\" width=\"84\" height=\"92\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"104\" y=\"34\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"146\" y=\"92\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"30\" fill=\"#1D1B2E\">aa</text><rect x=\"126\" y=\"106\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/></g><circle cx=\"101\" cy=\"80\" r=\"15\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M94 76h14M94 84h14M106 71l-9 18\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "drawers": "<rect x=\"36\" y=\"10\" width=\"128\" height=\"140\" rx=\"8\" fill=\"#5B6B8C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"48\" y=\"22\" width=\"104\" height=\"32\" rx=\"5\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"86\" y=\"34\" width=\"28\" height=\"9\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"48\" y=\"64\" width=\"104\" height=\"32\" rx=\"5\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"86\" y=\"76\" width=\"28\" height=\"9\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"48\" y=\"106\" width=\"104\" height=\"32\" rx=\"5\" fill=\"#7FC08A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"86\" y=\"118\" width=\"28\" height=\"9\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"bob\"><rect x=\"60\" y=\"96\" width=\"104\" height=\"36\" rx=\"5\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"98\" y=\"110\" width=\"28\" height=\"9\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M74 96V82h30l5 14\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "funnel": "<path d=\"M24 34h152l-56 58v40l-40 14V92Z\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"62\" cy=\"18\" r=\"9\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"98\" cy=\"14\" r=\"9\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"134\" cy=\"20\" r=\"9\" fill=\"#7FC08A\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"100\" cy=\"72\" r=\"9\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "banner": "<rect x=\"24\" y=\"56\" width=\"152\" height=\"92\" rx=\"6\" fill=\"#F4D9A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M18 56l12-32h140l12 32Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 24L26 56h18l1-32Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M65 24L63 56h18l1-32Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 24L100 56h18l1-32Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M135 24L137 56h18l1-32Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"38\" y=\"72\" width=\"62\" height=\"52\" rx=\"4\" fill=\"#DCEBFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"116\" y=\"72\" width=\"44\" height=\"76\" rx=\"4\" fill=\"#7A4A2A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"112\" r=\"3\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"2\"/><g class=\"pulse\"><path d=\"M44 88h50v22H44Z\" fill=\"#C2361F\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"52\" y=\"96\" width=\"34\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/></g>",
+  "qr": "<rect x=\"42\" y=\"8\" width=\"116\" height=\"144\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"58\" y=\"24\" width=\"26\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#1D1B2E\" stroke-width=\"6\"/><rect x=\"66\" y=\"32\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"116\" y=\"24\" width=\"26\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#1D1B2E\" stroke-width=\"6\"/><rect x=\"124\" y=\"32\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"58\" y=\"82\" width=\"26\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#1D1B2E\" stroke-width=\"6\"/><rect x=\"66\" y=\"90\" width=\"10\" height=\"10\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"92\" y=\"26\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"92\" y=\"42\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"98\" y=\"58\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"60\" y=\"60\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"76\" y=\"62\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"114\" y=\"62\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"132\" y=\"62\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"94\" y=\"82\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"108\" y=\"82\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"124\" y=\"78\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"134\" y=\"90\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"96\" y=\"98\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"112\" y=\"98\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"126\" y=\"104\" width=\"9\" height=\"9\" rx=\"1\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><g class=\"pulse\"><rect x=\"70\" y=\"126\" width=\"60\" height=\"11\" rx=\"5.5\" fill=\"#FF7A1A\"/></g>",
+  "detour": "<path d=\"M100 152V88\" fill=\"none\" stroke=\"#7A4A2A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"26\" y=\"22\" width=\"148\" height=\"66\" rx=\"8\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M48 62q0-22 22-22h66M120 26l18 14-18 14\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M70 152h60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M152 112l16 12M36 112l-14 12\" fill=\"none\" stroke=\"#FF7A1A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "clocks": "<circle cx=\"60\" cy=\"74\" r=\"44\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M60 74l0 -28M60 74l20 8\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><circle cx=\"148\" cy=\"94\" r=\"34\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M148 94l0 -20M148 94l-16 6\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M40 128l-8 14M80 128l8 14M130 132l-6 10M166 132l6 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "eye": "<path d=\"M14 80Q100 6 186 80 100 154 14 80Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><circle cx=\"100\" cy=\"80\" r=\"32\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"80\" r=\"14\" fill=\"#1D1B2E\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"110\" cy=\"70\" r=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/></g><path d=\"M42 34l-10-16M100 20V4M158 34l10-16\" fill=\"none\" stroke=\"#FF7A1A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "receipt": "<path d=\"M66 6h68v92l-11-8-12 8-11-8-11 8-12-8-11 8Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"78\" y=\"22\" width=\"44\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"78\" y=\"38\" width=\"30\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"78\" y=\"54\" width=\"44\" height=\"7\" rx=\"3.5\" fill=\"#FF7A1A\"/><g class=\"bob\"><rect x=\"8\" y=\"42\" width=\"46\" height=\"40\" rx=\"10\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 62h22M34 53l9 9-9 9\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"42\" width=\"46\" height=\"40\" rx=\"10\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M180 62h-22M166 53l-9 9 9 9\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"77\" y=\"114\" width=\"46\" height=\"40\" rx=\"10\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 146v-20M91 134l9-9 9 9\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "shield": "<path d=\"M100 10q32 20 68 20 2 82-68 120Q30 112 32 30q36 0 68-20Z\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 80l22 24 40-48\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><circle cx=\"162\" cy=\"126\" r=\"16\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M155 119l14 14M169 119l-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "sheet": "<rect x=\"18\" y=\"16\" width=\"164\" height=\"128\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"18\" y=\"16\" width=\"164\" height=\"26\" rx=\"10\" fill=\"#7FC08A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M18 70h164M18 98h164M18 122h164M74 42v102M130 42v102\" fill=\"none\" stroke=\"#C9CED8\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"52\" width=\"34\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"28\" y=\"80\" width=\"34\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"28\" y=\"106\" width=\"34\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"28\" y=\"130\" width=\"34\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"140\" y=\"80\" width=\"30\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/><rect x=\"140\" y=\"106\" width=\"30\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/><g class=\"bob\"><rect x=\"72\" y=\"46\" width=\"62\" height=\"74\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"80\" y=\"55\" width=\"30\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><path d=\"M116 56l5 6 5-6\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"78\" y=\"70\" width=\"50\" height=\"16\" rx=\"4\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"84\" y=\"75\" width=\"32\" height=\"6\" rx=\"3.0\" fill=\"#1D1B2E\"/><rect x=\"84\" y=\"94\" width=\"26\" height=\"6\" rx=\"3.0\" fill=\"#C9CED8\"/><rect x=\"84\" y=\"106\" width=\"32\" height=\"6\" rx=\"3.0\" fill=\"#C9CED8\"/></g>",
+  "warehouse": "<path d=\"M12 64L100 14l88 50v84H12Z\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"74\" width=\"128\" height=\"74\" rx=\"4\" fill=\"#5B6B8C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"46\" y=\"116\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"55\" y=\"127\" width=\"16\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/><rect x=\"83\" y=\"116\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"92\" y=\"127\" width=\"16\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/><rect x=\"120\" y=\"116\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"129\" y=\"127\" width=\"16\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/><g class=\"bob\"><rect x=\"64\" y=\"84\" width=\"34\" height=\"30\" rx=\"3\" fill=\"#7FC08A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"73\" y=\"95\" width=\"16\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/></g>",
+  "broom": "<g class=\"wig\"><path d=\"M150 10L92 92\" fill=\"none\" stroke=\"#B5651D\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 82l38 26-18 40-56-8Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 104l-10 32M82 112l-6 32M96 118l-6 28\" fill=\"none\" stroke=\"#1D1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"146\" cy=\"134\" r=\"8\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"166\" cy=\"122\" r=\"6\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"170\" cy=\"142\" r=\"5\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M128 144h10\" fill=\"none\" stroke=\"#FF7A1A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "map": "<g transform=\"rotate(-6 40 28)\"><rect x=\"12\" y=\"16\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"22\" y=\"26\" width=\"36\" height=\"7\" rx=\"3.5\" fill=\"#FF7A1A\"/></g><g transform=\"rotate(5 40 64)\"><rect x=\"12\" y=\"52\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"22\" y=\"62\" width=\"26\" height=\"7\" rx=\"3.5\" fill=\"#FF7A1A\"/></g><g transform=\"rotate(-3 40 100)\"><rect x=\"12\" y=\"88\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"22\" y=\"98\" width=\"38\" height=\"7\" rx=\"3.5\" fill=\"#FF7A1A\"/></g><g transform=\"rotate(4 40 134)\"><rect x=\"12\" y=\"122\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"22\" y=\"132\" width=\"30\" height=\"7\" rx=\"3.5\" fill=\"#FF7A1A\"/></g><path d=\"M78 30Q104 34 112 66M78 66q22 0 32 10M78 100q20 0 32-12M78 134q28-4 34-36\" fill=\"none\" stroke=\"#C9CED8\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M106 72l12 9-12 9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"124\" y=\"58\" width=\"64\" height=\"46\" rx=\"8\" fill=\"#7FC08A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"137\" y=\"72\" width=\"38\" height=\"8\" rx=\"4.0\" fill=\"#FFFFFF\"/><rect x=\"137\" y=\"86\" width=\"26\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/></g>"
+ }
+}

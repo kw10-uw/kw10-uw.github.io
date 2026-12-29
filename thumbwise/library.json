@@ -398,6 +398,25 @@
         "subtitle": "Zajrzyj do środka chatbota",
         "svg": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"86\" rx=\"16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"62\" y=\"48\" width=\"76\" height=\"42\" rx=\"9\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"84\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><circle cx=\"116\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><path d=\"M88 79q12 7 24 0\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"74\" cy=\"105\" r=\"6\" fill=\"#FF5B3A\"/><circle cx=\"94\" cy=\"105\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"108\" y=\"101\" width=\"28\" height=\"8\" rx=\"4.0\" fill=\"#14181F\"/><path d=\"M100 34V18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"14\" r=\"6\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 120v18M138 120v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 78H30M152 78h18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
       }
+    },
+    {
+      "id": "utm-links",
+      "world": "work",
+      "project": null,
+      "title": "UTM links",
+      "subtitle": "Tag, name, compare and clean campaign links",
+      "lessons": 6,
+      "slides": 102,
+      "minutes": 26,
+      "checked": true,
+      "updated": "2026-12-29",
+      "art": "tag",
+      "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>",
+      "pl": {
+        "title": "Linki z UTM",
+        "subtitle": "Oznaczaj, nazywaj, porównuj i porządkuj linki kampanii",
+        "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>"
+      }
     }
   ]
 }

@@ -355,6 +355,7 @@ input[type=range]{width:100%;accent-color:var(--tomato-d);height:30px}
   background-color:#13243A;background-image:repeating-radial-gradient(ellipse at 90% 10%,transparent 0 24px,#8CC7DB17 24px 25px);background-size:auto;background-position:0 0}
 .s-navy .art{--k:#F6EBDD}
 .vs .ball{left:auto;right:12px;transform:translateY(-50%)}.vs .side{padding-right:62px}
+.vs.many .side{background:#FFFBF2;color:#2A1810;padding:10px 14px}.vs.many .side+.side{border-top:2px solid #2A181026}.vs.many .val{font-size:16px;margin-top:2px}.vs.many .lab,.vs.raw .lab{text-transform:none;letter-spacing:0}.vs .val,.opt span{overflow-wrap:anywhere;min-width:0}.vs.raw .val{font-size:15.5px}
 .geo .an-top h2.t{margin-top:5px}.geo .opts{clear:both}
 /* map */
 .map{position:relative;align-self:center;flex:none;height:clamp(230px,43vh,370px);aspect-ratio:var(--ar);border:3px solid var(--fg);border-radius:14px;overflow:hidden;background:#BFDDE7;max-width:100%}
@@ -1175,7 +1176,8 @@ function toast(t){const el=document.createElement("div");el.className="toast";el
 const LES=()=>D.lessons;
 const srcLine=s=>s.checked&&s.source?`<div class="src">${tr("Source:")} ${esc(s.source)}</div>`:s.checked?"":`<div class="src draft">${tr("Draft · facts not checked yet")}</div>`;
 const scanBox=s=>s.scan?`<div class="scan"><small>${tr("Spotted in the wild · scanner app (future)")}</small>${esc(s.scan)}</div>`:"";
-const optsHTML=(s,opts)=>`<div class="opts">${opts.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><i>${"ABCD"[i]}</i><span>${esc(o)}</span></button>`).join("")}</div><div class="rv"></div>`;
+const soft=t=>/[a-z]_[a-z]/.test(t)?esc(t).replace(/&amp;(?=\w)/g,"<wbr>&amp;").replace(/([a-z]\?|_[a-z]+\.)(?=\w)/g,"$1<wbr>"):esc(t);/* links and field names may wrap at & ? and . */
+const optsHTML=(s,opts)=>`<div class="opts">${opts.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><i>${"ABCD"[i]}</i><span>${soft(o)}</span></button>`).join("")}</div><div class="rv"></div>`;
 
 const T={
 series_cover(s,L){const N=LES().filter(l=>!l.final).length,n=L.final?tr("Final"):N<2?tr("One lesson"):tr("Lesson {0} of {1}",L.n,N);const m=Math.round(L.slides.length*15/60);
@@ -1185,7 +1187,8 @@ big_number(s){const f=s.fields;
 picture(s){return `<div class="inner"><h2 class="t">${esc(s.title)}</h2><div class="polaroid"><div class="ph">${art(s.art)}</div><div class="cap">${esc(s.fields.caption||"")}</div></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
 compare(s){const f=s.fields,r=f.rows||[];
   if(f.mode==="myth_vs_fact")return `<div class="inner"><div class="eyebrow">${tr("Myth or fact?")}</div><h2 class="t">${esc(s.title)}</h2><div class="myth"><div class="mcard m"><span class="stamp">${tr("Myth")}</span>${esc(r[0].value)}</div><div class="mcard f"><span class="stamp">${tr("Fact")}</span>${esc(r[1].value)}</div></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;
-  return `<div class="inner"><div class="eyebrow">${tr("Side by side")}</div><h2 class="t">${esc(s.title)}</h2><div class="vs"><div class="side a"><div class="lab">${esc(r[0].label)}</div><div class="val">${esc(r[0].value)}</div></div><div class="side b"><div class="lab">${esc(r[1].label)}</div><div class="val">${esc(r[1].value)}</div></div><span class="ball">vs</span></div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
+  const many=r.length>2,raw=r.some(x=>/[_=]/.test(x.label+x.value));/* 3-4 rows: a plain list. Names with _ or = keep their capitals. */
+  return `<div class="inner"><div class="eyebrow">${tr("Side by side")}</div><h2 class="t">${esc(s.title)}</h2><div class="vs${many?" many":""}${raw?" raw":""}">${r.map((x,i)=>`<div class="side ${"ab"[i]||""}"><div class="lab">${esc(x.label)}</div><div class="val">${soft(x.value)}</div></div>`).join("")}${many?"":`<span class="ball">vs</span>`}</div><p class="body">${esc(s.body)}</p>${scanBox(s)}${srcLine(s)}</div>`;},
 diagram(s){const L=s.fields.labels||[];const P=[[14,18],[78,14],[80,70],[16,72]];
   return `<div class="inner"><div class="eyebrow">${tr("Fig.")} ${s.order}</div><h2 class="t">${esc(s.title)}</h2><div class="diag">${art(s.art)}${L.map((l,i)=>`<span class="pin" style="left:${+(l.x??P[i%4][0])}%;top:${+(l.y??P[i%4][1])}%">${i+1}</span>`).join("")}</div><ul class="labels">${L.map((l,i)=>`<li><b>${i+1}</b><div>${esc(l.text)}</div></li>`).join("")}</ul><p class="body">${esc(s.body)}</p>${srcLine(s)}</div>`;},
 analogy(s){const f=s.fields,P=f.pairs||[],all=!!S.an[s.id];
@@ -1458,7 +1461,7 @@ function refreshDynamic(sec,L){
   const mp=sec.querySelector("[data-map]");
   if(mp){const doneN=new Set(LES().filter(l=>S.done[l.id]||l.final).map(l=>l.n));
     mp.querySelector("[data-nodes]").innerHTML=D.concepts.map(c=>{const lit=doneN.has(c.intro);const n=[c.intro,...c.reused].map(x=>(LES().find(l=>l.final)||{}).n===x?"F":"L"+x).join(" ");return `<span class="node ${lit?"lit":""}">${esc(c.name)}<small>${n}</small></span>`;}).join("");}
-  const tt=sec.querySelector("[data-total]");if(tt)tt.textContent=LANG==="pl"?`„${D.title}”: cała ścieżka w ${mins(totalTime())} min.`:`You learned ${D.world==="countries"||D.world==="arts"?"about "+D.title:D.title[0].toLowerCase()+D.title.slice(1)} in ${mins(totalTime())} minutes.`;
+  const tt=sec.querySelector("[data-total]");if(tt)tt.textContent=LANG==="pl"?`„${D.title}”: cała ścieżka w ${mins(totalTime())} min.`:`You learned ${D.world==="countries"||D.world==="arts"?"about "+D.title:/^.[A-Z]/.test(D.title)?D.title:D.title[0].toLowerCase()+D.title.slice(1)} in ${mins(totalTime())} minutes.`;
   const cnt=sec.querySelector("[data-count]");
   if(cnt&&!cnt.dataset.ran){cnt.dataset.ran=1;const raw=cnt.dataset.count,m=raw.match(/^(~?)([\d.,]+)(.*)$/);if(m&&!(LANG==="pl"&&/[^~\d.,]/.test(raw))&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const target=parseFloat(m[2].replace(/,/g,""));const dec=(m[2].split(".")[1]||"").length;const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/900);{const v=target*(1-Math.pow(1-k,3));cnt.textContent=m[1]+num(m[2].includes(",")?Math.round(v).toLocaleString("en-US"):v.toFixed(dec))+m[3];}if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}}
 }
@@ -1555,7 +1558,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));HOME=null;save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.29-16c490f1"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.29-7cf54e09"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
