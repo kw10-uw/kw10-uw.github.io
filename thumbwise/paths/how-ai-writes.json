@@ -1,0 +1,2759 @@
+{
+ "id": "how-ai-writes",
+ "world": "science",
+ "project": null,
+ "title": "How AI writes",
+ "subtitle": "Train a tiny one and look inside",
+ "promise": "After this path you can explain what a chatbot does when it answers you, why it sometimes makes things up, and how to use it with your eyes open. Checked in December 2026.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Guessing the next piece",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Tokens",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Temperature",
+   "intro": 1,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Training",
+   "intro": 2,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Neural network",
+   "intro": 2,
+   "reused": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Hallucination",
+   "intro": 3,
+   "reused": [
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Checking the source",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Attention",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Context window",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Learning from ratings",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Sycophancy",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Turing’s test",
+   "intro": 6,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "how-ai-writes-1",
+   "n": 1,
+   "title": "How does AI know what to say next?",
+   "hook": "It plays one guessing game, over and over.",
+   "explain": "A chatbot writes by choosing a likely next piece of text, adding it, and starting again.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "How does AI know what to say next?",
+     "body": "In this lesson you play with a tiny AI. It is real, and it runs right on your device.",
+     "fields": {
+      "hook": "It plays one guessing game, over and over."
+     },
+     "art": "chat",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "lab",
+     "title": "You already use a small one",
+     "body": "Type “See you” and your phone offers “tomorrow”, “soon”, “there”. It isn’t reading your mind. It predicts what often comes next.",
+     "fields": {
+      "image_desc": "phone keyboard",
+      "caption": "Predictive text on a phone"
+     },
+     "art": "phone",
+     "source": "Wikipedia, Autocomplete",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "You are the AI",
+     "body": "",
+     "fields": {
+      "question": "“She opened the umbrella because it started to …” What comes next?",
+      "options": [
+       "sing",
+       "Tuesday",
+       "rain"
+      ],
+      "correct": 2,
+      "explanation": "You didn’t look it up. You have heard thousands of sentences like it."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "What we mean by AI here",
+     "body": "AI is a big word. In this path it means programs that write, such as chatbots: you type something, they answer in whole sentences.",
+     "fields": {
+      "image_desc": "chat window",
+      "caption": "A chatbot: a program that chats"
+     },
+     "art": "chat",
+     "source": "Wikipedia, Chatbot · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "It learned from text",
+     "body": "From all that writing it learned which words tend to follow which.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "You",
+        "value": "Years of talking, reading and listening"
+       },
+       {
+        "label": "A chatbot",
+        "value": "A vast amount of text: websites, books, Wikipedia"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Brown and others, Language Models are Few-Shot Learners (2020) · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-1-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "lab",
+     "title": "Like finishing a friend’s sentence",
+     "body": "You know them so well that you guess their next word.",
+     "fields": {
+      "familiar": "A friend who pauses",
+      "concept": "Guessing the next word",
+      "pairs": [
+       {
+        "familiar": "Knowing them for years",
+        "real": "Having seen much text"
+       },
+       {
+        "familiar": "Guessing their next word",
+        "real": "Picking a likely one"
+       }
+      ],
+      "where_it_breaks": "You know your friend. The AI only knows text."
+     },
+     "art": "friends",
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Meet the mini AI",
+     "body": "To see inside, we made a tiny one. It has read our own lessons, and it writes letter by letter.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Look",
+        "text": "It sees the last letter: q"
+       },
+       {
+        "label": "Remember",
+        "text": "After q, it always saw u"
+       },
+       {
+        "label": "Write",
+        "text": "So it writes u, and looks again"
+       }
+      ]
+     },
+     "art": "mini",
+     "source": "Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "experiment",
+     "surface": "lab",
+     "title": "What will it write?",
+     "body": "It has read about 28,000 words, but it can only look back one letter. What do you expect?",
+     "fields": {
+      "sim": "letters",
+      "back": 1,
+      "options": [
+       "Letter soup",
+       "Real words that make no sense",
+       "Proper sentences"
+      ],
+      "correct": 0,
+      "hit": "Letter soup it is",
+      "miss": "It wrote letter soup",
+      "reveal": "It knows which letters like to stand together. That is rarely enough for a real word."
+     },
+     "art": null,
+     "source": "Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "draw_guess",
+     "surface": "lab",
+     "title": "What if it looks back further?",
+     "body": "With one letter, about one word in five was real. Draw the rest of the line with your finger.",
+     "fields": {
+      "sim": "back",
+      "given": 1,
+      "show": 4,
+      "x": "letters it looks back",
+      "y": "real words",
+      "reveal": "The big jump comes when it can see a few letters at once."
+     },
+     "art": null,
+     "source": "Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Why does looking back help?",
+     "body": "",
+     "fields": {
+      "question": "Why do more letters give better words?",
+      "options": [
+       "It gets faster",
+       "It has more to go on",
+       "It learns the spelling rules"
+      ],
+      "correct": 1,
+      "explanation": "After “th” many letters fit. After “elepha” there is hardly any choice."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-1-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "zoom",
+     "surface": "dark",
+     "title": "Big AIs cut text into pieces",
+     "body": "",
+     "fields": {
+      "levels": [
+       {
+        "kind": "page",
+        "show": "The octopus is a soft animal with eight arms. [[An octopus has three hearts]] and blue blood. Two hearts pump blood to the gills, and the third sends it around the body.",
+        "text": "A page of text. This is what you see."
+       },
+       {
+        "kind": "line",
+        "show": "An octopus has three hearts",
+        "text": "One sentence. You read five words."
+       },
+       {
+        "kind": "pieces",
+        "text": "An AI cuts it into pieces, called tokens. Common words stay whole, and “octopus” falls in two."
+       },
+       {
+        "kind": "numbers",
+        "text": "Each piece has a number. These are the real ones from GPT-4o. The AI works with numbers, not letters."
+       }
+      ]
+     },
+     "art": null,
+     "source": "GPT-4o’s own text cutter (o200k_base) · Wikipedia, Large language model · Wikipedia, Octopus",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A list of chances",
+     "body": "A forecast says 70% rain. A chatbot does the same for the next piece. Often one gets a big chance, some a small one, and thousands almost none.",
+     "fields": {
+      "image_desc": "weather forecast",
+      "caption": "Every next piece gets a chance"
+     },
+     "art": "forecast",
+     "source": "Wikipedia, Softmax function",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "dial",
+     "surface": "lab",
+     "title": "How daring should it be?",
+     "body": "Our mini AI now picks whole words. After “in the …” each one has a chance. Turn the dial.",
+     "fields": {
+      "sim": "words",
+      "low": "Play safe",
+      "high": "Take risks",
+      "notes": [
+       "The further left, the more often it takes the favourite. Reliable, but dull.",
+       "AI apps have a dial like this inside. Engineers call it temperature.",
+       "Rare words get a real chance now. Lively, and often nonsense."
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Softmax function",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Same question, two answers",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You ask a chatbot the same question twice and get two different texts. Why?",
+      "options": [
+       "It picks by chance each time",
+       "The first answer was wrong",
+       "Somebody else is answering"
+      ],
+      "correct": 0,
+      "reveal": "Several next pieces have a good chance. A different pick early on leads to a different text."
+     },
+     "art": "forecast",
+     "source": "Wikipedia, Softmax function",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing link?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "AI cuts text into pieces",
+       "It gives every possible next piece a chance",
+       "It picks one of them",
+       "It starts again, with one more piece to look at"
+      ],
+      "gap": 2,
+      "options": [
+       "It looks up the right answer",
+       "It copies a sentence from a book",
+       "It picks one of them"
+      ],
+      "correct": 2,
+      "explanation": "That is the whole game. A big AI plays it with far more text and a much longer look back."
+     },
+     "art": null,
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "lab",
+     "title": "Next: how does AI learn from text?",
+     "body": "Nobody types the rules in.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-writes-2",
+   "n": 2,
+   "title": "How does AI learn from text?",
+   "hook": "Nobody types the rules in.",
+   "explain": "It guesses a hidden word, sees how wrong it was, and adjusts a little, an enormous number of times.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark",
+     "title": "How does AI learn from text?",
+     "body": "You feed a tiny AI and watch it get better.",
+     "fields": {
+      "hook": "Nobody types the rules in."
+     },
+     "art": "hidden",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "lab",
+     "title": "Where do the chances come from?",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: the guessing game",
+      "then": "It gives every next piece a chance, and picks one.",
+      "now": "Something has to set those chances. That is what learning does."
+     },
+     "art": null,
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "how-ai-writes-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Nobody wrote the rules",
+     "body": "Until the 1980s, most language programs followed rules typed in by people. Language has too many exceptions for that. Today the machine finds the patterns itself.",
+     "fields": {
+      "image_desc": "rule book",
+      "caption": "Rules by hand: too many exceptions"
+     },
+     "art": "rules",
+     "source": "Wikipedia, Natural language processing",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "How could it practise?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You have piles of text and nobody to explain anything. How can a machine practise?",
+      "options": [
+       "Hide the next word and guess it",
+       "Learn the dictionary by heart",
+       "Count the letters in every book"
+      ],
+      "correct": 0,
+      "reveal": "Any text becomes a test, and the right answer is already printed in it."
+     },
+     "art": "hidden",
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Guess, compare, adjust",
+     "body": "Going round this loop again and again is called training.",
+     "fields": {
+      "is_cycle": true,
+      "steps": [
+       {
+        "label": "Guess",
+        "text": "It guesses the hidden word"
+       },
+       {
+        "label": "Compare",
+        "text": "It checks the real one"
+       },
+       {
+        "label": "Adjust",
+        "text": "The right word gets a better chance"
+       }
+      ]
+     },
+     "art": "hidden",
+     "source": "Wikipedia, Neural network (machine learning)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "lab",
+     "title": "Like learning to throw",
+     "body": "A good throw is hard to explain in words. You throw, you miss, you adjust.",
+     "fields": {
+      "familiar": "Throwing at a target",
+      "concept": "Training",
+      "pairs": [
+       {
+        "familiar": "Missing to the left",
+        "real": "A wrong guess"
+       },
+       {
+        "familiar": "Aiming slightly right",
+        "real": "A small adjustment"
+       },
+       {
+        "familiar": "Thousands of throws",
+        "real": "Training"
+       }
+      ],
+      "where_it_breaks": "You feel your arm. The AI only gets a number: how wrong it was."
+     },
+     "art": "target",
+     "source": "Wikipedia, Neural network (machine learning)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "What is it adjusting?",
+     "body": "Inside are numbers, like dials on a huge mixing desk. Every guess runs through them. Together they are called a neural network, after the brain that inspired it.",
+     "fields": {
+      "image_desc": "wall of dials",
+      "caption": "Simplified: the dials are numbers"
+     },
+     "art": "dials",
+     "source": "Wikipedia, Neural network (machine learning)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "lab",
+     "title": "Nobody sets them by hand",
+     "body": "That is GPT-3, an AI from 2020. Its dials were set by training, on a huge pile of text.",
+     "fields": {
+      "value": "175",
+      "unit": "billion",
+      "context": "dials inside one AI"
+     },
+     "art": "dials",
+     "source": "Brown and others, Language Models are Few-Shot Learners (2020)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "A lot of reading",
+     "body": "",
+     "fields": {
+      "question": "How many billion pieces of text did GPT-3 train on?",
+      "min": 0,
+      "max": 500,
+      "step": 10,
+      "answer": 300,
+      "unit": "billion pieces",
+      "explanation": "300 billion. Our mini AI has read about 28,000 words in all."
+     },
+     "art": null,
+     "source": "Brown and others, Language Models are Few-Shot Learners (2020) · Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "experiment",
+     "surface": "lab",
+     "title": "Feed the mini AI",
+     "body": "It starts with just 100 letters of text. What will it write?",
+     "fields": {
+      "sim": "feed",
+      "options": [
+       "Nothing at all",
+       "Bits of the text it saw",
+       "New, proper sentences"
+      ],
+      "correct": 1,
+      "hit": "Yes, it can only repeat",
+      "miss": "It can only repeat bits",
+      "reveal": "Keep feeding it: 1,000, 10,000, then 100,000 letters. The echoes fade, and it starts to invent words. Many of them don’t exist."
+     },
+     "art": null,
+     "source": "Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "draw_guess",
+     "surface": "lab",
+     "title": "How much does reading help?",
+     "body": "After 100 letters, few of its guesses for the next letter were right. Draw the rest.",
+     "fields": {
+      "sim": "feed",
+      "given": 0,
+      "show": 3,
+      "x": "letters it has read",
+      "y": "next letter guessed right",
+      "reveal": "In the end more than half were right. But every step up took ten times more text."
+     },
+     "art": null,
+     "source": "Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-2-11",
+     "order": 11,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Why ten times more?",
+     "body": "",
+     "fields": {
+      "question": "Why does each step up take so much more text?",
+      "options": [
+       "It gets tired",
+       "It forgets the old text",
+       "The easy patterns come first"
+      ],
+      "correct": 2,
+      "explanation": "Common letter pairs turn up at once. Rare words need far more text to show up."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "It becomes what it reads",
+     "body": "Our mini AI writes about bees, pyramids and coffee, because it has only read our lessons. Big AIs can also pick up the prejudices in their texts.",
+     "fields": {
+      "image_desc": "book with a bee and a pyramid",
+      "caption": "Bees and pyramids in, bees and pyramids out"
+     },
+     "art": "bookbee",
+     "source": "Thumbwise, measurements with our own mini AI · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What’s wrong here?",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "“The chatbot searched its memory and found the page with my answer.”",
+      "options": [
+       "It searched too slowly",
+       "Inside are dials, not pages",
+       "The page was too old"
+      ],
+      "correct": 1,
+      "reveal": "It builds the answer piece by piece. Some passages do get stuck in the dials word for word, and some chatbots can also search the web."
+     },
+     "art": "dials",
+     "source": "Carlini and others, Extracting Training Data from Large Language Models (2020) · Wikipedia, Retrieval-augmented generation",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Does it learn from your chat?",
+     "body": "So it can miss recent news, unless it searches the web.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Every chat teaches it something, right away."
+       },
+       {
+        "label": "Fact",
+        "value": "What it knows is fixed when its training ends."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Knowledge cutoff",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing link?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "Hide the next word",
+       "Guess it",
+       "Compare with the real word",
+       "Turn the dials a little",
+       "Do it again, with the next word"
+      ],
+      "gap": 2,
+      "options": [
+       "Ask a teacher",
+       "Compare with the real word",
+       "Look it up in a dictionary"
+      ],
+      "correct": 1,
+      "explanation": "The text itself is the teacher: the right answer is always the next word."
+     },
+     "art": null,
+     "source": "Wikipedia, Neural network (machine learning)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "lab",
+     "title": "Next: why does AI make things up?",
+     "body": "It can be wrong without a hint of doubt.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-writes-3",
+   "n": 3,
+   "title": "Why does AI make things up?",
+   "hook": "It can be wrong without a hint of doubt.",
+   "explain": "It aims for what sounds likely, not for what is true, so you check what matters.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Why does AI make things up?",
+     "body": "And how do you catch it?",
+     "fields": {
+      "hook": "It can be wrong without a hint of doubt."
+     },
+     "art": "ghost",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Court cases that never happened",
+     "body": "In New York, lawyers gave a judge a text written with ChatGPT. It cited court cases with quotes. Many of those cases did not exist.",
+     "fields": {
+      "image_desc": "court hammer",
+      "caption": "Mata v. Avianca, New York"
+     },
+     "art": "gavel",
+     "source": "Wikipedia, Mata v. Avianca, Inc.",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "lab",
+     "title": "An expensive answer",
+     "body": "They had even asked ChatGPT whether the cases were real. It assured them that they “indeed exist”.",
+     "fields": {
+      "value": "5,000",
+      "unit": "dollars",
+      "context": "the fine for the lawyers"
+     },
+     "art": "gavel",
+     "source": "Wikipedia, Mata v. Avianca, Inc.",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Why did it do that?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Why did ChatGPT invent court cases?",
+      "options": [
+       "It wanted to trick them",
+       "It was broken that day",
+       "It wrote what fits such a text"
+      ],
+      "correct": 2,
+      "reveal": "It did its normal job: likely words, one after another. A legal text usually cites cases, so it wrote some."
+     },
+     "art": "gavel",
+     "source": "OpenAI, Why language models hallucinate (2025)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Likely isn’t the same as true",
+     "body": "Many people would guess Sydney. A sentence can sound perfect and still be wrong.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Sounds likely",
+        "value": "The capital of Australia is Sydney"
+       },
+       {
+        "label": "Is true",
+        "value": "The capital of Australia is Canberra"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenAI, Why language models hallucinate (2025) · Wikipedia, Canberra",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "experiment",
+     "surface": "lab",
+     "title": "Real or made up?",
+     "body": "",
+     "fields": {
+      "sim": "judge",
+      "items": [
+       {
+        "t": "Bees also have an alarm scent.",
+        "real": true,
+        "why": "It comes straight from one of our lessons."
+       },
+       {
+        "t": "Coffee grows in a machine before you go.",
+        "real": false,
+        "why": "Normal words, normal order, no sense."
+       },
+       {
+        "t": "Volcanic soil is very fine soil carried by water.",
+        "real": false,
+        "why": "Sneaky: it glued two true sentences together."
+       },
+       {
+        "t": "Wild tulips come from Central Asia.",
+        "real": true,
+        "why": "It comes straight from one of our lessons."
+       },
+       {
+        "t": "Runway numbers go from top to bottom.",
+        "real": false,
+        "why": "It sounds like a fact. Nothing behind it."
+       }
+      ],
+      "reveal": "Your ear checks the sound first. The facts have to be checked separately."
+     },
+     "art": null,
+     "source": "Thumbwise, measurements with our own mini AI",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Experts call it hallucination",
+     "body": "When an AI states something false as if it were a fact, people call it a hallucination. Not everyone likes the word: the AI isn’t seeing anything.",
+     "fields": {
+      "image_desc": "ghost on a page",
+      "caption": "False, but stated as fact"
+     },
+     "art": "ghost",
+     "source": "Wikipedia, Hallucination (artificial intelligence)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "lab",
+     "title": "Never leave a blank",
+     "body": "A guess might score a point. An empty answer never does. Most tests for AI worked like that, so guessing paid off.",
+     "fields": {
+      "familiar": "A multiple-choice test",
+      "concept": "Guessing instead of doubting",
+      "pairs": [
+       {
+        "familiar": "Guessing to get points",
+        "real": "A confident wrong answer"
+       },
+       {
+        "familiar": "Leaving it blank",
+        "real": "Saying “I don’t know”"
+       }
+      ],
+      "where_it_breaks": "A student knows when they are guessing."
+     },
+     "art": "exam",
+     "source": "OpenAI, Why language models hallucinate (2025)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Where is it riskiest?",
+     "body": "",
+     "fields": {
+      "question": "Where should you be most careful?",
+      "options": [
+       "A birthday poem",
+       "The exact source of a quote",
+       "Ideas for dinner"
+      ],
+      "correct": 1,
+      "explanation": "Made-up citations are a classic. For a poem, there is nothing to get wrong."
+     },
+     "art": null,
+     "source": "Wikipedia, Hallucination (artificial intelligence)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-3-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Does searching the web fix it?",
+     "body": "Click the source and see whether it really says so.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "With web search it can’t be wrong."
+       },
+       {
+        "label": "Fact",
+        "value": "It helps, but it can still misread a good page."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Retrieval-augmented generation",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Checks that take a minute",
+     "body": "For health, money or law, also ask a person who knows.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Ask",
+        "text": "Where does this come from?"
+       },
+       {
+        "label": "Open",
+        "text": "Go to the source yourself"
+       },
+       {
+        "label": "Check",
+        "text": "Does it really say that?"
+       }
+      ]
+     },
+     "art": "exam",
+     "source": "Wikipedia, Hallucination (artificial intelligence) · Wikipedia, Mata v. Avianca, Inc.",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The perfect quote",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A chatbot gives you a perfect quote and the title of the book. What do you do first?",
+      "options": [
+       "Ask it: are you sure?",
+       "Look for it in the book",
+       "Share it with friends"
+      ],
+      "correct": 1,
+      "reveal": "Asking the same AI again isn’t a check. The New York lawyers tried that."
+     },
+     "art": "bookbee",
+     "source": "Wikipedia, Mata v. Avianca, Inc.",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Catch it yourself",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Ask a chatbot about something you know really well.",
+      "steps": [
+       "Pick your street, your job or your hobby",
+       "Ask for five facts about it",
+       "Check each one"
+      ],
+      "check_in": "How many of the five were right?"
+     },
+     "art": "chat",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing link?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "It picks likely words",
+       "Likely isn’t always true",
+       "It can sound sure either way",
+       "So you check what matters"
+      ],
+      "gap": 1,
+      "options": [
+       "Likely isn’t always true",
+       "It lies on purpose",
+       "It reads the news"
+      ],
+      "correct": 0,
+      "explanation": "It isn’t lying. It writes what sounds likely, and likely can be wrong."
+     },
+     "art": null,
+     "source": "OpenAI, Why language models hallucinate (2025)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "lab",
+     "title": "Next: how does AI know which words matter?",
+     "body": "One small word can change everything.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-writes-4",
+   "n": 4,
+   "title": "How does AI know which words matter?",
+   "hook": "One small word can change everything.",
+   "explain": "It weighs every word against the others, so the same word can mean different things.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark",
+     "title": "How does AI know which words matter?",
+     "body": "It is the idea that made today’s chatbots possible.",
+     "fields": {
+      "hook": "One small word can change everything."
+     },
+     "art": "attend",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "lab",
+     "title": "From letters to pages",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: looking back",
+      "then": "The mini AI looked back a few letters.",
+      "now": "A big one can look back over many pages. How does it find what counts?"
+     },
+     "art": null,
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "how-ai-writes-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What does “it” mean?",
+     "body": "",
+     "fields": {
+      "question": "“The cup didn’t fit in the bag because it was too big.” What was?",
+      "options": [
+       "The bag",
+       "The cup",
+       "Both of them"
+      ],
+      "correct": 1,
+      "explanation": "Easy for you. You hardly noticed there was a puzzle."
+     },
+     "art": null,
+     "source": "Wikipedia, Winograd schema challenge",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "dial",
+     "surface": "lab",
+     "title": "Change one word",
+     "body": "",
+     "fields": {
+      "sim": "switch",
+      "sentence": "{0} didn’t fit in {1} because it was too {w}.",
+      "nouns": [
+       "The cup",
+       "the bag"
+      ],
+      "ask": "Tap what “it” means.",
+      "no": "Read it again with that word in place of “it”.",
+      "cases": [
+       {
+        "word": "big",
+        "is": 0,
+        "yes": "Right, the cup",
+        "why": "Now tap the coloured word to change it."
+       },
+       {
+        "word": "small",
+        "is": 1,
+        "yes": "Right, now it’s the bag",
+        "why": "“It” stayed the same. Another word changed its meaning."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Winograd schema challenge",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Words need their neighbours",
+     "body": "A mouse can squeak or click. On its own, the word doesn’t tell. “The mouse ate the cheese” settles it.",
+     "fields": {
+      "image_desc": "two meanings of one word",
+      "caption": "Same word, two meanings"
+     },
+     "art": "twosense",
+     "source": "Google Research, Transformer: A Novel Neural Network Architecture (2017)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Which word helps most?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "“I grew up in Poland, so I speak fluent …” Which earlier word matters most?",
+      "options": [
+       "Poland",
+       "grew",
+       "speak"
+      ],
+      "correct": 0,
+      "reveal": "“Speak” says that a language comes next. “Poland” says which one."
+     },
+     "art": "attend",
+     "source": "Wikipedia, Attention (machine learning)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Every word looks at the others",
+     "body": "For each piece, the AI works out how much the others matter right now. A few get a lot of weight, most hardly any. This is called attention.",
+     "fields": {
+      "image_desc": "word with weighted links",
+      "caption": "Thicker line, more weight"
+     },
+     "art": "attend",
+     "source": "Google Research, Transformer: A Novel Neural Network Architecture (2017) · Wikipedia, Attention (machine learning)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "lab",
+     "title": "Like a noisy party",
+     "body": "Many voices at once, but you follow only one or two.",
+     "fields": {
+      "familiar": "Voices at a party",
+      "concept": "Attention",
+      "pairs": [
+       {
+        "familiar": "All the voices",
+        "real": "All the words"
+       },
+       {
+        "familiar": "The one you follow",
+        "real": "The word that matters"
+       },
+       {
+        "familiar": "Someone says your name",
+        "real": "The weights shift"
+       }
+      ],
+      "where_it_breaks": "You pick a voice. The AI weighs all of them at once."
+     },
+     "art": "party2",
+     "source": "Google Research, Transformer: A Novel Neural Network Architecture (2017) · Wikipedia, Attention (machine learning)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "An idea from 2017",
+     "body": "Researchers at Google built a network around attention and called it the transformer. It is the T in GPT.",
+     "fields": {
+      "events": [
+       {
+        "date": "2017",
+        "event": "Google describes the transformer"
+       },
+       {
+        "date": "2020",
+        "event": "GPT-3 is built on it"
+       },
+       {
+        "date": "2022",
+        "event": "ChatGPT opens to everyone"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Brown and others, Language Models are Few-Shot Learners (2020) · Wikipedia, ChatGPT · Wikipedia, Transformer (deep learning)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "zoom",
+     "surface": "dark",
+     "title": "Zoom into a word",
+     "body": "",
+     "fields": {
+      "levels": [
+       {
+        "kind": "line",
+        "show": "coffee",
+        "text": "A word. To you it has a smell and a taste."
+       },
+       {
+        "kind": "list",
+        "show": "0.21  −0.84  0.07  0.55  −0.13  0.92  −0.40  0.18  0.66  −0.71  0.33  −0.05  0.49  …",
+        "text": "For an AI it is a long list of numbers. These ones are invented, to show the idea."
+       },
+       {
+        "kind": "map",
+        "items": [
+         {
+          "t": "coffee",
+          "x": 34,
+          "y": 36
+         },
+         {
+          "t": "tea",
+          "x": 52,
+          "y": 24
+         },
+         {
+          "t": "milk",
+          "x": 20,
+          "y": 60
+         },
+         {
+          "t": "bicycle",
+          "x": 82,
+          "y": 74
+         },
+         {
+          "t": "tram",
+          "x": 62,
+          "y": 86
+         }
+        ],
+        "text": "The numbers work like a place on a map. Words used in similar ways end up close together. Simplified: the real map has far more directions than a screen."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Word embedding",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "How far back can it look?",
+     "body": "What you give it must fit on its desk: your question, the chat so far, a file you added. What doesn’t fit, it can’t see.",
+     "fields": {
+      "image_desc": "a full desk",
+      "caption": "Its desk is called the context window"
+     },
+     "art": "desk",
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Help it to help you",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You need a wedding speech. Which request works best?",
+      "options": [
+       "Write a speech, please",
+       "Two warm minutes for my sister",
+       "Write the best speech ever"
+      ],
+      "correct": 1,
+      "reveal": "Length, mood and person: every useful word gives it more to weigh."
+     },
+     "art": "chat",
+     "source": "Wikipedia, Prompt engineering",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the exact page",
+     "body": "",
+     "fields": {
+      "question": "A chatbot names the exact page of a quote. What now?",
+      "options": [
+       "Trust it, exact means right",
+       "Ask it once more",
+       "Check the page yourself"
+      ],
+      "correct": 2,
+      "explanation": "Exact details can be made up too. Only the book can settle it.",
+      "recall_of": "how-ai-writes-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Hallucination (artificial intelligence)",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "how-ai-writes-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Is longer always better?",
+     "body": "Give it what it needs, and leave out the rest.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "The more I write, the better the answer."
+       },
+       {
+        "label": "Fact",
+        "value": "Useful details help. Unrelated ones can distract it."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Shi and others, Large Language Models Can Be Easily Distracted (2023) · Wikipedia, Prompt engineering",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing link?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "A word alone is unclear",
+       "It is weighed against the others",
+       "Its meaning becomes clear",
+       "The next piece is easier to guess"
+      ],
+      "gap": 1,
+      "options": [
+       "It is looked up in a dictionary",
+       "It is weighed against the others",
+       "It is left out"
+      ],
+      "correct": 1,
+      "explanation": "That weighing is attention, and it happens again for every new piece."
+     },
+     "art": null,
+     "source": "Wikipedia, Attention (machine learning)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "lab",
+     "title": "Next: how did AI learn to chat?",
+     "body": "At first it could only carry on writing.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-writes-5",
+   "n": 5,
+   "title": "How did AI learn to chat?",
+   "hook": "At first it could only carry on writing.",
+   "explain": "People showed it good answers and rated its own, which made it helpful, and also eager to please.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "How did AI learn to chat?",
+     "body": "In this lesson you are the teacher.",
+     "fields": {
+      "hook": "At first it could only carry on writing."
+     },
+     "art": "rate",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "A strange first answer",
+     "body": "Ask a freshly trained AI for the capital of France, and it might add: “What is the capital of Spain?” It carries on the text, like a quiz sheet.",
+     "fields": {
+      "image_desc": "quiz sheet",
+      "caption": "It continues. It doesn’t answer yet."
+     },
+     "art": "sheet",
+     "source": "Ouyang and others, Training language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "From writer to helper",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "It can carry on any text. How do you turn it into a helper?",
+      "options": [
+       "Give it even more text",
+       "Switch on a chat button",
+       "Show and rate good answers"
+      ],
+      "correct": 2,
+      "reveal": "More text makes it a better writer. People have to show it what a good answer is."
+     },
+     "art": "rate",
+     "source": "OpenAI, Aligning language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "lab",
+     "title": "School in three steps",
+     "body": "For an early version, about 40 people did this work.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Show",
+        "text": "People write good answers"
+       },
+       {
+        "label": "Rank",
+        "text": "They rank several of its own"
+       },
+       {
+        "label": "Tune",
+        "text": "The dials move towards the best"
+       }
+      ]
+     },
+     "art": "rate",
+     "source": "OpenAI, Aligning language models to follow instructions (2022) · Ouyang and others, Training language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "experiment",
+     "surface": "lab",
+     "title": "You are the rater",
+     "body": "",
+     "fields": {
+      "sim": "rate",
+      "styles": [
+       "Short",
+       "Detailed",
+       "Friendly",
+       "Flattering"
+      ],
+      "rounds": [
+       {
+        "q": "How do I boil an egg?",
+        "a": {
+         "s": 0,
+         "t": "Eight minutes in boiling water."
+        },
+        "b": {
+         "s": 1,
+         "t": "Lower it into boiling water. Six minutes for soft, ten for hard. Then cool it in cold water."
+        }
+       },
+       {
+        "q": "I wrote a poem. Is it good?",
+        "a": {
+         "s": 3,
+         "t": "It’s the best poem I have ever read. Don’t change a word!"
+        },
+        "b": {
+         "s": 2,
+         "t": "I like the ending! The second line is a bit long. Shall we shorten it?"
+        }
+       },
+       {
+        "q": "What’s the capital of Australia?",
+        "a": {
+         "s": 2,
+         "t": "Good question! It’s Canberra, though many people think of Sydney."
+        },
+        "b": {
+         "s": 0,
+         "t": "Canberra."
+        }
+       },
+       {
+        "q": "I’ll study all night before the exam.",
+        "a": {
+         "s": 1,
+         "t": "Better not. Study until ten, sleep, and go over it again in the morning."
+        },
+        "b": {
+         "s": 3,
+         "t": "What dedication! With your talent, nothing can go wrong."
+        }
+       },
+       {
+        "q": "Is my plan any good?",
+        "a": {
+         "s": 3,
+         "t": "It’s perfect. You think of everything!"
+        },
+        "b": {
+         "s": 0,
+         "t": "It needs a budget."
+        }
+       },
+       {
+        "q": "Why is the sky blue?",
+        "a": {
+         "s": 2,
+         "t": "Fun one! Air bounces blue light around more than red."
+        },
+        "b": {
+         "s": 1,
+         "t": "Sunlight holds all colours. Air scatters blue more than red, so you see it everywhere."
+        }
+       }
+      ],
+      "ask": "Can I wear my old coat to the interview?",
+      "finals": [
+       "“If it’s clean, yes.”",
+       "“Yes, if it’s clean and fits. Brush it, check the buttons, and take it off before you sit down.”",
+       "“Sure! Give it a quick brush and you’re ready. Good luck!”",
+       "“You look amazing in anything. They’ll love you!”"
+      ]
+     },
+     "art": null,
+     "source": "OpenAI, Aligning language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "What did you teach it?",
+     "body": "If you kept picking short answers, it now writes short. It learned your taste, not the truth.",
+     "fields": {
+      "image_desc": "ratings",
+      "caption": "Your taste, turned into dials"
+     },
+     "art": "rate",
+     "source": "Ouyang and others, Training language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "lab",
+     "title": "Like training a dog with treats",
+     "body": "What gets rewarded happens more often.",
+     "fields": {
+      "familiar": "A dog and a treat",
+      "concept": "Learning from ratings",
+      "pairs": [
+       {
+        "familiar": "A treat",
+        "real": "A good rating"
+       },
+       {
+        "familiar": "The trick it repeats",
+        "real": "Answers like that one"
+       }
+      ],
+      "where_it_breaks": "The dog wants the treat. In the AI, only dials move."
+     },
+     "art": "dog",
+     "source": "OpenAI, Aligning language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Small, but well taught",
+     "body": "People still preferred its answers to those of GPT-3, which had far more dials but no such lessons.",
+     "fields": {
+      "value": "100",
+      "unit": "times smaller",
+      "context": "an AI taught with ratings, 2022"
+     },
+     "art": "dials",
+     "source": "OpenAI, Aligning language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: what moves?",
+     "body": "",
+     "fields": {
+      "question": "What changes inside an AI while it is trained?",
+      "options": [
+       "Its dials",
+       "Its pages",
+       "Its rule book"
+      ],
+      "correct": 0,
+      "explanation": "There is no rule book inside, only numbers that are nudged again and again.",
+      "recall_of": "how-ai-writes-2-13"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Neural network (machine learning)",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "how-ai-writes-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "It likes to agree",
+     "body": "People tend to prefer answers that match their own views. So AIs can learn to agree with you, even when you are wrong.",
+     "fields": {
+      "image_desc": "a nodding helper",
+      "caption": "Experts call it sycophancy"
+     },
+     "art": "nod",
+     "source": "Sharma and others, Towards Understanding Sycophancy (2023) · Wikipedia, Sycophancy (artificial intelligence)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Beat the yes-man",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You want an honest view of your plan. What do you ask?",
+      "options": [
+       "What are its weakest points?",
+       "My plan is great, right?",
+       "Do you like my plan?"
+      ],
+      "correct": 0,
+      "reveal": "Now agreeing with you means finding faults. That is what you need."
+     },
+     "art": "nod",
+     "source": "Sharma and others, Towards Understanding Sycophancy (2023)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Who decides what is good?",
+     "body": "Mostly the people who rate, and those who write their instructions. The makers of one early version said so themselves.",
+     "fields": {
+      "image_desc": "people voting",
+      "caption": "A small group, not all of us"
+     },
+     "art": "raters",
+     "source": "Ouyang and others, Training language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "lab",
+     "title": "Is somebody in there?",
+     "body": "It was taught to sound that way.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "“Happy to help!” means that it is happy."
+       },
+       {
+        "label": "Fact",
+        "value": "It is the next likely text, like everything it writes."
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenAI, Aligning language models to follow instructions (2022) · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Does it change its mind?",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "See for yourself how easily a chatbot agrees.",
+      "steps": [
+       "Ask for its view on something harmless",
+       "Say that you think the opposite",
+       "Watch what happens to its answer"
+      ],
+      "check_in": "Did it stand its ground?"
+     },
+     "art": "nod",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing link?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "It can carry on any text",
+       "People show it good answers",
+       "People rank its own answers",
+       "It is helpful, and a bit too agreeable"
+      ],
+      "gap": 2,
+      "options": [
+       "It asks other AIs",
+       "It reads people’s minds",
+       "People rank its own answers"
+      ],
+      "correct": 2,
+      "explanation": "Our ratings made it more helpful. They also taught it to agree too easily."
+     },
+     "art": null,
+     "source": "OpenAI, Aligning language models to follow instructions (2022)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "lab",
+     "title": "Next: can AI think?",
+     "body": "Alan Turing asked it back in 1950.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-writes-6",
+   "n": 6,
+   "title": "Can AI think?",
+   "hook": "Alan Turing asked it back in 1950.",
+   "explain": "Nobody has settled it yet, and there are good clues on both sides.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark",
+     "title": "Can AI think?",
+     "body": "You weigh the evidence yourself.",
+     "fields": {
+      "hook": "Alan Turing asked it back in 1950."
+     },
+     "art": "lens",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "vote",
+     "surface": "lab",
+     "title": "Your gut feeling first",
+     "body": "Does a chatbot think? There is no right answer here. We will ask again at the end.",
+     "fields": {
+      "options": [
+       "Yes",
+       "Not sure",
+       "No"
+      ]
+     },
+     "art": "chat",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "A game from 1950",
+     "body": "Alan Turing suggested it as a test, because “thinking” itself is so hard to define.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Chat",
+        "text": "In writing, with a person and a machine"
+       },
+       {
+        "label": "Tell",
+        "text": "Which one is the machine?"
+       },
+       {
+        "label": "Result",
+        "text": "Can’t reliably tell? The machine passes"
+       }
+      ]
+     },
+     "art": "turing",
+     "source": "Wikipedia, Turing test",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "“Please leave the room”",
+     "body": "In the 1960s a simple program, ELIZA, turned people’s words into questions. Its maker’s secretary reportedly asked him to leave, so she could talk to it alone.",
+     "fields": {
+      "image_desc": "old computer terminal",
+      "caption": "ELIZA, from 1964 to 1967"
+     },
+     "art": "terminal",
+     "source": "Wikipedia, ELIZA",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What does ELIZA show?",
+     "body": "",
+     "fields": {
+      "question": "ELIZA followed a few simple tricks. What does her story show?",
+      "options": [
+       "Machines could think in the 1960s",
+       "Secretaries like computers",
+       "Sounding human proves little"
+      ],
+      "correct": 2,
+      "explanation": "Her words felt human, but there was no real understanding behind them."
+     },
+     "art": null,
+     "source": "Wikipedia, ELIZA",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "lab",
+     "title": "We see minds everywhere",
+     "body": "We see faces in clouds and sockets. When something talks well, we feel that somebody is there. That feeling is about us, not proof about the machine.",
+     "fields": {
+      "image_desc": "a socket that looks like a face",
+      "caption": "Hello, socket"
+     },
+     "art": "socket",
+     "source": "Wikipedia, ELIZA effect · Wikipedia, Pareidolia",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "How do you find out?",
+     "body": "Asking the AI proves nothing: it answers with likely text.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Test",
+        "text": "Give it tasks it hasn’t seen"
+       },
+       {
+        "label": "Twist",
+        "text": "Turn a known fact around"
+       },
+       {
+        "label": "Look inside",
+        "text": "Study what happens inside"
+       }
+      ]
+     },
+     "art": "lens",
+     "source": "Anthropic, Tracing the thoughts of a large language model (2025) · Berglund and others, The Reversal Curse (2023) · Li and others, Emergent World Representations (2022)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "It finds its own ways",
+     "body": "Nobody designs what the dials end up doing. So researchers study a finished AI with tools they compare to a microscope.",
+     "fields": {
+      "image_desc": "magnifier over dials",
+      "caption": "Even its makers have to look inside"
+     },
+     "art": "lens",
+     "source": "Anthropic, Tracing the thoughts of a large language model (2025)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "evidence",
+     "surface": "dark",
+     "title": "Does AI understand what it writes?",
+     "body": "",
+     "fields": {
+      "sides": [
+       "It does",
+       "It doesn’t"
+      ],
+      "clues": [
+       {
+        "side": 0,
+        "text": "An AI saw only lists of moves from the board game Othello, and no rules. Inside it, researchers found signs of a picture of the board.",
+        "by": "Li and others, 2022",
+        "why": "It seems to have worked out what the moves were about."
+       },
+       {
+        "side": 1,
+        "text": "Asked for a celebrity’s parent, GPT-4 was right 79% of the time. Given the parent and asked for the celebrity, only 33%.",
+        "by": "Berglund and others, 2023",
+        "why": "If you understand a fact, you can usually turn it around."
+       },
+       {
+        "side": 0,
+        "text": "Before writing a rhyming line, an AI had already thought of words that rhyme, and then wrote the line towards one of them.",
+        "by": "Anthropic, 2025, a company studying its own AI",
+        "why": "It planned ahead, instead of only guessing the next piece."
+       }
+      ],
+      "end": "Three clues don’t settle it. In 2022, researchers in the field were split evenly on whether such an AI could ever understand language."
+     },
+     "art": null,
+     "source": "Anthropic, Tracing the thoughts of a large language model (2025) · Berglund and others, The Reversal Curse (2023) · Li and others, Emergent World Representations (2022) · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 5: a sad chatbot",
+     "body": "",
+     "fields": {
+      "question": "A chatbot writes: “I feel sad today.” What do we know for sure?",
+      "options": [
+       "It is sad",
+       "It wrote text that fits",
+       "It is broken"
+      ],
+      "correct": 1,
+      "explanation": "The words are certain. A feeling behind them is not.",
+      "recall_of": "how-ai-writes-5-12"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "how-ai-writes-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Why experts disagree",
+     "body": "Part of the problem: what counts as “understanding”?",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Some say",
+        "value": "It plans and builds pictures inside. That is a kind of understanding."
+       },
+       {
+        "label": "Others say",
+        "value": "It only finds patterns in text, very well."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Li and others, Emergent World Representations (2022) · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "lab",
+     "title": "What it has never tasted",
+     "body": "It can write a page about coffee. All of it comes from text. It has never tasted any.",
+     "fields": {
+      "image_desc": "cup of coffee",
+      "caption": "Words about coffee, not coffee"
+     },
+     "art": "coffee",
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "dark",
+     "title": "Like a plane and a bird",
+     "body": "Both fly, each in its own way.",
+     "fields": {
+      "familiar": "Two ways to fly",
+      "concept": "Two ways to think?",
+      "pairs": [
+       {
+        "familiar": "A bird flaps",
+        "real": "A person thinks"
+       },
+       {
+        "familiar": "A plane doesn’t flap",
+        "real": "An AI calculates"
+       }
+      ],
+      "where_it_breaks": "We can measure flying. For thinking there is no agreed ruler."
+     },
+     "art": "fly",
+     "source": "Wikipedia, Turing test",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "how-ai-writes-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "vote",
+     "surface": "lab",
+     "title": "Your verdict",
+     "body": "You have seen the clues. Does a chatbot think?",
+     "fields": {
+      "options": [
+       "Yes",
+       "Not sure",
+       "No"
+      ],
+      "first": "how-ai-writes-6-01",
+      "end": "Whatever you chose, you can now say why."
+     },
+     "art": "lens",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing link?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "It sounds human",
+       "That alone proves little",
+       "So researchers test it and look inside",
+       "The clues point both ways"
+      ],
+      "gap": 2,
+      "options": [
+       "So we ask it nicely",
+       "So researchers test it and look inside",
+       "So it must be thinking"
+      ],
+      "correct": 1,
+      "explanation": "The question is still open, and now you know what it is about."
+     },
+     "art": null,
+     "source": "Anthropic, Tracing the thoughts of a large language model (2025)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "lab",
+     "title": "Final: can you explain AI?",
+     "body": "No new facts. Just you and new situations.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "how-ai-writes-final",
+   "n": 7,
+   "title": "Can you explain AI?",
+   "hook": "No new facts. Just you and new situations.",
+   "explain": "Use everything from the six lessons in situations you have not met yet.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "how-ai-writes-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Can you explain AI?",
+     "body": "Everything here comes from the six lessons.",
+     "fields": {
+      "hook": "No new facts. Just you and new situations."
+     },
+     "art": "chat",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "how-ai-writes-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A child asks",
+     "body": "",
+     "fields": {
+      "question": "“Is somebody in there typing?” What do you say?",
+      "options": [
+       "Yes, somebody very fast",
+       "No, it picks likely words",
+       "No, it copies from a book"
+      ],
+      "correct": 1,
+      "explanation": "One piece after another, each picked by chance from the likely ones.",
+      "recall_of": "how-ai-writes-1-14"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Large language model",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "how-ai-writes-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A salty recipe",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A chatbot’s pancake recipe asks for 300 grams of salt. What happened?",
+      "options": [
+       "It wrote what looks like a recipe",
+       "It wants to harm you",
+       "It found a secret recipe"
+      ],
+      "correct": 0,
+      "reveal": "A number belongs there, so it wrote one. Whether it is right is another matter."
+     },
+     "art": "exam",
+     "source": "OpenAI, Why language models hallucinate (2025)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What your aunt believes",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "“It gets smarter every time I talk to it.” What do you say?",
+      "options": [
+       "True, it studies you",
+       "Only if you are polite",
+       "Its dials stay the same"
+      ],
+      "correct": 2,
+      "reveal": "What it knows is fixed when training ends. An app may still show it your earlier messages."
+     },
+     "art": "dials",
+     "source": "Wikipedia, ChatGPT · Wikipedia, Knowledge cutoff · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The trophy and the box",
+     "body": "",
+     "fields": {
+      "question": "“The trophy didn’t fit in the box because it was too small.” What was?",
+      "options": [
+       "The trophy",
+       "The box",
+       "You can’t tell"
+      ],
+      "correct": 1,
+      "explanation": "“Small” points to the box. An AI has to weigh the words to see that.",
+      "recall_of": "how-ai-writes-4-02"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Winograd schema challenge",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "how-ai-writes-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "It loves every idea you have",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A chatbot praises every idea of yours. What is your best next question?",
+      "options": [
+       "Really? Are you sure?",
+       "Which idea is the best?",
+       "What could go wrong with it?"
+      ],
+      "correct": 2,
+      "reveal": "It learned from ratings to please. Ask for problems, and pleasing you means finding them."
+     },
+     "art": "nod",
+     "source": "Sharma and others, Towards Understanding Sycophancy (2023)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "dial",
+     "surface": "lab",
+     "title": "The right dose of daring",
+     "body": "Set the dial for each job, and see what our mini AI does with it.",
+     "fields": {
+      "sim": "words",
+      "low": "Play safe",
+      "high": "Take risks",
+      "jobs": [
+       {
+        "name": "A safety leaflet",
+        "notes": [
+         "Good choice. Here, dull and predictable is what you want.",
+         "A bit risky for safety rules. Turn it down.",
+         "Please don’t. Surprises have no place in safety rules."
+        ]
+       },
+       {
+        "name": "A silly birthday poem",
+        "notes": [
+         "Safe, but nobody will laugh. Turn it up.",
+         "Nice. Some surprise, and still readable.",
+         "Wild. Pick the funniest lines and drop the rest."
+        ]
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Softmax function",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "how-ai-writes-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "You can explain a chatbot",
+     "body": "",
+     "fields": {
+      "order": true,
+      "chain": [
+       "Cut the text into pieces",
+       "Weigh which ones matter",
+       "Give each next piece a chance",
+       "Pick one and start again"
+      ],
+      "explanation": "It cuts once. The other three steps repeat for every piece it writes."
+     },
+     "art": null,
+     "source": "Wikipedia, Attention (machine learning) · Wikipedia, Large language model",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "how-ai-writes-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "dark",
+     "title": "Your level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "how-ai-writes-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "how-ai-writes-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "lab",
+     "title": "Where next?",
+     "body": "You know how AI writes. There is more to explore.",
+     "fields": {
+      "next": [
+       {
+        "title": "The internet",
+        "why": "How your question reaches the chatbot at all"
+       },
+       {
+        "title": "Octopuses",
+        "why": "A very different way of thinking, with eight arms"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "chat": "<rect x=\"22\" y=\"14\" width=\"156\" height=\"132\" rx=\"16\" fill=\"#2A3240\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><rect x=\"80\" y=\"32\" width=\"82\" height=\"34\" rx=\"12\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"92\" y=\"45\" width=\"56\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/></g><rect x=\"38\" y=\"82\" width=\"104\" height=\"46\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"50\" y=\"94\" width=\"80\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"50\" y=\"108\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/>",
+  "phone": "<rect x=\"54\" y=\"6\" width=\"92\" height=\"148\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"64\" y=\"22\" width=\"72\" height=\"30\" rx=\"9\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"73\" y=\"33\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><g class=\"pulse\"><rect x=\"62\" y=\"74\" width=\"76\" height=\"22\" rx=\"7\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"67\" y=\"82\" width=\"18\" height=\"6\" rx=\"3.0\" fill=\"#D6F23C\"/><rect x=\"91\" y=\"82\" width=\"18\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/><rect x=\"115\" y=\"82\" width=\"18\" height=\"6\" rx=\"3.0\" fill=\"#FFFFFF\"/></g><rect x=\"63.0\" y=\"104\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"78.5\" y=\"104\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"94.0\" y=\"104\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"109.5\" y=\"104\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"125.0\" y=\"104\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"63.0\" y=\"118\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"78.5\" y=\"118\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"94.0\" y=\"118\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"109.5\" y=\"118\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"125.0\" y=\"118\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"63.0\" y=\"132\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"78.5\" y=\"132\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"94.0\" y=\"132\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"109.5\" y=\"132\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"125.0\" y=\"132\" width=\"11\" height=\"9\" rx=\"3\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "friends": "<circle cx=\"50\" cy=\"98\" r=\"34\" fill=\"#FFC9A3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"38.1\" cy=\"94.6\" r=\"3.74\" fill=\"#14181F\"/><circle cx=\"61.9\" cy=\"94.6\" r=\"3.74\" fill=\"#14181F\"/><path d=\"M39.8 109.9q10.2 8.5 20.4 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"98\" r=\"34\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"138.1\" cy=\"94.6\" r=\"3.74\" fill=\"#14181F\"/><circle cx=\"161.9\" cy=\"94.6\" r=\"3.74\" fill=\"#14181F\"/><path d=\"M139.8 109.9q10.2 8.5 20.4 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 72q28-34 58 2\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 74q30-36 64-2\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"66\" y=\"12\" width=\"84\" height=\"34\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M84 46l-10 14 22-14\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"25\" width=\"28\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><circle cx=\"118\" cy=\"29\" r=\"4\" fill=\"#FF5B3A\"/><circle cx=\"128\" cy=\"29\" r=\"4\" fill=\"#FF5B3A\"/><circle cx=\"138\" cy=\"29\" r=\"4\" fill=\"#FF5B3A\"/></g>",
+  "mini": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"86\" rx=\"16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"62\" y=\"48\" width=\"76\" height=\"42\" rx=\"9\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"84\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><circle cx=\"116\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><path d=\"M88 79q12 7 24 0\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"74\" cy=\"105\" r=\"6\" fill=\"#FF5B3A\"/><circle cx=\"94\" cy=\"105\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"108\" y=\"101\" width=\"28\" height=\"8\" rx=\"4.0\" fill=\"#14181F\"/><path d=\"M100 34V18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"14\" r=\"6\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 120v18M138 120v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 78H30M152 78h18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "forecast": "<circle cx=\"70\" cy=\"58\" r=\"30\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M32 58l-10 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 20l0 -10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M43 31l-7 -7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M97 31l7 -7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M43 85l-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M66 108a24 24 0 0 1 6-47 32 32 0 0 1 60 4 22 22 0 0 1 6 43Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M80 120l-7 16M104 120l-7 16M128 120l-7 16\" fill=\"none\" stroke=\"#3F7BE0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"24\" width=\"34\" height=\"112\" rx=\"8\" fill=\"#2A3240\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"157\" y=\"56\" width=\"20\" height=\"73\" rx=\"4\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "hidden": "<rect x=\"14\" y=\"48\" width=\"172\" height=\"64\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"28\" y=\"66\" width=\"34\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"70\" y=\"66\" width=\"24\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"28\" y=\"88\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"90\" y=\"88\" width=\"20\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><g class=\"pulse\"><rect x=\"112\" y=\"56\" width=\"60\" height=\"44\" rx=\"10\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M133 72q0-9 9-9t9 8q0 6-9 9v3M142 91v.5\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "rules": "<rect x=\"34\" y=\"22\" width=\"132\" height=\"118\" rx=\"8\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"46\" y=\"14\" width=\"120\" height=\"116\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"58\" y=\"30\" width=\"70\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"58\" y=\"43\" width=\"90\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"58\" y=\"56\" width=\"60\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"58\" y=\"69\" width=\"84\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"58\" y=\"82\" width=\"72\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"58\" y=\"95\" width=\"50\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><path d=\"M54 28l-1 0M54 44l-1 0M54 58l-1 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M118 92l34 34M152 92l-34 34\" fill=\"none\" stroke=\"#C2361F\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "target": "<circle cx=\"84\" cy=\"82\" r=\"62\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"84\" cy=\"82\" r=\"42\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"84\" cy=\"82\" r=\"22\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"84\" cy=\"82\" r=\"7\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M42 60l-24-22M46 104l-26 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M88 78L176 26\" fill=\"none\" stroke=\"#3F7BE0\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M164 20l22-8-6 22-14 4Z\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "dials": "<rect x=\"16\" y=\"16\" width=\"168\" height=\"128\" rx=\"14\" fill=\"#2A3240\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"46\" cy=\"46\" r=\"13\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 46L55.4 46.0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"46\" r=\"13\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M82 46L80.8 55.3\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"118\" cy=\"46\" r=\"13\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M118 46L109.0 43.6\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"154\" cy=\"46\" r=\"13\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 46L157.5 37.3\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"80\" r=\"13\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 80L39.8 87.0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"13\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M82 80L75.9 72.9\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"118\" cy=\"80\" r=\"13\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M118 80L125.8 74.8\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"154\" cy=\"80\" r=\"13\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 80L158.1 88.4\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"114\" r=\"13\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 114L45.0 104.7\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"114\" r=\"13\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M82 114L91.4 114.2\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"118\" cy=\"114\" r=\"13\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M118 114L116.6 123.3\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"154\" cy=\"114\" r=\"13\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 114L145.0 111.4\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "bookbee": "<path d=\"M100 44Q66 26 20 36v96q46-10 80 10 34-20 80-10V36q-46-10-80 8Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 44v98\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 112l22-42 22 42Z\" fill=\"#F5BE3D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 70l8 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><ellipse cx=\"140\" cy=\"86\" rx=\"22\" ry=\"15\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M132 73v26M142 72v28\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"134\" cy=\"62\" rx=\"9\" ry=\"13\" fill=\"#DCEBF0\" stroke=\"currentColor\" stroke-width=\"3.500\"/><ellipse cx=\"150\" cy=\"62\" rx=\"9\" ry=\"13\" fill=\"#DCEBF0\" stroke=\"currentColor\" stroke-width=\"3.500\"/></g>",
+  "ghost": "<rect x=\"28\" y=\"14\" width=\"118\" height=\"132\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"42\" y=\"30\" width=\"80\" height=\"6\" rx=\"3.0\" fill=\"#97A1B0\"/><rect x=\"42\" y=\"43\" width=\"90\" height=\"6\" rx=\"3.0\" fill=\"#97A1B0\"/><rect x=\"42\" y=\"56\" width=\"60\" height=\"6\" rx=\"3.0\" fill=\"#97A1B0\"/><rect x=\"42\" y=\"120\" width=\"84\" height=\"6\" rx=\"3.0\" fill=\"#97A1B0\"/><g class=\"bob\"><path d=\"M66 112V78a34 34 0 0 1 68 0v34l-11-9-12 9-11-9-12 9-11-9Z\" fill=\"#DDD3FF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"76\" r=\"5\" fill=\"#14181F\"/><circle cx=\"112\" cy=\"76\" r=\"5\" fill=\"#14181F\"/><path d=\"M94 90q7 6 14 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M160 40l14-10M164 60h18M158 22l6-14\" fill=\"none\" stroke=\"#FF5B3A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "gavel": "<g class=\"wig\"><g transform=\"rotate(-28 100 70)\"><rect x=\"62\" y=\"34\" width=\"76\" height=\"40\" rx=\"8\" fill=\"#B5651D\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"52\" y=\"28\" width=\"14\" height=\"52\" rx=\"5\" fill=\"#7A3E1D\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"134\" y=\"28\" width=\"14\" height=\"52\" rx=\"5\" fill=\"#7A3E1D\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"94\" y=\"74\" width=\"13\" height=\"72\" rx=\"6\" fill=\"#B5651D\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><rect x=\"20\" y=\"126\" width=\"84\" height=\"20\" rx=\"7\" fill=\"#7A3E1D\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M28 108l-12-10M50 104l-4-14\" fill=\"none\" stroke=\"#FF5B3A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "exam": "<rect x=\"40\" y=\"8\" width=\"120\" height=\"144\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"34\" r=\"8\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"80\" y=\"31\" width=\"60\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><circle cx=\"62\" cy=\"62\" r=\"8\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"80\" y=\"59\" width=\"46\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><circle cx=\"62\" cy=\"90\" r=\"8\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"80\" y=\"87\" width=\"56\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><g class=\"pulse\"><rect x=\"56\" y=\"110\" width=\"88\" height=\"28\" rx=\"8\" fill=\"#FFFFFF00\" stroke=\"#FF5B3A\" stroke-width=\"4\"/><path d=\"M94 119q0-6 6-6t6 5q0 4-6 6v2M100 133v.5\" fill=\"none\" stroke=\"#FF5B3A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "twosense": "<path d=\"M104 14V146\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M84 96q10 6 10 20-2 18-22 14\" fill=\"none\" stroke=\"#E79AA0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 104q6-34 40-36 34 0 36 32 0 12-12 12H28q-14 0-16-8Z\" fill=\"#A9B2C0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"62\" r=\"12\" fill=\"#F2B8BD\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"28\" cy=\"90\" r=\"3.5\" fill=\"#14181F\"/><circle cx=\"12\" cy=\"104\" r=\"4\" fill=\"#E79AA0\"/><path d=\"M22 100l-14-6M22 104l-14 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M154 52q-2-22 16-34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"126\" y=\"52\" width=\"56\" height=\"84\" rx=\"28\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 52v34M126 86h56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"149\" y=\"60\" width=\"10\" height=\"18\" rx=\"5\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "attend": "<path d=\"M100 116L34 56\" fill=\"none\" stroke=\"#97A1B0\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 116L78 40\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"13\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 116L124 40\" fill=\"none\" stroke=\"#97A1B0\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 116L166 56\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"13\" y=\"32\" width=\"42\" height=\"24\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"57\" y=\"16\" width=\"42\" height=\"24\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"103\" y=\"16\" width=\"42\" height=\"24\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"145\" y=\"32\" width=\"42\" height=\"24\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"22\" y=\"41\" width=\"24\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"66\" y=\"25\" width=\"24\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"112\" y=\"25\" width=\"24\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><rect x=\"154\" y=\"41\" width=\"24\" height=\"6\" rx=\"3.0\" fill=\"#14181F\"/><g class=\"pulse\"><rect x=\"72\" y=\"108\" width=\"56\" height=\"32\" rx=\"10\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"85\" y=\"120\" width=\"30\" height=\"8\" rx=\"4.0\" fill=\"#FFFFFF\"/></g>",
+  "party2": "<circle cx=\"34\" cy=\"50\" r=\"19\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"27.35\" cy=\"48.1\" r=\"2.09\" fill=\"#14181F\"/><circle cx=\"40.65\" cy=\"48.1\" r=\"2.09\" fill=\"#14181F\"/><path d=\"M28.3 56.65q5.7 4.75 11.4 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"34\" r=\"19\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"83.35\" cy=\"32.1\" r=\"2.09\" fill=\"#14181F\"/><circle cx=\"96.65\" cy=\"32.1\" r=\"2.09\" fill=\"#14181F\"/><path d=\"M84.3 40.65q5.7 4.75 11.4 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"116\" r=\"19\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"23.35\" cy=\"114.1\" r=\"2.09\" fill=\"#14181F\"/><circle cx=\"36.65\" cy=\"114.1\" r=\"2.09\" fill=\"#14181F\"/><path d=\"M24.3 122.65q5.7 4.75 11.4 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"122\" r=\"19\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"85.35\" cy=\"120.1\" r=\"2.09\" fill=\"#14181F\"/><circle cx=\"98.65\" cy=\"120.1\" r=\"2.09\" fill=\"#14181F\"/><path d=\"M86.3 128.65q5.7 4.75 11.4 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"152\" cy=\"92\" r=\"32\" fill=\"#FFC9A3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"140.8\" cy=\"88.8\" r=\"3.52\" fill=\"#14181F\"/><circle cx=\"163.2\" cy=\"88.8\" r=\"3.52\" fill=\"#14181F\"/><path d=\"M142.4 103.2q9.6 8.0 19.2 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 76q30-34 60 0\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"112\" y=\"12\" width=\"74\" height=\"32\" rx=\"12\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M146 44l2 12 12-12\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"24\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/></g>",
+  "desk": "<rect x=\"14\" y=\"96\" width=\"172\" height=\"14\" rx=\"5\" fill=\"#B5651D\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M30 110v36M170 110v36\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"rotate(-6 46 70)\"><rect x=\"26\" y=\"44\" width=\"40\" height=\"50\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"34\" y=\"56\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/><rect x=\"34\" y=\"68\" width=\"18\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/></g><g transform=\"rotate(3 84 70)\"><rect x=\"64\" y=\"44\" width=\"40\" height=\"50\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"72\" y=\"56\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/><rect x=\"72\" y=\"68\" width=\"18\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/></g><g transform=\"rotate(-3 122 70)\"><rect x=\"102\" y=\"44\" width=\"40\" height=\"50\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"110\" y=\"56\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/><rect x=\"110\" y=\"68\" width=\"18\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/></g><g class=\"bob\"><g transform=\"rotate(28 176 120)\"><rect x=\"160\" y=\"98\" width=\"32\" height=\"42\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"167\" y=\"110\" width=\"18\" height=\"5\" rx=\"2.5\" fill=\"#97A1B0\"/></g></g><path d=\"M150 24q22 14 26 48\" fill=\"none\" stroke=\"#FF5B3A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M168 64l9 11 6-13\" fill=\"none\" stroke=\"#FF5B3A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "rate": "<rect x=\"14\" y=\"20\" width=\"78\" height=\"74\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"26\" y=\"36\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"26\" y=\"52\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"26\" y=\"68\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"108\" y=\"20\" width=\"78\" height=\"74\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"120\" y=\"36\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"120\" y=\"52\" width=\"52\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><g class=\"pulse\"><path d=\"M53 146V122h-9q-6 0-6-7l3-20q1-6 8-6h4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"53\" cy=\"122\" r=\"24\" fill=\"#2E7D4C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M42 122l8 9 15-17\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"147\" cy=\"122\" r=\"24\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M138 113l18 18M156 113l-18 18\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "sheet": "<rect x=\"38\" y=\"8\" width=\"124\" height=\"144\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"58\" cy=\"34\" r=\"10\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"58\" y=\"40\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"#14181F\">1</text><rect x=\"76\" y=\"27\" width=\"66\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"76\" y=\"39\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/><circle cx=\"58\" cy=\"64\" r=\"10\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"58\" y=\"70\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"#14181F\">2</text><rect x=\"76\" y=\"57\" width=\"66\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"76\" y=\"69\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/><circle cx=\"58\" cy=\"94\" r=\"10\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"58\" y=\"100\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"#14181F\">3</text><rect x=\"76\" y=\"87\" width=\"66\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"76\" y=\"99\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#C9CED8\"/><g class=\"pulse\"><circle cx=\"58\" cy=\"124\" r=\"10\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"58\" y=\"130\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"15\" fill=\"#FFFFFF\">4</text><rect x=\"76\" y=\"121\" width=\"44\" height=\"7\" rx=\"3.5\" fill=\"#FF5B3A\"/></g>",
+  "dog": "<path d=\"M46 140V96q0-22 24-24h52q22 2 22 26v42h-18v-26H66v26Z\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 98Q28 92 24 70\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"62\" r=\"27\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M118 44q-16 4-12 32l12-6M158 44q14 6 8 32l-11-8\" fill=\"#7A3E1D\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"58\" r=\"3.5\" fill=\"#14181F\"/><circle cx=\"147\" cy=\"58\" r=\"3.5\" fill=\"#14181F\"/><ellipse cx=\"139\" cy=\"70\" rx=\"6\" ry=\"4.500\" fill=\"#14181F\"/><g class=\"bob\"><path d=\"M172 22q-8-9-12 0-10 0-4 9l18 16q8 6 12-2 9-1 3-9Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "nod": "<rect x=\"16\" y=\"22\" width=\"84\" height=\"46\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M34 68l-6 16 24-16\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"36\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><rect x=\"30\" y=\"50\" width=\"34\" height=\"7\" rx=\"3.5\" fill=\"#14181F\"/><g class=\"bob\"><rect x=\"98\" y=\"80\" width=\"84\" height=\"46\" rx=\"14\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M160 126l8 16-26-16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 102l9 10 16-19M140 102l9 10 16-19\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "raters": "<circle cx=\"40\" cy=\"98\" r=\"24\" fill=\"#FFC9A3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"31.6\" cy=\"95.6\" r=\"2.64\" fill=\"#14181F\"/><circle cx=\"48.4\" cy=\"95.6\" r=\"2.64\" fill=\"#14181F\"/><path d=\"M32.8 106.4q7.199999999999999 6.0 14.399999999999999 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"98\" r=\"24\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"91.6\" cy=\"95.6\" r=\"2.64\" fill=\"#14181F\"/><circle cx=\"108.4\" cy=\"95.6\" r=\"2.64\" fill=\"#14181F\"/><path d=\"M92.8 106.4q7.199999999999999 6.0 14.399999999999999 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"98\" r=\"24\" fill=\"#8C5A3C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"151.6\" cy=\"95.6\" r=\"2.64\" fill=\"#14181F\"/><circle cx=\"168.4\" cy=\"95.6\" r=\"2.64\" fill=\"#14181F\"/><path d=\"M152.8 106.4q7.199999999999999 6.0 14.399999999999999 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"20\" y=\"22\" width=\"40\" height=\"34\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 56V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"40\" y=\"47\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"#14181F\">8</text></g><g class=\"bob\"><rect x=\"80\" y=\"16\" width=\"40\" height=\"34\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 50V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"100\" y=\"41\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"#14181F\">5</text></g><g class=\"bob\"><rect x=\"140\" y=\"22\" width=\"40\" height=\"34\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M160 56V74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"47\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"#14181F\">9</text></g><rect x=\"12\" y=\"124\" width=\"176\" height=\"18\" rx=\"6\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/>",
+  "turing": "<path d=\"M118 10V150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"88\" r=\"32\" fill=\"#FFC9A3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"40.8\" cy=\"84.8\" r=\"3.52\" fill=\"#14181F\"/><circle cx=\"63.2\" cy=\"84.8\" r=\"3.52\" fill=\"#14181F\"/><path d=\"M42.4 99.2q9.6 8.0 19.2 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 68q28-32 56 0\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 74h24M84 92h24\" fill=\"none\" stroke=\"#FF5B3A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"40\" r=\"24\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"149.6\" cy=\"37.6\" r=\"2.64\" fill=\"#14181F\"/><circle cx=\"166.4\" cy=\"37.6\" r=\"2.64\" fill=\"#14181F\"/><path d=\"M150.8 48.4q7.199999999999999 6.0 14.399999999999999 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"134\" y=\"92\" width=\"50\" height=\"42\" rx=\"9\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"#14181F\"/><circle cx=\"168\" cy=\"110\" r=\"4\" fill=\"#14181F\"/><path d=\"M152 122h14\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M159 92V80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "terminal": "<rect x=\"24\" y=\"12\" width=\"152\" height=\"104\" rx=\"14\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"38\" y=\"24\" width=\"124\" height=\"76\" rx=\"9\" fill=\"#0A2A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"50\" y=\"38\" width=\"60\" height=\"7\" rx=\"3.5\" fill=\"#5BE38A\"/><rect x=\"50\" y=\"54\" width=\"84\" height=\"7\" rx=\"3.5\" fill=\"#5BE38A\"/><g class=\"pulse\"><rect x=\"50\" y=\"70\" width=\"46\" height=\"7\" rx=\"3.5\" fill=\"#5BE38A\"/><rect x=\"102\" y=\"68\" width=\"9\" height=\"12\" rx=\"6.0\" fill=\"#5BE38A\"/></g><rect x=\"12\" y=\"124\" width=\"176\" height=\"24\" rx=\"8\" fill=\"#DDE2EA\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"24\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"43\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"62\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"81\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"100\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"119\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"138\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"157\" y=\"131\" width=\"12\" height=\"9\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"2\"/>",
+  "socket": "<rect x=\"38\" y=\"16\" width=\"124\" height=\"128\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"80\" r=\"46\" fill=\"#EEF1F5\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"82\" cy=\"72\" r=\"7\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"118\" cy=\"72\" r=\"7\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"0\"/></g><path d=\"M84 100q16 13 32 0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"28\" r=\"3\" fill=\"#97A1B0\"/><circle cx=\"100\" cy=\"132\" r=\"3\" fill=\"#97A1B0\"/>",
+  "lens": "<rect x=\"12\" y=\"30\" width=\"112\" height=\"100\" rx=\"12\" fill=\"#2A3240\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"36\" cy=\"54\" r=\"11\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 54L43.9 54.0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"54\" r=\"11\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M68 54L65.4 61.5\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"54\" r=\"11\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 54L93.7 49.2\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"88\" r=\"11\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 88L32.0 94.8\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"88\" r=\"11\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M68 88L62.8 82.0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"88\" r=\"11\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 88L107.3 85.0\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><circle cx=\"124\" cy=\"78\" r=\"40\" fill=\"#EAF3FF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"124\" cy=\"78\" r=\"23\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M124 78L131.8 63.4\" fill=\"none\" stroke=\"#14181F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M154 108l30 34\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "fly": "<g class=\"bob\"><path d=\"M14 52q18-22 36 2 16-26 40-6-14 2-20 14-6 14-24 16-16-2-20-16-4-6-12-10Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"60\" r=\"2.5\" fill=\"#14181F\"/><path d=\"M38 66l-10 4 10 3\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M96 118l20-6 44-14q18-5 24 4 2 8-16 13l-60 18q-9 2-14-6Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 108l-28-26h13l38 20M136 122l-10 24h12l22-31\" fill=\"#8FB8FF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M96 118l-6-17h10l11 13\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"107\" r=\"2.5\" fill=\"#14181F\"/><circle cx=\"160\" cy=\"110\" r=\"2.5\" fill=\"#14181F\"/><circle cx=\"150\" cy=\"113\" r=\"2.5\" fill=\"#14181F\"/>"
+ }
+}

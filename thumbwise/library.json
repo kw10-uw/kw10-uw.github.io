@@ -79,6 +79,16 @@
         "title": "Sztuka",
         "tagline": "Obrazy, malarze i ci, którzy je kupowali"
       }
+    },
+    {
+      "id": "science",
+      "title": "Science",
+      "tagline": "Predict, try it, and see what happens",
+      "art": "speech",
+      "pl": {
+        "title": "Nauka",
+        "tagline": "Obstaw, sprawdź i zobacz, co się stanie"
+      }
     }
   ],
   "paths": [
@@ -368,6 +378,25 @@
         "title": "Starożytny Egipt",
         "subtitle": "Rzeka, król i trzy tysiące lat",
         "svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle class=\"pulse\" cx=\"166\" cy=\"30\" r=\"16\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 132L143 66L157 136Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M143 66L190 132L157 136Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M8 134L64 22L85 140Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M64 22L132 134L85 140Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M4 146H196\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M34 112h20M46 94h26M40 126h34M60 76h14M58 110h22\" stroke=\"#C98F4A\" stroke-width=\"3\"/></g>"
+      }
+    },
+    {
+      "id": "how-ai-writes",
+      "world": "science",
+      "project": null,
+      "title": "How AI writes",
+      "subtitle": "Train a tiny one and look inside",
+      "lessons": 7,
+      "slides": 107,
+      "minutes": 27,
+      "checked": true,
+      "updated": "2026-12-29",
+      "art": "mini",
+      "svg": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"86\" rx=\"16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"62\" y=\"48\" width=\"76\" height=\"42\" rx=\"9\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"84\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><circle cx=\"116\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><path d=\"M88 79q12 7 24 0\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"74\" cy=\"105\" r=\"6\" fill=\"#FF5B3A\"/><circle cx=\"94\" cy=\"105\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"108\" y=\"101\" width=\"28\" height=\"8\" rx=\"4.0\" fill=\"#14181F\"/><path d=\"M100 34V18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"14\" r=\"6\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 120v18M138 120v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 78H30M152 78h18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "pl": {
+        "title": "Jak pisze AI",
+        "subtitle": "Wytrenuj malutką i zajrzyj do środka",
+        "svg": "<rect x=\"48\" y=\"34\" width=\"104\" height=\"86\" rx=\"16\" fill=\"#D6F23C\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"62\" y=\"48\" width=\"76\" height=\"42\" rx=\"9\" fill=\"#14181F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"84\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><circle cx=\"116\" cy=\"66\" r=\"6\" fill=\"#D6F23C\"/><path d=\"M88 79q12 7 24 0\" fill=\"none\" stroke=\"#D6F23C\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"74\" cy=\"105\" r=\"6\" fill=\"#FF5B3A\"/><circle cx=\"94\" cy=\"105\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"108\" y=\"101\" width=\"28\" height=\"8\" rx=\"4.0\" fill=\"#14181F\"/><path d=\"M100 34V18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"14\" r=\"6\" fill=\"#FF5B3A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 120v18M138 120v18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 78H30M152 78h18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
       }
     }
   ]
