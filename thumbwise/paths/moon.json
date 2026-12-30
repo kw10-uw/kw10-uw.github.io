@@ -1,0 +1,2824 @@
+{
+ "id": "moon",
+ "world": "space",
+ "project": null,
+ "title": "The Moon",
+ "subtitle": "Our closest neighbour, explained",
+ "promise": "After this path you can explain why the Moon changes shape, why we only ever see one side, how it moves the sea, why there isn't an eclipse every month, where it probably came from, and why people are going back.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Borrowed sunlight",
+   "intro": 1,
+   "reused": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Phases",
+   "intro": 1,
+   "reused": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "One spin per orbit",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Seas of lava",
+   "intro": 2,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Tidal bulges",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "The Moon is drifting away",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Tilted orbit",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Two kinds of eclipse",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Giant impact",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Craters as a clock",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Moon rocks",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Ice in the shadows",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "moon-1",
+   "n": 1,
+   "title": "Why does the Moon change shape?",
+   "hook": "It never does. Only our view changes.",
+   "explain": "The Sun always lights half of the Moon; as it circles us we see more or less of that lit half.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Why does the Moon change shape?",
+     "body": "A thin curve, a half, a full disc, and back again. One round takes about a month.",
+     "fields": {
+      "hook": "It never does. Only our view changes."
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "deep",
+     "title": "Moonlight is borrowed sunlight",
+     "body": "The light we get from the Moon is sunlight, bounced off its surface. And that surface is dark: it reflects about as much light as asphalt.",
+     "fields": {
+      "image_desc": "The full Moon with its dark patches",
+      "caption": "About as dark as asphalt"
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Top Moon Questions' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like a ball near a lamp",
+     "body": "Hold a ball at arm's length near a lamp. Turn slowly, taking the ball with you. The lamp lights half of the ball. You see more or less of that half.",
+     "fields": {
+      "familiar": "A ball near a lamp",
+      "concept": "The Moon in sunlight",
+      "pairs": [
+       {
+        "familiar": "The lamp",
+        "real": "The Sun"
+       },
+       {
+        "familiar": "The ball",
+        "real": "The Moon"
+       },
+       {
+        "familiar": "Your head",
+        "real": "Earth"
+       }
+      ],
+      "where_it_breaks": "Your head can easily shade the ball. Earth's shadow matters only in a lunar eclipse."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "Every Moon here is half lit",
+     "body": "Earth is in the middle, and sunlight comes from the left. What changes is how much of the lit half we can see from Earth.",
+     "fields": {
+      "labels": [
+       {
+        "text": "New Moon",
+        "x": 23,
+        "y": 50
+       },
+       {
+        "text": "Quarter Moon",
+        "x": 56,
+        "y": 86
+       },
+       {
+        "text": "Full Moon",
+        "x": 89,
+        "y": 50
+       },
+       {
+        "text": "Quarter Moon",
+        "x": 56,
+        "y": 14
+       }
+      ]
+     },
+     "art": "phases",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the lit part",
+     "body": "",
+     "fields": {
+      "question": "At new Moon, how much of the Moon does the Sun light?",
+      "options": [
+       "None of it",
+       "Only a thin slice",
+       "Half of it"
+      ],
+      "correct": 2,
+      "explanation": "The Sun lights half of the Moon in every phase. At new Moon that half faces the Sun, and the night side faces us."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Four main stops in the cycle",
+     "body": "From new to full, the Moon is waxing: we see more of the lit half. After full Moon it is waning: we see less.",
+     "fields": {
+      "steps": [
+       {
+        "label": "New Moon",
+        "text": "The night side faces us"
+       },
+       {
+        "label": "First quarter",
+        "text": "We see half of the lit half"
+       },
+       {
+        "label": "Full Moon",
+        "text": "We see the whole lit half"
+       },
+       {
+        "label": "Last quarter",
+        "text": "Half of the lit half again"
+       }
+      ],
+      "is_cycle": true
+     },
+     "art": "phases",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Each phase has its own hours",
+     "body": "Know the phase, and you know roughly when the Moon is up.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "New Moon",
+        "value": "Rises and sets with the Sun"
+       },
+       {
+        "label": "First quarter",
+        "value": "Rises around midday, sets around midnight"
+       },
+       {
+        "label": "Full Moon",
+        "value": "Rises at sunset, sets at sunrise"
+       },
+       {
+        "label": "Last quarter",
+        "value": "Rises around midnight, sets around midday"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Yes, the Moon is up by day",
+     "body": "It spends as much time up by day as by night. By day it is easier to miss. The first quarter Moon rises around midday.",
+     "fields": {
+      "image_desc": "A pale Moon in a blue sky above a house",
+      "caption": "A pale Moon in daylight"
+     },
+     "art": "daymoon",
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "It is not Earth's shadow",
+     "body": "Do you think Earth's shadow makes the phases? It does not. That shadow changes our view of the Moon only during a lunar eclipse.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Phases",
+        "value": "We see more or less of the lit half"
+       },
+       {
+        "label": "Lunar eclipse",
+        "value": "Earth's shadow changes what we see"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: read the sky",
+     "body": "",
+     "fields": {
+      "question": "The Sun sets, and the Moon rises just then. Which phase is it?",
+      "options": [
+       "Full Moon",
+       "First quarter",
+       "New Moon"
+      ],
+      "correct": 0,
+      "explanation": "The full Moon rises at sunset. The first quarter rises around midday, and the new Moon rises with the Sun."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "How far away is it?",
+     "body": "The Moon is 384,400 km away on average. It is roughly a quarter as wide as Earth.",
+     "fields": {
+      "value": "30",
+      "unit": "Earths",
+      "context": "could fit between Earth and the Moon"
+     },
+     "art": "distance",
+     "source": "NASA Science, 'Moon Facts' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Why the dark part glows dimly",
+     "body": "Look closely at a thin Moon. Its dark part shines dimly. That is sunlight that bounced off Earth and landed on the Moon. It is called earthshine.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Lit by the Sun",
+        "x": 78,
+        "y": 50
+       },
+       {
+        "text": "Lit by light from Earth",
+        "x": 45,
+        "y": 45
+       }
+      ]
+     },
+     "art": "earthshine",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the glow",
+     "body": "",
+     "fields": {
+      "question": "What lights up the dark part of a thin Moon?",
+      "options": [
+       "The Moon's own light",
+       "Sunlight bounced off Earth",
+       "Light from distant stars"
+      ],
+      "correct": 1,
+      "explanation": "This is earthshine: sunlight reflects off Earth onto the Moon. The Moon only reflects light, it does not make moonlight itself."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "starfield",
+     "title": "Two ways to count a month",
+     "body": "While the Moon goes round us, Earth also moves along its path round the Sun. So the Moon needs just over two more days until sunlight hits it the same way.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "One trip round Earth",
+        "value": "27.3 days"
+       },
+       {
+        "label": "New Moon to new Moon",
+        "value": "29.5 days"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Your turn: follow the Moon",
+     "body": "Start a few days after new Moon: in that half of the cycle the Moon is up in the evening.",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Look at the Moon on several evenings and note which side is lit. Wait until the Sun has set. Never look for the Moon near the Sun.",
+      "materials": [
+       "Paper and a pen",
+       "A clear evening sky"
+      ],
+      "steps": [
+       "Pick three evenings, a few days apart",
+       "After sunset, find the Moon",
+       "Draw its shape and mark the lit side",
+       "Compare your drawings: is the lit part growing?"
+      ],
+      "reveal": "A growing lit part means the Moon is on its way to full. In the other hemisphere people see the same phase, but upside down.",
+      "check_in": "Which side was lit?"
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "deep",
+     "title": "You now understand the Moon's phases",
+     "body": "The Moon keeps its shape. What changes is how much of its lit half we see.",
+     "fields": {
+      "chain": [
+       "Moonlight is reflected sunlight",
+       "The Sun always lights half of the Moon",
+       "The Moon travels round Earth",
+       "So we see more or less of the lit half",
+       "New Moon to new Moon: 29.5 days"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "starfield",
+     "title": "Next: why we see the same side",
+     "body": "The Moon does spin. It just takes its time.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-2",
+   "n": 2,
+   "title": "Why do we always see the same side?",
+   "hook": "The Moon does spin. Very slowly.",
+   "explain": "The Moon turns once per orbit, so one face stays towards us; the hidden side looks very different and gets just as much sunlight.",
+   "ask": "Why do we always see the same side of the Moon?",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Why do we always see the same side?",
+     "body": "Look up tonight, or a year from now. The same side of the Moon looks back at you.",
+     "fields": {
+      "hook": "The Moon does spin. Very slowly."
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Tidal Locking' · Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Walk round a chair",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Put a chair in the middle of a room. Walk one full circle round it, with your face to the chair all the time. How many times does your body turn?",
+      "options": [
+       "Not at all",
+       "Once",
+       "Twice"
+      ],
+      "correct": 1,
+      "reveal": "Once. On the way, you face every wall of the room. But someone on the chair sees only your front. You are the Moon, and the chair is Earth: one orbit, one spin."
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "One orbit, one spin",
+     "body": "The Moon goes round Earth in about 27.3 days. It turns once in exactly the same time. So the red mark keeps pointing at us.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Red mark: always towards Earth",
+        "x": 18,
+        "y": 50
+       },
+       {
+        "text": "Earth",
+        "x": 50,
+        "y": 50
+       }
+      ]
+     },
+     "art": "locked",
+     "source": "NASA Science, 'Tidal Locking' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "deep",
+     "title": "Earth slowed the Moon down",
+     "body": "The match is not luck. It is called tidal locking, and all the large moons in the solar system have it.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Stretch",
+        "text": "Earth pulls the Moon slightly out of shape"
+       },
+       {
+        "label": "Heat",
+        "text": "The bending Moon loses energy as heat"
+       },
+       {
+        "label": "Slow",
+        "text": "Its spin gets slower"
+       },
+       {
+        "label": "Locked",
+        "text": "One spin now takes one orbit"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "locked",
+     "source": "NASA Science, 'Tidal Locking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the same face",
+     "body": "",
+     "fields": {
+      "question": "Why do we always see the same side of the Moon?",
+      "options": [
+       "It spins once per orbit",
+       "It does not spin at all",
+       "Its other side is unlit"
+      ],
+      "correct": 0,
+      "explanation": "One spin and one orbit take the same time, about 27.3 days. So the same side stays towards us."
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "starfield",
+     "title": "We see a little more than half",
+     "body": "The Moon seems to twist and nod slightly as it crosses the sky. At one time or another, more than half of it comes into view.",
+     "fields": {
+      "value": "59",
+      "unit": "percent",
+      "context": "of the Moon's surface can be seen from Earth"
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Moon Phases' · Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "The hidden side looks different",
+     "body": "The dark patches are called seas, but they hold no water. They are old lava that partly filled huge hollows made by impacts.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Near side: large dark seas",
+        "x": 25,
+        "y": 40
+       },
+       {
+        "text": "Far side: almost no seas",
+        "x": 79,
+        "y": 45
+       }
+      ]
+     },
+     "art": "twofaces",
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Two sides in numbers",
+     "body": "With so little dark lava, the far side is the brighter one. Its rocky crust is also thicker.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Near side",
+        "value": "31.2% dark seas, crust about 40 km"
+       },
+       {
+        "label": "Far side",
+        "value": "1% dark seas, crust up to about 60 km"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Why so different? Two ideas",
+     "body": "One explanation: the near side held more elements that give off heat. Another: a smaller second moon may have hit ours.",
+     "fields": {
+      "image_desc": "The near side with dark seas next to the far side with craters",
+      "caption": "One Moon, two faces"
+     },
+     "art": "twofaces",
+     "source": "Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Which side is this?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A friend shows you a photo of a whole Moon, taken from space. It is bright, with almost no dark patches. Which side is it, most likely?",
+      "options": [
+       "There is no way to tell",
+       "The near side",
+       "The far side"
+      ],
+      "correct": 2,
+      "reveal": "The far side. Dark lava seas cover just 1 percent of it. On the near side they cover 31.2 percent, so you would notice them."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.2 The Lunar Surface' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "title": "The far side is not dark",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: the Moon is always half lit",
+      "then": "The Sun always lights half of the Moon, whatever shape we see.",
+      "now": "In \"dark side\", dark means unseen, not unlit. The far side gets as much sunlight as the near side."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: a day on the Moon",
+     "body": "",
+     "fields": {
+      "question": "How many Earth days does daylight last in one place on the Moon?",
+      "min": 1,
+      "max": 30,
+      "answer": 15,
+      "unit": "days",
+      "explanation": "Half of the 29.5-day cycle is daylight: almost 15 days, or about two weeks. Then night lasts as long."
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions' · Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Hot days, very cold nights",
+     "body": "By day, the dark soil gets hotter than boiling water. Between full Sun and darkness lie about 300 degrees.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "In full Sun",
+        "value": "About 127 °C"
+       },
+       {
+        "label": "In darkness",
+        "value": "About -173 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: new Moon",
+     "body": "",
+     "fields": {
+      "question": "At new Moon, which side of the Moon is in sunlight?",
+      "options": [
+       "The near side",
+       "The far side",
+       "Neither side"
+      ],
+      "correct": 1,
+      "explanation": "Half of the Moon is always lit. At new Moon the night half faces us, so the far side has day.",
+      "recall_of": "moon-1-03"
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "starfield",
+     "title": "How we got to see it",
+     "body": "From Earth, most of the far side stays hidden. Cameras saw it first, then people. Later, landers touched down there.",
+     "fields": {
+      "events": [
+       {
+        "date": "1959",
+        "event": "Luna 3 takes the first photos"
+       },
+       {
+        "date": "1968",
+        "event": "Apollo 8 crew see it directly"
+       },
+       {
+        "date": "2019",
+        "event": "Chang'e 4: first soft far-side landing"
+       },
+       {
+        "date": "2024",
+        "event": "Chang'e 6: first far-side samples"
+       }
+      ]
+     },
+     "art": "lander",
+     "source": "Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "deep",
+     "title": "You now know the Moon's two sides",
+     "body": "The far side has day and night too. It is just turned away from us.",
+     "fields": {
+      "chain": [
+       "Earth's pull slowed the Moon's spin",
+       "Now it turns once per orbit",
+       "So one side stays towards us",
+       "The far side has few dark seas and a thicker crust",
+       "Both sides get the same amount of sunlight"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Tidal Locking' · NASA Science, 'Top Moon Questions' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: how the Moon moves the sea",
+     "body": "The Moon is about 384,400 km away. Even so, it helps to make the ocean's tides.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-3",
+   "n": 3,
+   "title": "How does the Moon move the sea?",
+   "hook": "It is far away, and still it lifts the ocean.",
+   "explain": "The Moon's pull is stronger on the near side of Earth than on the far side, which makes two bulges, and Earth turns through them.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "How does the Moon move the sea?",
+     "body": "On most coasts the water rises and falls twice a day. The Moon is the main reason.",
+     "fields": {
+      "hook": "It is far away, and still it lifts the ocean."
+     },
+     "art": "bay",
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "A pull across empty space",
+     "body": "About 30 Earths would fit in the gap. Even so, the Moon's gravity pulls on every point of our planet.",
+     "fields": {
+      "value": "384,400",
+      "unit": "kilometres",
+      "context": "average distance from Earth to the Moon"
+     },
+     "art": "distance",
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Tides'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "The pull is not equal everywhere",
+     "body": "Earth is not a tiny dot. It has size, so the Moon pulls some parts slightly harder than others.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The side nearest the Moon",
+        "value": "Strongest pull"
+       },
+       {
+        "label": "The centre of Earth",
+        "value": "Weaker pull"
+       },
+       {
+        "label": "The side opposite the Moon",
+        "value": "Weakest pull"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "The sea stretches into two bulges",
+     "body": "Water gathers on the side facing the Moon, and on the opposite side too. The drawing is simplified: real bulges sit a little ahead of the Moon.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Bulge towards the Moon",
+        "x": 66,
+        "y": 50
+       },
+       {
+        "text": "The second bulge",
+        "x": 8,
+        "y": 50
+       },
+       {
+        "text": "Low water in between",
+        "x": 38,
+        "y": 20
+       },
+       {
+        "text": "The Moon",
+        "x": 91,
+        "y": 50
+       }
+      ]
+     },
+     "art": "bulges",
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the strongest pull",
+     "body": "",
+     "fields": {
+      "question": "Where does the Moon pull on Earth most strongly?",
+      "options": [
+       "On the side nearest the Moon",
+       "At the centre of the Earth",
+       "It is the same everywhere"
+      ],
+      "correct": 0,
+      "explanation": "The nearest side is pulled more strongly than the centre. That difference comes from Earth's size."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Earth turns through the bulges",
+     "body": "First, a simple Earth with no land in the way. Follow one spot as the planet turns.",
+     "fields": {
+      "steps": [
+       {
+        "label": "First bulge",
+        "text": "High water"
+       },
+       {
+        "label": "In between",
+        "text": "Low water"
+       },
+       {
+        "label": "Second bulge",
+        "text": "High water again"
+       },
+       {
+        "label": "In between",
+        "text": "Low water again"
+       }
+      ],
+      "is_cycle": true
+     },
+     "art": "bulges",
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "The sea keeps Moon time",
+     "body": "A normal day has 24 hours. Two rounds of the tide take longer, so high water comes about 50 minutes later each day.",
+     "fields": {
+      "value": "12 h 25 min",
+      "unit": "between high tides",
+      "context": "on most coasts; two rounds take 24 h 50 min"
+     },
+     "art": "clock",
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Your turn: plan a beach day",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Your beach has two high tides a day. This morning, high water came at 8:00. When should you expect the next one?",
+      "options": [
+       "Around 14:00",
+       "Around 20:25",
+       "Around 8:00 tomorrow"
+      ],
+      "correct": 1,
+      "reveal": "High tides come 12 hours and 25 minutes apart, and 8:00 plus 12:25 is 20:25. For a real trip, check a local tide table: coasts differ."
+     },
+     "art": null,
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Real coasts are more complicated",
+     "body": "Continents block the bulges. The water cannot move freely round the globe, so each ocean has its own pattern.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Most coasts",
+        "value": "Two high tides a day"
+       },
+       {
+        "label": "Some places",
+        "value": "One high tide a day"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Some bays make giant tides",
+     "body": "The shape of a bay matters: a funnel can change the tide a lot. The world's highest tides, over 15 metres, are in the Bay of Fundy.",
+     "fields": {
+      "image_desc": "The same harbour at high water and at low water",
+      "caption": "One harbour, high water and low water"
+     },
+     "art": "bay",
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: messy tides",
+     "body": "",
+     "fields": {
+      "question": "Why are real tides less regular than the simple picture?",
+      "options": [
+       "The Moon stops pulling at night",
+       "The Sun has no effect on the sea",
+       "Land gets in the way"
+      ],
+      "correct": 2,
+      "explanation": "Continents block the bulges, and the shape of a bay can change the tide too. The Sun does have an effect."
+     },
+     "art": null,
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "The Sun joins in",
+     "body": "The Sun moves the sea too, with about half the Moon's effect. At new and full Moon it helps. At first and last quarter it works against the Moon.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Spring tide: effects add up",
+        "x": 82,
+        "y": 26
+       },
+       {
+        "text": "Neap tide: effects partly cancel",
+        "x": 65,
+        "y": 80
+       }
+      ]
+     },
+     "art": "springneap",
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "deep",
+     "title": "Now the Moon slows us",
+     "body": "The effect is tiny: our day gets about 0.002 seconds longer each century.",
+     "fields": {
+      "from": "Lesson 2: why we see one side",
+      "then": "Earth's pull slowed the Moon's spin, until it turned once per orbit.",
+      "now": "The tides rub against Earth. That friction slows our planet's spin."
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "The Moon is drifting away",
+     "body": "How do we know? Apollo missions left laser reflectors on the Moon. Measurements with them show the distance growing.",
+     "fields": {
+      "value": "3.8",
+      "unit": "centimetres a year",
+      "context": "how much further away the Moon gets"
+     },
+     "art": "laser",
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the Moon's spin",
+     "body": "",
+     "fields": {
+      "question": "How many times does the Moon spin during one orbit of Earth?",
+      "options": [
+       "Not at all",
+       "Once",
+       "About 30 times"
+      ],
+      "correct": 1,
+      "explanation": "One spin takes exactly as long as one orbit. That is why the far side stays hidden from us.",
+      "recall_of": "moon-2-01"
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now understand the tides",
+     "body": "Next time you see the sea rise, think of the planet turning under you.",
+     "fields": {
+      "chain": [
+       "The Moon pulls Earth's nearest side harder",
+       "The sea stretches into two bulges",
+       "Earth turns through them",
+       "Land and the Sun change the pattern",
+       "Tides slow Earth, and the Moon drifts away"
+      ]
+     },
+     "art": null,
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: why no eclipse every month?",
+     "body": "New Moon and full Moon come about once a month. Eclipses do not.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-4",
+   "n": 4,
+   "title": "Why isn't there an eclipse every month?",
+   "hook": "They all line up less often than you think.",
+   "explain": "The Moon's orbit is tilted, so its shadow usually misses us; when everything lines up, we get a solar or a lunar eclipse.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Why isn't there an eclipse every month?",
+     "body": "There is a new Moon and a full Moon about every month. Most of them pass without an eclipse.",
+     "fields": {
+      "hook": "The three line up less often than you think."
+     },
+     "art": "corona",
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Two kinds of eclipse",
+     "body": "Both need the Sun, Earth and the Moon in line. The difference is what gets covered.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Solar eclipse",
+        "value": "The Moon blocks our view of the Sun"
+       },
+       {
+        "label": "Lunar eclipse",
+        "value": "Earth's shadow falls on the Moon"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: which phase?",
+     "body": "",
+     "fields": {
+      "question": "The Moon is between Earth and the Sun. Which phase is it?",
+      "options": [
+       "Full Moon",
+       "New Moon",
+       "First quarter"
+      ],
+      "correct": 1,
+      "explanation": "New Moon. Solar eclipses can happen only then. Lunar eclipses happen at full Moon.",
+      "recall_of": "moon-1-03"
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "A small tilt stops monthly eclipses",
+     "body": "The Moon's orbit is tilted. So at new or full Moon, it usually passes above or below the line through the Sun and Earth. No eclipse.",
+     "fields": {
+      "value": "5",
+      "unit": "degrees",
+      "context": "between the Moon's orbit and Earth's orbit, roughly"
+     },
+     "art": "tiltorbit",
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "One shadow, two parts",
+     "body": "In a total solar eclipse, the darkest part of the Moon's shadow reaches Earth. Where you stand decides what you see.",
+     "fields": {
+      "labels": [
+       {
+        "text": "The Moon blocks the sunlight",
+        "x": 40,
+        "y": 50
+       },
+       {
+        "text": "Umbra, darkest part: total eclipse",
+        "x": 58,
+        "y": 50
+       },
+       {
+        "text": "Penumbra, lighter part: partial eclipse",
+        "x": 72,
+        "y": 28
+       }
+      ]
+     },
+     "art": "solar",
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "How can the small Moon hide the Sun?",
+     "body": "The Sun is about 400 times wider than the Moon. But it is also about 400 times further away. So the small Moon can cover the big Sun.",
+     "fields": {
+      "value": "400",
+      "unit": "times",
+      "context": "wider than the Moon, and also further away"
+     },
+     "art": "solar",
+     "source": "NASA Science, 'The Moon & Eclipses' · NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "The white light around the Moon",
+     "body": "When the Sun is completely covered, we call it totality. The white streams of light are the corona, the Sun's outer atmosphere. It is made of thin gas.",
+     "fields": {
+      "image_desc": "A total solar eclipse: a black disc with a white-gold corona round it",
+      "caption": "The corona around the black Moon"
+     },
+     "art": "corona",
+     "source": "NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse) · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Your guess: how long is totality?",
+     "body": "",
+     "fields": {
+      "question": "At most, how many minutes can the Sun stay completely covered?",
+      "min": 1,
+      "max": 60,
+      "answer": 7,
+      "unit": "minutes",
+      "explanation": "About 7 minutes is the limit. In April 2024, most places in the middle of the path got 3.5 to 4 minutes."
+     },
+     "art": null,
+     "source": "NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse) · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "How to watch without hurting your eyes",
+     "body": "These steps are for places that get totality. Anywhere else, keep eclipse glasses on the whole time. A camera needs its own eclipse filter.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Before",
+        "text": "Wear eclipse glasses, not ordinary sunglasses"
+       },
+       {
+        "label": "Totality",
+        "text": "Sun completely covered: you can look directly"
+       },
+       {
+        "label": "After",
+        "text": "Any Sun showing: glasses back on"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "glasses",
+     "source": "NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse) · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Your turn: the ring eclipse",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "In an annular eclipse, a bright ring of Sun stays visible around the dark Moon. When can you look without eclipse glasses?",
+      "options": [
+       "When the ring is complete",
+       "When the sky gets darker",
+       "At no time"
+      ],
+      "correct": 2,
+      "reveal": "In a ring eclipse the Moon is too far away to cover the whole Sun. The sky may look like twilight, but some Sun still shows. So the eclipse glasses stay on."
+     },
+     "art": "annular",
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "deep",
+     "title": "Why the Moon turns red",
+     "body": "In a total lunar eclipse, the Moon stays faintly visible. The light that reaches it was filtered by Earth's air, which scatters the blue part. So it usually looks red or orange.",
+     "fields": {
+      "image_desc": "The Moon in a total lunar eclipse, copper red",
+      "caption": "The Moon in Earth's shadow"
+     },
+     "art": "redmoon",
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Who gets to see it?",
+     "body": "From any one place, you can see lunar eclipses far more often than solar ones.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Total solar eclipse",
+        "value": "A thin band of Earth, for minutes"
+       },
+       {
+        "label": "Lunar eclipse",
+        "value": "The whole night side, over a few hours"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: take away the tilt",
+     "body": "",
+     "fields": {
+      "question": "What if the Moon's orbit had no tilt?",
+      "options": [
+       "Eclipses every month",
+       "No eclipses at all",
+       "Only lunar eclipses"
+      ],
+      "correct": 0,
+      "explanation": "The tilt is what prevents monthly eclipses. Without it, the three would line up at every new Moon and every full Moon."
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "starfield",
+     "title": "Three of the eclipses in 2027",
+     "body": "In August, the places that get totality include parts of Spain, Morocco, Algeria, Tunisia, Libya and Egypt.",
+     "fields": {
+      "events": [
+       {
+        "date": "6 February 2027",
+        "event": "Ring of Sun: an annular eclipse"
+       },
+       {
+        "date": "20 February 2027",
+        "event": "A faint lunar eclipse"
+       },
+       {
+        "date": "2 August 2027",
+        "event": "A total solar eclipse"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "deep",
+     "title": "Total solar eclipses will end",
+     "body": "",
+     "fields": {
+      "from": "Lesson 3: the Moon is moving away",
+      "then": "The Moon moves 3.8 centimetres further from us every year.",
+      "now": "One day it will be too far away to cover the whole Sun. Then total solar eclipses will no longer be seen from Earth."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know why eclipses skip months",
+     "body": "New Moon and full Moon keep coming. The right line-up comes less often.",
+     "fields": {
+      "chain": [
+       "The Moon's orbit is tilted by about 5 degrees",
+       "So the three usually do not line up",
+       "Lined up at new Moon: a solar eclipse",
+       "Lined up at full Moon: a lunar eclipse"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: where did the Moon come from?",
+     "body": "People brought rocks back from the Moon, to study them in laboratories on Earth.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-5",
+   "n": 5,
+   "title": "Where did the Moon come from?",
+   "hook": "Its oxygen matches ours.",
+   "explain": "Moon rocks point to a giant collision with the young Earth; craters and lava plains tell what happened next, and some of it is still debated.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Where did the Moon come from?",
+     "body": "The best answer we have starts with a crash, billions of years ago.",
+     "fields": {
+      "hook": "Its oxygen matches ours."
+     },
+     "art": "impact",
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Pieces of the Moon, on Earth",
+     "body": "Scientists can study them in the lab. The dated samples turned solid between about 3.3 and 4.4 billion years ago.",
+     "fields": {
+      "value": "382",
+      "unit": "kilograms",
+      "context": "of Moon rock and soil, brought home by Apollo"
+     },
+     "art": "rock",
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Three clues about the Moon",
+     "body": "Heat can drive volatiles away. A good story of the Moon's birth should explain all three clues.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Oxygen",
+        "value": "Same mix as on Earth"
+       },
+       {
+        "label": "Volatiles",
+        "value": "Very few"
+       },
+       {
+        "label": "Iron and other metals",
+        "value": "Less than Earth has"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "starfield",
+     "title": "Like two cakes from one bowl",
+     "body": "Oxygen comes in different types, called isotopes. Earth and the Moon have them in the same shares. That hints at a shared origin.",
+     "fields": {
+      "familiar": "Two cakes that taste the same",
+      "concept": "Earth and the Moon",
+      "pairs": [
+       {
+        "familiar": "Same mix of flours",
+        "real": "Same mix of oxygen"
+       },
+       {
+        "familiar": "Perhaps one bowl",
+        "real": "Perhaps shared material"
+       }
+      ],
+      "where_it_breaks": "Two such cakes have the same ingredients. The Moon has less metal than Earth."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the shared clue",
+     "body": "",
+     "fields": {
+      "question": "Which clue hints that Earth and the Moon share an origin?",
+      "options": [
+       "Both have the same amount of metal",
+       "Both are rich in volatiles",
+       "Both have the same oxygen mix"
+      ],
+      "correct": 2,
+      "explanation": "The oxygen isotopes match. But the Moon has less metal than Earth, and very few volatiles."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Two older ideas that fit badly",
+     "body": "People had other stories for the Moon's birth. The more we learned about the Moon, the worse they fitted.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The Moon split off from Earth",
+        "value": "Calculations say Earth cannot split like that"
+       },
+       {
+        "label": "Earth captured it",
+        "value": "Nobody knows how Earth could"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "deep",
+     "title": "The giant impact, step by step",
+     "body": "Another idea is a giant collision, early in Earth's history.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Hit",
+        "text": "A Mars-sized body strikes the young Earth"
+       },
+       {
+        "label": "Vapour",
+        "text": "Rock from both flies out as vapour"
+       },
+       {
+        "label": "Ring",
+        "text": "It cools into a ring round Earth"
+       },
+       {
+        "label": "Moon",
+        "text": "The ring gathers into the Moon"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "debris",
+     "source": "OpenStax Astronomy 2e, '9.4 The Origin of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "How sure are we?",
+     "body": "This is the leading theory, but we cannot prove it now. Models still change: since 2007, newer ones suggest more of the Moon came from Earth.",
+     "fields": {
+      "image_desc": "A Mars-sized body hits the young Earth",
+      "caption": "A drawing of the idea, not a photo"
+     },
+     "art": "impact",
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: what is missing?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "In this theory, the impact threw out mostly stony material, not the metal cores. What should the new Moon have little of?",
+      "options": [
+       "Rock",
+       "Metal",
+       "Oxygen"
+      ],
+      "correct": 1,
+      "reveal": "Metal, and that is what we find: the Moon has no large metal core. The theory explains the missing volatiles too. Most would have been lost in the great heat after the impact."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "The young Moon had a magma ocean",
+     "body": "Magma lay all around the young Moon, not water. Then this ocean cooled and turned solid.",
+     "fields": {
+      "value": "100",
+      "unit": "million years",
+      "context": "or so, and most of it was solid"
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Moon Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Craters are scars from impacts",
+     "body": "Impacts made the Moon's craters. There is no wind or flowing water to wear them away, so most of that history is still there.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Rim, pushed up by the explosion",
+        "x": 30,
+        "y": 44
+       },
+       {
+        "text": "Floor, lower than the rim",
+        "x": 50,
+        "y": 76
+       }
+      ]
+     },
+     "art": "crater",
+     "source": "OpenStax Astronomy 2e, '9.2 The Lunar Surface' · OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "starfield",
+     "title": "The dark seas came later",
+     "body": "The bright areas are called highlands. They are a little older than the seas.",
+     "fields": {
+      "from": "Lesson 2: dark seas on the near side",
+      "then": "The dark seas are old lava, mostly on the side facing Earth.",
+      "now": "Impacts made huge hollows, called basins. Lava then partly filled them."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface' · OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: craters on old ground",
+     "body": "",
+     "fields": {
+      "question": "Same area, highlands and seas: how many times more craters do the highlands have?",
+      "min": 1,
+      "max": 30,
+      "answer": 10,
+      "unit": "times",
+      "explanation": "Typically 10 times more. Counting craters helps scientists estimate how old a surface is."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "deep",
+     "title": "A clock that ticked unevenly",
+     "body": "Ten times more craters sounds much older. But dated rocks say the highlands are only a little older. The answer: impacts did not come at a steady rate.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Early on",
+        "value": "Heavy bombardment: most highland craters"
+       },
+       {
+        "label": "Later",
+        "value": "Fewer impacts"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the distance",
+     "body": "",
+     "fields": {
+      "question": "What is happening to the distance between Earth and the Moon?",
+      "options": [
+       "It is slowly growing",
+       "It is slowly shrinking",
+       "It stays exactly the same"
+      ],
+      "correct": 0,
+      "explanation": "The Moon moves 3.8 centimetres further away each year. Laser reflectors left by Apollo help us measure it.",
+      "recall_of": "moon-3-13"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "You now know the Moon's story",
+     "body": "The crash is not proven, but it is the leading theory. The craters and the lava are there to see.",
+     "fields": {
+      "chain": [
+       "Moon rocks have the same oxygen mix as Earth",
+       "A giant impact probably threw out rock",
+       "The rock formed a ring, then the Moon",
+       "Its magma ocean turned solid",
+       "Impacts left craters, and lava partly filled basins"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.2 The Lunar Surface' · OpenStax Astronomy 2e, '9.3 Impact Craters' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: why go back to the Moon?",
+     "body": "Twelve people have landed there. Nobody has since 1972.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-6",
+   "n": 6,
+   "title": "Why go back to the Moon?",
+   "hook": "Twelve people landed there. Nobody has since 1972.",
+   "explain": "What Apollo did and brought home, why ice near the poles matters, and what the new missions plan.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Why go back to the Moon?",
+     "body": "People landed there six times between 1969 and 1972. Now there are plans to land again.",
+     "fields": {
+      "hook": "Twelve people landed there. Nobody has since 1972."
+     },
+     "art": "astronaut",
+     "source": "NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "deep",
+     "title": "Six landings, then a long break",
+     "body": "After Apollo, more than half a century passed before people travelled to the Moon again.",
+     "fields": {
+      "events": [
+       {
+        "date": "1966",
+        "event": "Luna 9 probe lands, sends pictures"
+       },
+       {
+        "date": "1969",
+        "event": "Apollo 11: the first people land"
+       },
+       {
+        "date": "By 1972",
+        "event": "Six landings, twelve people in total"
+       },
+       {
+        "date": "2026",
+        "event": "Artemis II flies past the Moon"
+       }
+      ]
+     },
+     "art": "lander",
+     "source": "NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "They came home with rocks",
+     "body": "Apollo 11, the first landing, brought back 22 kilograms. The other five landings brought the rest.",
+     "fields": {
+      "value": "382",
+      "unit": "kilograms",
+      "context": "of Moon rock and soil, brought back by Apollo"
+     },
+     "art": "rock",
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "starfield",
+     "title": "New places, new evidence",
+     "body": "",
+     "fields": {
+      "from": "Lesson 5: Moon rocks as evidence",
+      "then": "Moon rocks carry dates. The samples became solid about 3.3 to 4.4 billion years ago.",
+      "now": "Another mission, Chang'e 6, landed on the far side. It brought back some of the oldest Moon rocks."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: count the landings",
+     "body": "",
+     "fields": {
+      "question": "How many Apollo missions landed people on the Moon?",
+      "options": [
+       "Three",
+       "Six",
+       "Twelve"
+      ],
+      "correct": 1,
+      "explanation": "Six missions landed. Twelve is the number of people they took to the surface."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Footprints in fine dust",
+     "body": "The ground is covered with tiny pieces of broken rock. Boots leave clear prints in it. And there is no wind or flowing water to wear them away.",
+     "fields": {
+      "image_desc": "An astronaut standing on the grey, dusty surface of the Moon",
+      "caption": "Every step leaves a mark"
+     },
+     "art": "astronaut",
+     "source": "OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Weigh your bag on the Moon",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "The Moon's gravity is one sixth of Earth's. Your bathroom scale shows 12 kg for a bag at home. What would the same scale show on the Moon?",
+      "options": [
+       "About 2 kg",
+       "About 6 kg",
+       "Still 12 kg"
+      ],
+      "correct": 0,
+      "reveal": "About 2 kg. The Moon pulls the bag six times more weakly, and 12 divided by 6 is 2."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Very hot, very cold, no air",
+     "body": "Between sunlight and darkness lie about 300 degrees. The gas around the Moon is extremely thin, and people cannot breathe it.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "In full Sun",
+        "value": "About 127 °C"
+       },
+       {
+        "label": "In darkness",
+        "value": "About -173 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the footprints",
+     "body": "",
+     "fields": {
+      "question": "What does the Moon not have, to wear footprints away?",
+      "options": [
+       "Sunlight and heat",
+       "Wind and flowing water",
+       "Dust and rock"
+      ],
+      "correct": 1,
+      "explanation": "The Moon has no wind or flowing water to wear footprints away. It does have sunlight, dust and rock."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Ice hides in the shadows",
+     "body": "Most of the Moon gets both day and night. But near the poles, some craters have places that are permanently in shadow. Water ice has been found there.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Sunlight misses the floor",
+        "x": 55,
+        "y": 19
+       },
+       {
+        "text": "Permanent shadow",
+        "x": 50,
+        "y": 55
+       },
+       {
+        "text": "Water ice",
+        "x": 50,
+        "y": 70
+       }
+      ]
+     },
+     "art": "icecrater",
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "starfield",
+     "title": "Two missions in the search for water",
+     "body": "LCROSS was one of several missions that pointed to high concentrations of ice in the polar shadows. The richest spots are inside dark craters.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Chandrayaan-1, from India",
+        "value": "2008: first sure discovery of water"
+       },
+       {
+        "label": "LCROSS",
+        "value": "Crashed into a crater near the south pole"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: which side is dark?",
+     "body": "",
+     "fields": {
+      "question": "Is the far side of the Moon always dark, like those craters?",
+      "options": [
+       "Yes, it never gets sunlight",
+       "Yes, except at the poles",
+       "No, it has day and night"
+      ],
+      "correct": 2,
+      "explanation": "The far side gets as much sunlight as the near side. The permanent shadows are in craters near the poles.",
+      "recall_of": "moon-2-10"
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "deep",
+     "title": "What could the ice be used for?",
+     "body": "Water is made of hydrogen and oxygen. Split it, and you have two useful things. NASA plans missions at the Moon's south pole.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Drink",
+        "text": "Ice could become water for people"
+       },
+       {
+        "label": "Breathe",
+        "text": "It could also give oxygen"
+       },
+       {
+        "label": "Fly",
+        "text": "Hydrogen and oxygen make strong rocket fuel"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "icecrater",
+     "source": "NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "April 2026: people fly there again",
+     "body": "Artemis II flew past the Moon, about 6,500 km above the surface at its closest. It did not land. The crew came home after nearly 10 days.",
+     "fields": {
+      "image_desc": "A spacecraft with a crew passing the Moon",
+      "caption": "Past the Moon, then home"
+     },
+     "art": "capsule",
+     "source": "NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "What NASA plans next",
+     "body": "This is the plan as NASA described it on 4 November 2026. We checked it in December 2026. Plans can change.",
+     "fields": {
+      "events": [
+       {
+        "date": "2026, done",
+        "event": "Artemis II flew past the Moon"
+       },
+       {
+        "date": "2027, planned",
+        "event": "Artemis III: test in Earth orbit"
+       },
+       {
+        "date": "2028, planned",
+        "event": "Artemis IV: people land again"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "deep",
+     "title": "You now know why the Moon matters again",
+     "body": "Apollo made six landings. This time, NASA wants people to have a lasting place on the surface.",
+     "fields": {
+      "chain": [
+       "Twelve people landed there, 1969 to 1972",
+       "They brought home 382 kg of rock and soil",
+       "It is a hard place: no air, great heat and cold",
+       "Ice in dark polar craters could give water, oxygen and fuel",
+       "NASA plans a landing in 2028"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: can you explain the Moon?",
+     "body": "There is no new lesson. It is just you and the night sky.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-final",
+   "n": 7,
+   "title": "Can you explain the Moon?",
+   "hook": "No new lesson. Just you and the night sky.",
+   "explain": "Use the ideas on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Can you explain the Moon?",
+     "body": "A few questions, some new situations, and then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and the night sky."
+     },
+     "art": "moonface",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: a full Moon at sunset",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You want to photograph the full Moon just as the Sun sets. Where in the sky should you look?",
+      "options": [
+       "High above your head",
+       "Low, near the horizon",
+       "Right next to the Sun"
+      ],
+      "correct": 1,
+      "reveal": "The full Moon rises at sunset, so at that moment it is only just coming up. If you miss it, you have time: it sets at sunrise."
+     },
+     "art": "phases",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 2: the dark patches",
+     "body": "",
+     "fields": {
+      "question": "What are the dark \"seas\" on the Moon made of?",
+      "options": [
+       "Old lava",
+       "Deep, still water",
+       "Shadows of tall mountains"
+      ],
+      "correct": 0,
+      "explanation": "Lava partly filled huge hollows made by impacts. Most of these seas are on the side that faces Earth.",
+      "recall_of": "moon-2-06"
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 3: the sea's clock",
+     "body": "",
+     "fields": {
+      "question": "On most coasts, how many minutes later is high water each day?",
+      "min": 0,
+      "max": 120,
+      "answer": 50,
+      "unit": "minutes",
+      "explanation": "On most coasts, high tides come about 12 hours and 25 minutes apart. Two rounds take 24 hours and 50 minutes.",
+      "recall_of": "moon-3-06"
+     },
+     "art": null,
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend says: \"Next week is new Moon, so there will be a solar eclipse.\" Which answer is best?",
+      "options": [
+       "Yes, every new Moon brings one",
+       "No, solar eclipses need a full Moon",
+       "Probably not: the Moon's orbit is tilted"
+      ],
+      "correct": 2,
+      "reveal": "New Moon is the right phase, but that is not enough. The orbit is tilted by about 5 degrees, so the Moon's shadow usually misses Earth."
+     },
+     "art": "tiltorbit",
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 5: the Moon's birth",
+     "body": "",
+     "fields": {
+      "question": "What is the leading theory of how the Moon formed?",
+      "options": [
+       "Earth captured a passing moon",
+       "A giant impact threw out rock",
+       "It formed quietly next to Earth"
+      ],
+      "correct": 1,
+      "explanation": "In this theory, a Mars-sized body hit the young Earth. The rock formed a ring, and the ring became the Moon. It is not proved.",
+      "recall_of": "moon-5-06"
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: two patches of ground",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You compare two equal areas of the Moon. Area A is full of craters. Area B has only a few. Which surface is probably older?",
+      "options": [
+       "Area A",
+       "Area B",
+       "Craters tell us nothing about age"
+      ],
+      "correct": 0,
+      "reveal": "More craters usually mean an older surface. But ten times more craters does not mean ten times older, because impacts did not come at a steady rate."
+     },
+     "art": "crater",
+     "source": "OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 6: the hidden ice",
+     "body": "",
+     "fields": {
+      "question": "Where on the Moon has water ice been found?",
+      "options": [
+       "All over the far side",
+       "Under the Apollo footprints",
+       "In shadowed craters near the poles"
+      ],
+      "correct": 2,
+      "explanation": "Some places in these craters are permanently in shadow. The ice could one day give people water, oxygen and rocket fuel.",
+      "recall_of": "moon-6-09"
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "The whole story in five steps",
+     "body": "One neighbour, about 384,400 km away on average, and most of it fits in five lines.",
+     "fields": {
+      "chain": [
+       "A giant impact probably made the Moon",
+       "It turns once per orbit, so one side faces us",
+       "We see more or less of its sunlit half",
+       "Its pull stretches the sea into two bulges",
+       "Its tilted orbit prevents an eclipse every month"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Moon Phases' · NASA Science, 'The Moon & Eclipses' · NASA Science, 'Tidal Locking' · NASA Science, 'Tides' · NASA Science, 'Top Moon Questions' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "deep",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "moon-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "draft",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "moon-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "starfield",
+     "title": "Where next?",
+     "body": "You know the Moon. Now look further out.",
+     "fields": {
+      "next": [
+       {
+        "title": "Mars",
+        "why": "What would it be like to stand there?"
+       },
+       {
+        "title": "Stars",
+        "why": "What makes them shine?"
+       },
+       {
+        "title": "Black holes",
+        "why": "What are they, and how do we know?"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "moonface": "<g class=\"bob\"><g transform=\"translate(100 80) rotate(0) scale(1.55)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM174 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "phases": "<g class=\"pulse\"><path d=\"M4 34H26M4 80H22M4 126H26\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 26l12 8-12 8ZM20 72l12 8-12 8ZM24 118l12 8-12 8Z\" fill=\"#F0A81E\"/></g><ellipse cx=\"112\" cy=\"80\" rx=\"66\" ry=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\".6\"/><g transform=\"translate(112 80) rotate(0) scale(0.5)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(178 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(159 121) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(112 138) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(65 121) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(46 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(65 39) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(112 22) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(159 39) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g>",
+  "distance": "<g transform=\"translate(34 42) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(178 42) rotate(0) scale(0.17)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><path d=\"M66 42H162\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"3 9\" stroke-linecap=\"round\" opacity=\".7\"/><g stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"#4FA3D9\"><circle cx=\"13\" cy=\"94\" r=\"3\"/><circle cx=\"19\" cy=\"94\" r=\"3\"/><circle cx=\"25\" cy=\"94\" r=\"3\"/><circle cx=\"31\" cy=\"94\" r=\"3\"/><circle cx=\"37\" cy=\"94\" r=\"3\"/><circle cx=\"43\" cy=\"94\" r=\"3\"/><circle cx=\"49\" cy=\"94\" r=\"3\"/><circle cx=\"55\" cy=\"94\" r=\"3\"/><circle cx=\"61\" cy=\"94\" r=\"3\"/><circle cx=\"67\" cy=\"94\" r=\"3\"/><circle cx=\"73\" cy=\"94\" r=\"3\"/><circle cx=\"79\" cy=\"94\" r=\"3\"/><circle cx=\"85\" cy=\"94\" r=\"3\"/><circle cx=\"91\" cy=\"94\" r=\"3\"/><circle cx=\"97\" cy=\"94\" r=\"3\"/><circle cx=\"103\" cy=\"94\" r=\"3\"/><circle cx=\"109\" cy=\"94\" r=\"3\"/><circle cx=\"115\" cy=\"94\" r=\"3\"/><circle cx=\"121\" cy=\"94\" r=\"3\"/><circle cx=\"127\" cy=\"94\" r=\"3\"/><circle cx=\"133\" cy=\"94\" r=\"3\"/><circle cx=\"139\" cy=\"94\" r=\"3\"/><circle cx=\"145\" cy=\"94\" r=\"3\"/><circle cx=\"151\" cy=\"94\" r=\"3\"/><circle cx=\"157\" cy=\"94\" r=\"3\"/><circle cx=\"163\" cy=\"94\" r=\"3\"/><circle cx=\"169\" cy=\"94\" r=\"3\"/><circle cx=\"175\" cy=\"94\" r=\"3\"/><circle cx=\"181\" cy=\"94\" r=\"3\"/><circle cx=\"187\" cy=\"94\" r=\"3\"/></g><path d=\"M10 110H190M10 104V116M190 104V116\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"currentColor\">384 400 km</text>",
+  "earthshine": "<circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"#4B5A78\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#3C4965\"><circle cx=\"84\" cy=\"56\" r=\"14\"/><circle cx=\"70\" cy=\"92\" r=\"11\"/><circle cx=\"104\" cy=\"100\" r=\"9\"/></g><path d=\"M100 20A60 60 0 0 1 100 140A78 78 0 0 0 100 20Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM174 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "daymoon": "<rect x=\"8\" y=\"8\" width=\"184\" height=\"144\" rx=\"14\" fill=\"#8CCBEA\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(136 50) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#EAF4FA\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M0-40A40 40 0 0 0 0 40A24 40 0 0 0 0-40Z\" fill=\"#8CCBEA\"/></g><path d=\"M8 116Q60 98 110 112T192 108V138Q192 152 178 152H22Q8 152 8 138Z\" fill=\"#6DAA62\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M36 122V82L62 58 88 82V122Z\" fill=\"#F6EBDD\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M28 86L62 54 96 86\" fill=\"none\" stroke=\"#C9543B\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"54\" y=\"96\" width=\"16\" height=\"26\" fill=\"#8A5A3B\" stroke=\"#1B2A33\" stroke-width=\"3\"/>",
+  "locked": "<ellipse cx=\"100\" cy=\"80\" rx=\"74\" ry=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"5 6\" opacity=\".6\"/><g transform=\"translate(100 80) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(26 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(174 80) rotate(180) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(100 22) rotate(90) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(100 138) rotate(270) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g>",
+  "twofaces": "<g transform=\"translate(52 80) rotate(0) scale(1.1)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><g transform=\"translate(148 80) rotate(0) scale(1.1)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#C2C7D1\" stroke=\"#9AA3B2\" stroke-width=\"3\"><circle cx=\"-14\" cy=\"-16\" r=\"9\"/><circle cx=\"14\" cy=\"-20\" r=\"6\"/><circle cx=\"18\" cy=\"8\" r=\"10\"/><circle cx=\"-8\" cy=\"14\" r=\"7\"/><circle cx=\"-27\" cy=\"4\" r=\"4\"/><circle cx=\"4\" cy=\"-3\" r=\"4\"/><circle cx=\"6\" cy=\"29\" r=\"5\"/></g></g>",
+  "lander": "<path d=\"M0 122Q40 112 90 120T200 116V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><ellipse cx=\"34\" cy=\"140\" rx=\"16\" ry=\"6\"/><ellipse cx=\"164\" cy=\"138\" rx=\"20\" ry=\"7\"/></g><g><path d=\"M74 92L50 128M126 92L150 128M88 96L82 128M112 96L118 128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 129H58M142 129H158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 66H134L128 98H72Z\" fill=\"#F0A81E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"42\" width=\"40\" height=\"24\" rx=\"5\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 42V24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 18Q100 34 116 18Z\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 66H54M146 66H188M12 86H50M150 86H188M12 66V86M188 66V86M32 66V86M168 66V86\" fill=\"none\" stroke=\"#4FA3D9\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g>",
+  "bulges": "<g class=\"pulse\"><ellipse cx=\"76\" cy=\"80\" rx=\"70\" ry=\"42\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"76\" cy=\"80\" r=\"35\" fill=\"#7DB36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 58q14-8 24 2t-2 18-20-2-2-18ZM84 90q12-2 10 8t-14 6 4-14Z\" fill=\"#D9B36B\" stroke=\"currentColor\" stroke-width=\"2.5\"/><g transform=\"translate(182 80) rotate(0) scale(0.36)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g>",
+  "springneap": "<g><g transform=\"translate(-8 42) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"130\" cy=\"42\" rx=\"42\" ry=\"20\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"42\" r=\"17\" fill=\"#7DB36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(66 42) rotate(0) scale(0.22)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g><path d=\"M6 82H194\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\".5\"/><g><g transform=\"translate(-8 126) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"130\" cy=\"128\" rx=\"25\" ry=\"22\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"128\" r=\"17\" fill=\"#7DB36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(130 94) rotate(0) scale(0.2)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g>",
+  "bay": "<path d=\"M4 152V26H22V152ZM92 152V26H110V152Z\" fill=\"#A9805A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 56Q40 50 57 56T90 56V152H24Z\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(57 46) rotate(0) scale(0.9)\"><path d=\"M-24 0H24L16 16H-16Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0V-34M0-32L18-8H0Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M178 152V26H196V152Z\" fill=\"#A9805A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 134Q128 128 144 134T176 134V152H112Z\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(144 124) rotate(0) scale(0.9)\"><path d=\"M-24 0H24L16 16H-16Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0V-34M0-32L18-8H0Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M108 40H90\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "laser": "<path d=\"M0 126Q60 108 120 118T200 112V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(158 34) rotate(0) scale(0.55)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g class=\"flick\"><path d=\"M66 92L146 48\" stroke=\"#E4572E\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"12 8\"/></g><g transform=\"rotate(-28 56 102)\"><rect x=\"26\" y=\"88\" width=\"60\" height=\"28\" rx=\"4\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#4FA3D9\"><circle cx=\"38\" cy=\"96\" r=\"4\"/><circle cx=\"50\" cy=\"96\" r=\"4\"/><circle cx=\"62\" cy=\"96\" r=\"4\"/><circle cx=\"74\" cy=\"96\" r=\"4\"/><circle cx=\"38\" cy=\"108\" r=\"4\"/><circle cx=\"50\" cy=\"108\" r=\"4\"/><circle cx=\"62\" cy=\"108\" r=\"4\"/><circle cx=\"74\" cy=\"108\" r=\"4\"/></g></g><path d=\"M50 118L40 138M70 112L82 134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tiltorbit": "<circle cx=\"-26\" cy=\"80\" r=\"52\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 80H196\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-dasharray=\"8 7\" stroke-linecap=\"round\"/><g transform=\"rotate(-16 120 80)\"><ellipse cx=\"120\" cy=\"80\" rx=\"68\" ry=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(120 80) rotate(0) scale(0.5)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(55 99) rotate(0) scale(0.24)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><g transform=\"translate(185 61) rotate(0) scale(0.24)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g>",
+  "solar": "<circle cx=\"-26\" cy=\"80\" r=\"52\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 62L176 34V126L80 98Z\" fill=\"#7C86A0\" opacity=\".45\"/><path d=\"M80 62L160 77V83L80 98Z\" fill=\"#1B2A4A\"/><g transform=\"translate(166 80) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(80 80) rotate(0) scale(0.45)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><ellipse cx=\"139\" cy=\"80\" rx=\"4\" ry=\"7\" fill=\"#1B2A4A\"/>",
+  "corona": "<g class=\"pulse\"><path d=\"M100 4L112 32 140 14 138 42 176 38 152 62 196 80 152 98 176 122 138 118 140 146 112 128 100 156 88 128 60 146 62 118 24 122 48 98 4 80 48 62 24 38 62 42 60 14 88 32Z\" fill=\"#FFF3CF\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><circle cx=\"100\" cy=\"80\" r=\"44\" fill=\"#FFC94A\"/><circle cx=\"100\" cy=\"80\" r=\"41\" fill=\"#141B2D\"/>",
+  "redmoon": "<g class=\"bob\"><circle cx=\"100\" cy=\"80\" r=\"62\" fill=\"#C8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9C3B27\"><path d=\"M66 50q12-18 32-12t12 22-26 12-18-22ZM106 70q18-10 28 4t-6 22-26-4 4-22ZM56 84q12-6 18 6t2 22-20-4 0-24Z\"/><circle cx=\"138\" cy=\"52\" r=\"7\"/><circle cx=\"106\" cy=\"120\" r=\"6\"/></g></g><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM174 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "annular": "<circle cx=\"100\" cy=\"80\" r=\"64\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"50\" fill=\"#141B2D\"/><g class=\"pulse\" stroke=\"#F0A81E\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M18 80H28M172 80H182M42 22L49 29M151 131L158 138M158 22L151 29M49 131L42 138\"/></g>",
+  "glasses": "<path d=\"M14 56L4 34M186 56L196 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 54H186V92Q186 112 164 112H132Q114 112 106 88H94Q86 112 68 112H36Q14 112 14 92Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"66\" width=\"52\" height=\"34\" rx=\"8\" fill=\"#141B2D\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"120\" y=\"66\" width=\"52\" height=\"34\" rx=\"8\" fill=\"#141B2D\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"pulse\" fill=\"#FFC94A\"><path d=\"M60 72a11 11 0 1 0 0 22 14 14 0 0 1 0-22ZM152 72a11 11 0 1 0 0 22 14 14 0 0 1 0-22Z\"/></g>",
+  "impact": "<g transform=\"translate(66 94) rotate(0) scale(1.3)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g class=\"shake\"><g transform=\"translate(148 44) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#C9744A\" stroke=\"currentColor\" stroke-width=\"5\"/><circle cx=\"-6\" cy=\"-12\" r=\"8\" fill=\"#A4552F\"/><circle cx=\"14\" cy=\"10\" r=\"6\" fill=\"#A4552F\"/></g></g><g class=\"flick\"><path d=\"M112 74L92 60 114 56 112 34 128 52 142 74 126 76 134 96 116 86 104 98Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M176 14L190 2M186 32L198 24M160 8L168-2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "debris": "<g transform=\"rotate(-12 100 80)\"><path d=\"M12 80a88 26 0 0 1 176 0\" fill=\"none\" stroke=\"#C9744A\" stroke-width=\"11\" stroke-dasharray=\"14 7 5 8 20 6\"/></g><g transform=\"translate(100 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-12 100 80)\"><path d=\"M12 80a88 26 0 0 0 176 0\" fill=\"none\" stroke=\"#C9744A\" stroke-width=\"11\" stroke-dasharray=\"9 7 18 8 5 6\"/></g><g class=\"bob\"><g transform=\"translate(158 98) rotate(0) scale(0.38)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g>",
+  "crater": "<path d=\"M0 88H34Q48 86 56 70L66 72Q76 122 100 122T134 72L144 70Q152 86 166 88H200V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 128H200V160H0Z\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"rise\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"40\" cy=\"42\" r=\"6\"/><circle cx=\"64\" cy=\"24\" r=\"8\"/><circle cx=\"138\" cy=\"26\" r=\"7\"/><circle cx=\"162\" cy=\"46\" r=\"5\"/></g><path d=\"M100 18V84M86 70L100 86 114 70\" fill=\"none\" stroke=\"#E4572E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "rock": "<path d=\"M30 136H170L160 152H40Z\" fill=\"#A9805A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 134L36 92 64 50 108 36 150 58 166 102 152 134Z\" fill=\"#8791A3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 50L84 84 36 92M84 84L108 36M84 84L122 104 166 102M122 104L110 134M150 58L122 104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M64 50L108 36 84 84Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g fill=\"#5E687B\"><circle cx=\"100\" cy=\"112\" r=\"4\"/><circle cx=\"136\" cy=\"78\" r=\"5\"/><circle cx=\"60\" cy=\"108\" r=\"4\"/><circle cx=\"140\" cy=\"116\" r=\"4\"/></g>",
+  "astronaut": "<path d=\"M0 122Q40 112 90 120T200 116V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><ellipse cx=\"34\" cy=\"140\" rx=\"16\" ry=\"6\"/><ellipse cx=\"164\" cy=\"138\" rx=\"20\" ry=\"7\"/></g><g class=\"bob\"><rect x=\"72\" y=\"58\" width=\"56\" height=\"50\" rx=\"10\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 96V130H98V108H104V130H118V96Z\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M78 64H122V102H78Z\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 70L54 90M120 70L148 56\" stroke=\"currentColor\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M80 70L54 90M120 70L148 56\" stroke=\"#EDEFF4\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"42\" r=\"26\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"30\" width=\"36\" height=\"24\" rx=\"11\" fill=\"#F0A81E\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M90 37H100\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"76\" width=\"20\" height=\"13\" rx=\"2\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"3\"/></g>",
+  "icecrater": "<path d=\"M0 62H40L62 124H138L160 62H200V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 66L62 124H138L158 66Z\" fill=\"#1B2A4A\"/><path d=\"M66 124L74 108 84 118 96 102 108 116 118 106 134 124Z\" fill=\"#BFE6F7\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><circle cx=\"8\" cy=\"30\" r=\"18\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 30H190M34 44L190 50\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-dasharray=\"12 9\" stroke-linecap=\"round\"/></g>",
+  "capsule": "<g transform=\"translate(48 108) rotate(0) scale(1.05)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#C2C7D1\" stroke=\"#9AA3B2\" stroke-width=\"3\"><circle cx=\"-14\" cy=\"-16\" r=\"9\"/><circle cx=\"14\" cy=\"-20\" r=\"6\"/><circle cx=\"18\" cy=\"8\" r=\"10\"/><circle cx=\"-8\" cy=\"14\" r=\"7\"/><circle cx=\"-27\" cy=\"4\" r=\"4\"/><circle cx=\"4\" cy=\"-3\" r=\"4\"/><circle cx=\"6\" cy=\"29\" r=\"5\"/></g></g><g class=\"bob\"><g transform=\"translate(34 6) rotate(20 116 56) scale(.86)\"><path d=\"M112 40L88 24M112 72L88 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"16\" width=\"34\" height=\"12\" rx=\"2\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"84\" width=\"34\" height=\"12\" rx=\"2\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"98\" y=\"38\" width=\"32\" height=\"36\" rx=\"4\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 34L164 46V66L130 78Z\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"144\" cy=\"56\" r=\"5\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M98 46L86 40V72L98 66Z\" fill=\"#5E687B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g>"
+ }
+}

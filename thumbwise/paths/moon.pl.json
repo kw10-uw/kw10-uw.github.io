@@ -1,0 +1,2824 @@
+{
+ "id": "moon",
+ "world": "space",
+ "project": null,
+ "title": "Księżyc",
+ "subtitle": "Nasz najbliższy sąsiad bez tajemnic",
+ "promise": "Na tej ścieżce poznasz Księżyc z bliska: dlaczego zmienia kształt, dlaczego widać tylko jedną jego stronę, jak porusza morzem, czemu zaćmienia nie ma co miesiąc, skąd się prawdopodobnie wziął i po co ludzie tam wracają.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Pożyczone światło Słońca",
+   "intro": 1,
+   "reused": [
+    2,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Fazy Księżyca",
+   "intro": 1,
+   "reused": [
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Jeden obrót na okrążenie",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Morza z lawy",
+   "intro": 2,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Wybrzuszenia pływowe",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Księżyc się oddala",
+   "intro": 3,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "Nachylona orbita",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Dwa rodzaje zaćmień",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Wielkie zderzenie",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Kratery jako zegar",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Skały z Księżyca",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Lód w cieniu",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "moon-1",
+   "n": 1,
+   "title": "Dlaczego Księżyc zmienia kształt?",
+   "hook": "Wcale go nie zmienia. Zmienia się tylko nasz widok.",
+   "explain": "Słońce zawsze oświetla połowę Księżyca. Gdy Księżyc nas okrąża, widać raz więcej, raz mniej tej jasnej połowy.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Dlaczego Księżyc zmienia kształt?",
+     "body": "Cienki sierp, połówka, pełna tarcza i z powrotem. Cały cykl trwa mniej więcej miesiąc.",
+     "fields": {
+      "hook": "Wcale go nie zmienia. Zmienia się tylko nasz widok."
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "deep",
+     "title": "Światło Księżyca jest pożyczone",
+     "body": "To światło Słońca, które odbija się od powierzchni Księżyca. A ta powierzchnia jest ciemna: odbija mniej więcej tyle światła co asfalt.",
+     "fields": {
+      "image_desc": "The full Moon with its dark patches",
+      "caption": "Ciemny mniej więcej jak asfalt"
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Top Moon Questions' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Jak piłka przy lampie",
+     "body": "Stań przy lampie z piłką w wyciągniętej ręce. Obracaj się powoli razem z piłką. Lampa oświetla połowę piłki, a ty widzisz raz więcej, raz mniej tej połowy.",
+     "fields": {
+      "familiar": "Piłka przy lampie",
+      "concept": "Księżyc w świetle Słońca",
+      "pairs": [
+       {
+        "familiar": "Lampa",
+        "real": "Słońce"
+       },
+       {
+        "familiar": "Piłka",
+        "real": "Księżyc"
+       },
+       {
+        "familiar": "Twoja głowa",
+        "real": "Ziemia"
+       }
+      ],
+      "where_it_breaks": "Głowa łatwo zasłania piłce światło. Cień Ziemi liczy się tylko przy zaćmieniu Księżyca."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "Każdy Księżyc jest tu w połowie jasny",
+     "body": "Ziemia jest w środku, a światło Słońca pada z lewej. Zmienia się tylko to, ile jasnej połowy widać z Ziemi.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Nów",
+        "x": 23,
+        "y": 50
+       },
+       {
+        "text": "Kwadra",
+        "x": 56,
+        "y": 86
+       },
+       {
+        "text": "Pełnia",
+        "x": 89,
+        "y": 50
+       },
+       {
+        "text": "Kwadra",
+        "x": 56,
+        "y": 14
+       }
+      ]
+     },
+     "art": "phases",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Jasna część",
+     "body": "",
+     "fields": {
+      "question": "Jaką część Księżyca oświetla Słońce podczas nowiu?",
+      "options": [
+       "Żadną",
+       "Tylko cienki pasek",
+       "Połowę"
+      ],
+      "correct": 2,
+      "explanation": "Słońce oświetla połowę Księżyca w każdej fazie. Podczas nowiu ta połowa jest zwrócona do Słońca, a do nas nocna strona."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Cztery główne przystanki",
+     "body": "Od nowiu do pełni Księżyca przybywa: widać coraz więcej jasnej połowy. Po pełni Księżyca ubywa: widać jej coraz mniej.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Nów",
+        "text": "Do nas zwrócona jest nocna strona"
+       },
+       {
+        "label": "I kwadra",
+        "text": "Widać pół jasnej połowy"
+       },
+       {
+        "label": "Pełnia",
+        "text": "Widać całą jasną połowę"
+       },
+       {
+        "label": "III kwadra",
+        "text": "Znów widać pół jasnej połowy"
+       }
+      ],
+      "is_cycle": true
+     },
+     "art": "phases",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Każda faza ma swoje godziny",
+     "body": "Znasz fazę, więc wiesz mniej więcej, kiedy Księżyc jest na niebie.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Nów",
+        "value": "Wschodzi i zachodzi razem ze Słońcem"
+       },
+       {
+        "label": "Pierwsza kwadra",
+        "value": "Wschodzi koło południa, zachodzi koło północy"
+       },
+       {
+        "label": "Pełnia",
+        "value": "Wschodzi o zachodzie Słońca, zachodzi o wschodzie"
+       },
+       {
+        "label": "Trzecia kwadra",
+        "value": "Wschodzi koło północy, zachodzi koło południa"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Tak, Księżyc widać też w dzień",
+     "body": "Za dnia jest nad horyzontem tak samo długo jak w nocy, tylko łatwiej go przeoczyć. W pierwszej kwadrze wschodzi koło południa.",
+     "fields": {
+      "image_desc": "A pale Moon in a blue sky above a house",
+      "caption": "Blady Księżyc za dnia"
+     },
+     "art": "daymoon",
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "To nie jest cień Ziemi",
+     "body": "Myślisz, że fazy robi cień Ziemi? Nie. Ten cień zmienia wygląd Księżyca tylko podczas zaćmienia Księżyca.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Fazy",
+        "value": "Widać więcej albo mniej jasnej połowy"
+       },
+       {
+        "label": "Zaćmienie Księżyca",
+        "value": "Nasz widok zmienia cień Ziemi"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Czytanie z nieba",
+     "body": "",
+     "fields": {
+      "question": "Słońce zachodzi i właśnie wtedy wschodzi Księżyc. Jaka to faza?",
+      "options": [
+       "Pełnia",
+       "Pierwsza kwadra",
+       "Nów"
+      ],
+      "correct": 0,
+      "explanation": "Księżyc w pełni wschodzi o zachodzie Słońca. W pierwszej kwadrze wschodzi koło południa, a w nowiu razem ze Słońcem."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Jak daleko jest Księżyc?",
+     "body": "Średnio 384 400 km stąd. Jest mniej więcej cztery razy węższy od Ziemi.",
+     "fields": {
+      "value": "30",
+      "unit": "kul ziemskich",
+      "context": "zmieściłoby się między Ziemią a Księżycem"
+     },
+     "art": "distance",
+     "source": "NASA Science, 'Moon Facts' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dlaczego ciemna część lekko świeci",
+     "body": "Przyjrzyj się cienkiemu sierpowi. Reszta tarczy słabo świeci. To światło Słońca, które odbiło się od Ziemi i padło na Księżyc. Nazywa się światłem popielatym.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Oświetla ją Słońce",
+        "x": 78,
+        "y": 50
+       },
+       {
+        "text": "Oświetla ją światło od Ziemi",
+        "x": 45,
+        "y": 45
+       }
+      ]
+     },
+     "art": "earthshine",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Skąd ta poświata?",
+     "body": "",
+     "fields": {
+      "question": "Co oświetla ciemną część Księżyca, gdy widać tylko cienki sierp?",
+      "options": [
+       "Własne światło Księżyca",
+       "Światło Słońca odbite od Ziemi",
+       "Światło dalekich gwiazd"
+      ],
+      "correct": 1,
+      "explanation": "To światło popielate: światło Słońca odbija się od Ziemi i pada na Księżyc. Sam Księżyc nie świeci, tylko odbija światło."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "starfield",
+     "title": "Miesiąc można liczyć na dwa sposoby",
+     "body": "Gdy Księżyc nas okrąża, Ziemia też idzie dalej swoją drogą wokół Słońca. Dlatego trzeba jeszcze nieco ponad dwóch dni, żeby Słońce oświetliło Księżyc tak samo.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Jedno okrążenie Ziemi",
+        "value": "27,3 dnia"
+       },
+       {
+        "label": "Od nowiu do nowiu",
+        "value": "29,5 dnia"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Obserwuj Księżyc",
+     "body": "Zacznij kilka dni po nowiu: w tej połowie cyklu Księżyc widać wieczorem.",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Przez kilka wieczorów patrz na Księżyc i notuj, która strona jest jasna. Poczekaj, aż zajdzie Słońce. Nigdy nie szukaj Księżyca blisko Słońca.",
+      "materials": [
+       "Kartka i długopis",
+       "Pogodne wieczorne niebo"
+      ],
+      "steps": [
+       "Wybierz trzy wieczory, co kilka dni",
+       "Po zachodzie Słońca znajdź Księżyc",
+       "Narysuj jego kształt i zaznacz jasną stronę",
+       "Porównaj rysunki: czy jasnej części przybywa?"
+      ],
+      "reveal": "Jeśli jasnej części przybywa, Księżyc zbliża się do pełni. Na drugiej półkuli widać tę samą fazę, tylko do góry nogami.",
+      "check_in": "Która strona była jasna?"
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "deep",
+     "title": "Już wiesz, skąd się biorą fazy",
+     "body": "Księżyc nie zmienia kształtu. Zmienia się to, ile jego jasnej połowy widać.",
+     "fields": {
+      "chain": [
+       "Księżyc odbija światło Słońca",
+       "Słońce zawsze oświetla jego połowę",
+       "Księżyc krąży wokół Ziemi",
+       "Więc widać więcej albo mniej jasnej połowy",
+       "Od nowiu do nowiu mija 29,5 dnia"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "starfield",
+     "title": "Dalej: dlaczego widać tę samą stronę",
+     "body": "Księżyc się obraca. Tylko wcale się nie spieszy.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-2",
+   "n": 2,
+   "title": "Dlaczego widzimy zawsze tę samą stronę?",
+   "hook": "Księżyc się obraca. Bardzo powoli.",
+   "explain": "Księżyc obraca się raz na okrążenie, więc jedna strona jest zawsze zwrócona do nas. Ta niewidoczna wygląda zupełnie inaczej, ale dostaje tyle samo słońca.",
+   "ask": "Dlaczego widzimy zawsze tę samą stronę Księżyca?",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Dlaczego widzimy zawsze tę samą stronę?",
+     "body": "Spójrz w niebo dziś albo za rok. Patrzy na ciebie ta sama strona Księżyca.",
+     "fields": {
+      "hook": "Księżyc się obraca. Bardzo powoli."
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Tidal Locking' · Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spacer wokół krzesła",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Postaw krzesło na środku pokoju. Obejdź je raz dookoła, cały czas twarzą do krzesła. Ile razy obróci się twoje ciało?",
+      "options": [
+       "Ani razu",
+       "Raz",
+       "Dwa razy"
+      ],
+      "correct": 1,
+      "reveal": "Raz. Po drodze patrzysz na każdą ścianę pokoju, ale ktoś na krześle widzi tylko twój przód. Ty jesteś Księżycem, a krzesło Ziemią: jedno okrążenie, jeden obrót."
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Jedno okrążenie, jeden obrót",
+     "body": "Księżyc okrąża Ziemię w około 27,3 dnia. Dokładnie w tym samym czasie raz się obraca. Dlatego czerwony znak wciąż wskazuje na nas.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Czerwony znak: zawsze w stronę Ziemi",
+        "x": 18,
+        "y": 50
+       },
+       {
+        "text": "Ziemia",
+        "x": 50,
+        "y": 50
+       }
+      ]
+     },
+     "art": "locked",
+     "source": "NASA Science, 'Tidal Locking' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "deep",
+     "title": "To Ziemia spowolniła Księżyc",
+     "body": "Ta zgodność to nie przypadek. Nazywa się obrotem synchronicznym i mają go wszystkie duże księżyce Układu Słonecznego.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Rozciąganie",
+        "text": "Ziemia lekko zniekształca Księżyc"
+       },
+       {
+        "label": "Ciepło",
+        "text": "Wyginany Księżyc traci energię jako ciepło"
+       },
+       {
+        "label": "Hamowanie",
+        "text": "Obraca się coraz wolniej"
+       },
+       {
+        "label": "Zgodność",
+        "text": "Jeden obrót trwa tyle co okrążenie"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "locked",
+     "source": "NASA Science, 'Tidal Locking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Wciąż ta sama strona",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego widzimy zawsze tę samą stronę Księżyca?",
+      "options": [
+       "Obraca się raz na okrążenie",
+       "Wcale się nie obraca",
+       "Jego druga strona jest nieoświetlona"
+      ],
+      "correct": 0,
+      "explanation": "Jeden obrót i jedno okrążenie trwają tyle samo, około 27,3 dnia. Dlatego do nas zwrócona jest zawsze ta sama strona."
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "starfield",
+     "title": "Widać trochę więcej niż połowę",
+     "body": "Na niebie Księżyc zdaje się lekko kręcić i kiwać. Z czasem udaje się zobaczyć więcej niż połowę jego powierzchni.",
+     "fields": {
+      "value": "59",
+      "unit": "procent",
+      "context": "powierzchni Księżyca można zobaczyć z Ziemi"
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Moon Phases' · Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Niewidoczna strona wygląda inaczej",
+     "body": "Ciemne plamy nazywamy morzami, ale nie ma w nich wody. To stara lawa, która częściowo wypełniła ogromne zagłębienia po uderzeniach.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Widoczna strona: duże ciemne morza",
+        "x": 25,
+        "y": 40
+       },
+       {
+        "text": "Niewidoczna strona: prawie bez mórz",
+        "x": 79,
+        "y": 45
+       }
+      ]
+     },
+     "art": "twofaces",
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Dwie strony w liczbach",
+     "body": "Na niewidocznej stronie jest tak mało ciemnej lawy, że to ona jest jaśniejsza. Ma też grubszą skalną skorupę.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Widoczna strona",
+        "value": "31,2% ciemnych mórz, skorupa około 40 km"
+       },
+       {
+        "label": "Niewidoczna strona",
+        "value": "1% ciemnych mórz, skorupa do około 60 km"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Skąd ta różnica? Dwa pomysły",
+     "body": "Pierwszy: po widocznej stronie było więcej pierwiastków, które wydzielają ciepło. Drugi: w nasz Księżyc mógł uderzyć mniejszy, drugi księżyc.",
+     "fields": {
+      "image_desc": "The near side with dark seas next to the far side with craters",
+      "caption": "Jeden Księżyc, dwie twarze"
+     },
+     "art": "twofaces",
+     "source": "Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Która to strona?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Ktoś pokazuje ci zdjęcie całego Księżyca zrobione z kosmosu. Jest jasny, prawie bez ciemnych plam. Która to najpewniej strona?",
+      "options": [
+       "Nie da się tego stwierdzić",
+       "Widoczna z Ziemi",
+       "Niewidoczna z Ziemi"
+      ],
+      "correct": 2,
+      "reveal": "Niewidoczna. Ciemne morza z lawy zajmują tam zaledwie 1 procent powierzchni. Po widocznej stronie zajmują 31,2 procent, więc od razu rzuciłyby się w oczy."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.2 The Lunar Surface' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Niewidoczna nie znaczy ciemna",
+     "body": "",
+     "fields": {
+      "from": "Lekcja 1: Księżyc jest zawsze w połowie oświetlony",
+      "then": "Słońce zawsze oświetla połowę Księżyca, niezależnie od tego, jaki kształt widać.",
+      "now": "„Ciemna strona Księżyca” to strona niewidoczna, a nie nieoświetlona. Dostaje tyle samo słońca co ta, którą widać."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases' · NASA Science, 'Top Moon Questions' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Dzień na Księżycu",
+     "body": "",
+     "fields": {
+      "question": "Ile ziemskich dni trwa dzień w jednym miejscu na Księżycu?",
+      "min": 1,
+      "max": 30,
+      "answer": 15,
+      "unit": "dni",
+      "explanation": "Dzień to połowa cyklu, który trwa 29,5 dnia: prawie 15 dni, czyli około dwóch tygodni. Potem tyle samo trwa noc."
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions' · Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Gorące dni, lodowate noce",
+     "body": "W dzień ciemny grunt robi się gorętszy niż wrząca woda. Pełne słońce i ciemność dzieli około 300 stopni.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "W pełnym słońcu",
+        "value": "Około 127 °C"
+       },
+       {
+        "label": "W ciemności",
+        "value": "Około -173 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Księżyc w nowiu",
+     "body": "",
+     "fields": {
+      "question": "Która strona Księżyca jest oświetlona podczas nowiu?",
+      "options": [
+       "Widoczna z Ziemi",
+       "Niewidoczna z Ziemi",
+       "Żadna"
+      ],
+      "correct": 1,
+      "explanation": "Połowa Księżyca jest zawsze oświetlona. Podczas nowiu do nas zwrócona jest nocna połowa, więc dzień trwa po drugiej stronie.",
+      "recall_of": "moon-1-03"
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "starfield",
+     "title": "Jak udało się ją zobaczyć",
+     "body": "Z Ziemi większości tej strony nie widać. Najpierw zobaczyły ją kamery, potem ludzie. Później wylądowały tam sondy.",
+     "fields": {
+      "events": [
+       {
+        "date": "1959",
+        "event": "Łuna 3 robi pierwsze zdjęcia"
+       },
+       {
+        "date": "1968",
+        "event": "Załoga Apollo 8 widzi ją na żywo"
+       },
+       {
+        "date": "2019",
+        "event": "Chang'e 4: pierwsze miękkie lądowanie na niej"
+       },
+       {
+        "date": "2024",
+        "event": "Chang'e 6: pierwsze próbki z tej strony"
+       }
+      ]
+     },
+     "art": "lander",
+     "source": "Wikipedia, 'Far side of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "deep",
+     "title": "Już znasz obie strony Księżyca",
+     "body": "Na niewidocznej stronie też jest dzień i noc. Jest po prostu odwrócona od nas.",
+     "fields": {
+      "chain": [
+       "Przyciąganie Ziemi spowolniło obrót Księżyca",
+       "Teraz obraca się raz na okrążenie",
+       "Dlatego jedna strona jest zawsze zwrócona do nas",
+       "Druga ma mało ciemnych mórz i grubszą skorupę",
+       "Obie strony dostają tyle samo słońca"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Tidal Locking' · NASA Science, 'Top Moon Questions' · Wikipedia, 'Far side of the Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Dalej: jak Księżyc porusza morzem",
+     "body": "Do Księżyca jest około 384 400 km. A i tak pomaga tworzyć pływy w oceanach.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-3",
+   "n": 3,
+   "title": "Jak Księżyc porusza morzem?",
+   "hook": "Jest daleko, a i tak podnosi ocean.",
+   "explain": "Księżyc przyciąga bliższą stronę Ziemi mocniej niż dalszą. Powstają dwa wybrzuszenia wody, a Ziemia się pod nimi obraca.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Jak Księżyc porusza morzem?",
+     "body": "Na większości wybrzeży woda dwa razy na dobę podnosi się i opada. Głównie za sprawą Księżyca.",
+     "fields": {
+      "hook": "Jest daleko, a i tak podnosi ocean."
+     },
+     "art": "bay",
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Przyciąganie przez pustkę",
+     "body": "Między nami zmieściłoby się około 30 kul ziemskich. A mimo to Księżyc przyciąga każdy punkt naszej planety.",
+     "fields": {
+      "value": "384,400",
+      "unit": "km",
+      "context": "średnia odległość z Ziemi do Księżyca"
+     },
+     "art": "distance",
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Tides'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Nie wszędzie przyciąga tak samo",
+     "body": "Ziemia nie jest małą kropką. Ma swoje rozmiary, więc jedne jej części Księżyc przyciąga trochę mocniej niż inne.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Strona najbliższa Księżycowi",
+        "value": "Najsilniejsze przyciąganie"
+       },
+       {
+        "label": "Środek Ziemi",
+        "value": "Słabsze przyciąganie"
+       },
+       {
+        "label": "Strona najdalsza od Księżyca",
+        "value": "Najsłabsze przyciąganie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "Morze rozciąga się w dwie strony",
+     "body": "Woda zbiera się od strony Księżyca i po przeciwnej stronie Ziemi. Rysunek jest uproszczony: prawdziwe wybrzuszenia nieco wyprzedzają Księżyc.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Wybrzuszenie od strony Księżyca",
+        "x": 66,
+        "y": 50
+       },
+       {
+        "text": "Drugie wybrzuszenie",
+        "x": 8,
+        "y": 50
+       },
+       {
+        "text": "Pomiędzy nimi niska woda",
+        "x": 38,
+        "y": 20
+       },
+       {
+        "text": "Księżyc",
+        "x": 91,
+        "y": 50
+       }
+      ]
+     },
+     "art": "bulges",
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Gdzie najmocniej?",
+     "body": "",
+     "fields": {
+      "question": "W którym miejscu Księżyc najmocniej przyciąga Ziemię?",
+      "options": [
+       "Po stronie najbliższej Księżycowi",
+       "W środku Ziemi",
+       "Wszędzie tak samo"
+      ],
+      "correct": 0,
+      "explanation": "Najbliższa strona jest przyciągana mocniej niż środek. Ta różnica bierze się z rozmiarów Ziemi."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Ziemia obraca się pod wodą",
+     "body": "Na początek prosta Ziemia, bez lądów na drodze. Śledź jedno miejsce, gdy planeta się obraca.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Pierwsze wybrzuszenie",
+        "text": "Wysoka woda"
+       },
+       {
+        "label": "Pomiędzy",
+        "text": "Niska woda"
+       },
+       {
+        "label": "Drugie wybrzuszenie",
+        "text": "Znów wysoka woda"
+       },
+       {
+        "label": "Pomiędzy",
+        "text": "Znów niska woda"
+       }
+      ],
+      "is_cycle": true
+     },
+     "art": "bulges",
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Morze chodzi według Księżyca",
+     "body": "Zwykła doba ma 24 godziny. Dwa cykle pływów trwają dłużej, więc wysoka woda przychodzi każdego dnia około 50 minut później.",
+     "fields": {
+      "value": "12 h 25 min",
+      "unit": "między przypływami",
+      "context": "na większości wybrzeży; dwa cykle to 24 h 50 min"
+     },
+     "art": "clock",
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zaplanuj dzień na plaży",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Na twojej plaży są dwa przypływy na dobę. Dziś rano najwyższa woda była o 8:00. Kiedy spodziewać się następnej?",
+      "options": [
+       "Około 14:00",
+       "Około 20:25",
+       "Jutro około 8:00"
+      ],
+      "correct": 1,
+      "reveal": "Przypływy dzieli 12 godzin i 25 minut, a 8:00 plus 12:25 to 20:25. Przed prawdziwym wyjazdem sprawdź lokalną tabelę pływów, bo wybrzeża się różnią."
+     },
+     "art": null,
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Prawdziwe wybrzeża są bardziej zawiłe",
+     "body": "Kontynenty zatrzymują wybrzuszenia. Woda nie może swobodnie obiec kuli ziemskiej, więc każdy ocean ma własny rytm.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Większość wybrzeży",
+        "value": "Dwa przypływy na dobę"
+       },
+       {
+        "label": "Niektóre miejsca",
+        "value": "Jeden przypływ na dobę"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "W niektórych zatokach pływy są ogromne",
+     "body": "Liczy się kształt zatoki: lejek potrafi mocno zmienić pływy. Najwyższe na świecie, ponad 15 metrów, są w zatoce Fundy.",
+     "fields": {
+      "image_desc": "The same harbour at high water and at low water",
+      "caption": "Jeden port, wysoka i niska woda"
+     },
+     "art": "bay",
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Nieregularne pływy",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego prawdziwe pływy są mniej regularne niż na prostym rysunku?",
+      "options": [
+       "Nocą Księżyc przestaje przyciągać",
+       "Słońce nie działa na morze",
+       "Na drodze wody leżą lądy"
+      ],
+      "correct": 2,
+      "explanation": "Kontynenty zatrzymują wybrzuszenia, a kształt zatoki też potrafi zmienić pływy. Słońce również działa na morze."
+     },
+     "art": null,
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "Słońce też się dokłada",
+     "body": "Słońce też porusza morzem, mniej więcej o połowę słabiej niż Księżyc. W nowiu i pełni mu pomaga. W pierwszej i trzeciej kwadrze działa przeciwko niemu.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Pływ syzygijny: siły się dodają",
+        "x": 82,
+        "y": 26
+       },
+       {
+        "text": "Pływ kwadraturowy: siły częściowo się znoszą",
+        "x": 65,
+        "y": 80
+       }
+      ]
+     },
+     "art": "springneap",
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "deep",
+     "title": "Teraz Księżyc spowalnia nas",
+     "body": "To maleńki efekt: co sto lat nasza doba wydłuża się o około 0,002 sekundy.",
+     "fields": {
+      "from": "Lekcja 2: dlaczego widać jedną stronę",
+      "then": "Przyciąganie Ziemi spowalniało Księżyc, aż zaczął obracać się raz na okrążenie.",
+      "now": "Pływy trą o Ziemię. To tarcie spowalnia obrót naszej planety."
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Księżyc się od nas oddala",
+     "body": "Skąd to wiadomo? Misje Apollo zostawiły na Księżycu lustra odbijające laser. Pomiary z ich pomocą pokazują, że odległość rośnie.",
+     "fields": {
+      "value": "3.8",
+      "unit": "centymetra rocznie",
+      "context": "o tyle oddala się Księżyc"
+     },
+     "art": "laser",
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Obrót Księżyca",
+     "body": "",
+     "fields": {
+      "question": "Ile razy Księżyc obraca się podczas jednego okrążenia Ziemi?",
+      "options": [
+       "Ani razu",
+       "Raz",
+       "Około 30 razy"
+      ],
+      "correct": 1,
+      "explanation": "Jeden obrót trwa dokładnie tyle co jedno okrążenie. Dlatego drugiej strony Księżyca z Ziemi nie widać.",
+      "recall_of": "moon-2-01"
+     },
+     "art": null,
+     "source": "NASA Science, 'Tidal Locking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "Już wiesz, skąd się biorą pływy",
+     "body": "Gdy znów zobaczysz przypływ, pomyśl o planecie, która obraca się pod tobą.",
+     "fields": {
+      "chain": [
+       "Księżyc mocniej przyciąga bliższą stronę Ziemi",
+       "Morze tworzy dwa wybrzuszenia",
+       "Ziemia się pod nimi obraca",
+       "Lądy i Słońce zmieniają ten rytm",
+       "Pływy spowalniają Ziemię, a Księżyc się oddala"
+      ]
+     },
+     "art": null,
+     "source": "NOAA National Ocean Service Education, 'Tides and Water Levels' · OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Dalej: czemu zaćmienia nie ma co miesiąc?",
+     "body": "Nów i pełnia są mniej więcej raz w miesiącu. Zaćmienia nie.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses' · NASA Science, 'Top Moon Questions'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-4",
+   "n": 4,
+   "title": "Dlaczego zaćmienia nie ma co miesiąc?",
+   "hook": "Ta trójka ustawia się w linii rzadziej, niż się wydaje.",
+   "explain": "Orbita Księżyca jest nachylona, więc jego cień zwykle nas omija. Gdy wszystko ustawi się w linii, mamy zaćmienie Słońca albo Księżyca.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Dlaczego zaćmienia nie ma co miesiąc?",
+     "body": "Nów i pełnia zdarzają się mniej więcej co miesiąc. Większość z nich mija bez zaćmienia.",
+     "fields": {
+      "hook": "Ta trójka ustawia się w linii rzadziej, niż się wydaje."
+     },
+     "art": "corona",
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Dwa rodzaje zaćmień",
+     "body": "W obu Słońce, Ziemia i Księżyc muszą stać w linii. Różnica polega na tym, co zostaje zasłonięte.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Zaćmienie Słońca",
+        "value": "Księżyc zasłania nam Słońce"
+       },
+       {
+        "label": "Zaćmienie Księżyca",
+        "value": "Cień Ziemi pada na Księżyc"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Która to faza?",
+     "body": "",
+     "fields": {
+      "question": "Księżyc jest między Ziemią a Słońcem. Która to faza?",
+      "options": [
+       "Pełnia",
+       "Nów",
+       "Pierwsza kwadra"
+      ],
+      "correct": 1,
+      "explanation": "Nów. Tylko wtedy może dojść do zaćmienia Słońca. Zaćmienia Księżyca zdarzają się w pełni.",
+      "recall_of": "moon-1-03"
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Wystarczy małe nachylenie",
+     "body": "Orbita Księżyca jest nachylona. Dlatego w nowiu i w pełni Księżyc zwykle przechodzi nad linią Słońce–Ziemia albo pod nią. I zaćmienia nie ma.",
+     "fields": {
+      "value": "5",
+      "unit": "stopni",
+      "context": "mniej więcej tyle dzieli orbity Księżyca i Ziemi"
+     },
+     "art": "tiltorbit",
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "starfield",
+     "title": "Jeden cień, dwie części",
+     "body": "Przy całkowitym zaćmieniu Słońca najciemniejsza część cienia Księżyca dosięga Ziemi. Od miejsca, w którym stoisz, zależy, co widać.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Księżyc zasłania światło Słońca",
+        "x": 40,
+        "y": 50
+       },
+       {
+        "text": "Cień całkowity: zaćmienie całkowite",
+        "x": 58,
+        "y": 50
+       },
+       {
+        "text": "Półcień, jaśniejszy: zaćmienie częściowe",
+        "x": 72,
+        "y": 28
+       }
+      ]
+     },
+     "art": "solar",
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Jak mały Księżyc zasłania Słońce?",
+     "body": "Słońce jest około 400 razy szersze od Księżyca. Ale jest też około 400 razy dalej. Dlatego mały Księżyc potrafi zakryć wielkie Słońce.",
+     "fields": {
+      "value": "400",
+      "unit": "razy",
+      "context": "szersze od Księżyca i tyle samo razy dalej"
+     },
+     "art": "solar",
+     "source": "NASA Science, 'The Moon & Eclipses' · NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Białe światło wokół Księżyca",
+     "body": "Gdy Słońce jest całkiem zakryte, trwa faza całkowita. Białe smugi światła to korona, czyli zewnętrzna atmosfera Słońca. Tworzy ją rozrzedzony gaz.",
+     "fields": {
+      "image_desc": "A total solar eclipse: a black disc with a white-gold corona round it",
+      "caption": "Korona wokół czarnego Księżyca"
+     },
+     "art": "corona",
+     "source": "NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse) · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Ile trwa całkowite zaćmienie?",
+     "body": "",
+     "fields": {
+      "question": "Ile najwyżej minut Słońce może być całkiem zakryte?",
+      "min": 1,
+      "max": 60,
+      "answer": 7,
+      "unit": "minut",
+      "explanation": "Granica to około 7 minut. W kwietniu 2024 roku w większości miejsc na środku pasa trwało to od 3,5 do 4 minut."
+     },
+     "art": null,
+     "source": "NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse) · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Jak patrzeć i nie uszkodzić oczu",
+     "body": "To zasady dla miejsc, w których Słońce zniknie całkowicie. Wszędzie indziej cały czas noś okulary do zaćmień. Aparat potrzebuje własnego filtra.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Przed",
+        "text": "Załóż okulary do zaćmień, nie zwykłe przeciwsłoneczne"
+       },
+       {
+        "label": "W trakcie",
+        "text": "Słońce całkiem zakryte: można patrzeć bez okularów"
+       },
+       {
+        "label": "Po",
+        "text": "Widać kawałek Słońca: znów załóż okulary"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "glasses",
+     "source": "NASA Science, 'Total Solar Eclipse FAQ' (2024 eclipse) · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zaćmienie obrączkowe",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Podczas zaćmienia obrączkowego wokół ciemnego Księżyca wciąż widać jasny pierścień Słońca. Kiedy można patrzeć bez okularów do zaćmień?",
+      "options": [
+       "Gdy pierścień jest pełny",
+       "Gdy niebo pociemnieje",
+       "Ani przez chwilę"
+      ],
+      "correct": 2,
+      "reveal": "Księżyc jest wtedy za daleko, żeby zakryć całe Słońce. Na niebie może być jak o zmierzchu, ale część Słońca wciąż świeci. Dlatego okularów się nie zdejmuje."
+     },
+     "art": "annular",
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "deep",
+     "title": "Dlaczego Księżyc robi się czerwony",
+     "body": "Podczas całkowitego zaćmienia Księżyc nadal słabo widać. Dociera do niego światło przefiltrowane przez powietrze Ziemi, które rozprasza niebieską część. Dlatego zwykle wygląda na czerwony lub pomarańczowy.",
+     "fields": {
+      "image_desc": "The Moon in a total lunar eclipse, copper red",
+      "caption": "Księżyc w cieniu Ziemi"
+     },
+     "art": "redmoon",
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Kto może to zobaczyć?",
+     "body": "Z jednego miejsca zaćmienia Księżyca widać o wiele częściej niż zaćmienia Słońca.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Całkowite zaćmienie Słońca",
+        "value": "Wąski pas Ziemi, przez kilka minut"
+       },
+       {
+        "label": "Zaćmienie Księżyca",
+        "value": "Cała nocna strona Ziemi, przez kilka godzin"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses' · OpenStax Astronomy, '4.7 Eclipses of the Sun and Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A gdyby nie było nachylenia?",
+     "body": "",
+     "fields": {
+      "question": "Co by było, gdyby orbita Księżyca nie była nachylona?",
+      "options": [
+       "Zaćmienia co miesiąc",
+       "Żadnych zaćmień",
+       "Tylko zaćmienia Księżyca"
+      ],
+      "correct": 0,
+      "explanation": "To nachylenie sprawia, że zaćmień nie ma co miesiąc. Bez niego cała trójka stawałaby w linii przy każdym nowiu i każdej pełni."
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "starfield",
+     "title": "Trzy z zaćmień w 2027 roku",
+     "body": "W sierpniu Słońce zniknie całkowicie między innymi w części Hiszpanii, Maroka, Algierii, Tunezji, Libii i Egiptu.",
+     "fields": {
+      "events": [
+       {
+        "date": "6 lutego 2027",
+        "event": "Pierścień Słońca: zaćmienie obrączkowe"
+       },
+       {
+        "date": "20 lutego 2027",
+        "event": "Słabe zaćmienie Księżyca"
+       },
+       {
+        "date": "2 sierpnia 2027",
+        "event": "Całkowite zaćmienie Słońca"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "deep",
+     "title": "Całkowite zaćmienia Słońca się skończą",
+     "body": "",
+     "fields": {
+      "from": "Lekcja 3: Księżyc się oddala",
+      "then": "Co roku Księżyc oddala się od nas o 3,8 centymetra.",
+      "now": "Kiedyś będzie za daleko, żeby zakryć całe Słońce. Wtedy z Ziemi nie będzie już widać całkowitych zaćmień Słońca."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '4.6 Ocean Tides and the Moon'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "Już wiesz, czemu zaćmienia są rzadsze",
+     "body": "Nów i pełnia wciąż wracają. Dobre ustawienie zdarza się rzadziej.",
+     "fields": {
+      "chain": [
+       "Orbita Księżyca jest nachylona o około 5 stopni",
+       "Dlatego cała trójka zwykle nie stoi w linii",
+       "W linii podczas nowiu: zaćmienie Słońca",
+       "W linii podczas pełni: zaćmienie Księżyca"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Dalej: skąd się wziął Księżyc?",
+     "body": "Ludzie przywieźli z Księżyca skały, żeby badać je w laboratoriach na Ziemi.",
+     "fields": {},
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-5",
+   "n": 5,
+   "title": "Skąd się wziął Księżyc?",
+   "hook": "Jego tlen pasuje do naszego.",
+   "explain": "Księżycowe skały wskazują na wielkie zderzenie z młodą Ziemią. Kratery i równiny z lawy opowiadają, co było dalej. O część tej historii naukowcy wciąż się spierają.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Skąd się wziął Księżyc?",
+     "body": "Najlepsza odpowiedź, jaką mamy, zaczyna się od zderzenia miliardy lat temu.",
+     "fields": {
+      "hook": "Jego tlen pasuje do naszego."
+     },
+     "art": "impact",
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Kawałki Księżyca na Ziemi",
+     "body": "Naukowcy mogą je badać w laboratorium. Próbki o znanym wieku zastygły mniej więcej od 3,3 do 4,4 miliarda lat temu.",
+     "fields": {
+      "value": "382",
+      "unit": "kilogramy",
+      "context": "skał i gruntu z Księżyca przywiózł program Apollo"
+     },
+     "art": "rock",
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Trzy wskazówki o Księżycu",
+     "body": "Substancje lotne uciekają pod wpływem ciepła. Dobra opowieść o narodzinach Księżyca powinna wyjaśnić wszystkie trzy wskazówki.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Tlen",
+        "value": "Taka sama mieszanka jak na Ziemi"
+       },
+       {
+        "label": "Substancje lotne",
+        "value": "Bardzo mało"
+       },
+       {
+        "label": "Żelazo i inne metale",
+        "value": "Mniej niż na Ziemi"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "starfield",
+     "title": "Jak dwa ciasta z jednej miski",
+     "body": "Tlen występuje w kilku odmianach, zwanych izotopami. Na Ziemi i Księżycu ich proporcje są takie same. To wskazuje na wspólne pochodzenie.",
+     "fields": {
+      "familiar": "Dwa ciasta o tym samym smaku",
+      "concept": "Ziemia i Księżyc",
+      "pairs": [
+       {
+        "familiar": "Ta sama mieszanka mąk",
+        "real": "Ta sama mieszanka tlenu"
+       },
+       {
+        "familiar": "Może jedna miska",
+        "real": "Może wspólny materiał"
+       }
+      ],
+      "where_it_breaks": "Dwa takie ciasta mają te same składniki. A Księżyc ma mniej metalu niż Ziemia."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Wspólny ślad",
+     "body": "",
+     "fields": {
+      "question": "Co wskazuje na wspólne pochodzenie Ziemi i Księżyca?",
+      "options": [
+       "Oba mają tyle samo metalu",
+       "Oba mają dużo substancji lotnych",
+       "Oba mają tę samą mieszankę tlenu"
+      ],
+      "correct": 2,
+      "explanation": "Izotopy tlenu się zgadzają. Ale Księżyc ma mniej metalu niż Ziemia i bardzo mało substancji lotnych."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dwa starsze pomysły, które nie pasują",
+     "body": "O narodzinach Księżyca opowiadano też inaczej. Im więcej wiedzieliśmy o Księżycu, tym gorzej te opowieści pasowały.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Księżyc oderwał się od Ziemi",
+        "value": "Z obliczeń wynika, że Ziemia nie może się tak rozdzielić"
+       },
+       {
+        "label": "Ziemia go przechwyciła",
+        "value": "Nikt nie wie, jak miałaby to zrobić"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "deep",
+     "title": "Wielkie zderzenie krok po kroku",
+     "body": "Inny pomysł to ogromne zderzenie na początku historii Ziemi.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Uderzenie",
+        "text": "Ciało wielkości Marsa trafia w młodą Ziemię"
+       },
+       {
+        "label": "Para",
+        "text": "Skały obu ciał wylatują jako para"
+       },
+       {
+        "label": "Pierścień",
+        "text": "Para stygnie i tworzy pierścień wokół Ziemi"
+       },
+       {
+        "label": "Księżyc",
+        "text": "Z pierścienia powstaje Księżyc"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "debris",
+     "source": "OpenStax Astronomy 2e, '9.4 The Origin of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Czy to pewne?",
+     "body": "To najważniejsza teoria, ale na razie nie da się jej udowodnić. Modele wciąż się zmieniają: od 2007 roku nowsze sugerują, że więcej Księżyca pochodzi z Ziemi.",
+     "fields": {
+      "image_desc": "A Mars-sized body hits the young Earth",
+      "caption": "To rysunek pomysłu, nie zdjęcie"
+     },
+     "art": "impact",
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Czego brakuje?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Według tej teorii zderzenie wyrzuciło głównie skały, a nie metalowe jądra. Czego nowy Księżyc powinien mieć mało?",
+      "options": [
+       "Skał",
+       "Metalu",
+       "Tlenu"
+      ],
+      "correct": 1,
+      "reveal": "Metalu. I tak właśnie jest: Księżyc nie ma dużego metalowego jądra. Teoria wyjaśnia też brak substancji lotnych. Większość uciekłaby w wielkim żarze po zderzeniu."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "deep",
+     "title": "Na młodym Księżycu był ocean magmy",
+     "body": "Młody Księżyc otaczała magma, a nie woda. Potem ten ocean ostygł i zastygł.",
+     "fields": {
+      "value": "100",
+      "unit": "milionów lat",
+      "context": "mniej więcej po tym czasie był już głównie skałą"
+     },
+     "art": "moonface",
+     "source": "NASA Science, 'Moon Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Kratery to blizny po uderzeniach",
+     "body": "Kratery na Księżycu powstały od uderzeń. Nie ma tam wiatru ani płynącej wody, które by je zatarły, więc większość tej historii przetrwała.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Brzeg wypiętrzony przez wybuch",
+        "x": 30,
+        "y": 44
+       },
+       {
+        "text": "Dno leży niżej niż brzeg",
+        "x": 50,
+        "y": 76
+       }
+      ]
+     },
+     "art": "crater",
+     "source": "OpenStax Astronomy 2e, '9.2 The Lunar Surface' · OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "starfield",
+     "title": "Ciemne morza powstały później",
+     "body": "Jasne obszary to wyżyny. Są trochę starsze od mórz.",
+     "fields": {
+      "from": "Lekcja 2: ciemne morza na widocznej stronie",
+      "then": "Ciemne morza to stara lawa, głównie po stronie zwróconej do Ziemi.",
+      "now": "Uderzenia zrobiły ogromne zagłębienia, zwane basenami. Potem lawa częściowo je wypełniła."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface' · OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Kratery na starym gruncie",
+     "body": "",
+     "fields": {
+      "question": "Ile razy więcej kraterów jest na wyżynach niż na takim samym obszarze mórz?",
+      "min": 1,
+      "max": 30,
+      "answer": 10,
+      "unit": "razy",
+      "explanation": "Zwykle 10 razy więcej. Licząc kratery, naukowcy szacują wiek powierzchni."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Zegar, który tykał nierówno",
+     "body": "Dziesięć razy więcej kraterów brzmi jak dużo starszy grunt. Ale z wieku skał wynika, że wyżyny są tylko trochę starsze. Wyjaśnienie: uderzenia nie zdarzały się w stałym tempie.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Na początku",
+        "value": "Wielkie bombardowanie: większość kraterów na wyżynach"
+       },
+       {
+        "label": "Później",
+        "value": "Mniej uderzeń"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Odległość do Księżyca",
+     "body": "",
+     "fields": {
+      "question": "Co się dzieje z odległością między Ziemią a Księżycem?",
+      "options": [
+       "Powoli rośnie",
+       "Powoli maleje",
+       "Wcale się nie zmienia"
+      ],
+      "correct": 0,
+      "explanation": "Co roku Księżyc oddala się o 3,8 centymetra. Pomagają to mierzyć lustra laserowe zostawione przez misje Apollo.",
+      "recall_of": "moon-3-13"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "Już znasz historię Księżyca",
+     "body": "Zderzenia nikt nie udowodnił, ale to najważniejsza teoria. Kratery i lawę można za to zobaczyć.",
+     "fields": {
+      "chain": [
+       "Skały z Księżyca mają tę samą mieszankę tlenu co Ziemia",
+       "Wielkie zderzenie prawdopodobnie wyrzuciło skały",
+       "Powstał z nich pierścień, a potem Księżyc",
+       "Jego ocean magmy zastygł",
+       "Uderzenia zostawiły kratery, a lawa częściowo wypełniła baseny"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.2 The Lunar Surface' · OpenStax Astronomy 2e, '9.3 Impact Craters' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Dalej: po co wracać na Księżyc?",
+     "body": "Wylądowało tam dwanaście osób. Od 1972 roku nikt więcej.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-6",
+   "n": 6,
+   "title": "Po co wracać na Księżyc?",
+   "hook": "Wylądowało tam dwanaście osób. Od 1972 roku nikt więcej.",
+   "explain": "Co zrobił i co przywiózł program Apollo, dlaczego lód przy biegunach jest ważny i co planują nowe misje.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Po co wracać na Księżyc?",
+     "body": "W latach 1969–1972 ludzie lądowali tam sześć razy. Teraz znów są takie plany.",
+     "fields": {
+      "hook": "Wylądowało tam dwanaście osób. Od 1972 roku nikt więcej."
+     },
+     "art": "astronaut",
+     "source": "NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "deep",
+     "title": "Sześć lądowań, potem długa przerwa",
+     "body": "Po programie Apollo minęło ponad pół wieku, zanim ludzie znów polecieli w stronę Księżyca.",
+     "fields": {
+      "events": [
+       {
+        "date": "1966",
+        "event": "Sonda Łuna 9 ląduje i wysyła zdjęcia"
+       },
+       {
+        "date": "1969",
+        "event": "Apollo 11: lądują pierwsi ludzie"
+       },
+       {
+        "date": "Do 1972",
+        "event": "Sześć lądowań, razem dwanaście osób"
+       },
+       {
+        "date": "2026",
+        "event": "Artemis II przelatuje obok Księżyca"
+       }
+      ]
+     },
+     "art": "lander",
+     "source": "NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Wrócili ze skałami",
+     "body": "Pierwsze lądowanie, Apollo 11, dało 22 kilogramy próbek. Resztę przywiozło pięć kolejnych.",
+     "fields": {
+      "value": "382",
+      "unit": "kilogramy",
+      "context": "skał i gruntu z Księżyca przywiózł program Apollo"
+     },
+     "art": "rock",
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "starfield",
+     "title": "Nowe miejsca, nowe dowody",
+     "body": "",
+     "fields": {
+      "from": "Lekcja 5: skały z Księżyca jako dowody",
+      "then": "W skałach zapisany jest ich wiek. Próbki zastygły mniej więcej od 3,3 do 4,4 miliarda lat temu.",
+      "now": "Inna misja, Chang'e 6, wylądowała na niewidocznej stronie. Przywiozła jedne z najstarszych skał z Księżyca."
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "moon-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Policz lądowania",
+     "body": "",
+     "fields": {
+      "question": "Ile misji Apollo wylądowało z ludźmi na Księżycu?",
+      "options": [
+       "Trzy",
+       "Sześć",
+       "Dwanaście"
+      ],
+      "correct": 1,
+      "explanation": "Wylądowało sześć misji. Dwanaście to liczba osób, które dzięki nim stanęły na Księżycu."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Ślady w drobnym pyle",
+     "body": "Grunt pokrywają maleńkie okruchy skał. Buty zostawiają w nich wyraźne ślady. Nie ma tam wiatru ani płynącej wody, które by je zatarły.",
+     "fields": {
+      "image_desc": "An astronaut standing on the grey, dusty surface of the Moon",
+      "caption": "Każdy krok zostawia ślad"
+     },
+     "art": "astronaut",
+     "source": "OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Zważ torbę na Księżycu",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Grawitacja na Księżycu to jedna szósta ziemskiej. W domu waga łazienkowa pokazuje, że torba ma 12 kg. Co ta sama waga pokaże na Księżycu?",
+      "options": [
+       "Około 2 kg",
+       "Około 6 kg",
+       "Nadal 12 kg"
+      ],
+      "correct": 0,
+      "reveal": "Około 2 kg. Księżyc przyciąga torbę sześć razy słabiej, a 12 podzielić przez 6 to 2."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "deep",
+     "title": "Upał, mróz i brak powietrza",
+     "body": "Słońce i ciemność dzieli około 300 stopni. Gaz wokół Księżyca jest niezwykle rzadki i nie da się nim oddychać.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "W pełnym słońcu",
+        "value": "Około 127 °C"
+       },
+       {
+        "label": "W ciemności",
+        "value": "Około -173 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Ślady butów",
+     "body": "",
+     "fields": {
+      "question": "Czego brakuje na Księżycu, żeby ślady butów się zatarły?",
+      "options": [
+       "Słońca i ciepła",
+       "Wiatru i płynącej wody",
+       "Pyłu i skał"
+      ],
+      "correct": 1,
+      "explanation": "Na Księżycu nie ma wiatru ani płynącej wody, które zatarłyby ślady. Są za to słońce, pył i skały."
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Lód chowa się w cieniu",
+     "body": "Na większości Księżyca jest i dzień, i noc. Ale w niektórych kraterach przy biegunach są miejsca, gdzie cień jest stale. Znaleziono tam lód wodny.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Słońce nie sięga dna",
+        "x": 55,
+        "y": 19
+       },
+       {
+        "text": "Stały cień",
+        "x": 50,
+        "y": 55
+       },
+       {
+        "text": "Lód wodny",
+        "x": 50,
+        "y": 70
+       }
+      ]
+     },
+     "art": "icecrater",
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "starfield",
+     "title": "Dwie misje, które szukały wody",
+     "body": "LCROSS to jedna z kilku misji, które wskazały na duże stężenie lodu w cieniu przy biegunach. Najwięcej jest go w ciemnych kraterach.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Chandrayaan-1 z Indii",
+        "value": "2008: pierwsze pewne odkrycie wody"
+       },
+       {
+        "label": "LCROSS",
+        "value": "Uderzyła w krater blisko bieguna południowego"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Która strona jest ciemna?",
+     "body": "",
+     "fields": {
+      "question": "Czy na niewidocznej stronie Księżyca jest zawsze ciemno, jak w tych kraterach?",
+      "options": [
+       "Tak, słońce nigdy tam nie dociera",
+       "Tak, poza biegunami",
+       "Nie, jest tam dzień i noc"
+      ],
+      "correct": 2,
+      "explanation": "Niewidoczna strona dostaje tyle samo słońca co widoczna. Stały cień jest w kraterach przy biegunach.",
+      "recall_of": "moon-2-10"
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "deep",
+     "title": "Do czego może się przydać ten lód?",
+     "body": "Woda składa się z wodoru i tlenu. Po jej rozdzieleniu zostają dwie przydatne rzeczy. NASA planuje misje na biegun południowy Księżyca.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Picie",
+        "text": "Z lodu można mieć wodę dla ludzi"
+       },
+       {
+        "label": "Oddychanie",
+        "text": "Można z niego uzyskać też tlen"
+       },
+       {
+        "label": "Lot",
+        "text": "Wodór i tlen to mocne paliwo rakietowe"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "icecrater",
+     "source": "NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "starfield",
+     "title": "Kwiecień 2026: ludzie znów tam lecą",
+     "body": "Artemis II minęła Księżyc. Najbliżej była około 6500 km nad jego powierzchnią. Nie lądowała. Załoga wróciła do domu po prawie 10 dniach.",
+     "fields": {
+      "image_desc": "A spacecraft with a crew passing the Moon",
+      "caption": "Obok Księżyca i do domu"
+     },
+     "art": "capsule",
+     "source": "NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Co dalej planuje NASA",
+     "body": "Tak NASA opisywała swój plan 4 listopada 2026 roku. Sprawdziliśmy to w grudniu 2026. Plany mogą się zmienić.",
+     "fields": {
+      "events": [
+       {
+        "date": "2026, gotowe",
+        "event": "Artemis II minęła Księżyc"
+       },
+       {
+        "date": "2027, plan",
+        "event": "Artemis III: próba na orbicie Ziemi"
+       },
+       {
+        "date": "2028, plan",
+        "event": "Artemis IV: ludzie znów lądują"
+       }
+      ]
+     },
+     "art": null,
+     "source": "NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · NASA, 'NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "moon-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "deep",
+     "title": "Już wiesz, czemu Księżyc znów jest ważny",
+     "body": "Misje Apollo lądowały sześć razy. Tym razem NASA chce, żeby ludzie zostali na powierzchni na dłużej.",
+     "fields": {
+      "chain": [
+       "W latach 1969–1972 wylądowało tam dwanaście osób",
+       "Przywiozły 382 kg skał i gruntu",
+       "To trudne miejsce: bez powietrza, z upałem i mrozem",
+       "Lód z ciemnych kraterów mógłby dać wodę, tlen i paliwo",
+       "NASA planuje lądowanie w 2028 roku"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA, 'NASA Shares Plans to Accelerate Artemis, Return to Moon' · OpenStax Astronomy 2e, '9.1 General Properties of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Dalej: umiesz opowiedzieć o Księżycu?",
+     "body": "Nowej lekcji nie będzie. Tylko ty i nocne niebo.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "moon-final",
+   "n": 7,
+   "title": "Umiesz opowiedzieć o Księżycu?",
+   "hook": "Żadnych nowości. Tylko ty i nocne niebo.",
+   "explain": "Użyj tych wiadomości w nowych sytuacjach.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "moon-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "starfield",
+     "title": "Umiesz opowiedzieć o Księżycu?",
+     "body": "Kilka pytań, kilka nowych sytuacji, a potem cały obraz.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i nocne niebo."
+     },
+     "art": "moonface",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "moon-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pełnia o zachodzie Słońca",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Chcesz zrobić zdjęcie Księżyca w pełni dokładnie wtedy, gdy zachodzi Słońce. Gdzie na niebie go szukać?",
+      "options": [
+       "Wysoko nad głową",
+       "Nisko, tuż nad horyzontem",
+       "Tuż obok Słońca"
+      ],
+      "correct": 1,
+      "reveal": "Księżyc w pełni wschodzi o zachodzie Słońca, więc w tej chwili dopiero się pokazuje. Jeśli go przegapisz, masz czas: zachodzi dopiero o wschodzie Słońca."
+     },
+     "art": "phases",
+     "source": "NASA Science, 'Moon Phases'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 2: ciemne plamy",
+     "body": "",
+     "fields": {
+      "question": "Z czego są ciemne „morza” na Księżycu?",
+      "options": [
+       "Ze starej lawy",
+       "Z głębokiej, spokojnej wody",
+       "Z cieni wysokich gór"
+      ],
+      "correct": 0,
+      "explanation": "Lawa częściowo wypełniła ogromne zagłębienia po uderzeniach. Większość tych mórz leży po stronie zwróconej do Ziemi.",
+      "recall_of": "moon-2-06"
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · OpenStax Astronomy 2e, '9.2 The Lunar Surface'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lekcja 3: zegar morza",
+     "body": "",
+     "fields": {
+      "question": "O ile minut później przychodzi każdego dnia wysoka woda na większości wybrzeży?",
+      "min": 0,
+      "max": 120,
+      "answer": 50,
+      "unit": "minut",
+      "explanation": "Na większości wybrzeży przypływy dzieli około 12 godzin i 25 minut. Dwa cykle trwają 24 godziny i 50 minut.",
+      "recall_of": "moon-3-06"
+     },
+     "art": null,
+     "source": "NASA Science, 'Tides' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Ktoś mówi: „Za tydzień jest nów, więc będzie zaćmienie Słońca”. Która odpowiedź jest najlepsza?",
+      "options": [
+       "Tak, zdarza się przy każdym nowiu",
+       "Nie, zaćmienie Słońca wymaga pełni",
+       "Raczej nie: orbita Księżyca jest nachylona"
+      ],
+      "correct": 2,
+      "reveal": "Nów to właściwa faza, ale to nie wystarczy. Orbita jest nachylona o około 5 stopni, więc cień Księżyca zwykle omija Ziemię."
+     },
+     "art": "tiltorbit",
+     "source": "NASA Science, 'The Moon & Eclipses'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 5: narodziny Księżyca",
+     "body": "",
+     "fields": {
+      "question": "Jaka jest najważniejsza teoria powstania Księżyca?",
+      "options": [
+       "Ziemia przechwyciła przelatujący księżyc",
+       "Wielkie zderzenie wyrzuciło skały",
+       "Powstał spokojnie obok Ziemi"
+      ],
+      "correct": 1,
+      "explanation": "Według tej teorii ciało wielkości Marsa uderzyło w młodą Ziemię. Skały utworzyły pierścień, a z niego powstał Księżyc. Nie jest to udowodnione.",
+      "recall_of": "moon-5-06"
+     },
+     "art": null,
+     "source": "NASA Science, 'Top Moon Questions' · OpenStax Astronomy 2e, '9.4 The Origin of the Moon' · Wikipedia, 'Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dwa kawałki gruntu",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Porównujesz dwa równe obszary Księżyca. Obszar A jest pełen kraterów. Na obszarze B jest ich tylko kilka. Która powierzchnia jest pewnie starsza?",
+      "options": [
+       "Obszar A",
+       "Obszar B",
+       "Kratery nic nie mówią o wieku"
+      ],
+      "correct": 0,
+      "reveal": "Więcej kraterów zwykle oznacza starszą powierzchnię. Ale dziesięć razy więcej kraterów nie znaczy dziesięć razy starsza, bo uderzenia nie zdarzały się w stałym tempie."
+     },
+     "art": "crater",
+     "source": "OpenStax Astronomy 2e, '9.3 Impact Craters'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "moon-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 6: ukryty lód",
+     "body": "",
+     "fields": {
+      "question": "Gdzie na Księżycu znaleziono lód wodny?",
+      "options": [
+       "Na całej niewidocznej stronie",
+       "Pod śladami z misji Apollo",
+       "W zacienionych kraterach przy biegunach"
+      ],
+      "correct": 2,
+      "explanation": "W niektórych miejscach tych kraterów cień jest stale. Ten lód mógłby kiedyś dać ludziom wodę, tlen i paliwo rakietowe.",
+      "recall_of": "moon-6-09"
+     },
+     "art": null,
+     "source": "OpenStax Astronomy 2e, '9.1 General Properties of the Moon'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "moon-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "starfield",
+     "title": "Cała historia w pięciu krokach",
+     "body": "Jeden sąsiad, średnio około 384 400 km stąd, a prawie wszystko mieści się w pięciu zdaniach.",
+     "fields": {
+      "chain": [
+       "Księżyc prawdopodobnie powstał po wielkim zderzeniu",
+       "Obraca się raz na okrążenie, więc widać jedną stronę",
+       "Widać raz więcej, raz mniej jego jasnej połowy",
+       "Jego przyciąganie tworzy na morzu dwa wybrzuszenia",
+       "Nachylona orbita sprawia, że zaćmienia nie ma co miesiąc"
+      ]
+     },
+     "art": null,
+     "source": "NASA Science, 'Moon Facts' · NASA Science, 'Moon Phases' · NASA Science, 'The Moon & Eclipses' · NASA Science, 'Tidal Locking' · NASA Science, 'Tides' · NASA Science, 'Top Moon Questions' · NOAA National Ocean Service Education, 'Tides and Water Levels'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "moon-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "deep",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "moon-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "draft",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każde pojęcie zapala się przy lekcjach, w których się przydało.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "moon-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "starfield",
+     "title": "Co dalej?",
+     "body": "Księżyc już znasz. Teraz spójrz dalej.",
+     "fields": {
+      "next": [
+       {
+        "title": "Mars",
+        "why": "Jak by to było tam stanąć?"
+       },
+       {
+        "title": "Gwiazdy",
+        "why": "Dlaczego świecą?"
+       },
+       {
+        "title": "Czarne dziury",
+        "why": "Czym są i skąd o nich wiemy?"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "moonface": "<g class=\"bob\"><g transform=\"translate(100 80) rotate(0) scale(1.55)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM174 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "phases": "<g class=\"pulse\"><path d=\"M4 34H26M4 80H22M4 126H26\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 26l12 8-12 8ZM20 72l12 8-12 8ZM24 118l12 8-12 8Z\" fill=\"#F0A81E\"/></g><ellipse cx=\"112\" cy=\"80\" rx=\"66\" ry=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\".6\"/><g transform=\"translate(112 80) rotate(0) scale(0.5)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(178 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(159 121) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(112 138) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(65 121) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(46 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(65 39) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(112 22) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(159 39) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#1B2A4A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M0-11A11 11 0 0 0 0 11Z\" fill=\"#FFC94A\"/></g>",
+  "distance": "<g transform=\"translate(34 42) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(178 42) rotate(0) scale(0.17)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><path d=\"M66 42H162\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"3 9\" stroke-linecap=\"round\" opacity=\".7\"/><g stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"#4FA3D9\"><circle cx=\"13\" cy=\"94\" r=\"3\"/><circle cx=\"19\" cy=\"94\" r=\"3\"/><circle cx=\"25\" cy=\"94\" r=\"3\"/><circle cx=\"31\" cy=\"94\" r=\"3\"/><circle cx=\"37\" cy=\"94\" r=\"3\"/><circle cx=\"43\" cy=\"94\" r=\"3\"/><circle cx=\"49\" cy=\"94\" r=\"3\"/><circle cx=\"55\" cy=\"94\" r=\"3\"/><circle cx=\"61\" cy=\"94\" r=\"3\"/><circle cx=\"67\" cy=\"94\" r=\"3\"/><circle cx=\"73\" cy=\"94\" r=\"3\"/><circle cx=\"79\" cy=\"94\" r=\"3\"/><circle cx=\"85\" cy=\"94\" r=\"3\"/><circle cx=\"91\" cy=\"94\" r=\"3\"/><circle cx=\"97\" cy=\"94\" r=\"3\"/><circle cx=\"103\" cy=\"94\" r=\"3\"/><circle cx=\"109\" cy=\"94\" r=\"3\"/><circle cx=\"115\" cy=\"94\" r=\"3\"/><circle cx=\"121\" cy=\"94\" r=\"3\"/><circle cx=\"127\" cy=\"94\" r=\"3\"/><circle cx=\"133\" cy=\"94\" r=\"3\"/><circle cx=\"139\" cy=\"94\" r=\"3\"/><circle cx=\"145\" cy=\"94\" r=\"3\"/><circle cx=\"151\" cy=\"94\" r=\"3\"/><circle cx=\"157\" cy=\"94\" r=\"3\"/><circle cx=\"163\" cy=\"94\" r=\"3\"/><circle cx=\"169\" cy=\"94\" r=\"3\"/><circle cx=\"175\" cy=\"94\" r=\"3\"/><circle cx=\"181\" cy=\"94\" r=\"3\"/><circle cx=\"187\" cy=\"94\" r=\"3\"/></g><path d=\"M10 110H190M10 104V116M190 104V116\" fill=\"none\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"currentColor\">384 400 km</text>",
+  "earthshine": "<circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"#4B5A78\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#3C4965\"><circle cx=\"84\" cy=\"56\" r=\"14\"/><circle cx=\"70\" cy=\"92\" r=\"11\"/><circle cx=\"104\" cy=\"100\" r=\"9\"/></g><path d=\"M100 20A60 60 0 0 1 100 140A78 78 0 0 0 100 20Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM174 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "daymoon": "<rect x=\"8\" y=\"8\" width=\"184\" height=\"144\" rx=\"14\" fill=\"#8CCBEA\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(136 50) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#EAF4FA\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M0-40A40 40 0 0 0 0 40A24 40 0 0 0 0-40Z\" fill=\"#8CCBEA\"/></g><path d=\"M8 116Q60 98 110 112T192 108V138Q192 152 178 152H22Q8 152 8 138Z\" fill=\"#6DAA62\" stroke=\"#1B2A33\" stroke-width=\"4\"/><path d=\"M36 122V82L62 58 88 82V122Z\" fill=\"#F6EBDD\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M28 86L62 54 96 86\" fill=\"none\" stroke=\"#C9543B\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"54\" y=\"96\" width=\"16\" height=\"26\" fill=\"#8A5A3B\" stroke=\"#1B2A33\" stroke-width=\"3\"/>",
+  "locked": "<ellipse cx=\"100\" cy=\"80\" rx=\"74\" ry=\"58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-dasharray=\"5 6\" opacity=\".6\"/><g transform=\"translate(100 80) rotate(0) scale(0.62)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(26 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(174 80) rotate(180) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(100 22) rotate(90) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(100 138) rotate(270) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"17\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0L17-7V7Z\" fill=\"#E4572E\" stroke=\"#E4572E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g>",
+  "twofaces": "<g transform=\"translate(52 80) rotate(0) scale(1.1)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><g transform=\"translate(148 80) rotate(0) scale(1.1)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#C2C7D1\" stroke=\"#9AA3B2\" stroke-width=\"3\"><circle cx=\"-14\" cy=\"-16\" r=\"9\"/><circle cx=\"14\" cy=\"-20\" r=\"6\"/><circle cx=\"18\" cy=\"8\" r=\"10\"/><circle cx=\"-8\" cy=\"14\" r=\"7\"/><circle cx=\"-27\" cy=\"4\" r=\"4\"/><circle cx=\"4\" cy=\"-3\" r=\"4\"/><circle cx=\"6\" cy=\"29\" r=\"5\"/></g></g>",
+  "lander": "<path d=\"M0 122Q40 112 90 120T200 116V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><ellipse cx=\"34\" cy=\"140\" rx=\"16\" ry=\"6\"/><ellipse cx=\"164\" cy=\"138\" rx=\"20\" ry=\"7\"/></g><g><path d=\"M74 92L50 128M126 92L150 128M88 96L82 128M112 96L118 128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 129H58M142 129H158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 66H134L128 98H72Z\" fill=\"#F0A81E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"42\" width=\"40\" height=\"24\" rx=\"5\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 42V24\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 18Q100 34 116 18Z\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 66H54M146 66H188M12 86H50M150 86H188M12 66V86M188 66V86M32 66V86M168 66V86\" fill=\"none\" stroke=\"#4FA3D9\" stroke-width=\"5\" stroke-linejoin=\"round\"/></g>",
+  "bulges": "<g class=\"pulse\"><ellipse cx=\"76\" cy=\"80\" rx=\"70\" ry=\"42\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"76\" cy=\"80\" r=\"35\" fill=\"#7DB36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 58q14-8 24 2t-2 18-20-2-2-18ZM84 90q12-2 10 8t-14 6 4-14Z\" fill=\"#D9B36B\" stroke=\"currentColor\" stroke-width=\"2.5\"/><g transform=\"translate(182 80) rotate(0) scale(0.36)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g>",
+  "springneap": "<g><g transform=\"translate(-8 42) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"130\" cy=\"42\" rx=\"42\" ry=\"20\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"42\" r=\"17\" fill=\"#7DB36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(66 42) rotate(0) scale(0.22)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g><path d=\"M6 82H194\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\".5\"/><g><g transform=\"translate(-8 126) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"130\" cy=\"128\" rx=\"25\" ry=\"22\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"128\" r=\"17\" fill=\"#7DB36B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(130 94) rotate(0) scale(0.2)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g>",
+  "bay": "<path d=\"M4 152V26H22V152ZM92 152V26H110V152Z\" fill=\"#A9805A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 56Q40 50 57 56T90 56V152H24Z\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(57 46) rotate(0) scale(0.9)\"><path d=\"M-24 0H24L16 16H-16Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0V-34M0-32L18-8H0Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M178 152V26H196V152Z\" fill=\"#A9805A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 134Q128 128 144 134T176 134V152H112Z\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(144 124) rotate(0) scale(0.9)\"><path d=\"M-24 0H24L16 16H-16Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0V-34M0-32L18-8H0Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M108 40H90\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "laser": "<path d=\"M0 126Q60 108 120 118T200 112V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(158 34) rotate(0) scale(0.55)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g class=\"flick\"><path d=\"M66 92L146 48\" stroke=\"#E4572E\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"12 8\"/></g><g transform=\"rotate(-28 56 102)\"><rect x=\"26\" y=\"88\" width=\"60\" height=\"28\" rx=\"4\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#4FA3D9\"><circle cx=\"38\" cy=\"96\" r=\"4\"/><circle cx=\"50\" cy=\"96\" r=\"4\"/><circle cx=\"62\" cy=\"96\" r=\"4\"/><circle cx=\"74\" cy=\"96\" r=\"4\"/><circle cx=\"38\" cy=\"108\" r=\"4\"/><circle cx=\"50\" cy=\"108\" r=\"4\"/><circle cx=\"62\" cy=\"108\" r=\"4\"/><circle cx=\"74\" cy=\"108\" r=\"4\"/></g></g><path d=\"M50 118L40 138M70 112L82 134\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tiltorbit": "<circle cx=\"-26\" cy=\"80\" r=\"52\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 80H196\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-dasharray=\"8 7\" stroke-linecap=\"round\"/><g transform=\"rotate(-16 120 80)\"><ellipse cx=\"120\" cy=\"80\" rx=\"68\" ry=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(120 80) rotate(0) scale(0.5)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(55 99) rotate(0) scale(0.24)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><g transform=\"translate(185 61) rotate(0) scale(0.24)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g>",
+  "solar": "<circle cx=\"-26\" cy=\"80\" r=\"52\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 62L176 34V126L80 98Z\" fill=\"#7C86A0\" opacity=\".45\"/><path d=\"M80 62L160 77V83L80 98Z\" fill=\"#1B2A4A\"/><g transform=\"translate(166 80) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"translate(80 80) rotate(0) scale(0.45)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g><ellipse cx=\"139\" cy=\"80\" rx=\"4\" ry=\"7\" fill=\"#1B2A4A\"/>",
+  "corona": "<g class=\"pulse\"><path d=\"M100 4L112 32 140 14 138 42 176 38 152 62 196 80 152 98 176 122 138 118 140 146 112 128 100 156 88 128 60 146 62 118 24 122 48 98 4 80 48 62 24 38 62 42 60 14 88 32Z\" fill=\"#FFF3CF\" stroke=\"#F0A81E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><circle cx=\"100\" cy=\"80\" r=\"44\" fill=\"#FFC94A\"/><circle cx=\"100\" cy=\"80\" r=\"41\" fill=\"#141B2D\"/>",
+  "redmoon": "<g class=\"bob\"><circle cx=\"100\" cy=\"80\" r=\"62\" fill=\"#C8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9C3B27\"><path d=\"M66 50q12-18 32-12t12 22-26 12-18-22ZM106 70q18-10 28 4t-6 22-26-4 4-22ZM56 84q12-6 18 6t2 22-20-4 0-24Z\"/><circle cx=\"138\" cy=\"52\" r=\"7\"/><circle cx=\"106\" cy=\"120\" r=\"6\"/></g></g><g class=\"flick\" fill=\"#FFC94A\"><path d=\"M26 22l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM174 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/></g>",
+  "annular": "<circle cx=\"100\" cy=\"80\" r=\"64\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"50\" fill=\"#141B2D\"/><g class=\"pulse\" stroke=\"#F0A81E\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M18 80H28M172 80H182M42 22L49 29M151 131L158 138M158 22L151 29M49 131L42 138\"/></g>",
+  "glasses": "<path d=\"M14 56L4 34M186 56L196 34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 54H186V92Q186 112 164 112H132Q114 112 106 88H94Q86 112 68 112H36Q14 112 14 92Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"66\" width=\"52\" height=\"34\" rx=\"8\" fill=\"#141B2D\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"120\" y=\"66\" width=\"52\" height=\"34\" rx=\"8\" fill=\"#141B2D\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"pulse\" fill=\"#FFC94A\"><path d=\"M60 72a11 11 0 1 0 0 22 14 14 0 0 1 0-22ZM152 72a11 11 0 1 0 0 22 14 14 0 0 1 0-22Z\"/></g>",
+  "impact": "<g transform=\"translate(66 94) rotate(0) scale(1.3)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g class=\"shake\"><g transform=\"translate(148 44) rotate(0) scale(0.72)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#C9744A\" stroke=\"currentColor\" stroke-width=\"5\"/><circle cx=\"-6\" cy=\"-12\" r=\"8\" fill=\"#A4552F\"/><circle cx=\"14\" cy=\"10\" r=\"6\" fill=\"#A4552F\"/></g></g><g class=\"flick\"><path d=\"M112 74L92 60 114 56 112 34 128 52 142 74 126 76 134 96 116 86 104 98Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M176 14L190 2M186 32L198 24M160 8L168-2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "debris": "<g transform=\"rotate(-12 100 80)\"><path d=\"M12 80a88 26 0 0 1 176 0\" fill=\"none\" stroke=\"#C9744A\" stroke-width=\"11\" stroke-dasharray=\"14 7 5 8 20 6\"/></g><g transform=\"translate(100 80) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-28-18q12-18 30-16t-4 18q-16 4-12 16t-14-2ZM8 0q20-8 24 6t-18 20-6-26Z\" fill=\"#4F9A6B\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><g transform=\"rotate(-12 100 80)\"><path d=\"M12 80a88 26 0 0 0 176 0\" fill=\"none\" stroke=\"#C9744A\" stroke-width=\"11\" stroke-dasharray=\"9 7 18 8 5 6\"/></g><g class=\"bob\"><g transform=\"translate(158 98) rotate(0) scale(0.38)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><path d=\"M-22-20q8-12 20-8t8 14q-4 10-16 8t-12-14ZM4-6q12-6 18 2t-4 14-16-2-2-14ZM-28 2q8-4 12 4t2 14-14-2-4-16Z\"/><circle cx=\"24\" cy=\"-18\" r=\"5\"/><circle cx=\"4\" cy=\"26\" r=\"4\"/></g></g></g>",
+  "crater": "<path d=\"M0 88H34Q48 86 56 70L66 72Q76 122 100 122T134 72L144 70Q152 86 166 88H200V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 128H200V160H0Z\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"rise\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"40\" cy=\"42\" r=\"6\"/><circle cx=\"64\" cy=\"24\" r=\"8\"/><circle cx=\"138\" cy=\"26\" r=\"7\"/><circle cx=\"162\" cy=\"46\" r=\"5\"/></g><path d=\"M100 18V84M86 70L100 86 114 70\" fill=\"none\" stroke=\"#E4572E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "rock": "<path d=\"M30 136H170L160 152H40Z\" fill=\"#A9805A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 134L36 92 64 50 108 36 150 58 166 102 152 134Z\" fill=\"#8791A3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 50L84 84 36 92M84 84L108 36M84 84L122 104 166 102M122 104L110 134M150 58L122 104\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M64 50L108 36 84 84Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g fill=\"#5E687B\"><circle cx=\"100\" cy=\"112\" r=\"4\"/><circle cx=\"136\" cy=\"78\" r=\"5\"/><circle cx=\"60\" cy=\"108\" r=\"4\"/><circle cx=\"140\" cy=\"116\" r=\"4\"/></g>",
+  "astronaut": "<path d=\"M0 122Q40 112 90 120T200 116V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#9AA3B2\"><ellipse cx=\"34\" cy=\"140\" rx=\"16\" ry=\"6\"/><ellipse cx=\"164\" cy=\"138\" rx=\"20\" ry=\"7\"/></g><g class=\"bob\"><rect x=\"72\" y=\"58\" width=\"56\" height=\"50\" rx=\"10\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 96V130H98V108H104V130H118V96Z\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M78 64H122V102H78Z\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 70L54 90M120 70L148 56\" stroke=\"currentColor\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M80 70L54 90M120 70L148 56\" stroke=\"#EDEFF4\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"42\" r=\"26\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"82\" y=\"30\" width=\"36\" height=\"24\" rx=\"11\" fill=\"#F0A81E\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M90 37H100\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"76\" width=\"20\" height=\"13\" rx=\"2\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"3\"/></g>",
+  "icecrater": "<path d=\"M0 62H40L62 124H138L160 62H200V160H0Z\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 66L62 124H138L158 66Z\" fill=\"#1B2A4A\"/><path d=\"M66 124L74 108 84 118 96 102 108 116 118 106 134 124Z\" fill=\"#BFE6F7\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><circle cx=\"8\" cy=\"30\" r=\"18\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 30H190M34 44L190 50\" stroke=\"#F0A81E\" stroke-width=\"5\" stroke-dasharray=\"12 9\" stroke-linecap=\"round\"/></g>",
+  "capsule": "<g transform=\"translate(48 108) rotate(0) scale(1.05)\"><circle cx=\"0\" cy=\"0\" r=\"40\" fill=\"#D9DCE3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#C2C7D1\" stroke=\"#9AA3B2\" stroke-width=\"3\"><circle cx=\"-14\" cy=\"-16\" r=\"9\"/><circle cx=\"14\" cy=\"-20\" r=\"6\"/><circle cx=\"18\" cy=\"8\" r=\"10\"/><circle cx=\"-8\" cy=\"14\" r=\"7\"/><circle cx=\"-27\" cy=\"4\" r=\"4\"/><circle cx=\"4\" cy=\"-3\" r=\"4\"/><circle cx=\"6\" cy=\"29\" r=\"5\"/></g></g><g class=\"bob\"><g transform=\"translate(34 6) rotate(20 116 56) scale(.86)\"><path d=\"M112 40L88 24M112 72L88 88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"16\" width=\"34\" height=\"12\" rx=\"2\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"84\" width=\"34\" height=\"12\" rx=\"2\" fill=\"#4FA3D9\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"98\" y=\"38\" width=\"32\" height=\"36\" rx=\"4\" fill=\"#EDEFF4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 34L164 46V66L130 78Z\" fill=\"#9AA3B2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"144\" cy=\"56\" r=\"5\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M98 46L86 40V72L98 66Z\" fill=\"#5E687B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g>"
+ }
+}
