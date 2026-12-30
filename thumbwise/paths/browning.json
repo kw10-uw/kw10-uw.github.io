@@ -1,0 +1,2722 @@
+{
+ "id": "browning",
+ "world": "food-science",
+ "project": null,
+ "title": "Why cooked food tastes better",
+ "subtitle": "Browning, heat and crunch",
+ "promise": "After this path you can explain why brown food has so much flavour, tell the Maillard reaction from caramel, say what searing really does and how heat gets into food, and why a microwave leaves it soft.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Maillard browning",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "The boiling-water limit",
+   "intro": 1,
+   "reused": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Dry surface first",
+   "intro": 1,
+   "reused": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Caramelisation",
+   "intro": 2,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Searing myth",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Conduction, convection, radiation",
+   "intro": 4,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Slow heat inside food",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Alkaline boost",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Too far: burning",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Microwaves shake water",
+   "intro": 6,
+   "reused": []
+  },
+  {
+   "name": "How crispness works",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "browning-1",
+   "n": 1,
+   "title": "Why does brown food taste so good?",
+   "hook": "Boiled and baked: foods made from flour, two different worlds.",
+   "explain": "With enough heat, amino acids and sugars react and can make hundreds of flavour compounds and brown colours: the Maillard reaction.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Why does brown food taste so good?",
+     "body": "Browning creates new flavours. Meet the reaction behind it, and see why water gets in its way.",
+     "fields": {
+      "hook": "Boiled and baked: foods made from flour, two different worlds."
+     },
+     "art": "steak",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Flour foods, two ways to cook",
+     "body": "The same browning reaction is strong in some foods made from flour, and very weak in others. Start with one question: how hot did the food get?",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Steamed or boiled",
+        "value": "Very little browning reaction"
+       },
+       {
+        "label": "Baked or fried",
+        "value": "A lot of it"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Boiling water sets a limit",
+     "body": "Water boils at around 100 °C, and boiled food gets no hotter. The browning reaction is typically fast from around 140 °C.",
+     "fields": {
+      "value": "100",
+      "unit": "°C",
+      "context": "The highest temperature that boiled food reaches"
+     },
+     "art": "potboil",
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the boiling pot",
+     "body": "",
+     "fields": {
+      "question": "What holds back browning in a pot of boiling water?",
+      "options": [
+       "The food gets hotter than it would in a pan",
+       "The water adds too much sugar to the food",
+       "The food stops at 100 °C"
+      ],
+      "correct": 2,
+      "explanation": "Boiled food reaches 100 °C at most. The browning reaction is typically fast from around 140 °C, and it speeds up with heat."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-1-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "title": "Two ingredients meet and react",
+     "body": "The main ingredients are amino acids and reducing sugars, such as glucose. Some amino acids are free, others are part of proteins. The reaction makes brown compounds.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Reducing sugar",
+        "x": 28.4,
+        "y": 25.7
+       },
+       {
+        "text": "Amino acid",
+        "x": 61.0,
+        "y": 25.7
+       },
+       {
+        "text": "Brown compounds",
+        "x": 45.1,
+        "y": 66.5
+       }
+      ]
+     },
+     "art": "meet",
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "It is called the Maillard reaction",
+     "body": "It carries the name of Louis Camille Maillard, a French chemist. In 1953, John E. Hodge described how the reaction works.",
+     "fields": {
+      "value": "1912",
+      "unit": "the year",
+      "context": "When Maillard discovered this kind of browning"
+     },
+     "art": "meet",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like letters making words",
+     "body": "Letters can spell many words. In a similar way, amino acids and sugars can make hundreds of different flavour compounds.",
+     "fields": {
+      "familiar": "Letters and words",
+      "concept": "The Maillard reaction",
+      "pairs": [
+       {
+        "familiar": "Letters",
+        "real": "Amino acids and sugars"
+       },
+       {
+        "familiar": "Many words",
+        "real": "Hundreds of flavour compounds"
+       }
+      ],
+      "where_it_breaks": "Letters stay the same. Here the ingredients change, and heat and time matter too."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "One reaction, two results",
+     "body": "The same reaction changes how food smells and how it looks. The brown compounds have a name: melanoidins.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Smell",
+        "value": "Nutty, caramel-like"
+       },
+       {
+        "label": "Colour",
+        "value": "Brown, from large melanoidin molecules"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the two ingredients",
+     "body": "",
+     "fields": {
+      "question": "What are the main ingredients of the Maillard reaction?",
+      "options": [
+       "Amino acids and reducing sugars",
+       "Melanoidins and boiling water",
+       "Salt and cooking oil"
+      ],
+      "correct": 0,
+      "explanation": "Amino acids and reducing sugars react. Melanoidins are a result of the reaction, and they are brown."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "First dry, then brown",
+     "body": "To sear meat, its surface must get hotter than 150 °C. Water boils far below that. So a wet surface has to lose its water first.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Wet",
+        "text": "Surface water boils at around 100 °C"
+       },
+       {
+        "label": "Dry",
+        "text": "The surface is free of water"
+       },
+       {
+        "label": "Brown",
+        "text": "Above 150 °C, meat can brown"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "sear",
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Two steaks, one hot pan",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Two equal steaks go into the same hot pan. One is dripping wet. The other was patted dry. Which should start to brown first?",
+      "options": [
+       "The wet one",
+       "The dry one",
+       "Both at the same moment"
+      ],
+      "correct": 1,
+      "reveal": "The dry one. A brown crust needs a surface free of water and hotter than 150 °C. On the wet steak, the water has to go first, and it boils at around 100 °C."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "More heat, much faster browning",
+     "body": "The reaction is typically fast from around 140 °C and slower below. It can even happen in stored flour foods that were boiled.",
+     "fields": {
+      "value": "3 to 5",
+      "unit": "times faster",
+      "context": "What 10 °C more can do to the reaction"
+     },
+     "art": "thermometer",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Bread, coffee, steak and chocolate",
+     "body": "These foods seem to have little in common. Yet the Maillard reaction plays a part in all four. Cookies and fried dumplings brown this way too.",
+     "fields": {
+      "image_desc": "A loaf of bread with a brown crust",
+      "caption": "Bread browns through the Maillard reaction"
+     },
+     "art": "loaf",
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Same reaction, so why different flavours?",
+     "body": "Which flavour compounds you get depends on things like these four. Change one, and the result can change.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Ingredients",
+        "value": "What the food is made of"
+       },
+       {
+        "label": "Temperature",
+        "value": "How hot it gets"
+       },
+       {
+        "label": "Time",
+        "value": "How long it cooks"
+       },
+       {
+        "label": "Air",
+        "value": "Whether air is present"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Try it: one bread, two smells",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Compare a slice of plain bread with a toasted slice from the same loaf. The toaster gets hot, so take care.",
+      "materials": [
+       "2 slices of the same bread",
+       "A toaster"
+      ],
+      "steps": [
+       "Toast one slice until golden brown",
+       "Let it cool for a minute",
+       "Smell both slices, then taste both",
+       "Break both: which one is crispier?"
+      ],
+      "check_in": "What can you smell in the toasted slice?",
+      "reveal": "The Maillard reaction browns the toast. It changes the flavour of the bread and makes it crispier."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "You now know why brown tastes good",
+     "body": "The Maillard reaction makes new flavours and brown colour. Heat speeds it up. A lot of water slows it down.",
+     "fields": {
+      "chain": [
+       "Boiled food stops at 100 °C",
+       "To sear, a wet surface must dry first",
+       "From around 140 °C, the reaction is typically fast",
+       "Amino acids and reducing sugars react",
+       "Hundreds of flavour compounds and brown melanoidins can form"
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: what turns sugar into caramel?",
+     "body": "The Maillard reaction needs amino acids. But sugar alone can brown too. What does heat do to it?",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-2",
+   "n": 2,
+   "title": "What turns sugar into caramel?",
+   "hook": "No milk, no protein. Just sugar and heat.",
+   "explain": "Heat alone breaks sugar apart into new brown, bitter and fragrant molecules; that is caramelisation, not the Maillard reaction.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "What turns sugar into caramel?",
+     "body": "Heat breaks sugar down. You get steam, a darker colour and hundreds of new aroma compounds.",
+     "fields": {
+      "hook": "No milk, no protein. Just sugar and heat."
+     },
+     "art": "sugarpan",
+     "source": "Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Take the amino acids away",
+     "body": "Sugar can turn brown in another way too. This one is called caramelisation.",
+     "fields": {
+      "from": "Lesson 1: the Maillard reaction",
+      "then": "Amino acids and sugars react together, and brown substances form.",
+      "now": "Caramelisation is different. Heat breaks down the sugar, and amino acids are not involved."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Something leaves, something new forms",
+     "body": "Caramel is not just melted sugar. The sugar itself comes apart, and new substances form.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Heat",
+        "text": "The sugar gets hot enough to react"
+       },
+       {
+        "label": "Lose",
+        "text": "Water leaves as steam; the sugar breaks down"
+       },
+       {
+        "label": "Gain",
+        "text": "Hundreds of new aroma compounds form"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "flame",
+     "source": "Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "One sugar, a crowd of flavours",
+     "body": "One of them, diacetyl, tastes of butter or butterscotch. Others, called furans, are nutty. Chemicals released into the air give caramel its typical flavour.",
+     "fields": {
+      "value": "100s",
+      "unit": "of aroma compounds",
+      "context": "New ones, formed as sugar caramelises"
+     },
+     "art": "sugarpan",
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what leaves?",
+     "body": "",
+     "fields": {
+      "question": "What leaves the sugar as it caramelises?",
+      "options": [
+       "Amino acids",
+       "Water, as steam",
+       "Nothing, it just melts"
+      ],
+      "correct": 1,
+      "explanation": "Water leaves as steam while the sugar breaks down. Hundreds of new aroma compounds form."
+     },
+     "art": null,
+     "source": "Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Each sugar has its own temperature",
+     "body": "These are three different sugars. Fructose needs the least heat, and its colour develops fastest. For the other two, our sources give slightly different numbers.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Fructose",
+        "value": "About 110 °C"
+       },
+       {
+        "label": "Glucose",
+        "value": "About 150 to 160 °C"
+       },
+       {
+        "label": "Sucrose",
+        "value": "About 160 to 170 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Two trays of biscuits",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You bake two trays of biscuits in the same way. One is sweetened with honey, the other with sucrose. Which tray should come out darker?",
+      "options": [
+       "The honey tray",
+       "The sucrose tray",
+       "Both the same"
+      ],
+      "correct": 0,
+      "reveal": "The honey tray. Honey or fructose syrup gives baked goods a darker colour, because fructose starts to caramelise at about 110 °C. Sucrose needs more heat. The Maillard reaction browns biscuits too."
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Watch the colour",
+     "body": "Colour develops as sugar caramelises. If the reaction runs too far, the sweetness goes and the caramel turns bitter. So keep a close eye on it.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Lighter",
+        "x": 33.7,
+        "y": 17.8
+       },
+       {
+        "text": "Darker",
+        "x": 56.4,
+        "y": 17.8
+       },
+       {
+        "text": "Too far: bitter",
+        "x": 67.8,
+        "y": 17.8
+       }
+      ]
+     },
+     "art": "shades",
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the Maillard reaction",
+     "body": "",
+     "fields": {
+      "question": "In the Maillard reaction, what do sugars react with?",
+      "options": [
+       "Salt",
+       "Steam",
+       "Amino acids"
+      ],
+      "correct": 2,
+      "explanation": "Amino acids and certain sugars react and make brown substances. In caramelisation, heat breaks down sugar without amino acids.",
+      "recall_of": "browning-1-04"
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-2-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "A solo and a duet",
+     "body": "Two ways to turn brown. The difference is who takes part.",
+     "fields": {
+      "familiar": "Singers on a stage",
+      "concept": "Two kinds of browning",
+      "pairs": [
+       {
+        "familiar": "A solo",
+        "real": "Caramelisation: sugar alone"
+       },
+       {
+        "familiar": "A duet",
+        "real": "Maillard: plus amino acids"
+       }
+      ],
+      "where_it_breaks": "Singers stay whole. In caramelisation, the sugar breaks down into something new."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Maillard is at work here too",
+     "body": "The browning of fried onions is an example of the Maillard reaction. So are the colour and taste of dulce de leche.",
+     "fields": {
+      "image_desc": "Onion slices turning brown in a pan",
+      "caption": "Fried onions: a Maillard example"
+     },
+     "art": "onions",
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Easy to mix up",
+     "body": "Both turn food brown, and both can make hundreds of flavour compounds. Maillard products can even smell like caramel. What goes in is different.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Maillard reaction",
+        "value": "Amino acids and sugars. Typically fast from about 140 °C, slower below"
+       },
+       {
+        "label": "Caramelisation",
+        "value": "Sugars, no amino acids. About 110 °C for fructose, higher for sucrose"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What went wrong in the pan?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You heat plain sugar in a pan and look away. When you come back, it is very dark. It tastes bitter and hardly sweet. What happened?",
+      "options": [
+       "The sugar never got hot enough",
+       "Caramelisation went too far",
+       "Amino acids reacted with the sugar"
+      ],
+      "correct": 1,
+      "reveal": "Caramelisation went too far. Without close control, it goes on until the sweetness is lost and the taste is bitter. The Maillard reaction is different: it involves amino acids."
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Still a puzzle",
+     "body": "Caramelisation is still poorly understood. Sources also give different numbers: one says glucose caramelises at 150 °C, another says around 160 °C.",
+     "fields": {
+      "image_desc": "Drops of heated sugar, from light to dark",
+      "caption": "Browning sugar, shade by shade"
+     },
+     "art": "shades",
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "You now know what makes caramel",
+     "body": "Sugar and heat are enough. With amino acids in the reaction, it is Maillard.",
+     "fields": {
+      "chain": [
+       "Sugar reaches its own caramelising temperature",
+       "Water leaves as steam and the sugar breaks down",
+       "Colour and hundreds of aroma compounds form",
+       "Too far, and sweet turns to bitter",
+       "No amino acids: caramelisation, not Maillard"
+      ]
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: does searing keep juices in?",
+     "body": "Does a brown crust really hold the juice inside a steak?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-3",
+   "n": 3,
+   "title": "Does searing meat keep the juices in?",
+   "hook": "An old rule from around 1850. Then people tested it.",
+   "explain": "A seared crust is not waterproof; searing is for flavour, and tests found that seared roasts lose as much juice or more.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Does searing meat keep the juices in?",
+     "body": "Searing means cooking the surface very hot until a brown crust forms. An old rule says this holds the juices in. Is it true?",
+     "fields": {
+      "hook": "An old rule from around 1850. Then people tested it."
+     },
+     "art": "sear",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "A rule from an old book",
+     "body": "Liebig wrote about the chemistry of food. He believed that searing makes a kind of waterproof shell, and that the shell holds the juices in.",
+     "fields": {
+      "value": "1850",
+      "unit": "or around then",
+      "context": "Liebig's book first puts the idea forward"
+     },
+     "art": "steak",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "What did the tests find?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "As early as the 1930s, people tested the rule with roasts. Some were seared, some were not. How much moisture did the seared ones lose?",
+      "options": [
+       "Much less than the others",
+       "The same amount or more",
+       "None at all"
+      ],
+      "correct": 1,
+      "reveal": "The seared roasts lost the same amount of moisture or more. If the crust sealed the meat, they should have lost less."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Seared meat loses more",
+     "body": "Cook two pieces to the same temperature inside. The seared one generally loses more liquid. Searing brings higher temperatures, and these destroy more cells.",
+     "fields": {
+      "image_desc": "Two pieces of meat on two scales, seared on the left, unseared on the right",
+      "caption": "An illustration. Seared left, not seared right"
+     },
+     "art": "scales",
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "A raincoat for your steak?",
+     "body": "The old rule treats the crust like a raincoat. But this raincoat should keep water in, not out. It is a nice picture, but it is wrong.",
+     "fields": {
+      "familiar": "A raincoat",
+      "concept": "The crust, as the old rule saw it",
+      "pairs": [
+       {
+        "familiar": "Waterproof cloth",
+        "real": "Brown crust"
+       },
+       {
+        "familiar": "Keeps rain out",
+        "real": "Keeps juices in"
+       }
+      ],
+      "where_it_breaks": "A real crust is far from waterproof. It does not lock juices in."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the crust",
+     "body": "",
+     "fields": {
+      "question": "Why can't a seared crust seal the juices in?",
+      "options": [
+       "It melts away in the pan",
+       "It is made of sugar",
+       "It is not waterproof"
+      ],
+      "correct": 2,
+      "explanation": "The crust is far from waterproof. In tests, seared roasts lost the same amount of moisture as the others, or more."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "title": "First, the water must go",
+     "body": "So why sear at all? For the brown crust. And for that, a wet surface is a problem.",
+     "fields": {
+      "from": "Lesson 1: the boiling-water limit",
+      "then": "Water boils at about 100 °C. Browning is typically fast from about 140 °C.",
+      "now": "A steak follows the same rule. To sear it, its surface must be free of water."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "How hot is hot enough?",
+     "body": "",
+     "fields": {
+      "question": "To sear meat, what temperature must its surface go above?",
+      "min": 50,
+      "max": 300,
+      "answer": 150,
+      "unit": "°C",
+      "explanation": "One source says the surface must go above 150 °C. Maillard browning is typically fast from about 140 °C, and slower below."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "How the crust gets its flavour",
+     "body": "Searing adds a flavour. It does not stop one from escaping. The flavour comes from the Maillard reaction.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Dry",
+        "text": "The surface must be free of water"
+       },
+       {
+        "label": "Heat",
+        "text": "The surface goes above 150 °C"
+       },
+       {
+        "label": "Brown",
+        "text": "Amino acids and sugars react, making flavours"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "steak",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Two textures in one bite",
+     "body": "Cut a seared steak open. The crust and the inside differ in taste and texture. That contrast makes the food more interesting.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Browned crust",
+        "x": 15.5,
+        "y": 40.8
+       },
+       {
+        "text": "Inside",
+        "x": 45.1,
+        "y": 40.8
+       }
+      ]
+     },
+     "art": "cutsteak",
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: two kinds of browning",
+     "body": "",
+     "fields": {
+      "question": "Which kind of browning involves amino acids?",
+      "options": [
+       "The Maillard reaction",
+       "Caramelisation of sugar",
+       "Neither of them"
+      ],
+      "correct": 0,
+      "explanation": "The Maillard reaction is between amino acids and certain sugars. In caramelisation, heat breaks down certain sugars.",
+      "recall_of": "browning-2-11"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "What heat does to the meat",
+     "body": "The crust is no seal. But the temperature of the meat makes a difference. These numbers come from one beef study on sous-vide cooking.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "53 to 63 °C",
+        "value": "Some proteins change"
+       },
+       {
+        "label": "Above 60 °C",
+        "value": "More is lost in cooking"
+       },
+       {
+        "label": "Around 65 °C",
+        "value": "Some proteins contract"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Research article (PMC), 'Effects of Phosphate and Two-Stage Sous-Vide Cooking on Textural Properties of the Beef Semitendinosus'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Your senses cannot check for bacteria",
+     "body": "The US food safety service, part of the USDA, publishes minimum safe temperatures. It says you can't see, smell or taste harmful bacteria, and to use a food thermometer.",
+     "fields": {
+      "image_desc": "A thermometer",
+      "caption": "The USDA says: measure with a food thermometer"
+     },
+     "art": "thermometer",
+     "source": "USDA FSIS, 'Safe Minimum Internal Temperature Chart'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake at dinner",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A friend says: \"I dried the steak. I seared it in a hot pan to brown it. Now the juices are locked in.\" Which part is wrong?",
+      "options": [
+       "Drying the steak",
+       "The juices are locked in",
+       "Using a hot pan"
+      ],
+      "correct": 1,
+      "reveal": "Searing won't lock anything in. The rest makes sense: searing needs a surface that is free of water and very hot. What your friend gains is flavour."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "You now know what searing really does",
+     "body": "It does not lock the juices in. It gives you a brown crust with more flavour.",
+     "fields": {
+      "chain": [
+       "Around 1850: searing is said to seal meat",
+       "Tests: seared roasts lose the same or more",
+       "The crust is far from waterproof",
+       "A dry, very hot surface browns and adds flavour",
+       "One beef study: more is lost above 60 °C"
+      ]
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Research article (PMC), 'Effects of Phosphate and Two-Stage Sous-Vide Cooking on Textural Properties of the Beef Semitendinosus' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: how does heat get in?",
+     "body": "How does the heat of a pan or an oven get into your food?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-4",
+   "n": 4,
+   "title": "How does heat get into your food?",
+   "hook": "Copper carries heat thousands of times better than air.",
+   "explain": "Heat travels by contact, by moving air and by radiation; metals pass it on fast, air slowly, and thick food takes longer.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "How does heat get into your food?",
+     "body": "Heat can travel in three ways. Some materials pass it on fast, others slowly.",
+     "fields": {
+      "hook": "Copper carries heat thousands of times better than air."
+     },
+     "art": "flame",
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "The crust needs heat",
+     "body": "You know what a brown crust needs. Now follow the heat on its way there.",
+     "fields": {
+      "from": "Lesson 3: searing meat",
+      "then": "To sear meat, its surface must be very hot and free of water.",
+      "now": "That heat has to come from somewhere. It can travel in three ways."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Three ways heat travels",
+     "body": "Conduction needs touch. Convection needs something that flows, like moving air. Radiation travels as microwaves, infrared or light. That is how the Sun warms the Earth.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Conduction: by touch",
+        "x": 25.4,
+        "y": 11.6
+       },
+       {
+        "text": "Convection: by moving air",
+        "x": 48.7,
+        "y": 3.6
+       },
+       {
+        "text": "Radiation: by infrared or light",
+        "x": 68.7,
+        "y": 76.2
+       }
+      ]
+     },
+     "art": "threeways",
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Find the three ways at home",
+     "body": "One cup of coffee can show two of them. A microwave oven reheats it by radiation. Then the hot cup warms your hands by conduction.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Electric burner to pan",
+        "value": "Conduction"
+       },
+       {
+        "label": "Hot cup to hands",
+        "value": "Conduction"
+       },
+       {
+        "label": "Furnace that blows warm air",
+        "value": "Convection"
+       },
+       {
+        "label": "Microwave oven to cold coffee",
+        "value": "Radiation"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "By the fire",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A fire burns in a fireplace and warms the room. All three ways are at work. Which one brings most of the heat into the room?",
+      "options": [
+       "Conduction",
+       "Radiation",
+       "Convection"
+      ],
+      "correct": 1,
+      "reveal": "Radiation. Conduction and convection happen too, but most of the heat that enters the room comes by radiation."
+     },
+     "art": "flame",
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Tiles or carpet under bare feet?",
+     "body": "A tile floor and a carpet can have the same temperature. Still, in the same time, your skin loses more heat to the tiles.",
+     "fields": {
+      "image_desc": "One bare foot on tiles, one on a rug",
+      "caption": "Same temperature, different heat loss"
+     },
+     "art": "tiles",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Heat moves by tiny bumps",
+     "body": "In conduction, atoms and molecules move and bump into each other. Bump by bump, heat moves from the hot side to the colder side.",
+     "fields": {
+      "familiar": "A push through a crowd",
+      "concept": "Heat moving by conduction",
+      "pairs": [
+       {
+        "familiar": "A person",
+        "real": "Atom or molecule"
+       },
+       {
+        "familiar": "Bumping a neighbour",
+        "real": "A collision"
+       },
+       {
+        "familiar": "The push moves on",
+        "real": "Heat moves on"
+       }
+      ],
+      "where_it_breaks": "You can aim a push. Atoms and molecules move at random."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "title": "Why pans pass heat on well",
+     "body": "A higher number means a better conductor of heat. Cooking tools are typically made from good conductors. Copper's number is about 28 times that of stainless steel.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Copper: 390",
+        "x": 23.5,
+        "y": 40.8
+       },
+       {
+        "text": "Aluminium: 220",
+        "x": 37.1,
+        "y": 54.1
+       },
+       {
+        "text": "Iron or steel: 80",
+        "x": 50.6,
+        "y": 47.0
+       },
+       {
+        "text": "Stainless steel: 14",
+        "x": 64.1,
+        "y": 58.5
+       }
+      ]
+     },
+     "art": "metals",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Copper against air",
+     "body": "",
+     "fields": {
+      "question": "About how many times better than air does copper conduct heat?",
+      "min": 0,
+      "max": 30000,
+      "answer": 17000,
+      "unit": "times",
+      "explanation": "Copper's number is 390. Air's is 0.023. Divide the first by the second and you get about 17,000."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Small pockets of air slow heat",
+     "body": "Air conducts heat poorly. Wool, goose feathers and Styrofoam use this. They hold many small pockets of air, so they are good insulators.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Copper",
+        "value": "Number: 390"
+       },
+       {
+        "label": "Water",
+        "value": "Number: 0.6"
+       },
+       {
+        "label": "Air",
+        "value": "Number: 0.023"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the seared crust",
+     "body": "",
+     "fields": {
+      "question": "Does searing keep the juices inside the meat?",
+      "options": [
+       "No, the juices still get out",
+       "Yes, the crust locks all of them in",
+       "Yes, but only in a copper pan"
+      ],
+      "correct": 0,
+      "explanation": "In tests, seared roasts lost as much moisture as unseared ones, or more. Searing is good for flavour, because the meat browns.",
+      "recall_of": "browning-3-04"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Boiling water burns worse",
+     "body": "Heat flows from the hot thing to the colder one. If the colder one is your hand, boiling water burns it more severely than hot tap water.",
+     "fields": {
+      "value": "100",
+      "unit": "°C",
+      "context": "Water boils at around this temperature"
+     },
+     "art": "potboil",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The thick steak",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Two steaks of the same meat lie in the same hot pan. One is 2 cm thick, the other 4 cm. Where does heat need more time to reach the middle?",
+      "options": [
+       "In the 2 cm steak",
+       "It takes the same time",
+       "In the 4 cm steak"
+      ],
+      "correct": 2,
+      "reveal": "In the 4 cm steak. The thicker a material is, the more time the same amount of heat needs to pass through it."
+     },
+     "art": "cutsteak",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "You now know how heat travels",
+     "body": "Three ways to travel. In conduction, the material and its thickness both affect the pace.",
+     "fields": {
+      "chain": [
+       "Conduction: heat moves by touch",
+       "Convection: a moving fluid, like air, carries it",
+       "Radiation: it travels as microwaves, infrared or light",
+       "Metals conduct heat well, air poorly",
+       "Thicker food needs more time"
+      ]
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: what happens to your toast?",
+     "body": "Gold, brown or black: what makes the difference?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-5",
+   "n": 5,
+   "title": "Why does toast go from gold to black?",
+   "hook": "Ten degrees more, and browning can race ahead.",
+   "explain": "Toast loses water as steam and browns once its surface is hot enough; reactions speed up with heat, an alkaline surface browns faster, and too much heat brings a burnt smell and more acrylamide.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Why does toast go from gold to black?",
+     "body": "Browning speeds up as bread gets hotter. See what happens on the way, and what changes when toast burns.",
+     "fields": {
+      "hook": "Ten degrees more, and browning can race ahead."
+     },
+     "art": "toasts",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Radiation makes your toast",
+     "body": "You push the lever down. Now the bread faces the hot elements.",
+     "fields": {
+      "from": "Lesson 4: three ways heat travels",
+      "then": "Conduction, convection and radiation. Radiation can travel as infrared or light.",
+      "now": "Toast is sliced bread, browned by radiant heat."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "What happens in the toaster",
+     "body": "The browning is the Maillard reaction, from lesson 1. It changes the flavour of the bread and makes it crispier. The steps can overlap.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Heat",
+        "text": "Hot elements warm the bread"
+       },
+       {
+        "label": "Steam",
+        "text": "While it toasts, water turns to steam"
+       },
+       {
+        "label": "Brown",
+        "text": "The Maillard reaction browns it"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "toaster",
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "When is toast done?",
+     "body": "This is the temperature of the surface. If it gets hotter than this, the toast starts to smell burnt.",
+     "fields": {
+      "value": "155-190",
+      "unit": "°C",
+      "context": "How hot the surface is when toasting is complete"
+     },
+     "art": "thermometer",
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: the other browning",
+     "body": "",
+     "fields": {
+      "question": "How is caramelisation different from the Maillard reaction in toast?",
+      "options": [
+       "It needs no amino acids",
+       "It happens without any heat",
+       "It needs no sugar"
+      ],
+      "correct": 0,
+      "explanation": "In caramelisation, heat breaks down certain sugars. The Maillard reaction, which browns toast, also involves amino acids.",
+      "recall_of": "browning-2-09"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Toast (food)' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Five slices, from white to black",
+     "body": "Bread turns brown through the Maillard reaction. That reaction gets faster as the temperature rises. So how much faster?",
+     "fields": {
+      "labels": [
+       {
+        "text": "White",
+        "x": 25.4,
+        "y": 24.0
+       },
+       {
+        "text": "Golden",
+        "x": 45.1,
+        "y": 24.0
+       },
+       {
+        "text": "Brown",
+        "x": 64.7,
+        "y": 24.0
+       },
+       {
+        "text": "Dark",
+        "x": 35.2,
+        "y": 62.9
+       },
+       {
+        "text": "Black",
+        "x": 54.9,
+        "y": 62.9
+       }
+      ]
+     },
+     "art": "toasts",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Ten degrees make a big difference",
+     "body": "These numbers are for the Maillard reaction in general, not only for toast. The speed goes up with temperature until it reaches a maximum.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Before",
+        "value": "Normal speed"
+       },
+       {
+        "label": "10 °C hotter",
+        "value": "Can be 3 to 5 times faster"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The last seconds",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Your toast has just turned golden. You leave it in, and its surface keeps getting hotter. What should happen to the speed of browning?",
+      "options": [
+       "It slows down",
+       "It stays the same",
+       "It goes up"
+      ],
+      "correct": 2,
+      "reveal": "It goes up. Just 10 °C more can make the Maillard reaction 3 to 5 times faster. So keep an eye on golden toast."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Why are pretzels so dark?",
+     "body": "Bakers use lye to darken pretzels. The higher the pH of the coating, the stronger the Maillard reaction. The reaction speeds up in alkaline conditions, with a pH above 7.",
+     "fields": {
+      "image_desc": "A dark brown pretzel",
+      "caption": "Lye helps to make it dark"
+     },
+     "art": "pretzel",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Lye roll' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: two coated rolls",
+     "body": "",
+     "fields": {
+      "question": "Two rolls bake together. Which lye coating gives the stronger Maillard reaction?",
+      "options": [
+       "The one with the lower pH",
+       "The one with the higher pH",
+       "Both, because pH does not matter"
+      ],
+      "correct": 1,
+      "explanation": "The higher the pH of the coating, the stronger the reaction. Bakers use lye to darken pretzels."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Lye roll' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "From browned to burnt",
+     "body": "At higher temperatures, another process becomes stronger: pyrolysis. It is a final breakdown that leads to burning.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Browned: surface at 155 to 190 °C",
+        "value": "Crispier, with a new flavour"
+       },
+       {
+        "label": "Burnt: hotter than that",
+        "value": "A burnt smell and acrid flavours"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Browning can also make acrylamide",
+     "body": "Acrylamide is a chemical that forms naturally in starchy foods during very hot cooking. The main cause is the Maillard reaction, which also browns food.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Start",
+        "text": "Sugars and amino acids, mainly one called asparagine"
+       },
+       {
+        "label": "Heat",
+        "text": "Above 120 °C, with little water"
+       },
+       {
+        "label": "Result",
+        "text": "Acrylamide forms in the food"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "loaf",
+     "source": "EFSA, 'Acrylamide in food' (explainer, 2015) · EFSA, 'Acrylamide' (topic page) · Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Found in food quite recently",
+     "body": "The Maillard reaction was discovered in 1912. Acrylamide in food was detected 90 years later. In toast, a darker surface means a higher concentration.",
+     "fields": {
+      "value": "2002",
+      "unit": "April",
+      "context": "When acrylamide was first detected in food"
+     },
+     "art": "toaster",
+     "source": "EFSA, 'Acrylamide' (topic page) · Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Is acrylamide a risk?",
+     "body": "EFSA is the European Food Safety Authority. It calls acrylamide carcinogenic. It also reports advice from some countries: \"Don't burn it, lightly brown it.\"",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "EFSA's conclusion in 2015",
+        "value": "In food, it potentially raises the risk of cancer, in all age groups"
+       },
+       {
+        "label": "Studies on people",
+        "value": "Limited and inconsistent evidence. More research is needed"
+       }
+      ]
+     },
+     "art": null,
+     "source": "EFSA, 'Acrylamide in food' (explainer, 2015) · EFSA, 'Acrylamide' (topic page)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: three slices",
+     "body": "",
+     "fields": {
+      "question": "Three slices of the same bread. Which has the highest concentration of acrylamide?",
+      "options": [
+       "The black slice",
+       "The light golden slice",
+       "The brown slice"
+      ],
+      "correct": 0,
+      "explanation": "The darker the surface of the toast, the higher its concentration of acrylamide."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "You now know why toast turns black",
+     "body": "The heat that browns your toast can also burn it. The temperature of the surface makes the difference.",
+     "fields": {
+      "chain": [
+       "Radiant heat turns water in the bread to steam",
+       "At 155 to 190 °C on the surface, toast is done",
+       "10 °C more can make browning 3 to 5 times faster",
+       "Alkaline conditions speed up browning too",
+       "Too hot: a burnt smell. Darker toast: more acrylamide"
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: the microwave and the crunch",
+     "body": "Why doesn't food from a microwave oven normally get crispy?",
+     "fields": {},
+     "art": null,
+     "source": "USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-6",
+   "n": 6,
+   "title": "Why doesn't microwaved food get crispy?",
+   "hook": "Your dinner is hot. So where is the crunch?",
+   "explain": "Microwaves heat mostly the water in food and rarely make the surface hot enough to brown; crispness needs a crust that has lost its water.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Why doesn't microwaved food get crispy?",
+     "body": "Food from a microwave oven doesn't normally get brown and crispy. To see why, follow the microwaves into your food.",
+     "fields": {
+      "hook": "Your dinner is hot. So where is the crunch?"
+     },
+     "art": "microwave",
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "A candy bar starts to melt",
+     "body": "Percy Spencer was working on an active radar set. He noticed that its microwaves had started to melt the candy bar in his pocket.",
+     "fields": {
+      "value": "1945",
+      "unit": "the year",
+      "context": "When Percy Spencer noticed his melting candy bar"
+     },
+     "art": "candybar",
+     "source": "Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "What happens behind the door",
+     "body": "The heat is produced directly in the food. This is how it gets there.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Make",
+        "text": "A tube called a magnetron makes microwaves"
+       },
+       {
+        "label": "Reflect",
+        "text": "They reflect off the metal inside"
+       },
+       {
+        "label": "Vibrate",
+        "text": "They make water molecules in food vibrate"
+       },
+       {
+        "label": "Heat",
+        "text": "This produces heat, which cooks the food"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "microwave",
+     "source": "U.S. FDA, 'Microwave Ovens'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "A dance floor in your soup",
+     "body": "Music gets a crowd moving, and the room warms up. Microwaves get water molecules vibrating, and the food warms up. Fat and sugar molecules join in too.",
+     "fields": {
+      "familiar": "A dance floor",
+      "concept": "Food in a microwave oven",
+      "pairs": [
+       {
+        "familiar": "Music",
+        "real": "Microwaves"
+       },
+       {
+        "familiar": "Dancers",
+        "real": "Water molecules"
+       },
+       {
+        "familiar": "A warm room",
+        "real": "Hot food"
+       }
+      ],
+      "where_it_breaks": "Dancers use their own energy. Water molecules get theirs from the microwaves."
+     },
+     "art": null,
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Close relatives of radio waves",
+     "body": "Microwaves are a form of radiation similar to radio waves. They pass through glass, paper, ceramic and plastic containers. Food absorbs them.",
+     "fields": {
+      "value": "12.2",
+      "unit": "cm",
+      "context": "The wavelength of the microwaves in ovens"
+     },
+     "art": "waves",
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: water in food",
+     "body": "",
+     "fields": {
+      "question": "What do microwaves do to the water molecules in food?",
+      "options": [
+       "They turn them into sugar",
+       "They make them vibrate",
+       "They push them all into the middle"
+      ],
+      "correct": 1,
+      "explanation": "Microwaves make water molecules vibrate, and this produces heat. Foods with a lot of water, like fresh vegetables, can cook more quickly than others."
+     },
+     "art": null,
+     "source": "U.S. FDA, 'Microwave Ovens'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Does it cook from the inside out?",
+     "body": "You may have heard this one. It is a misconception. Microwaves do produce heat directly in the food, but their reach is limited.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "A microwave oven cooks food from the inside out"
+       },
+       {
+        "label": "Fact",
+        "value": "In thicker pieces, microwaves don't reach the centre"
+       }
+      ]
+     },
+     "art": null,
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "How deep do microwaves go?",
+     "body": "The USDA says 1 to 1½ inches. That is about 2.5 to 4 cm. In thicker food, the centre is out of reach.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Microwaves",
+        "x": 23.5,
+        "y": 14.2
+       },
+       {
+        "text": "Outer part: microwaves get here",
+        "x": 49.4,
+        "y": 22.2
+       },
+       {
+        "text": "Middle: out of reach",
+        "x": 49.4,
+        "y": 43.5
+       }
+      ]
+     },
+     "art": "waves",
+     "source": "USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "title": "The middle has to wait",
+     "body": "So how does the inside of a thick piece get hot? You already know the answer.",
+     "fields": {
+      "from": "Lesson 4: conduction",
+      "then": "Conduction moves heat by touch, like from a hot cup to your hands.",
+      "now": "Another source says the inside of thicker foods is mainly heated this way, by heat from the outer 1 cm."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the thick potato",
+     "body": "",
+     "fields": {
+      "question": "In a microwave oven, what mainly heats the middle of a thick potato?",
+      "options": [
+       "Microwaves that start in the middle",
+       "Hot air blown into the potato",
+       "Heat conducted from the outer part"
+      ],
+      "correct": 2,
+      "explanation": "Microwaves don't reach the centre of thicker pieces. The inside is mainly heated by heat conducted from the outer part."
+     },
+     "art": null,
+     "source": "USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Hot, but rarely hot enough",
+     "body": "Maillard browning is typically fast from about 140 °C, and slower below. Microwave ovens rarely get food hot enough to brown. The outside is often soggy.",
+     "fields": {
+      "value": "100",
+      "unit": "°C",
+      "context": "For comparison: the highest temperature of boiled food"
+     },
+     "art": "potboil",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "What makes a fry crispy?",
+     "body": "In fries, crispness is related to the moisture in the outer crust. Hot oil passes on heat well, so the crust loses moisture fast. Steam bubbles stir the oil.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Steam bubbles leaving the potato",
+        "x": 39.5,
+        "y": 35.5
+       },
+       {
+        "text": "Hot, moving oil",
+        "x": 61.0,
+        "y": 63.8
+       }
+      ]
+     },
+     "art": "fryer",
+     "source": "Review (PMC), 'Causal factors concerning the texture of French fries manufactured at industrial scale'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the wet steak",
+     "body": "",
+     "fields": {
+      "question": "What must happen to a wet steak before it can sear?",
+      "options": [
+       "Its surface must lose its water",
+       "It must be boiled in a pot first",
+       "Its surface must cool below 100 °C"
+      ],
+      "correct": 0,
+      "explanation": "To sear, the surface must be free of water and hotter than 150 °C. Water boils at around 100 °C.",
+      "recall_of": "browning-1-09"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "A hot film in the package",
+     "body": "Popcorn bags and frozen pies may contain a susceptor: a thin aluminium film. It absorbs microwaves, gets extremely hot, and can even brown the surface of frozen food.",
+     "fields": {
+      "image_desc": "A pizza slice above a susceptor sheet",
+      "caption": "The sheet under the pizza is a susceptor"
+     },
+     "art": "pizza",
+     "source": "Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Which oven can brown a pie?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You want a pie with no special packaging to come out browned or crisped. Which oven is the best choice? Think of the three ways heat travels.",
+      "options": [
+       "A microwave oven with a turntable",
+       "A convection microwave oven",
+       "A microwave oven and a glass dish"
+      ],
+      "correct": 1,
+      "reveal": "The convection microwave. Food can come out browned or crisped, as from a convection oven. Microwaves alone rarely get food hot enough to brown."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "You now know where the crunch went",
+     "body": "A microwave oven can cook your food. Making it brown and crispy is another job.",
+     "fields": {
+      "chain": [
+       "Microwaves make water in food vibrate, producing heat",
+       "They don't reach the centre of thick food",
+       "Conduction mainly heats the inside",
+       "The food rarely gets hot enough to brown",
+       "In frying, the crust loses moisture fast"
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Causal factors concerning the texture of French fries manufactured at industrial scale' · U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: can you explain the brown crust?",
+     "body": "No new lesson, just you and a hot pan.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-final",
+   "n": 7,
+   "title": "Can you explain the brown crust?",
+   "hook": "No new lesson. Just you and a hot pan.",
+   "explain": "Use the ideas on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Can you explain the brown crust?",
+     "body": "A few questions, some new situations, and then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and a hot pan."
+     },
+     "art": "steak",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: a beef stew",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You are making a beef stew. You want the flavour of browned meat in it. When should you brown the pieces?",
+      "options": [
+       "While they boil in the watery sauce",
+       "Before the sauce, in a hot pan",
+       "At the end, in extra boiling water"
+      ],
+      "correct": 1,
+      "reveal": "Before the sauce. Searing needs a surface that is free of water and hotter than 150 °C. Boiled food reaches 100 °C at most, and Maillard browning is typically fast from about 140 °C."
+     },
+     "art": "sear",
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 2: three sugars",
+     "body": "",
+     "fields": {
+      "question": "Which of these sugars caramelises at the lowest temperature?",
+      "options": [
+       "Fructose",
+       "Glucose",
+       "Sucrose"
+      ],
+      "correct": 0,
+      "explanation": "Fructose caramelises at about 110 °C. Glucose needs about 150 to 160 °C, and sucrose about 160 to 170 °C.",
+      "recall_of": "browning-2-05"
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 5: ten degrees more",
+     "body": "",
+     "fields": {
+      "question": "10 °C more: up to how many times faster can Maillard browning get?",
+      "min": 1,
+      "max": 20,
+      "answer": 5,
+      "unit": "times",
+      "explanation": "10 °C more can make the Maillard reaction 3 to 5 times faster. Alkaline conditions, like lye on pretzels, speed it up too.",
+      "recall_of": "browning-5-06"
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Lye roll' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend says: \"My roast came out dry because I forgot to sear it first.\" Which answer is best?",
+      "options": [
+       "Yes, a crust would have sealed it",
+       "Yes, searing adds water to the meat",
+       "No, searing does not hold juices in"
+      ],
+      "correct": 2,
+      "reveal": "The crust is far from waterproof. In tests, seared roasts lost the same amount of moisture as the others, or more. Searing would have browned it more thoroughly, and added flavour."
+     },
+     "art": "scales",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 4: from burner to pan",
+     "body": "",
+     "fields": {
+      "question": "How does heat get from an electric burner into the bottom of a pan?",
+      "options": [
+       "By convection",
+       "By conduction",
+       "By radiation"
+      ],
+      "correct": 1,
+      "explanation": "Conduction moves heat by touch. Convection needs something that flows, like moving air. Radiation travels as microwaves, infrared or light.",
+      "recall_of": "browning-4-03"
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: burnt outside, cold inside",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You fry a very thick steak in a very hot pan. The outside is burnt, but the middle is still cold. What explains this best?",
+      "options": [
+       "Heat needs more time in thick food",
+       "Meat browns from the middle outwards",
+       "The pan sent its heat only to the air"
+      ],
+      "correct": 0,
+      "reveal": "Heat moves from the hot side to the colder side, and thicker food needs more time. Meanwhile, the outside can get too hot. At higher temperatures, a final breakdown leads to burning and acrid flavours."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 6: the crispy fry",
+     "body": "",
+     "fields": {
+      "question": "Fries go into hot oil. What happens to their outer crust?",
+      "options": [
+       "It soaks up water from the oil",
+       "It stays as moist as before",
+       "It loses moisture fast"
+      ],
+      "correct": 2,
+      "explanation": "Frying drives moisture out of the crust fast, and crispness is related to that moisture. Food cooked only by microwaves is often soggy outside.",
+      "recall_of": "browning-6-11"
+     },
+     "art": null,
+     "source": "Review (PMC), 'Causal factors concerning the texture of French fries manufactured at industrial scale' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "The whole path in five ideas",
+     "body": "The crust does not lock the juices in. It brings flavour, and now you can explain how.",
+     "fields": {
+      "chain": [
+       "Heat travels by conduction, convection or radiation",
+       "To sear, a wet surface must dry first",
+       "Amino acids and sugars react: brown colour, new flavours",
+       "Caramelisation is different: heat breaks down sugar",
+       "Too hot, food burns. Microwaves rarely brown it"
+      ]
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "dark",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "browning-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "draft",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "browning-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "kitchen",
+     "title": "Where next?",
+     "body": "You know the brown crust. Now look around the rest of the kitchen.",
+     "fields": {
+      "next": [
+       {
+        "title": "Chocolate",
+        "why": "What is it really made of?"
+       },
+       {
+        "title": "Cheese",
+        "why": "What gives it its taste?"
+       },
+       {
+        "title": "Eggs",
+        "why": "What does heat do to them?"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "steak": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><g transform=\"translate(84 68) rotate(0) scale(1)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M48 28q-8-6 0-13t0-13\"/><path d=\"M84 28q-8-6 0-13t0-13\"/><path d=\"M120 28q-8-6 0-13t0-13\"/></g>",
+  "potatoes": "<g transform=\"translate(32 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#F6E3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-8-5h1M7 3h1M-3 7h1\" fill=\"none\" stroke=\"#D9BE72\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#F6E3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-8-5h1M7 3h1M-3 7h1\" fill=\"none\" stroke=\"#D9BE72\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(51 58) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#F6E3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-8-5h1M7 3h1M-3 7h1\" fill=\"none\" stroke=\"#D9BE72\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M8 92H96Q92 134 68 138H36Q12 134 8 92Z\" fill=\"#8CCBEA\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(130 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13-5q6-6 13-5M2 9q8 0 12-6\" fill=\"none\" stroke=\"#7A4218\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(168 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13-5q6-6 13-5M2 9q8 0 12-6\" fill=\"none\" stroke=\"#7A4218\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(149 58) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13-5q6-6 13-5M2 9q8 0 12-6\" fill=\"none\" stroke=\"#7A4218\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M105 92H193Q189 134 165 138H133Q109 134 105 92Z\" fill=\"#E8B04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "meet": "<g class=\"wig\"><path d=\"M46 20L74 36V68L46 84 18 68V36Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"20\" r=\"6\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"74\" cy=\"68\" r=\"6\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"18\" cy=\"36\" r=\"6\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g class=\"wig\"><circle cx=\"150\" cy=\"38\" r=\"16\" fill=\"#6DA5D8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"172\" cy=\"62\" r=\"14\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"136\" cy=\"68\" r=\"14\" fill=\"#8791A3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M100 62V94M88 84L100 98 112 84\" fill=\"none\" stroke=\"#F0862E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><circle cx=\"100\" cy=\"126\" r=\"22\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"132\" r=\"13\" fill=\"#B5702F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"132\" cy=\"132\" r=\"13\" fill=\"#5A2C16\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "potboil": "<path d=\"M30 60H132V126Q132 140 118 140H44Q30 140 30 126Z\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 76H30M132 76H150\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M36 74H126V84H36Z\" fill=\"#5FB3D4\"/><g class=\"up\" fill=\"#EAF6FB\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"54\" cy=\"66\" r=\"8\"/><circle cx=\"82\" cy=\"60\" r=\"10\"/><circle cx=\"110\" cy=\"66\" r=\"7\"/></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M56 44q-8-6 0-13t0-13\"/><path d=\"M84 44q-8-6 0-13t0-13\"/><path d=\"M110 44q-8-6 0-13t0-13\"/></g><path d=\"M170 34A9 9 0 0 1 188 34V104A17 17 0 1 1 170 104Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M179 118V66\" stroke=\"#E4572E\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"179\" cy=\"118\" r=\"9\" fill=\"#E4572E\"/><path d=\"M160 66H170\" stroke=\"#E4572E\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+  "sugarpan": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 88Q50 70 84 78T146 88Z\" fill=\"#C26A1B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 80L84 46 114 80Z\" fill=\"#FFFDF6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g fill=\"#C9BFA8\"><circle cx=\"80\" cy=\"66\" r=\"2.5\"/><circle cx=\"92\" cy=\"70\" r=\"2.5\"/><circle cx=\"70\" cy=\"74\" r=\"2.5\"/></g><path d=\"M34 88Q60 82 80 86\" stroke=\"#F0A040\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(56 156) rotate(0) scale(0.8)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(88 156) rotate(0) scale(0.9)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(120 156) rotate(0) scale(0.8)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g>",
+  "shades": "<path d=\"M10 112C10 92 26 74 26 58 26 74 42 92 42 112A16 16 0 0 1 10 112Z\" fill=\"#FFF3CF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M47 112C47 92 63 74 63 58 63 74 79 92 79 112A16 16 0 0 1 47 112Z\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M84 112C84 92 100 74 100 58 100 74 116 92 116 112A16 16 0 0 1 84 112Z\" fill=\"#D07A22\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M121 112C121 92 137 74 137 58 137 74 153 92 153 112A16 16 0 0 1 121 112Z\" fill=\"#8A4215\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M158 112C158 92 174 74 174 58 174 74 190 92 190 112A16 16 0 0 1 158 112Z\" fill=\"#2E1A12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 142H176M166 134L180 142 166 150\" fill=\"none\" stroke=\"#E4572E\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "candy": "<g class=\"bob\"><g transform=\"translate(72 50) rotate(-14) scale(1.1)\"><path d=\"M-46-14L-26 0-46 14ZM46-14L26 0 46 14Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"-28\" y=\"-18\" width=\"56\" height=\"36\" rx=\"7\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-18-9H10\" stroke=\"#F0B060\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(122 108) rotate(10) scale(1.25)\"><path d=\"M-46-14L-26 0-46 14ZM46-14L26 0 46 14Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"-28\" y=\"-18\" width=\"56\" height=\"36\" rx=\"7\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-18-9H10\" stroke=\"#F0B060\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g>",
+  "onions": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M34 82Q48 62 66 78M58 74Q80 54 96 76M92 80Q112 60 132 80\" stroke=\"currentColor\"/><path d=\"M34 82Q48 62 66 78M92 80Q112 60 132 80\" stroke=\"#B5702F\" stroke-width=\"5\"/><path d=\"M58 74Q80 54 96 76\" stroke=\"#E0A050\" stroke-width=\"5\"/></g><g transform=\"translate(100 34) rotate(0) scale(0.75)\"><path d=\"M0-38Q6-24 24-14 44 0 34 20 24 36 0 36T-34 20Q-44 0-24-14-6-24 0-38Z\" fill=\"#D98A3A\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M0-28Q-22 0 0 34M0-28Q22 0 0 34\" fill=\"none\" stroke=\"#8A4A2B\" stroke-width=\"4\"/></g>",
+  "sear": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(84 66) rotate(0) scale(1)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g class=\"up\" fill=\"#5FB3D4\" stroke=\"currentColor\" stroke-width=\"3\"><path d=\"M28 50q-9 12 0 17 9-5 0-17ZM144 46q-9 12 0 17 9-5 0-17ZM60 14q-8 11 0 16 8-5 0-16ZM112 12q-8 11 0 16 8-5 0-16Z\"/></g>",
+  "scales": "<g transform=\"translate(52 62) rotate(0) scale(0.68)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><rect x=\"12\" y=\"82\" width=\"80\" height=\"10\" rx=\"4\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 92H80L88 146H16Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"119\" r=\"18\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M52 119L42 108\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/><g transform=\"translate(148 62) rotate(0) scale(0.68)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#B98A74\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><rect x=\"108\" y=\"82\" width=\"80\" height=\"10\" rx=\"4\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 92H176L184 146H112Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"119\" r=\"18\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M148 119L142 106\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "cutsteak": "<path d=\"M22 66Q22 34 62 34H146Q182 34 180 70L178 100Q176 126 144 126H56Q22 126 22 98Z\" fill=\"#5A2C16\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 68Q34 46 64 46H142Q168 46 167 72L166 98Q164 114 142 114H58Q34 114 34 96Z\" fill=\"#B08070\"/><path d=\"M50 72Q50 60 68 60H138Q152 60 151 74L150 92Q149 100 138 100H64Q50 100 50 90Z\" fill=\"#E0707A\"/><path d=\"M76 72q12 8 24 0M104 88q12-8 26 0\" fill=\"none\" stroke=\"#F4B0B0\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "threeways": "<path d=\"M4 142H196\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 60H60V88H12Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 68H76\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 60Q36 44 60 60Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(24 140) rotate(0) scale(1)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(48 140) rotate(0) scale(1)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><circle cx=\"112\" cy=\"60\" r=\"20\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"spin\" style=\"transform-origin:112px 116px\"><path d=\"M112 116Q100 98 112 94 124 98 112 116 130 104 134 116 130 128 112 116 124 134 112 138 100 134 112 116 94 128 90 116 94 104 112 116Z\" fill=\"#8CCBEA\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><path d=\"M84 92Q74 62 88 36M140 92Q150 62 136 36\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M80 44L89 33 97 45M127 45L135 33 144 44\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 24H194\" stroke=\"#E4572E\" stroke-width=\"9\" stroke-linecap=\"round\"/><g class=\"pulse\"><path d=\"M164 42V78M176 42V84M188 42V78\" stroke=\"#F0862E\" stroke-width=\"5\" stroke-dasharray=\"8 7\" stroke-linecap=\"round\"/></g><rect x=\"156\" y=\"98\" width=\"40\" height=\"22\" rx=\"6\" fill=\"#D9A050\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tiles": "<path d=\"M4 104H96V146H4Z\" fill=\"#BFE0EE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 104V146M66 104V146M4 125H96\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M106 104H196V146H106Z\" fill=\"#C9543B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M106 104V94M118 104V94M130 104V94M142 104V94M154 104V94M166 104V94M178 104V94M190 104V94\" stroke=\"#C9543B\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M116 126H186\" stroke=\"#F5BE55\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/><g transform=\"translate(48 95) rotate(0) scale(1)\"><path d=\"M-30-12Q-34-34-14-34 0-34 6-22L30-10Q42-4 40 8H-28Q-32 0-30-12Z\" fill=\"#F0C09A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g transform=\"translate(148 86) rotate(0) scale(1)\"><path d=\"M-30-12Q-34-34-14-34 0-34 6-22L30-10Q42-4 40 8H-28Q-32 0-30-12Z\" fill=\"#F0C09A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><path d=\"M36 40V24M50 40V20M64 40V24\" stroke=\"#5FB3D4\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>",
+  "metals": "<path d=\"M8 138H194\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"19\" width=\"32\" height=\"117\" rx=\"4\" fill=\"#C9744A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"58\" y=\"70\" width=\"32\" height=\"66\" rx=\"4\" fill=\"#C9D1DB\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"102\" y=\"112\" width=\"32\" height=\"24\" rx=\"4\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"131\" width=\"32\" height=\"5\" rx=\"4\" fill=\"#8791A3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "toaster": "<g class=\"bob\"><g transform=\"translate(82 48) rotate(0) scale(0.95)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#D9943F\"/></g><g transform=\"translate(112 42) rotate(0) scale(0.95)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#D9943F\"/></g></g><rect x=\"28\" y=\"66\" width=\"140\" height=\"74\" rx=\"18\" fill=\"#C9543B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 66H148\" stroke=\"#1B2A33\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M168 86H184V98H168\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 140V148M152 140V148\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M48 118H112\" stroke=\"#F0A08A\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"142\" cy=\"116\" r=\"9\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "toasts": "<g transform=\"translate(36 46) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#C99A5A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#FBF0D4\"/></g><g transform=\"translate(100 46) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#A9692F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#E8B45E\"/></g><g transform=\"translate(164 46) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#7A4218\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#B8702C\"/></g><g transform=\"translate(68 116) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#4A2414\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#6B3A1C\"/></g><g transform=\"translate(132 116) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#1E1410\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#33231C\"/></g>",
+  "pretzel": "<g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M62 128Q74 92 124 62 158 36 172 62 182 92 146 122 100 150 54 122 18 92 28 62 42 36 76 62 126 92 138 128\" stroke=\"currentColor\" stroke-width=\"28\"/><path d=\"M62 128Q74 92 124 62 158 36 172 62 182 92 146 122 100 150 54 122 18 92 28 62 42 36 76 62 126 92 138 128\" stroke=\"#8A4215\" stroke-width=\"20\"/></g><g fill=\"#FFFDF6\"><rect x=\"34\" y=\"66\" width=\"6\" height=\"6\"/><rect x=\"52\" y=\"52\" width=\"6\" height=\"6\"/><rect x=\"156\" y=\"62\" width=\"6\" height=\"6\"/><rect x=\"142\" y=\"50\" width=\"6\" height=\"6\"/><rect x=\"92\" y=\"130\" width=\"6\" height=\"6\"/><rect x=\"118\" y=\"128\" width=\"6\" height=\"6\"/><rect x=\"70\" y=\"122\" width=\"6\" height=\"6\"/><rect x=\"104\" y=\"72\" width=\"6\" height=\"6\"/></g>",
+  "fries": "<g transform=\"translate(66 96) rotate(-14) scale(1)\"><rect x=\"-6\" y=\"-58\" width=\"12\" height=\"58\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(82 96) rotate(-7) scale(1)\"><rect x=\"-6\" y=\"-74\" width=\"12\" height=\"74\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(98 96) rotate(-2) scale(1)\"><rect x=\"-6\" y=\"-66\" width=\"12\" height=\"66\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(114 96) rotate(4) scale(1)\"><rect x=\"-6\" y=\"-78\" width=\"12\" height=\"78\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(132 96) rotate(12) scale(1)\"><rect x=\"-6\" y=\"-60\" width=\"12\" height=\"60\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><path d=\"M48 76Q100 96 152 76L140 148H60Z\" fill=\"#C9543B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 104L72 138M100 108V138M134 104L128 138\" stroke=\"#F0A08A\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+  "microwave": "<rect x=\"10\" y=\"30\" width=\"180\" height=\"104\" rx=\"12\" fill=\"#D5DAE2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"44\" width=\"112\" height=\"76\" rx=\"8\" fill=\"#2B3A4C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 108H114\" stroke=\"#8CCBEA\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M56 88H104Q102 106 90 106H70Q58 106 56 88Z\" fill=\"#E4572E\" stroke=\"#F6EBDD\" stroke-width=\"3\"/><g class=\"rise\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M70 78q-5-6 0-12M90 78q-5-6 0-12\"/></g><rect x=\"148\" y=\"46\" width=\"30\" height=\"16\" rx=\"3\" fill=\"#6DAA62\" stroke=\"currentColor\" stroke-width=\"3\"/><g fill=\"#56616E\"><circle cx=\"154\" cy=\"76\" r=\"4\"/><circle cx=\"172\" cy=\"76\" r=\"4\"/><circle cx=\"154\" cy=\"92\" r=\"4\"/><circle cx=\"172\" cy=\"92\" r=\"4\"/></g><circle cx=\"163\" cy=\"112\" r=\"8\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M34 134V144M166 134V144\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/>",
+  "waves": "<rect x=\"62\" y=\"36\" width=\"104\" height=\"92\" rx=\"22\" fill=\"#E8A050\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"86\" y=\"58\" width=\"56\" height=\"48\" rx=\"12\" fill=\"#F8E0B0\"/><g class=\"pulse\" fill=\"none\" stroke=\"#E4572E\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M6 58q8-12 16 0t16 0 16 0 16 0 10-2M6 82q8-12 16 0t16 0 16 0 16 0 10-2M6 106q8-12 16 0t16 0 16 0 16 0 10-2\"/></g><path d=\"M196 82H172\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "fryer": "<path d=\"M20 48H180L170 136Q168 146 158 146H42Q32 146 30 136Z\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 64H170L162 132Q160 138 154 138H46Q40 138 38 132Z\" fill=\"#F0B63A\"/><g transform=\"translate(66 120) rotate(-24) scale(1)\"><rect x=\"-6\" y=\"-40\" width=\"12\" height=\"44\" rx=\"2\" fill=\"#F8DC8A\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(100 122) rotate(8) scale(1)\"><rect x=\"-6\" y=\"-42\" width=\"12\" height=\"46\" rx=\"2\" fill=\"#F8DC8A\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(134 120) rotate(26) scale(1)\"><rect x=\"-6\" y=\"-40\" width=\"12\" height=\"44\" rx=\"2\" fill=\"#F8DC8A\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g class=\"up\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"54\" cy=\"76\" r=\"6\"/><circle cx=\"82\" cy=\"70\" r=\"8\"/><circle cx=\"112\" cy=\"74\" r=\"6\"/><circle cx=\"142\" cy=\"70\" r=\"7\"/><circle cx=\"84\" cy=\"100\" r=\"5\"/><circle cx=\"118\" cy=\"106\" r=\"5\"/></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M72 42q-8-6 0-13t0-13\"/><path d=\"M102 42q-8-6 0-13t0-13\"/><path d=\"M132 42q-8-6 0-13t0-13\"/></g>",
+  "pizza": "<path d=\"M18 118H182V136H18Z\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28 127H172\" stroke=\"#FFFFFF\" stroke-width=\"5\" stroke-dasharray=\"14 9\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M20 100Q100 118 180 100L172 80Q100 60 28 80Z\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 84Q100 66 166 84 100 102 34 84Z\" fill=\"#F5C74A\" stroke=\"currentColor\" stroke-width=\"3\"/><g fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"2.5\"><ellipse cx=\"68\" cy=\"83\" rx=\"11\" ry=\"5\"/><ellipse cx=\"102\" cy=\"90\" rx=\"11\" ry=\"5\"/><ellipse cx=\"130\" cy=\"81\" rx=\"11\" ry=\"5\"/><ellipse cx=\"100\" cy=\"77\" rx=\"9\" ry=\"4\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M64 58q-8-6 0-13t0-13\"/><path d=\"M100 58q-8-6 0-13t0-13\"/><path d=\"M136 58q-8-6 0-13t0-13\"/></g>",
+  "candybar": "<path d=\"M34 52H166V126Q166 150 142 150H58Q34 150 34 126Z\" fill=\"#4F78A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 64H156V124Q156 140 140 140H60Q44 140 44 124Z\" fill=\"none\" stroke=\"#F5BE55\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><g class=\"wig\"><path d=\"M70 74V18Q70 12 76 12H126Q132 12 132 18V72Q132 92 122 92T112 78 100 96 88 78 70 74Z\" fill=\"#6B3A1C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M91 14V60M111 14V60M72 36H130\" stroke=\"#4A2414\" stroke-width=\"4\"/></g>"
+ }
+}

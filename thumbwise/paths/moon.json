@@ -187,23 +187,23 @@
       "labels": [
        {
         "text": "New Moon",
-        "x": 23,
-        "y": 50
+        "x": 35.8,
+        "y": 40.8
        },
        {
         "text": "Quarter Moon",
-        "x": 56,
-        "y": 86
+        "x": 48.7,
+        "y": 59.0
        },
        {
         "text": "Full Moon",
-        "x": 89,
-        "y": 50
+        "x": 61.7,
+        "y": 40.8
        },
        {
         "text": "Quarter Moon",
-        "x": 56,
-        "y": 14
+        "x": 48.7,
+        "y": 22.6
        }
       ]
      },
@@ -399,13 +399,13 @@
       "labels": [
        {
         "text": "Lit by the Sun",
-        "x": 78,
-        "y": 50
+        "x": 65.3,
+        "y": 40.8
        },
        {
         "text": "Lit by light from Earth",
-        "x": 45,
-        "y": 45
+        "x": 40.1,
+        "y": 45.2
        }
       ]
      },
@@ -592,13 +592,13 @@
       "labels": [
        {
         "text": "Red mark: always towards Earth",
-        "x": 18,
-        "y": 50
+        "x": 32.4,
+        "y": 40.8
        },
        {
         "text": "Earth",
-        "x": 50,
-        "y": 50
+        "x": 45.1,
+        "y": 40.8
        }
       ]
      },
@@ -694,13 +694,13 @@
       "labels": [
        {
         "text": "Near side: large dark seas",
-        "x": 25,
-        "y": 40
+        "x": 30.3,
+        "y": 40.8
        },
        {
         "text": "Far side: almost no seas",
-        "x": 79,
-        "y": 45
+        "x": 59.8,
+        "y": 40.8
        }
       ]
      },
@@ -1021,23 +1021,23 @@
       "labels": [
        {
         "text": "Bulge towards the Moon",
-        "x": 66,
-        "y": 50
+        "x": 53.7,
+        "y": 40.8
        },
        {
         "text": "The second bulge",
-        "x": 8,
-        "y": 50
+        "x": 21.4,
+        "y": 40.8
        },
        {
         "text": "Low water in between",
-        "x": 38,
-        "y": 20
+        "x": 37.7,
+        "y": 7.1
        },
        {
         "text": "The Moon",
-        "x": 91,
-        "y": 50
+        "x": 70.3,
+        "y": 63.8
        }
       ]
      },
@@ -1223,13 +1223,13 @@
       "labels": [
        {
         "text": "Spring tide: effects add up",
-        "x": 82,
-        "y": 26
+        "x": 72.7,
+        "y": 19.5
        },
        {
         "text": "Neap tide: effects partly cancel",
-        "x": 65,
-        "y": 80
+        "x": 67.8,
+        "y": 67.4
        }
       ]
      },
@@ -1441,18 +1441,18 @@
       "labels": [
        {
         "text": "The Moon blocks the sunlight",
-        "x": 40,
-        "y": 50
+        "x": 38.9,
+        "y": 63.8
        },
        {
         "text": "Umbra, darkest part: total eclipse",
-        "x": 58,
-        "y": 50
+        "x": 49.4,
+        "y": 40.8
        },
        {
         "text": "Penumbra, lighter part: partial eclipse",
-        "x": 72,
-        "y": 28
+        "x": 58.6,
+        "y": 23.1
        }
       ]
      },
@@ -1976,13 +1976,13 @@
       "labels": [
        {
         "text": "Rim, pushed up by the explosion",
-        "x": 30,
-        "y": 44
+        "x": 30.9,
+        "y": 53.2
        },
        {
         "text": "Floor, lower than the rim",
-        "x": 50,
-        "y": 76
+        "x": 45.1,
+        "y": 73.6
        }
       ]
      },
@@ -2337,18 +2337,18 @@
       "labels": [
        {
         "text": "Sunlight misses the floor",
-        "x": 55,
-        "y": 19
+        "x": 51.2,
+        "y": 14.2
        },
        {
         "text": "Permanent shadow",
-        "x": 50,
-        "y": 55
+        "x": 45.1,
+        "y": 40.8
        },
        {
         "text": "Water ice",
-        "x": 50,
-        "y": 70
+        "x": 45.1,
+        "y": 62.1
        }
       ]
      },

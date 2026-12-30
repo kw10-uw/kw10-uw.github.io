@@ -1,0 +1,2722 @@
+{
+ "id": "browning",
+ "world": "food-science",
+ "project": null,
+ "title": "Dlaczego rumiane jedzenie smakuje lepiej",
+ "subtitle": "Rumienienie, ciepło i chrupkość",
+ "promise": "Na tej ścieżce poznasz tajemnice rumianej skórki: skąd bierze tyle smaku, czym różni się reakcja Maillarda od karmelu, co naprawdę daje obsmażanie, jak ciepło trafia do jedzenia i dlaczego z mikrofali wychodzi miękkie.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Reakcja Maillarda",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Granica wrzącej wody",
+   "intro": 1,
+   "reused": [
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Najpierw sucha powierzchnia",
+   "intro": 1,
+   "reused": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Karmelizacja",
+   "intro": 2,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Mit o obsmażaniu",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Przewodzenie, konwekcja, promieniowanie",
+   "intro": 4,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Powolna droga ciepła w głąb",
+   "intro": 4,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Zasadowe przyspieszenie",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "O krok za daleko: przypalenie",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Mikrofale poruszają wodę",
+   "intro": 6,
+   "reused": []
+  },
+  {
+   "name": "Skąd się bierze chrupkość",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "browning-1",
+   "n": 1,
+   "title": "Dlaczego rumiane jedzenie tak dobrze smakuje?",
+   "hook": "Gotowane i pieczone: jedzenie z mąki, a dwa różne światy.",
+   "explain": "Gdy jest dość gorąco, aminokwasy i cukry reagują ze sobą. Powstają setki związków smakowych i brązowy kolor. To reakcja Maillarda.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Dlaczego rumiane jedzenie tak dobrze smakuje?",
+     "body": "Rumienienie tworzy nowe smaki. Poznaj reakcję, która za tym stoi, i zobacz, dlaczego przeszkadza jej woda.",
+     "fields": {
+      "hook": "Gotowane i pieczone: jedzenie z mąki, a dwa różne światy."
+     },
+     "art": "steak",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Jedzenie z mąki na dwa sposoby",
+     "body": "Ta sama reakcja rumienienia w jednych potrawach z mąki jest silna, a w innych bardzo słaba. Zacznij od pytania: jak gorące było jedzenie?",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Z pary albo z wody",
+        "value": "Bardzo słaba reakcja"
+       },
+       {
+        "label": "Z piekarnika albo z oleju",
+        "value": "Silna reakcja"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Wrząca woda wyznacza granicę",
+     "body": "Woda wrze w około 100 °C i gotowane jedzenie nie robi się gorętsze. Reakcja rumienienia zwykle przebiega szybko od około 140 °C.",
+     "fields": {
+      "value": "100",
+      "unit": "°C",
+      "context": "Tyle najwyżej ma gotowane jedzenie"
+     },
+     "art": "potboil",
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Garnek z wrzątkiem",
+     "body": "",
+     "fields": {
+      "question": "Co hamuje rumienienie w garnku z wrzącą wodą?",
+      "options": [
+       "Jedzenie robi się gorętsze niż na patelni",
+       "Woda dodaje jedzeniu za dużo cukru",
+       "Jedzenie zatrzymuje się na 100 °C"
+      ],
+      "correct": 2,
+      "explanation": "Gotowane jedzenie ma najwyżej 100 °C. Reakcja rumienienia zwykle przebiega szybko od około 140 °C i przyspiesza wraz z ciepłem."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-1-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "title": "Spotykają się dwa składniki",
+     "body": "Najważniejsze są aminokwasy i cukry redukujące, na przykład glukoza. Jedne aminokwasy są wolne, inne tkwią w białkach. W reakcji powstają brązowe związki.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Cukier redukujący",
+        "x": 28.4,
+        "y": 25.7
+       },
+       {
+        "text": "Aminokwas",
+        "x": 61.0,
+        "y": 25.7
+       },
+       {
+        "text": "Brązowe związki",
+        "x": 45.1,
+        "y": 66.5
+       }
+      ]
+     },
+     "art": "meet",
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "To reakcja Maillarda",
+     "body": "Nazwano ją od francuskiego chemika Louisa Camille'a Maillarda. W 1953 roku John E. Hodge opisał, jak ta reakcja przebiega.",
+     "fields": {
+      "value": "1912",
+      "unit": "rok",
+      "context": "Wtedy Maillard odkrył ten rodzaj rumienienia"
+     },
+     "art": "meet",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Jak litery, z których powstają słowa",
+     "body": "Z liter można ułożyć wiele słów. Podobnie z aminokwasów i cukrów mogą powstać setki różnych związków smakowych.",
+     "fields": {
+      "familiar": "Litery i słowa",
+      "concept": "Reakcja Maillarda",
+      "pairs": [
+       {
+        "familiar": "Litery",
+        "real": "Aminokwasy i cukry"
+       },
+       {
+        "familiar": "Wiele słów",
+        "real": "Setki związków smakowych"
+       }
+      ],
+      "where_it_breaks": "Litery się nie zmieniają. Tu składniki się zmieniają, a liczą się też ciepło i czas."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Jedna reakcja, dwa skutki",
+     "body": "Ta sama reakcja zmienia zapach i wygląd jedzenia. Brązowe związki mają swoją nazwę: melanoidyny.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Zapach",
+        "value": "Orzechowy, karmelowy"
+       },
+       {
+        "label": "Kolor",
+        "value": "Brązowy, od dużych cząsteczek melanoidyn"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwa składniki",
+     "body": "",
+     "fields": {
+      "question": "Jakie są główne składniki reakcji Maillarda?",
+      "options": [
+       "Aminokwasy i cukry redukujące",
+       "Melanoidyny i wrząca woda",
+       "Sól i olej do smażenia"
+      ],
+      "correct": 0,
+      "explanation": "Reagują ze sobą aminokwasy i cukry redukujące. Melanoidyny są skutkiem tej reakcji i to one są brązowe."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "Najpierw sucho, potem rumiano",
+     "body": "Żeby obsmażyć mięso, jego powierzchnia musi mieć ponad 150 °C. Woda wrze w dużo niższej temperaturze. Dlatego mokra powierzchnia musi najpierw stracić wodę.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Mokro",
+        "text": "Woda na powierzchni wrze w około 100 °C"
+       },
+       {
+        "label": "Sucho",
+        "text": "Na powierzchni nie ma już wody"
+       },
+       {
+        "label": "Rumiano",
+        "text": "Powyżej 150 °C mięso może się zrumienić"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "sear",
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dwa steki, jedna gorąca patelnia",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Dwa takie same steki trafiają na tę samą gorącą patelnię. Z jednego kapie woda, a drugi jest dobrze osuszony. Który powinien wcześniej się zrumienić?",
+      "options": [
+       "Mokry",
+       "Osuszony",
+       "Oba w tej samej chwili"
+      ],
+      "correct": 1,
+      "reveal": "Osuszony. Rumiana skórka wymaga powierzchni bez wody, gorętszej niż 150 °C. Z mokrego steku woda musi najpierw zniknąć, a wrze ona w około 100 °C."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Trochę cieplej, a dużo szybciej",
+     "body": "Reakcja zwykle przebiega szybko od około 140 °C, a poniżej wolniej. Zachodzi nawet w przechowywanym jedzeniu z mąki, które wcześniej ugotowano.",
+     "fields": {
+      "value": "3 do 5",
+      "unit": "razy szybciej",
+      "context": "Tyle może dać reakcji dodatkowe 10 °C"
+     },
+     "art": "thermometer",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Chleb, kawa, stek i czekolada",
+     "body": "Pozornie mało je łączy. A jednak we wszystkich czterech ma swój udział reakcja Maillarda. Tak samo rumienią się ciastka i smażone pierożki.",
+     "fields": {
+      "image_desc": "A loaf of bread with a brown crust",
+      "caption": "Chleb rumieni się dzięki reakcji Maillarda"
+     },
+     "art": "loaf",
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Jedna reakcja, więc skąd różne smaki?",
+     "body": "To, jakie związki smakowe powstaną, zależy między innymi od tych czterech rzeczy. Zmień jedną, a wynik może być inny.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Składniki",
+        "value": "Z czego jest jedzenie"
+       },
+       {
+        "label": "Temperatura",
+        "value": "Jak bardzo się rozgrzewa"
+       },
+       {
+        "label": "Czas",
+        "value": "Jak długo się robi"
+       },
+       {
+        "label": "Powietrze",
+        "value": "Czy ma do niego dostęp"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Jeden chleb, dwa zapachy",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Porównaj zwykłą kromkę chleba z opieczoną kromką z tego samego bochenka. Toster mocno się nagrzewa, więc uważaj.",
+      "materials": [
+       "2 kromki tego samego chleba",
+       "Toster"
+      ],
+      "steps": [
+       "Opiecz jedną kromkę na złoty kolor",
+       "Odczekaj minutę, aż przestygnie",
+       "Powąchaj obie kromki, potem spróbuj obu",
+       "Przełam obie: która jest bardziej chrupiąca?"
+      ],
+      "check_in": "Co czujesz w zapachu tosta?",
+      "reveal": "Tost rumieni się dzięki reakcji Maillarda. Zmienia ona smak chleba i sprawia, że robi się bardziej chrupiący."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, skąd ten smak",
+     "body": "Reakcja Maillarda daje nowe smaki i brązowy kolor. Ciepło ją przyspiesza, a duża ilość wody spowalnia.",
+     "fields": {
+      "chain": [
+       "Gotowane jedzenie zatrzymuje się na 100 °C",
+       "Przed obsmażeniem mokra powierzchnia musi wyschnąć",
+       "Od około 140 °C reakcja zwykle przebiega szybko",
+       "Reagują aminokwasy i cukry redukujące",
+       "Mogą powstać setki związków smakowych i brązowe melanoidyny"
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: co zamienia cukier w karmel?",
+     "body": "Reakcja Maillarda wymaga aminokwasów. Ale sam cukier też potrafi zbrązowieć. Co robi z nim ciepło?",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-2",
+   "n": 2,
+   "title": "Co zamienia cukier w karmel?",
+   "hook": "Bez mleka i bez białka. Tylko cukier i ciepło.",
+   "explain": "Samo ciepło rozkłada cukier na nowe cząsteczki: brązowe, gorzkie i pachnące. To karmelizacja, a nie reakcja Maillarda.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Co zamienia cukier w karmel?",
+     "body": "Ciepło rozkłada cukier. Powstają para, ciemniejszy kolor i setki nowych związków zapachowych.",
+     "fields": {
+      "hook": "Bez mleka i bez białka. Tylko cukier i ciepło."
+     },
+     "art": "sugarpan",
+     "source": "Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "A gdyby zabrać aminokwasy?",
+     "body": "Cukier może zbrązowieć też w inny sposób. Nazywa się to karmelizacją.",
+     "fields": {
+      "from": "Lekcja 1: reakcja Maillarda",
+      "then": "Aminokwasy i cukry reagują ze sobą i powstają brązowe substancje.",
+      "now": "Karmelizacja jest inna. To ciepło rozkłada cukier, a aminokwasy nie biorą w tym udziału."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Coś ucieka, coś nowego powstaje",
+     "body": "Karmel to nie tylko roztopiony cukier. Cukier się rozpada i powstają nowe substancje.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Ciepło",
+        "text": "Cukier jest dość gorący, żeby reagować"
+       },
+       {
+        "label": "Strata",
+        "text": "Woda ucieka jako para, a cukier się rozpada"
+       },
+       {
+        "label": "Zysk",
+        "text": "Powstają setki nowych związków zapachowych"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "flame",
+     "source": "Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Jeden cukier, mnóstwo smaków",
+     "body": "Jeden z tych związków, diacetyl, smakuje jak masło albo toffi. Inne, zwane furanami, są orzechowe. Substancje, które unoszą się w powietrze, dają karmelowi jego typowy smak.",
+     "fields": {
+      "value": "Setki",
+      "unit": "związków zapachowych",
+      "context": "Powstają, gdy cukier się karmelizuje"
+     },
+     "art": "sugarpan",
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Co ucieka z cukru?",
+     "body": "",
+     "fields": {
+      "question": "Co ucieka z cukru podczas karmelizacji?",
+      "options": [
+       "Aminokwasy",
+       "Woda, jako para",
+       "Nic, cukier tylko się topi"
+      ],
+      "correct": 1,
+      "explanation": "Woda ucieka jako para, a cukier się rozpada. Powstają setki nowych związków zapachowych."
+     },
+     "art": null,
+     "source": "Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Każdy cukier ma swoją temperaturę",
+     "body": "To trzy różne cukry. Fruktoza potrzebuje najmniej ciepła i najszybciej ciemnieje. Dla dwóch pozostałych nasze źródła podają trochę inne liczby.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Fruktoza",
+        "value": "Około 110 °C"
+       },
+       {
+        "label": "Glukoza",
+        "value": "Około 150–160 °C"
+       },
+       {
+        "label": "Sacharoza",
+        "value": "Około 160–170 °C"
+       }
+      ]
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Dwie blachy ciastek",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Pieczesz tak samo dwie blachy ciastek. Jedne są słodzone miodem, drugie sacharozą. Które powinny wyjść ciemniejsze?",
+      "options": [
+       "Te z miodem",
+       "Te z sacharozą",
+       "Obie blachy tak samo"
+      ],
+      "correct": 0,
+      "reveal": "Te z miodem. Miód lub syrop fruktozowy daje wypiekom ciemniejszy kolor, bo fruktoza karmelizuje się już od około 110 °C. Sacharoza potrzebuje więcej ciepła. Ciastka rumieni też reakcja Maillarda."
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Obserwuj kolor",
+     "body": "Podczas karmelizacji cukier nabiera koloru. Jeśli reakcja zajdzie za daleko, słodycz znika, a karmel robi się gorzki. Dlatego nie spuszczaj go z oka.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Jaśniejszy",
+        "x": 33.7,
+        "y": 17.8
+       },
+       {
+        "text": "Ciemniejszy",
+        "x": 56.4,
+        "y": 17.8
+       },
+       {
+        "text": "Za daleko: gorzki",
+        "x": 67.8,
+        "y": 17.8
+       }
+      ]
+     },
+     "art": "shades",
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Reakcja Maillarda",
+     "body": "",
+     "fields": {
+      "question": "Z czym reagują cukry w reakcji Maillarda?",
+      "options": [
+       "Z solą",
+       "Z parą wodną",
+       "Z aminokwasami"
+      ],
+      "correct": 2,
+      "explanation": "Aminokwasy i niektóre cukry reagują i tworzą brązowe substancje. W karmelizacji ciepło rozkłada cukier bez udziału aminokwasów.",
+      "recall_of": "browning-1-04"
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-2-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Solo i duet",
+     "body": "Zbrązowieć można na dwa sposoby. Różnica polega na tym, kto bierze udział.",
+     "fields": {
+      "familiar": "Śpiewacy na scenie",
+      "concept": "Dwa rodzaje brązowienia",
+      "pairs": [
+       {
+        "familiar": "Solo",
+        "real": "Karmelizacja: sam cukier"
+       },
+       {
+        "familiar": "Duet",
+        "real": "Maillard: cukier i aminokwasy"
+       }
+      ],
+      "where_it_breaks": "Śpiewacy pozostają sobą. W karmelizacji cukier rozpada się i powstaje coś nowego."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Tu też działa Maillard",
+     "body": "Brązowienie smażonej cebuli to przykład reakcji Maillarda. Podobnie kolor i smak dulce de leche.",
+     "fields": {
+      "image_desc": "Onion slices turning brown in a pan",
+      "caption": "Smażona cebula: przykład reakcji Maillarda"
+     },
+     "art": "onions",
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Łatwo je pomylić",
+     "body": "Obie reakcje barwią jedzenie na brązowo i obie mogą dać setki związków smakowych. Produkty reakcji Maillarda mogą nawet pachnieć karmelem. Różnią się składnikami.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Reakcja Maillarda",
+        "value": "Aminokwasy i cukry. Zwykle szybka od około 140 °C, poniżej wolniejsza"
+       },
+       {
+        "label": "Karmelizacja",
+        "value": "Cukry bez aminokwasów. Około 110 °C dla fruktozy, więcej dla sacharozy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Co poszło nie tak?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Podgrzewasz na patelni sam cukier i na chwilę odwracasz wzrok. Teraz jest bardzo ciemny, gorzki i prawie wcale nie jest słodki. Co się stało?",
+      "options": [
+       "Cukier był za mało gorący",
+       "Karmelizacja zaszła za daleko",
+       "Aminokwasy zareagowały z cukrem"
+      ],
+      "correct": 1,
+      "reveal": "Karmelizacja zaszła za daleko. Bez kontroli trwa, aż zniknie słodycz, a smak zrobi się gorzki. Reakcja Maillarda jest inna: biorą w niej udział aminokwasy."
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Wciąż zagadka",
+     "body": "Karmelizację nadal słabo rozumiemy. Źródła podają też różne liczby: według jednego glukoza karmelizuje się w 150 °C, według innego w około 160 °C.",
+     "fields": {
+      "image_desc": "Drops of heated sugar, from light to dark",
+      "caption": "Cukier brązowieje, odcień po odcieniu"
+     },
+     "art": "shades",
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, skąd się bierze karmel",
+     "body": "Wystarczą cukier i ciepło. Gdy w reakcji są aminokwasy, to już Maillard.",
+     "fields": {
+      "chain": [
+       "Cukier osiąga swoją temperaturę karmelizacji",
+       "Woda ucieka jako para, a cukier się rozpada",
+       "Powstają kolor i setki związków zapachowych",
+       "Za daleko: słodki smak robi się gorzki",
+       "Bez aminokwasów: karmelizacja, nie Maillard"
+      ]
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: czy obsmażanie zatrzymuje soki?",
+     "body": "Czy rumiana skórka naprawdę trzyma sok w steku?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-3",
+   "n": 3,
+   "title": "Czy obsmażanie zatrzymuje soki w mięsie?",
+   "hook": "Stara zasada z około 1850 roku. Potem ktoś ją sprawdził.",
+   "explain": "Rumiana skórka nie jest wodoszczelna. Obsmaża się dla smaku, a w testach obsmażone pieczenie traciły tyle samo soku albo więcej.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Czy obsmażanie zatrzymuje soki w mięsie?",
+     "body": "Obsmażanie to smażenie powierzchni w bardzo wysokiej temperaturze, aż powstanie rumiana skórka. Stara zasada mówi, że to zatrzymuje soki. Czy to prawda?",
+     "fields": {
+      "hook": "Stara zasada z około 1850 roku. Potem ktoś ją sprawdził."
+     },
+     "art": "sear",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Zasada ze starej książki",
+     "body": "Liebig pisał o chemii jedzenia. Uważał, że obsmażanie tworzy coś w rodzaju wodoszczelnej skorupy, która trzyma soki w środku.",
+     "fields": {
+      "value": "1850",
+      "unit": "albo mniej więcej wtedy",
+      "context": "W książce Liebiga po raz pierwszy pojawia się ten pomysł"
+     },
+     "art": "steak",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Co pokazały testy?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Już w latach 30. XX wieku sprawdzano tę zasadę na pieczeniach. Jedne obsmażono, innych nie. Ile wilgoci straciły te obsmażone?",
+      "options": [
+       "Dużo mniej niż pozostałe",
+       "Tyle samo albo więcej",
+       "Wcale jej nie straciły"
+      ],
+      "correct": 1,
+      "reveal": "Obsmażone pieczenie straciły tyle samo wilgoci albo więcej. Gdyby skórka uszczelniała mięso, powinny stracić mniej."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Obsmażone mięso traci więcej",
+     "body": "Przygotuj dwa kawałki do tej samej temperatury w środku. Obsmażony zwykle traci więcej płynu. Obsmażanie to wyższa temperatura, a ona niszczy więcej komórek.",
+     "fields": {
+      "image_desc": "Two pieces of meat on two scales, seared on the left, unseared on the right",
+      "caption": "To ilustracja. Z lewej obsmażone, z prawej nie"
+     },
+     "art": "scales",
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Peleryna dla steku?",
+     "body": "Stara zasada traktuje skórkę jak pelerynę od deszczu. Tylko że ta miałaby trzymać wodę w środku. Ładny obraz, ale fałszywy.",
+     "fields": {
+      "familiar": "Peleryna od deszczu",
+      "concept": "Skórka według starej zasady",
+      "pairs": [
+       {
+        "familiar": "Wodoszczelny materiał",
+        "real": "Rumiana skórka"
+       },
+       {
+        "familiar": "Nie wpuszcza deszczu",
+        "real": "Nie wypuszcza soków"
+       }
+      ],
+      "where_it_breaks": "Prawdziwa skórka wcale nie jest wodoszczelna. Nie zamyka soków w środku."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Rumiana skórka",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego skórka po obsmażeniu nie zatrzyma soków?",
+      "options": [
+       "Roztapia się na patelni",
+       "Jest zrobiona z cukru",
+       "Nie jest wodoszczelna"
+      ],
+      "correct": 2,
+      "explanation": "Skórce daleko do wodoszczelności. W testach obsmażone pieczenie traciły tyle samo wilgoci co pozostałe albo więcej."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Najpierw musi zniknąć woda",
+     "body": "To po co w ogóle obsmażać? Dla rumianej skórki. A tu mokra powierzchnia przeszkadza.",
+     "fields": {
+      "from": "Lekcja 1: granica wrzącej wody",
+      "then": "Woda wrze w około 100 °C. Rumienienie zwykle przebiega szybko od około 140 °C.",
+      "now": "Stek podlega tej samej zasadzie. Żeby go obsmażyć, na powierzchni nie może być wody."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Jak gorąco musi być?",
+     "body": "",
+     "fields": {
+      "question": "Jaką temperaturę musi przekroczyć powierzchnia mięsa, żeby je obsmażyć?",
+      "min": 50,
+      "max": 300,
+      "answer": 150,
+      "unit": "°C",
+      "explanation": "Jedno ze źródeł mówi, że ponad 150 °C. Reakcja Maillarda zwykle przebiega szybko od około 140 °C, a poniżej wolniej."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "kitchen",
+     "title": "Skąd skórka ma swój smak",
+     "body": "Obsmażanie dodaje smak. Nie zatrzymuje tego, który ucieka. Nowy smak daje reakcja Maillarda.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Sucho",
+        "text": "Na powierzchni nie może być wody"
+       },
+       {
+        "label": "Gorąco",
+        "text": "Powierzchnia ma ponad 150 °C"
+       },
+       {
+        "label": "Rumiano",
+        "text": "Aminokwasy i cukry reagują i dają smaki"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "steak",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dwie konsystencje w jednym kęsie",
+     "body": "Przekrój obsmażony stek. Skórka i środek różnią się smakiem i konsystencją. Dzięki temu kontrastowi jedzenie jest ciekawsze.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Rumiana skórka",
+        "x": 15.5,
+        "y": 40.8
+       },
+       {
+        "text": "Środek",
+        "x": 45.1,
+        "y": 40.8
+       }
+      ]
+     },
+     "art": "cutsteak",
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwa rodzaje brązowienia",
+     "body": "",
+     "fields": {
+      "question": "W którym brązowieniu biorą udział aminokwasy?",
+      "options": [
+       "W reakcji Maillarda",
+       "W karmelizacji cukru",
+       "W żadnym z nich"
+      ],
+      "correct": 0,
+      "explanation": "Reakcja Maillarda zachodzi między aminokwasami a niektórymi cukrami. W karmelizacji ciepło rozkłada niektóre cukry.",
+      "recall_of": "browning-2-11"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Co ciepło robi z mięsem",
+     "body": "Skórka niczego nie uszczelnia. Ale temperatura mięsa ma znaczenie. Te liczby pochodzą z jednego badania wołowiny gotowanej metodą sous-vide.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "53–63 °C",
+        "value": "Część białek się zmienia"
+       },
+       {
+        "label": "Powyżej 60 °C",
+        "value": "Mięso traci więcej podczas gotowania"
+       },
+       {
+        "label": "Około 65 °C",
+        "value": "Część białek się kurczy"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Research article (PMC), 'Effects of Phosphate and Two-Stage Sous-Vide Cooking on Textural Properties of the Beef Semitendinosus'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Zmysły nie wykryją bakterii",
+     "body": "Amerykańska służba bezpieczeństwa żywności, część USDA, podaje minimalne bezpieczne temperatury. Przypomina, że szkodliwych bakterii nie widać, nie czuć i nie da się ich wyczuć w smaku. Zaleca termometr do żywności.",
+     "fields": {
+      "image_desc": "A thermometer",
+      "caption": "USDA zaleca: mierz termometrem do żywności"
+     },
+     "art": "thermometer",
+     "source": "USDA FSIS, 'Safe Minimum Internal Temperature Chart'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Błąd przy kolacji",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Ktoś mówi: „Stek jest osuszony i obsmażony na gorącej patelni, żeby się zrumienił. Teraz soki są zamknięte w środku”. Co się tu nie zgadza?",
+      "options": [
+       "Osuszanie steku",
+       "Soki zamknięte w środku",
+       "Gorąca patelnia"
+      ],
+      "correct": 1,
+      "reveal": "Obsmażanie niczego nie zamyka. Reszta ma sens: powierzchnia musi być bez wody i bardzo gorąca. Zyskiem jest smak."
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, co daje obsmażanie",
+     "body": "Nie zamyka soków w środku. Daje rumianą skórkę i więcej smaku.",
+     "fields": {
+      "chain": [
+       "Około 1850: obsmażanie ma uszczelniać mięso",
+       "Testy: obsmażone pieczenie tracą tyle samo albo więcej",
+       "Skórka wcale nie jest wodoszczelna",
+       "Sucha, bardzo gorąca powierzchnia się rumieni i nabiera smaku",
+       "Jedno badanie wołowiny: powyżej 60 °C straty są większe"
+      ]
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Research article (PMC), 'Effects of Phosphate and Two-Stage Sous-Vide Cooking on Textural Properties of the Beef Semitendinosus' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: jak ciepło trafia do środka?",
+     "body": "Jak ciepło patelni albo piekarnika dostaje się do jedzenia?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-4",
+   "n": 4,
+   "title": "Jak ciepło trafia do jedzenia?",
+   "hook": "Miedź przewodzi ciepło tysiące razy lepiej niż powietrze.",
+   "explain": "Ciepło wędruje przez dotyk, z ruchem powietrza i przez promieniowanie. Metale przekazują je szybko, powietrze powoli, a grube kawałki potrzebują więcej czasu.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Jak ciepło trafia do jedzenia?",
+     "body": "Ciepło może wędrować na trzy sposoby. Jedne materiały przekazują je szybko, inne powoli.",
+     "fields": {
+      "hook": "Miedź przewodzi ciepło tysiące razy lepiej niż powietrze."
+     },
+     "art": "flame",
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Skórka potrzebuje ciepła",
+     "body": "Wiesz już, czego potrzebuje rumiana skórka. Teraz prześledź drogę, którą dociera do niej ciepło.",
+     "fields": {
+      "from": "Lekcja 3: obsmażanie mięsa",
+      "then": "Żeby obsmażyć mięso, jego powierzchnia musi być bardzo gorąca i bez wody.",
+      "now": "To ciepło musi skądś przyjść. Może wędrować na trzy sposoby."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Trzy drogi ciepła",
+     "body": "Przewodzenie wymaga dotyku. Konwekcja wymaga czegoś, co płynie, na przykład powietrza. Promieniowanie to mikrofale, podczerwień albo światło. Tak Słońce ogrzewa Ziemię.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Przewodzenie: przez dotyk",
+        "x": 25.4,
+        "y": 11.6
+       },
+       {
+        "text": "Konwekcja: z ruchem powietrza",
+        "x": 48.7,
+        "y": 3.6
+       },
+       {
+        "text": "Promieniowanie: podczerwień lub światło",
+        "x": 68.7,
+        "y": 76.2
+       }
+      ]
+     },
+     "art": "threeways",
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Znajdź je w domu",
+     "body": "Jedna filiżanka kawy może pokazać dwie z nich. Mikrofalówka podgrzewa kawę promieniowaniem. Potem gorąca filiżanka ogrzewa ci dłonie przez przewodzenie.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Z płyty elektrycznej do patelni",
+        "value": "Przewodzenie"
+       },
+       {
+        "label": "Z gorącej filiżanki do dłoni",
+        "value": "Przewodzenie"
+       },
+       {
+        "label": "Piec, który dmucha ciepłym powietrzem",
+        "value": "Konwekcja"
+       },
+       {
+        "label": "Z mikrofalówki do zimnej kawy",
+        "value": "Promieniowanie"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Przy kominku",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "W kominku płonie ogień i ogrzewa pokój. Działają wszystkie trzy sposoby. Który wnosi do pokoju najwięcej ciepła?",
+      "options": [
+       "Przewodzenie",
+       "Promieniowanie",
+       "Konwekcja"
+      ],
+      "correct": 1,
+      "reveal": "Promieniowanie. Przewodzenie i konwekcja też działają, ale większość ciepła trafia do pokoju przez promieniowanie."
+     },
+     "art": "flame",
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Boso po płytkach czy po dywanie?",
+     "body": "Płytki i dywan mogą mieć tę samą temperaturę. A jednak w tym samym czasie skóra oddaje płytkom więcej ciepła.",
+     "fields": {
+      "image_desc": "One bare foot on tiles, one on a rug",
+      "caption": "Ta sama temperatura, inna strata ciepła"
+     },
+     "art": "tiles",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Ciepło idzie od zderzenia do zderzenia",
+     "body": "Przy przewodzeniu atomy i cząsteczki poruszają się i wpadają na siebie. Zderzenie po zderzeniu ciepło przechodzi z gorącej strony na chłodniejszą.",
+     "fields": {
+      "familiar": "Popchnięcie w tłumie",
+      "concept": "Przewodzenie ciepła",
+      "pairs": [
+       {
+        "familiar": "Człowiek",
+        "real": "Atom lub cząsteczka"
+       },
+       {
+        "familiar": "Potrącenie sąsiada",
+        "real": "Zderzenie"
+       },
+       {
+        "familiar": "Popchnięcie idzie dalej",
+        "real": "Ciepło idzie dalej"
+       }
+      ],
+      "where_it_breaks": "Popychać można w wybraną stronę. Atomy i cząsteczki poruszają się przypadkowo."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "kitchen",
+     "title": "Dlaczego patelnie dobrze oddają ciepło",
+     "body": "Większa liczba oznacza lepszy przewodnik ciepła. Naczynia kuchenne zwykle robi się z dobrych przewodników. Liczba dla miedzi jest około 28 razy większa niż dla stali nierdzewnej.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Miedź: 390",
+        "x": 23.5,
+        "y": 40.8
+       },
+       {
+        "text": "Aluminium: 220",
+        "x": 37.1,
+        "y": 54.1
+       },
+       {
+        "text": "Żelazo lub stal: 80",
+        "x": 50.6,
+        "y": 47.0
+       },
+       {
+        "text": "Stal nierdzewna: 14",
+        "x": 64.1,
+        "y": 58.5
+       }
+      ]
+     },
+     "art": "metals",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Miedź kontra powietrze",
+     "body": "",
+     "fields": {
+      "question": "Ile mniej więcej razy lepiej od powietrza miedź przewodzi ciepło?",
+      "min": 0,
+      "max": 30000,
+      "answer": 17000,
+      "unit": "razy",
+      "explanation": "Liczba dla miedzi to 390, a dla powietrza 0,023. Po podzieleniu wychodzi około 17 000."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Kieszonki powietrza zatrzymują ciepło",
+     "body": "Powietrze słabo przewodzi ciepło. Korzystają z tego wełna, gęsi puch i styropian. Mają w sobie mnóstwo małych kieszonek powietrza, więc dobrze izolują.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Miedź",
+        "value": "Liczba: 390"
+       },
+       {
+        "label": "Woda",
+        "value": "Liczba: 0,6"
+       },
+       {
+        "label": "Powietrze",
+        "value": "Liczba: 0,023"
+       }
+      ]
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Skórka na mięsie",
+     "body": "",
+     "fields": {
+      "question": "Czy obsmażanie zatrzymuje soki w mięsie?",
+      "options": [
+       "Nie, soki i tak uciekają",
+       "Tak, skórka zamyka je wszystkie",
+       "Tak, ale tylko na miedzianej patelni"
+      ],
+      "correct": 0,
+      "explanation": "W testach obsmażone pieczenie traciły tyle samo wilgoci co nieobsmażone albo więcej. Obsmażanie dobrze robi smakowi, bo mięso się rumieni.",
+      "recall_of": "browning-3-04"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Wrzątek parzy mocniej",
+     "body": "Ciepło płynie od gorącego do chłodniejszego. Jeśli tym chłodniejszym jest twoja dłoń, wrzątek poparzy ją mocniej niż gorąca woda z kranu.",
+     "fields": {
+      "value": "100",
+      "unit": "°C",
+      "context": "W mniej więcej tej temperaturze wrze woda"
+     },
+     "art": "potboil",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Gruby stek",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Dwa steki z tego samego mięsa leżą na tej samej gorącej patelni. Jeden ma 2 cm grubości, drugi 4 cm. W którym ciepło potrzebuje więcej czasu, żeby dotrzeć do środka?",
+      "options": [
+       "W steku o grubości 2 cm",
+       "W obu tyle samo",
+       "W steku o grubości 4 cm"
+      ],
+      "correct": 2,
+      "reveal": "W tym o grubości 4 cm. Im grubszy materiał, tym więcej czasu potrzebuje ta sama ilość ciepła, żeby przez niego przejść."
+     },
+     "art": "cutsteak",
+     "source": "OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "Już wiesz, jak wędruje ciepło",
+     "body": "Są trzy sposoby. Przy przewodzeniu na tempo wpływają materiał i jego grubość.",
+     "fields": {
+      "chain": [
+       "Przewodzenie: ciepło idzie przez dotyk",
+       "Konwekcja: niesie je coś, co płynie, jak powietrze",
+       "Promieniowanie: mikrofale, podczerwień lub światło",
+       "Metale dobrze przewodzą ciepło, powietrze słabo",
+       "Grubsze jedzenie potrzebuje więcej czasu"
+      ]
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · OpenStax College Physics 2e, '14.5 Conduction'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: co się dzieje z tostem?",
+     "body": "Złoty, brązowy czy czarny: od czego to zależy?",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-5",
+   "n": 5,
+   "title": "Dlaczego tost ze złotego robi się czarny?",
+   "hook": "Dziesięć stopni więcej i rumienienie może mocno przyspieszyć.",
+   "explain": "Z tostu ucieka para, a gdy powierzchnia jest dość gorąca, chleb się rumieni. Ciepło i zasadowa powierzchnia przyspieszają reakcję. Za dużo ciepła to zapach spalenizny i więcej akrylamidu.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Dlaczego tost ze złotego robi się czarny?",
+     "body": "Im gorętszy chleb, tym szybciej się rumieni. Zobacz, co się dzieje po drodze i co się zmienia, gdy tost się przypala.",
+     "fields": {
+      "hook": "Dziesięć stopni więcej i rumienienie może mocno przyspieszyć."
+     },
+     "art": "toasts",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Tost robi się dzięki promieniowaniu",
+     "body": "Wciskasz dźwignię. Teraz chleb jest naprzeciw gorących grzałek.",
+     "fields": {
+      "from": "Lekcja 4: trzy drogi ciepła",
+      "then": "Przewodzenie, konwekcja i promieniowanie. Promieniowanie to na przykład podczerwień albo światło.",
+      "now": "Tost to kromka chleba, którą zrumieniło promieniowanie cieplne."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Co się dzieje w tosterze",
+     "body": "Chleb rumieni się dzięki reakcji Maillarda z lekcji 1. Zmienia ona smak chleba i sprawia, że jest bardziej chrupiący. Te etapy mogą na siebie zachodzić.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Ciepło",
+        "text": "Gorące grzałki ogrzewają chleb"
+       },
+       {
+        "label": "Para",
+        "text": "Podczas opiekania woda zamienia się w parę"
+       },
+       {
+        "label": "Kolor",
+        "text": "Chleb rumieni się w reakcji Maillarda"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "toaster",
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Kiedy tost jest gotowy?",
+     "body": "To temperatura powierzchni. Jeśli zrobi się jeszcze goręcej, tost zaczyna pachnieć spalenizną.",
+     "fields": {
+      "value": "155-190",
+      "unit": "°C",
+      "context": "Tyle ma powierzchnia, gdy tost jest gotowy"
+     },
+     "art": "thermometer",
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Drugi rodzaj brązowienia",
+     "body": "",
+     "fields": {
+      "question": "Czym karmelizacja różni się od reakcji Maillarda w toście?",
+      "options": [
+       "Nie wymaga aminokwasów",
+       "Zachodzi bez ciepła",
+       "Nie wymaga cukru"
+      ],
+      "correct": 0,
+      "explanation": "W karmelizacji ciepło rozkłada niektóre cukry. W reakcji Maillarda, która rumieni tost, biorą też udział aminokwasy.",
+      "recall_of": "browning-2-09"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Toast (food)' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Pięć kromek, od białej do czarnej",
+     "body": "Chleb brązowieje dzięki reakcji Maillarda. Im wyższa temperatura, tym szybciej ona przebiega. O ile szybciej?",
+     "fields": {
+      "labels": [
+       {
+        "text": "Biała",
+        "x": 25.4,
+        "y": 24.0
+       },
+       {
+        "text": "Złota",
+        "x": 45.1,
+        "y": 24.0
+       },
+       {
+        "text": "Brązowa",
+        "x": 64.7,
+        "y": 24.0
+       },
+       {
+        "text": "Ciemna",
+        "x": 35.2,
+        "y": 62.9
+       },
+       {
+        "text": "Czarna",
+        "x": 54.9,
+        "y": 62.9
+       }
+      ]
+     },
+     "art": "toasts",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Dziesięć stopni robi różnicę",
+     "body": "Te liczby dotyczą reakcji Maillarda w ogóle, nie tylko tostów. Tempo rośnie z temperaturą, aż osiągnie maksimum.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Przed",
+        "value": "Zwykłe tempo"
+       },
+       {
+        "label": "10 °C więcej",
+        "value": "Może być 3–5 razy szybciej"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Ostatnie sekundy",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Tost właśnie zrobił się złoty. Zostawiasz go w tosterze, a jego powierzchnia dalej się nagrzewa. Co powinno się stać z tempem rumienienia?",
+      "options": [
+       "Zmaleje",
+       "Nie zmieni się",
+       "Wzrośnie"
+      ],
+      "correct": 2,
+      "reveal": "Wzrośnie. Zaledwie 10 °C więcej może przyspieszyć reakcję Maillarda 3–5 razy. Dlatego miej złoty tost na oku."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Dlaczego precle są takie ciemne?",
+     "body": "Piekarze używają ługu, żeby precle były ciemne. Im wyższe pH powłoki, tym silniejsza reakcja Maillarda. Przyspiesza ona w środowisku zasadowym, czyli przy pH powyżej 7.",
+     "fields": {
+      "image_desc": "A dark brown pretzel",
+      "caption": "Ług pomaga uzyskać ciemny kolor"
+     },
+     "art": "pretzel",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Lye roll' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwie bułki w ługu",
+     "body": "",
+     "fields": {
+      "question": "Dwie bułki pieką się razem. Która powłoka z ługu daje silniejszą reakcję Maillarda?",
+      "options": [
+       "Ta o niższym pH",
+       "Ta o wyższym pH",
+       "Obie, bo pH nie ma znaczenia"
+      ],
+      "correct": 1,
+      "explanation": "Im wyższe pH powłoki, tym silniejsza reakcja. Piekarze używają ługu, żeby precle były ciemne."
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Lye roll' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Od rumianego do przypalonego",
+     "body": "W wyższych temperaturach nasila się inny proces: piroliza. To ostateczny rozkład, który prowadzi do przypalenia.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Rumiany: powierzchnia ma 155–190 °C",
+        "value": "Bardziej chrupiący, z nowym smakiem"
+       },
+       {
+        "label": "Przypalony: jeszcze goręcej",
+        "value": "Zapach spalenizny i gryzący smak"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Przy okazji może powstać akrylamid",
+     "body": "Akrylamid to związek, który naturalnie powstaje w produktach skrobiowych w wysokiej temperaturze. Główną przyczyną jest reakcja Maillarda, ta sama, która rumieni jedzenie.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Początek",
+        "text": "Cukry i aminokwasy, głównie asparagina"
+       },
+       {
+        "label": "Ciepło",
+        "text": "Powyżej 120 °C, przy małej ilości wody"
+       },
+       {
+        "label": "Skutek",
+        "text": "W jedzeniu powstaje akrylamid"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "loaf",
+     "source": "EFSA, 'Acrylamide in food' (explainer, 2015) · EFSA, 'Acrylamide' (topic page) · Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "kitchen",
+     "title": "Wykryty całkiem niedawno",
+     "body": "Reakcję Maillarda odkryto w 1912 roku. Akrylamid w jedzeniu wykryto 90 lat później. W toście ciemniejsza powierzchnia oznacza jego większe stężenie.",
+     "fields": {
+      "value": "2002",
+      "unit": "kwiecień",
+      "context": "Wtedy po raz pierwszy wykryto akrylamid w jedzeniu"
+     },
+     "art": "toaster",
+     "source": "EFSA, 'Acrylamide' (topic page) · Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Czy akrylamid to zagrożenie?",
+     "body": "EFSA to Europejski Urząd ds. Bezpieczeństwa Żywności. Uznaje akrylamid za rakotwórczy. Przytacza też radę z niektórych krajów: „Nie przypalaj, tylko lekko zrumień”.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Wniosek EFSA z 2015 roku",
+        "value": "W jedzeniu potencjalnie zwiększa ryzyko raka, w każdym wieku"
+       },
+       {
+        "label": "Badania na ludziach",
+        "value": "Dowody są ograniczone i niespójne. Potrzeba dalszych badań"
+       }
+      ]
+     },
+     "art": null,
+     "source": "EFSA, 'Acrylamide in food' (explainer, 2015) · EFSA, 'Acrylamide' (topic page)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Trzy kromki",
+     "body": "",
+     "fields": {
+      "question": "Trzy kromki tego samego chleba. W której stężenie akrylamidu jest największe?",
+      "options": [
+       "W czarnej",
+       "W jasnozłotej",
+       "W brązowej"
+      ],
+      "correct": 0,
+      "explanation": "Im ciemniejsza powierzchnia tosta, tym większe stężenie akrylamidu."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "Już wiesz, czemu tost czernieje",
+     "body": "To samo ciepło, które rumieni tost, może go też przypalić. Decyduje temperatura powierzchni.",
+     "fields": {
+      "chain": [
+       "Promieniowanie cieplne zamienia wodę w chlebie w parę",
+       "Tost jest gotowy, gdy powierzchnia ma 155–190 °C",
+       "10 °C więcej może przyspieszyć rumienienie 3–5 razy",
+       "Środowisko zasadowe też przyspiesza rumienienie",
+       "Za gorąco: zapach spalenizny. Ciemniejszy tost: więcej akrylamidu"
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Toast (food)'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: mikrofalówka i chrupkość",
+     "body": "Dlaczego jedzenie z mikrofalówki zwykle nie jest chrupiące?",
+     "fields": {},
+     "art": null,
+     "source": "USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-6",
+   "n": 6,
+   "title": "Dlaczego jedzenie z mikrofali nie jest chrupiące?",
+   "hook": "Obiad jest gorący. To gdzie się podziała chrupkość?",
+   "explain": "Mikrofale ogrzewają głównie wodę w jedzeniu i rzadko rozgrzewają powierzchnię na tyle, żeby się zrumieniła. Chrupkość wymaga skórki, która straciła wodę.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Dlaczego jedzenie z mikrofali nie jest chrupiące?",
+     "body": "Jedzenie z mikrofalówki zwykle nie robi się rumiane ani chrupiące. Żeby zobaczyć dlaczego, wejdź razem z mikrofalami do środka jedzenia.",
+     "fields": {
+      "hook": "Obiad jest gorący. To gdzie się podziała chrupkość?"
+     },
+     "art": "microwave",
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Batonik zaczyna się topić",
+     "body": "Percy Spencer pracował przy włączonym radarze. Zauważył, że od mikrofal zaczął się topić batonik w jego kieszeni.",
+     "fields": {
+      "value": "1945",
+      "unit": "rok",
+      "context": "Wtedy Percy Spencer zauważył roztopiony batonik"
+     },
+     "art": "candybar",
+     "source": "Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Co się dzieje za drzwiczkami",
+     "body": "Ciepło powstaje bezpośrednio w jedzeniu. Oto jak do tego dochodzi.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Start",
+        "text": "Lampa zwana magnetronem wytwarza mikrofale"
+       },
+       {
+        "label": "Odbicie",
+        "text": "Odbijają się od metalu w środku"
+       },
+       {
+        "label": "Drgania",
+        "text": "Wprawiają w drgania cząsteczki wody w jedzeniu"
+       },
+       {
+        "label": "Ciepło",
+        "text": "Tak powstaje ciepło, które gotuje jedzenie"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "microwave",
+     "source": "U.S. FDA, 'Microwave Ovens'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "kitchen",
+     "title": "Parkiet taneczny w zupie",
+     "body": "Muzyka rozrusza tłum i na sali robi się ciepło. Mikrofale wprawiają w drgania cząsteczki wody i jedzenie się ogrzewa. Drgają też cząsteczki tłuszczu i cukru.",
+     "fields": {
+      "familiar": "Parkiet taneczny",
+      "concept": "Jedzenie w mikrofalówce",
+      "pairs": [
+       {
+        "familiar": "Muzyka",
+        "real": "Mikrofale"
+       },
+       {
+        "familiar": "Tancerze",
+        "real": "Cząsteczki wody"
+       },
+       {
+        "familiar": "Ciepła sala",
+        "real": "Gorące jedzenie"
+       }
+      ],
+      "where_it_breaks": "Tancerze mają własną energię. Cząsteczki wody dostają ją od mikrofal."
+     },
+     "art": null,
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Bliscy krewni fal radiowych",
+     "body": "Mikrofale to promieniowanie podobne do fal radiowych. Przechodzą przez szkło, papier, ceramikę i plastik. Jedzenie je pochłania.",
+     "fields": {
+      "value": "12.2",
+      "unit": "cm",
+      "context": "Taką długość fali mają mikrofale w kuchenkach"
+     },
+     "art": "waves",
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Woda w jedzeniu",
+     "body": "",
+     "fields": {
+      "question": "Co mikrofale robią z cząsteczkami wody w jedzeniu?",
+      "options": [
+       "Zamieniają je w cukier",
+       "Wprawiają je w drgania",
+       "Spychają je wszystkie do środka"
+      ],
+      "correct": 1,
+      "explanation": "Mikrofale wprawiają cząsteczki wody w drgania i tak powstaje ciepło. Produkty, które mają dużo wody, jak świeże warzywa, mogą się ugotować szybciej niż inne."
+     },
+     "art": null,
+     "source": "U.S. FDA, 'Microwave Ovens'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "kitchen",
+     "title": "Czy gotuje od środka?",
+     "body": "Pewnie znasz to twierdzenie. Jest błędne. Mikrofale wytwarzają ciepło bezpośrednio w jedzeniu, ale ich zasięg jest ograniczony.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Mit",
+        "value": "Mikrofalówka gotuje jedzenie od środka na zewnątrz"
+       },
+       {
+        "label": "Fakt",
+        "value": "W grubszych kawałkach mikrofale nie docierają do środka"
+       }
+      ]
+     },
+     "art": null,
+     "source": "U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Jak głęboko sięgają mikrofale?",
+     "body": "Amerykański departament rolnictwa (USDA) podaje od 1 do 1½ cala, czyli około 2,5–4 cm. W grubszym jedzeniu nie docierają do środka.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mikrofale",
+        "x": 23.5,
+        "y": 14.2
+       },
+       {
+        "text": "Zewnętrzna część: tu docierają",
+        "x": 49.4,
+        "y": 22.2
+       },
+       {
+        "text": "Środek: poza zasięgiem",
+        "x": 49.4,
+        "y": 43.5
+       }
+      ]
+     },
+     "art": "waves",
+     "source": "USDA FSIS, microwave oven cooking page",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark",
+     "title": "Środek musi poczekać",
+     "body": "To jak nagrzewa się wnętrze grubego kawałka? Odpowiedź już znasz.",
+     "fields": {
+      "from": "Lekcja 4: przewodzenie",
+      "then": "Przewodzenie przekazuje ciepło przez dotyk, na przykład z gorącej filiżanki do dłoni.",
+      "now": "Według innego źródła wnętrze grubszego jedzenia ogrzewa się głównie tak: ciepłem z zewnętrznego 1 cm."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "browning-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Gruby ziemniak",
+     "body": "",
+     "fields": {
+      "question": "Co w mikrofalówce głównie ogrzewa środek grubego ziemniaka?",
+      "options": [
+       "Mikrofale, które startują ze środka",
+       "Gorące powietrze wdmuchiwane do ziemniaka",
+       "Ciepło przewodzone z zewnętrznej części"
+      ],
+      "correct": 2,
+      "explanation": "Mikrofale nie docierają do środka grubszych kawałków. Wnętrze ogrzewa głównie ciepło przewodzone z zewnętrznej części."
+     },
+     "art": null,
+     "source": "USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Gorąco, ale rzadko dość gorąco",
+     "body": "Reakcja Maillarda zwykle przebiega szybko od około 140 °C, a poniżej wolniej. Mikrofalówka rzadko tak rozgrzewa jedzenie, żeby się zrumieniło. Z wierzchu często jest rozmiękłe.",
+     "fields": {
+      "value": "100",
+      "unit": "°C",
+      "context": "Dla porównania: tyle najwyżej ma gotowane jedzenie"
+     },
+     "art": "potboil",
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Dlaczego frytka chrupie?",
+     "body": "Chrupkość frytek wiąże się z wilgocią w skórce. Gorący olej dobrze przekazuje ciepło, więc skórka szybko traci wodę. Pęcherzyki pary mieszają olej.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Z ziemniaka uciekają pęcherzyki pary",
+        "x": 39.5,
+        "y": 35.5
+       },
+       {
+        "text": "Gorący, ruchliwy olej",
+        "x": 61.0,
+        "y": 63.8
+       }
+      ]
+     },
+     "art": "fryer",
+     "source": "Review (PMC), 'Causal factors concerning the texture of French fries manufactured at industrial scale'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Mokry stek",
+     "body": "",
+     "fields": {
+      "question": "Co musi się stać z mokrym stekiem, zanim da się go obsmażyć?",
+      "options": [
+       "Powierzchnia musi stracić wodę",
+       "Trzeba go najpierw ugotować w garnku",
+       "Powierzchnia musi ostygnąć poniżej 100 °C"
+      ],
+      "correct": 0,
+      "explanation": "Do obsmażenia powierzchnia musi być bez wody i gorętsza niż 150 °C. Woda wrze w około 100 °C.",
+      "recall_of": "browning-1-09"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "kitchen",
+     "title": "Gorąca folia w opakowaniu",
+     "body": "W torebkach z popcornem i mrożonych plackach bywa susceptor: cienka folia z aluminium. Pochłania mikrofale, bardzo mocno się nagrzewa i potrafi nawet zrumienić mrożonki z wierzchu.",
+     "fields": {
+      "image_desc": "A pizza slice above a susceptor sheet",
+      "caption": "Pod pizzą leży susceptor"
+     },
+     "art": "pizza",
+     "source": "Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "browning-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Która kuchenka zrumieni placek?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Chcesz, żeby placek bez specjalnego opakowania był rumiany albo chrupiący. Która kuchenka będzie najlepsza? Pomyśl o trzech drogach ciepła.",
+      "options": [
+       "Mikrofalówka z talerzem obrotowym",
+       "Mikrofalówka z termoobiegiem",
+       "Mikrofalówka i szklane naczynie"
+      ],
+      "correct": 1,
+      "reveal": "Ta z termoobiegiem. Jedzenie może z niej wyjść rumiane albo chrupiące, jak z piekarnika z termoobiegiem. Same mikrofale rzadko rozgrzewają jedzenie tak, żeby się zrumieniło."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Już wiesz, gdzie zniknęła chrupkość",
+     "body": "Mikrofalówka potrafi ugotować jedzenie. Zrumienić je tak, żeby chrupało, to inne zadanie.",
+     "fields": {
+      "chain": [
+       "Mikrofale poruszają wodę w jedzeniu i powstaje ciepło",
+       "Do środka grubego jedzenia nie docierają",
+       "Środek ogrzewa się głównie przez przewodzenie",
+       "Jedzenie rzadko jest dość gorące, żeby się zrumienić",
+       "Podczas smażenia skórka szybko traci wodę"
+      ]
+     },
+     "art": null,
+     "source": "Review (PMC), 'Causal factors concerning the texture of French fries manufactured at industrial scale' · U.S. FDA, 'Microwave Ovens' · USDA FSIS, microwave oven cooking page · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-6-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: umiesz opowiedzieć o skórce?",
+     "body": "Nowej lekcji nie będzie. Tylko ty i gorąca patelnia.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "browning-final",
+   "n": 7,
+   "title": "Umiesz opowiedzieć o rumianej skórce?",
+   "hook": "Żadnych nowości. Tylko ty i gorąca patelnia.",
+   "explain": "Użyj tych wiadomości w nowych sytuacjach.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "browning-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "kitchen",
+     "title": "Umiesz opowiedzieć o rumianej skórce?",
+     "body": "Kilka pytań, kilka nowych sytuacji, a potem cały obraz.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i gorąca patelnia."
+     },
+     "art": "steak",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "browning-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Gulasz wołowy",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Robisz gulasz wołowy. Ma mieć smak zrumienionego mięsa. Kiedy zrumienić kawałki?",
+      "options": [
+       "Gdy gotują się w wodnistym sosie",
+       "Przed dodaniem sosu, na gorącej patelni",
+       "Na końcu, w dodatkowym wrzątku"
+      ],
+      "correct": 1,
+      "reveal": "Przed dodaniem sosu. Powierzchnia musi być bez wody i gorętsza niż 150 °C. Gotowane jedzenie ma najwyżej 100 °C, a reakcja Maillarda zwykle przebiega szybko od około 140 °C."
+     },
+     "art": "sear",
+     "source": "Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 2: trzy cukry",
+     "body": "",
+     "fields": {
+      "question": "Który z tych cukrów karmelizuje się w najniższej temperaturze?",
+      "options": [
+       "Fruktoza",
+       "Glukoza",
+       "Sacharoza"
+      ],
+      "correct": 0,
+      "explanation": "Fruktoza karmelizuje się w około 110 °C. Glukoza potrzebuje około 150–160 °C, a sacharoza około 160–170 °C.",
+      "recall_of": "browning-2-05"
+     },
+     "art": null,
+     "source": "University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Yale teachers' curriculum unit, 'Chemistry of Cooking'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lekcja 5: dziesięć stopni więcej",
+     "body": "",
+     "fields": {
+      "question": "O 10 °C cieplej: ile najwyżej razy szybsza może być reakcja Maillarda?",
+      "min": 1,
+      "max": 20,
+      "answer": 5,
+      "unit": "razy",
+      "explanation": "Dodatkowe 10 °C może przyspieszyć reakcję Maillarda 3–5 razy. Przyspiesza ją też środowisko zasadowe, jak ług na preclach.",
+      "recall_of": "browning-5-06"
+     },
+     "art": null,
+     "source": "Review (PMC), 'Maillard Reaction in Flour Product Processing: Mechanism, Impact on Quality, and Mitigation Strategies of Harmful Products' · University of Guelph, Rogers Lab, 'Caramelization and Maillard Reaction' · Wikipedia, 'Lye roll' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Ktoś mówi: „Pieczeń wyszła sucha, bo nie była najpierw obsmażona”. Która odpowiedź jest najlepsza?",
+      "options": [
+       "Tak, skórka by ją uszczelniła",
+       "Tak, obsmażanie dodaje mięsu wody",
+       "Nie, obsmażanie nie zatrzymuje soków"
+      ],
+      "correct": 2,
+      "reveal": "Skórce daleko do wodoszczelności. W testach obsmażone pieczenie traciły tyle samo wilgoci co pozostałe albo więcej. Obsmażenie mocniej by ją zrumieniło i dodało smaku."
+     },
+     "art": "scales",
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 4: z płyty do patelni",
+     "body": "",
+     "fields": {
+      "question": "Jak ciepło przechodzi z płyty elektrycznej do dna patelni?",
+      "options": [
+       "Przez konwekcję",
+       "Przez przewodzenie",
+       "Przez promieniowanie"
+      ],
+      "correct": 1,
+      "explanation": "Przewodzenie przekazuje ciepło przez dotyk. Konwekcja wymaga czegoś, co płynie, jak powietrze. Promieniowanie to mikrofale, podczerwień albo światło.",
+      "recall_of": "browning-4-03"
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.4 Heat Transfer Methods'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Z wierzchu spalony, w środku zimny",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Smażysz bardzo gruby stek na bardzo gorącej patelni. Z wierzchu jest spalony, a w środku wciąż zimny. Co najlepiej to wyjaśnia?",
+      "options": [
+       "W grubym jedzeniu ciepło potrzebuje więcej czasu",
+       "Mięso rumieni się od środka na zewnątrz",
+       "Patelnia oddała ciepło tylko powietrzu"
+      ],
+      "correct": 0,
+      "reveal": "Ciepło przechodzi z gorącej strony na chłodniejszą, a grubsze jedzenie potrzebuje więcej czasu. Tymczasem wierzch może się przegrzać. W wyższej temperaturze ostateczny rozkład prowadzi do przypalenia i gryzącego smaku."
+     },
+     "art": null,
+     "source": "OpenStax College Physics 2e, '14.5 Conduction' · Wikipedia, 'Maillard reaction'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "browning-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 6: chrupiąca frytka",
+     "body": "",
+     "fields": {
+      "question": "Frytki trafiają do gorącego oleju. Co się dzieje z ich skórką?",
+      "options": [
+       "Nasiąka wodą z oleju",
+       "Jest tak samo wilgotna jak wcześniej",
+       "Szybko traci wilgoć"
+      ],
+      "correct": 2,
+      "explanation": "Smażenie szybko usuwa wilgoć ze skórki, a z tą wilgocią wiąże się chrupkość. Jedzenie z samej mikrofalówki często jest z wierzchu rozmiękłe.",
+      "recall_of": "browning-6-11"
+     },
+     "art": null,
+     "source": "Review (PMC), 'Causal factors concerning the texture of French fries manufactured at industrial scale' · Wikipedia, 'Microwave oven'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "browning-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "kitchen",
+     "title": "Cała ścieżka w pięciu myślach",
+     "body": "Skórka nie zamyka soków w środku. Daje smak, a ty umiesz już wyjaśnić, jak to robi.",
+     "fields": {
+      "chain": [
+       "Ciepło wędruje przez przewodzenie, konwekcję albo promieniowanie",
+       "Przed obsmażeniem mokra powierzchnia musi wyschnąć",
+       "Aminokwasy i cukry reagują: brązowy kolor, nowe smaki",
+       "Karmelizacja jest inna: ciepło rozkłada cukier",
+       "Za gorąco: jedzenie się przypala. Mikrofale rzadko je rumienią"
+      ]
+     },
+     "art": null,
+     "source": "Indiana Public Media, 'A Moment of Science: Seared Meat' · OpenStax College Physics 2e, '14.4 Heat Transfer Methods' · Review (PMC), 'Maillard Reaction: Mechanism, Influencing Parameters, Advantages, Disadvantages, and Food Industrial Applications: A Review' · Wikipedia, 'Maillard reaction' · Wikipedia, 'Microwave oven' · Wikipedia, 'Searing'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "browning-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "dark",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "browning-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "draft",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każde pojęcie zapala się przy lekcjach, w których się przydało.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "browning-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "kitchen",
+     "title": "Co dalej?",
+     "body": "Rumianą skórkę już znasz. Teraz rozejrzyj się po reszcie kuchni.",
+     "fields": {
+      "next": [
+       {
+        "title": "Czekolada",
+        "why": "Z czego naprawdę się składa?"
+       },
+       {
+        "title": "Ser",
+        "why": "Skąd ma swój smak?"
+       },
+       {
+        "title": "Jajka",
+        "why": "Co robi z nimi ciepło?"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "steak": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><g transform=\"translate(84 68) rotate(0) scale(1)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M48 28q-8-6 0-13t0-13\"/><path d=\"M84 28q-8-6 0-13t0-13\"/><path d=\"M120 28q-8-6 0-13t0-13\"/></g>",
+  "potatoes": "<g transform=\"translate(32 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#F6E3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-8-5h1M7 3h1M-3 7h1\" fill=\"none\" stroke=\"#D9BE72\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#F6E3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-8-5h1M7 3h1M-3 7h1\" fill=\"none\" stroke=\"#D9BE72\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(51 58) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#F6E3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-8-5h1M7 3h1M-3 7h1\" fill=\"none\" stroke=\"#D9BE72\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M8 92H96Q92 134 68 138H36Q12 134 8 92Z\" fill=\"#8CCBEA\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(130 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13-5q6-6 13-5M2 9q8 0 12-6\" fill=\"none\" stroke=\"#7A4218\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(168 78) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13-5q6-6 13-5M2 9q8 0 12-6\" fill=\"none\" stroke=\"#7A4218\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(149 58) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"21\" ry=\"16\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13-5q6-6 13-5M2 9q8 0 12-6\" fill=\"none\" stroke=\"#7A4218\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M105 92H193Q189 134 165 138H133Q109 134 105 92Z\" fill=\"#E8B04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "meet": "<g class=\"wig\"><path d=\"M46 20L74 36V68L46 84 18 68V36Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"20\" r=\"6\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"74\" cy=\"68\" r=\"6\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"18\" cy=\"36\" r=\"6\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g class=\"wig\"><circle cx=\"150\" cy=\"38\" r=\"16\" fill=\"#6DA5D8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"172\" cy=\"62\" r=\"14\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"136\" cy=\"68\" r=\"14\" fill=\"#8791A3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M100 62V94M88 84L100 98 112 84\" fill=\"none\" stroke=\"#F0862E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><circle cx=\"100\" cy=\"126\" r=\"22\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"132\" r=\"13\" fill=\"#B5702F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"132\" cy=\"132\" r=\"13\" fill=\"#5A2C16\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "potboil": "<path d=\"M30 60H132V126Q132 140 118 140H44Q30 140 30 126Z\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 76H30M132 76H150\" stroke=\"currentColor\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M36 74H126V84H36Z\" fill=\"#5FB3D4\"/><g class=\"up\" fill=\"#EAF6FB\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"54\" cy=\"66\" r=\"8\"/><circle cx=\"82\" cy=\"60\" r=\"10\"/><circle cx=\"110\" cy=\"66\" r=\"7\"/></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M56 44q-8-6 0-13t0-13\"/><path d=\"M84 44q-8-6 0-13t0-13\"/><path d=\"M110 44q-8-6 0-13t0-13\"/></g><path d=\"M170 34A9 9 0 0 1 188 34V104A17 17 0 1 1 170 104Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M179 118V66\" stroke=\"#E4572E\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"179\" cy=\"118\" r=\"9\" fill=\"#E4572E\"/><path d=\"M160 66H170\" stroke=\"#E4572E\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+  "sugarpan": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 88Q50 70 84 78T146 88Z\" fill=\"#C26A1B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 80L84 46 114 80Z\" fill=\"#FFFDF6\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><g fill=\"#C9BFA8\"><circle cx=\"80\" cy=\"66\" r=\"2.5\"/><circle cx=\"92\" cy=\"70\" r=\"2.5\"/><circle cx=\"70\" cy=\"74\" r=\"2.5\"/></g><path d=\"M34 88Q60 82 80 86\" stroke=\"#F0A040\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(56 156) rotate(0) scale(0.8)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(88 156) rotate(0) scale(0.9)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(120 156) rotate(0) scale(0.8)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g>",
+  "shades": "<path d=\"M10 112C10 92 26 74 26 58 26 74 42 92 42 112A16 16 0 0 1 10 112Z\" fill=\"#FFF3CF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M47 112C47 92 63 74 63 58 63 74 79 92 79 112A16 16 0 0 1 47 112Z\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M84 112C84 92 100 74 100 58 100 74 116 92 116 112A16 16 0 0 1 84 112Z\" fill=\"#D07A22\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M121 112C121 92 137 74 137 58 137 74 153 92 153 112A16 16 0 0 1 121 112Z\" fill=\"#8A4215\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M158 112C158 92 174 74 174 58 174 74 190 92 190 112A16 16 0 0 1 158 112Z\" fill=\"#2E1A12\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 142H176M166 134L180 142 166 150\" fill=\"none\" stroke=\"#E4572E\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "candy": "<g class=\"bob\"><g transform=\"translate(72 50) rotate(-14) scale(1.1)\"><path d=\"M-46-14L-26 0-46 14ZM46-14L26 0 46 14Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"-28\" y=\"-18\" width=\"56\" height=\"36\" rx=\"7\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-18-9H10\" stroke=\"#F0B060\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g transform=\"translate(122 108) rotate(10) scale(1.25)\"><path d=\"M-46-14L-26 0-46 14ZM46-14L26 0 46 14Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"-28\" y=\"-18\" width=\"56\" height=\"36\" rx=\"7\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-18-9H10\" stroke=\"#F0B060\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g>",
+  "onions": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"none\" stroke-width=\"9\" stroke-linecap=\"round\"><path d=\"M34 82Q48 62 66 78M58 74Q80 54 96 76M92 80Q112 60 132 80\" stroke=\"currentColor\"/><path d=\"M34 82Q48 62 66 78M92 80Q112 60 132 80\" stroke=\"#B5702F\" stroke-width=\"5\"/><path d=\"M58 74Q80 54 96 76\" stroke=\"#E0A050\" stroke-width=\"5\"/></g><g transform=\"translate(100 34) rotate(0) scale(0.75)\"><path d=\"M0-38Q6-24 24-14 44 0 34 20 24 36 0 36T-34 20Q-44 0-24-14-6-24 0-38Z\" fill=\"#D98A3A\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M0-28Q-22 0 0 34M0-28Q22 0 0 34\" fill=\"none\" stroke=\"#8A4A2B\" stroke-width=\"4\"/></g>",
+  "sear": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(84 66) rotate(0) scale(1)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g class=\"up\" fill=\"#5FB3D4\" stroke=\"currentColor\" stroke-width=\"3\"><path d=\"M28 50q-9 12 0 17 9-5 0-17ZM144 46q-9 12 0 17 9-5 0-17ZM60 14q-8 11 0 16 8-5 0-16ZM112 12q-8 11 0 16 8-5 0-16Z\"/></g>",
+  "scales": "<g transform=\"translate(52 62) rotate(0) scale(0.68)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><rect x=\"12\" y=\"82\" width=\"80\" height=\"10\" rx=\"4\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 92H80L88 146H16Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"119\" r=\"18\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M52 119L42 108\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/><g transform=\"translate(148 62) rotate(0) scale(0.68)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#B98A74\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><rect x=\"108\" y=\"82\" width=\"80\" height=\"10\" rx=\"4\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 92H176L184 146H112Z\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"119\" r=\"18\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M148 119L142 106\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "cutsteak": "<path d=\"M22 66Q22 34 62 34H146Q182 34 180 70L178 100Q176 126 144 126H56Q22 126 22 98Z\" fill=\"#5A2C16\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 68Q34 46 64 46H142Q168 46 167 72L166 98Q164 114 142 114H58Q34 114 34 96Z\" fill=\"#B08070\"/><path d=\"M50 72Q50 60 68 60H138Q152 60 151 74L150 92Q149 100 138 100H64Q50 100 50 90Z\" fill=\"#E0707A\"/><path d=\"M76 72q12 8 24 0M104 88q12-8 26 0\" fill=\"none\" stroke=\"#F4B0B0\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "threeways": "<path d=\"M4 142H196\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 60H60V88H12Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 68H76\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 60Q36 44 60 60Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(24 140) rotate(0) scale(1)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><g transform=\"translate(48 140) rotate(0) scale(1)\"><path d=\"M0 0C-16 0-16-16-6-26-4-18 0-18 0-32 14-20 16 0 0 0Z\" fill=\"#F0862E\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M0-3C-6-3-6-10 0-16 6-10 6-3 0-3Z\" fill=\"#FFC94A\"/></g><circle cx=\"112\" cy=\"60\" r=\"20\" fill=\"#C0762F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"spin\" style=\"transform-origin:112px 116px\"><path d=\"M112 116Q100 98 112 94 124 98 112 116 130 104 134 116 130 128 112 116 124 134 112 138 100 134 112 116 94 128 90 116 94 104 112 116Z\" fill=\"#8CCBEA\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g><path d=\"M84 92Q74 62 88 36M140 92Q150 62 136 36\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M80 44L89 33 97 45M127 45L135 33 144 44\" fill=\"none\" stroke=\"#5FB3D4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 24H194\" stroke=\"#E4572E\" stroke-width=\"9\" stroke-linecap=\"round\"/><g class=\"pulse\"><path d=\"M164 42V78M176 42V84M188 42V78\" stroke=\"#F0862E\" stroke-width=\"5\" stroke-dasharray=\"8 7\" stroke-linecap=\"round\"/></g><rect x=\"156\" y=\"98\" width=\"40\" height=\"22\" rx=\"6\" fill=\"#D9A050\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tiles": "<path d=\"M4 104H96V146H4Z\" fill=\"#BFE0EE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 104V146M66 104V146M4 125H96\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M106 104H196V146H106Z\" fill=\"#C9543B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M106 104V94M118 104V94M130 104V94M142 104V94M154 104V94M166 104V94M178 104V94M190 104V94\" stroke=\"#C9543B\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M116 126H186\" stroke=\"#F5BE55\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/><g transform=\"translate(48 95) rotate(0) scale(1)\"><path d=\"M-30-12Q-34-34-14-34 0-34 6-22L30-10Q42-4 40 8H-28Q-32 0-30-12Z\" fill=\"#F0C09A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g transform=\"translate(148 86) rotate(0) scale(1)\"><path d=\"M-30-12Q-34-34-14-34 0-34 6-22L30-10Q42-4 40 8H-28Q-32 0-30-12Z\" fill=\"#F0C09A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><path d=\"M36 40V24M50 40V20M64 40V24\" stroke=\"#5FB3D4\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>",
+  "metals": "<path d=\"M8 138H194\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"19\" width=\"32\" height=\"117\" rx=\"4\" fill=\"#C9744A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"58\" y=\"70\" width=\"32\" height=\"66\" rx=\"4\" fill=\"#C9D1DB\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"102\" y=\"112\" width=\"32\" height=\"24\" rx=\"4\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"131\" width=\"32\" height=\"5\" rx=\"4\" fill=\"#8791A3\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "toaster": "<g class=\"bob\"><g transform=\"translate(82 48) rotate(0) scale(0.95)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#D9943F\"/></g><g transform=\"translate(112 42) rotate(0) scale(0.95)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#D9943F\"/></g></g><rect x=\"28\" y=\"66\" width=\"140\" height=\"74\" rx=\"18\" fill=\"#C9543B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48 66H148\" stroke=\"#1B2A33\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M168 86H184V98H168\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 140V148M152 140V148\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M48 118H112\" stroke=\"#F0A08A\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"142\" cy=\"116\" r=\"9\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "toasts": "<g transform=\"translate(36 46) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#C99A5A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#FBF0D4\"/></g><g transform=\"translate(100 46) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#A9692F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#E8B45E\"/></g><g transform=\"translate(164 46) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#7A4218\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#B8702C\"/></g><g transform=\"translate(68 116) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#4A2414\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#6B3A1C\"/></g><g transform=\"translate(132 116) rotate(0) scale(0.85)\"><path d=\"M-30 32V-6Q-42-12-38-24-32-36 0-36T38-24Q42-12 30-6V32Z\" fill=\"#1E1410\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-20 22V-8Q-30-14-26-20-20-26 0-26T26-20Q30-14 20-8V22Z\" fill=\"#33231C\"/></g>",
+  "pretzel": "<g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M62 128Q74 92 124 62 158 36 172 62 182 92 146 122 100 150 54 122 18 92 28 62 42 36 76 62 126 92 138 128\" stroke=\"currentColor\" stroke-width=\"28\"/><path d=\"M62 128Q74 92 124 62 158 36 172 62 182 92 146 122 100 150 54 122 18 92 28 62 42 36 76 62 126 92 138 128\" stroke=\"#8A4215\" stroke-width=\"20\"/></g><g fill=\"#FFFDF6\"><rect x=\"34\" y=\"66\" width=\"6\" height=\"6\"/><rect x=\"52\" y=\"52\" width=\"6\" height=\"6\"/><rect x=\"156\" y=\"62\" width=\"6\" height=\"6\"/><rect x=\"142\" y=\"50\" width=\"6\" height=\"6\"/><rect x=\"92\" y=\"130\" width=\"6\" height=\"6\"/><rect x=\"118\" y=\"128\" width=\"6\" height=\"6\"/><rect x=\"70\" y=\"122\" width=\"6\" height=\"6\"/><rect x=\"104\" y=\"72\" width=\"6\" height=\"6\"/></g>",
+  "fries": "<g transform=\"translate(66 96) rotate(-14) scale(1)\"><rect x=\"-6\" y=\"-58\" width=\"12\" height=\"58\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(82 96) rotate(-7) scale(1)\"><rect x=\"-6\" y=\"-74\" width=\"12\" height=\"74\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(98 96) rotate(-2) scale(1)\"><rect x=\"-6\" y=\"-66\" width=\"12\" height=\"66\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(114 96) rotate(4) scale(1)\"><rect x=\"-6\" y=\"-78\" width=\"12\" height=\"78\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(132 96) rotate(12) scale(1)\"><rect x=\"-6\" y=\"-60\" width=\"12\" height=\"60\" rx=\"2\" fill=\"#F5BE55\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><path d=\"M48 76Q100 96 152 76L140 148H60Z\" fill=\"#C9543B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 104L72 138M100 108V138M134 104L128 138\" stroke=\"#F0A08A\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+  "microwave": "<rect x=\"10\" y=\"30\" width=\"180\" height=\"104\" rx=\"12\" fill=\"#D5DAE2\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"44\" width=\"112\" height=\"76\" rx=\"8\" fill=\"#2B3A4C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 108H114\" stroke=\"#8CCBEA\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M56 88H104Q102 106 90 106H70Q58 106 56 88Z\" fill=\"#E4572E\" stroke=\"#F6EBDD\" stroke-width=\"3\"/><g class=\"rise\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M70 78q-5-6 0-12M90 78q-5-6 0-12\"/></g><rect x=\"148\" y=\"46\" width=\"30\" height=\"16\" rx=\"3\" fill=\"#6DAA62\" stroke=\"currentColor\" stroke-width=\"3\"/><g fill=\"#56616E\"><circle cx=\"154\" cy=\"76\" r=\"4\"/><circle cx=\"172\" cy=\"76\" r=\"4\"/><circle cx=\"154\" cy=\"92\" r=\"4\"/><circle cx=\"172\" cy=\"92\" r=\"4\"/></g><circle cx=\"163\" cy=\"112\" r=\"8\" fill=\"#E4572E\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M34 134V144M166 134V144\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\"/>",
+  "waves": "<rect x=\"62\" y=\"36\" width=\"104\" height=\"92\" rx=\"22\" fill=\"#E8A050\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"86\" y=\"58\" width=\"56\" height=\"48\" rx=\"12\" fill=\"#F8E0B0\"/><g class=\"pulse\" fill=\"none\" stroke=\"#E4572E\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M6 58q8-12 16 0t16 0 16 0 16 0 10-2M6 82q8-12 16 0t16 0 16 0 16 0 10-2M6 106q8-12 16 0t16 0 16 0 16 0 10-2\"/></g><path d=\"M196 82H172\" stroke=\"currentColor\" stroke-width=\"0\"/>",
+  "fryer": "<path d=\"M20 48H180L170 136Q168 146 158 146H42Q32 146 30 136Z\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 64H170L162 132Q160 138 154 138H46Q40 138 38 132Z\" fill=\"#F0B63A\"/><g transform=\"translate(66 120) rotate(-24) scale(1)\"><rect x=\"-6\" y=\"-40\" width=\"12\" height=\"44\" rx=\"2\" fill=\"#F8DC8A\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(100 122) rotate(8) scale(1)\"><rect x=\"-6\" y=\"-42\" width=\"12\" height=\"46\" rx=\"2\" fill=\"#F8DC8A\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g transform=\"translate(134 120) rotate(26) scale(1)\"><rect x=\"-6\" y=\"-40\" width=\"12\" height=\"44\" rx=\"2\" fill=\"#F8DC8A\" stroke=\"currentColor\" stroke-width=\"3.5\"/></g><g class=\"up\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"54\" cy=\"76\" r=\"6\"/><circle cx=\"82\" cy=\"70\" r=\"8\"/><circle cx=\"112\" cy=\"74\" r=\"6\"/><circle cx=\"142\" cy=\"70\" r=\"7\"/><circle cx=\"84\" cy=\"100\" r=\"5\"/><circle cx=\"118\" cy=\"106\" r=\"5\"/></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M72 42q-8-6 0-13t0-13\"/><path d=\"M102 42q-8-6 0-13t0-13\"/><path d=\"M132 42q-8-6 0-13t0-13\"/></g>",
+  "pizza": "<path d=\"M18 118H182V136H18Z\" fill=\"#B8C2CE\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28 127H172\" stroke=\"#FFFFFF\" stroke-width=\"5\" stroke-dasharray=\"14 9\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M20 100Q100 118 180 100L172 80Q100 60 28 80Z\" fill=\"#C9772B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 84Q100 66 166 84 100 102 34 84Z\" fill=\"#F5C74A\" stroke=\"currentColor\" stroke-width=\"3\"/><g fill=\"#C9342F\" stroke=\"currentColor\" stroke-width=\"2.5\"><ellipse cx=\"68\" cy=\"83\" rx=\"11\" ry=\"5\"/><ellipse cx=\"102\" cy=\"90\" rx=\"11\" ry=\"5\"/><ellipse cx=\"130\" cy=\"81\" rx=\"11\" ry=\"5\"/><ellipse cx=\"100\" cy=\"77\" rx=\"9\" ry=\"4\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M64 58q-8-6 0-13t0-13\"/><path d=\"M100 58q-8-6 0-13t0-13\"/><path d=\"M136 58q-8-6 0-13t0-13\"/></g>",
+  "candybar": "<path d=\"M34 52H166V126Q166 150 142 150H58Q34 150 34 126Z\" fill=\"#4F78A8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M44 64H156V124Q156 140 140 140H60Q44 140 44 124Z\" fill=\"none\" stroke=\"#F5BE55\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><g class=\"wig\"><path d=\"M70 74V18Q70 12 76 12H126Q132 12 132 18V72Q132 92 122 92T112 78 100 96 88 78 70 74Z\" fill=\"#6B3A1C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M91 14V60M111 14V60M72 36H130\" stroke=\"#4A2414\" stroke-width=\"4\"/></g>"
+ }
+}
