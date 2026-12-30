@@ -400,25 +400,6 @@
       }
     },
     {
-      "id": "utm-links",
-      "world": "work",
-      "project": null,
-      "title": "UTM links",
-      "subtitle": "Tag, name, compare and clean campaign links",
-      "lessons": 6,
-      "slides": 102,
-      "minutes": 26,
-      "checked": true,
-      "updated": "2026-12-29",
-      "art": "tag",
-      "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>",
-      "pl": {
-        "title": "Linki z UTM",
-        "subtitle": "Oznaczaj, nazywaj, porównuj i porządkuj linki kampanii",
-        "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>"
-      }
-    },
-    {
       "id": "moon",
       "world": "space",
       "project": null,
@@ -454,6 +435,25 @@
         "title": "Dlaczego rumiane jedzenie smakuje lepiej",
         "subtitle": "Rumienienie, ciepło i chrupkość",
         "svg": "<path d=\"M150 98H196\" stroke=\"currentColor\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M150 98H194\" stroke=\"#C9543B\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M12 86H156L146 114Q144 120 136 120H32Q24 120 22 114Z\" fill=\"#56616E\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><g transform=\"translate(84 68) rotate(0) scale(1)\"><path d=\"M-52 4C-56-26-24-36 6-32 40-28 58-10 50 10 42 30 12 26-8 30-34 34-50 26-52 4Z\" fill=\"#8A4A2B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-32-20L-14 26M-10-28L10 24M14-28L32 16\" stroke=\"#4A2414\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></g><g class=\"rise\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\".55\"><path d=\"M48 28q-8-6 0-13t0-13\"/><path d=\"M84 28q-8-6 0-13t0-13\"/><path d=\"M120 28q-8-6 0-13t0-13\"/></g>"
+      }
+    },
+    {
+      "id": "utm-links",
+      "world": "work",
+      "project": null,
+      "title": "UTM links",
+      "subtitle": "Tag, name, compare and clean campaign links",
+      "lessons": 6,
+      "slides": 104,
+      "minutes": 26,
+      "checked": true,
+      "updated": "2026-12-30",
+      "art": "tag",
+      "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>",
+      "pl": {
+        "title": "Linki z UTM",
+        "subtitle": "Oznaczaj, nazywaj, porównuj i porządkuj linki kampanii",
+        "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>"
       }
     }
   ]

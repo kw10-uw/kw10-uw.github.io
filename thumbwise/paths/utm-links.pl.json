@@ -761,8 +761,82 @@
      "kind": "explain"
     },
     {
-     "id": "utm-links-2-09",
+     "id": "utm-links-2-build",
      "order": 9,
+     "template": "link_jobs",
+     "surface": "draft",
+     "title": "Każdy link do właściwej szuflady",
+     "body": "",
+     "fields": {
+      "jobs": [
+       {
+        "title": "Link w twoim newsletterze",
+        "text": "Dostaną go wszyscy z listy mailingowej.",
+        "goal": "Email",
+        "sources": [
+         "newsletter",
+         "monday",
+         "my-shop"
+        ],
+        "mediums": [
+         "email",
+         "mailing",
+         "newsletter",
+         "social"
+        ],
+        "right_source": "newsletter"
+       },
+       {
+        "title": "Płatna reklama na Instagramie",
+        "text": "Płacisz za każde kliknięcie.",
+        "goal": "Paid Social",
+        "sources": [
+         "instagram",
+         "ad",
+         "paid"
+        ],
+        "mediums": [
+         "social",
+         "ad",
+         "paid-social",
+         "instagram"
+        ],
+        "right_source": "instagram"
+       },
+       {
+        "title": "SMS do klientów",
+        "text": "Dostaną go wszyscy z twojego klubu SMS.",
+        "goal": "SMS",
+        "sources": [
+         "text",
+         "sms-club",
+         "phone"
+        ],
+        "mediums": [
+         "mobile",
+         "text",
+         "sms",
+         "message"
+        ],
+        "right_source": "sms-club"
+       }
+      ],
+      "campaigns": [
+       "Spring Sale",
+       "spring-sale",
+       "spring_sale"
+      ],
+      "campaign": "spring-sale"
+     },
+     "chapter": 2,
+     "art": null,
+     "source": "Google Analytics Help, Default channel group",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-2-09",
+     "order": 10,
      "chapter": 2,
      "template": "try_it",
      "surface": "signal",
@@ -786,7 +860,7 @@
     },
     {
      "id": "utm-links-2-10",
-     "order": 10,
+     "order": 11,
      "chapter": 2,
      "template": "big_number",
      "surface": "ink",
@@ -804,7 +878,7 @@
     },
     {
      "id": "utm-links-2-11",
-     "order": 11,
+     "order": 12,
      "chapter": 3,
      "template": "steps",
      "surface": "desk",
@@ -838,7 +912,7 @@
     },
     {
      "id": "utm-links-2-12",
-     "order": 12,
+     "order": 13,
      "chapter": 3,
      "template": "compare",
      "surface": "draft",
@@ -868,7 +942,7 @@
     },
     {
      "id": "utm-links-2-13",
-     "order": 13,
+     "order": 14,
      "chapter": 3,
      "template": "try_it",
      "surface": "signal",
@@ -893,7 +967,7 @@
     },
     {
      "id": "utm-links-2-14",
-     "order": 14,
+     "order": 15,
      "chapter": 3,
      "template": "steps",
      "surface": "ink",
@@ -923,7 +997,7 @@
     },
     {
      "id": "utm-links-2-15",
-     "order": 15,
+     "order": 16,
      "chapter": 3,
      "template": "try_it",
      "surface": "draft",
@@ -950,7 +1024,7 @@
     },
     {
      "id": "utm-links-2-16",
-     "order": 16,
+     "order": 17,
      "chapter": 3,
      "template": "capstone",
      "surface": "desk",
@@ -971,7 +1045,7 @@
     },
     {
      "id": "utm-links-2-17",
-     "order": 17,
+     "order": 18,
      "chapter": 3,
      "template": "next_lesson",
      "surface": "ink",
@@ -2319,8 +2393,22 @@
      "kind": "tryit"
     },
     {
-     "id": "utm-links-5-16",
+     "id": "utm-links-5-tool",
      "order": 16,
+     "template": "link_tool",
+     "surface": "ink",
+     "title": "Zbuduj link, którego naprawdę użyjesz",
+     "body": "Wpisz adres strony, source, medium i campaign. Kreator ułoży link, poprawi wielkie litery i spacje i pokaże, do którego kanału trafi. Otworzysz go też ze strony tej ścieżki.",
+     "fields": {},
+     "chapter": 3,
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "utm-links-5-16",
+     "order": 17,
      "chapter": 3,
      "template": "capstone",
      "surface": "desk",
@@ -2342,7 +2430,7 @@
     },
     {
      "id": "utm-links-5-17",
-     "order": 17,
+     "order": 18,
      "chapter": 3,
      "template": "next_lesson",
      "surface": "ink",

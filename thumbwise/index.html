@@ -592,7 +592,7 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 .box .row.lang{cursor:default}.box .row.lang span{display:flex;background:#1E1B3A12;border-radius:12px;padding:3px}
 .lang button{border:0;background:none;min-height:38px;padding:0 14px;border-radius:9px;font-size:15px;font-weight:600;color:#1E1B3A}.lang button[aria-pressed=true]{background:#1E1B3A;color:#fff;font-weight:700}
 .entag{display:inline-block;vertical-align:middle;margin-left:7px;padding:1px 6px;border:1.5px solid currentColor;border-radius:6px;font:700 11px/1.35 var(--body);font-style:normal;letter-spacing:.03em;opacity:.8}
-.ghost{min-height:44px;font-size:14.5px}.small-note{font-size:13px}
+.ghost{min-height:44px;font-size:14.5px}.small-note{font-size:13px}.toolbtn{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:center;width:100%;text-align:left;background:#FFFBF2;color:#1E1B3A;border:2.5px solid #1E1B3A;border-radius:18px;padding:10px 14px;box-shadow:0 4px 0 #1E1B3A;margin:2px 0 6px;font-size:14px}.toolbtn b{display:block;font-size:17.5px;line-height:1.2}.toolbtn svg{width:62px;height:50px}
 @media (prefers-reduced-motion:reduce){.peek{transition:none;transform:none}.jump svg,.qnext svg{animation:none}.home-in,#journey.open,.fb,.fb *,.opt.ok,.opt.bad,.rg.draw{animation:none!important}}
 @media (max-height:700px){.inner{padding-top:calc(62px + env(safe-area-inset-top,0px));padding-bottom:12px;gap:9px}}
 
@@ -932,6 +932,7 @@ const PL={
 "{0} min left":"zostało {0} min",
 "Find out · {0} min":"Sprawdź · {0} min",
 "Swipe for another":"Przesuń po następne",
+"Link builder":"Kreator linków","Label a link and copy it":"Dodaj etykiety i skopiuj link",
 "Or swipe for something new":"Albo przesuń po coś nowego",
 "Pick up where you left off":"Wróć do przerwanej lekcji",
 "Next in {0}":"Dalej na ścieżce: {0}",
@@ -1443,7 +1444,7 @@ function wireSlide(sec,s,L){
   const t=sec.querySelector("[data-try]");
   if(t){const set=()=>{t.classList.add("saved");t.textContent=tr("Saved to your experiments ✓");};if(S.tries[s.id])set();
     t.addEventListener("click",()=>{S.tries[s.id]=!S.tries[s.id];save();if(S.tries[s.id]){set();toast(tr("Saved: we'll remind you"));}else{t.classList.remove("saved");t.textContent=tr("I'll try this");}});}
-  if(D.world==="science")SCI.wire(sec,s,L);
+  if(D.world==="science")SCI.wire(sec,s,L);if(/^link_/.test(s.template))LINKS.wire(sec,s);
   const fin=sec.querySelector(".fin");
   if(fin){sec.classList.add(fin.classList.contains("path")?"f-path":"f-lesson");fin.addEventListener("click",ev=>{const b=ev.target.closest("button");
     if(!b){fin.skipped=true;fin.getAnimations({subtree:true}).forEach(a=>{try{a.finish();}catch(e){}});return;} /* a tap anywhere skips to the end */
@@ -1481,7 +1482,11 @@ const simFile=()=>`sims/text${LANG==="pl"?".pl":""}.json`;
 function loadScience(){const l=LANG;if(sciLang===l)return Promise.resolve();
   const code=typeof SCI!=="undefined"?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="science.js";s.onload=ok;s.onerror=()=>{s.remove();no(new Error("science.js"));};document.head.appendChild(s);});
   return Promise.all([fetch(simFile()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}),code]).then(([d])=>{if(l!==LANG)return loadScience();SCI.setData(d);sciLang=l;});}
+/* The UTM link builder: slides whose template starts with link_, and a button on the path page. */
+function loadLinks(){return typeof LINKS!=="undefined"?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="links.js";s.onload=ok;s.onerror=()=>{s.remove();no(new Error("links.js"));};document.head.appendChild(s);});}
+const hasLinks=l=>l.slides.some(s=>/^link_/.test(s.template));
 function openLesson(id,start){
+  if(typeof LINKS==="undefined"&&hasLinks(LES().find(l=>l.id===id))){const d=D,v=VIEW;loadLinks().then(()=>{if(D===d&&VIEW===v)openLesson(id,start);}).catch(()=>toast(tr("That path didn't load. Try again.")));return;}
   if(D.world==="science"&&sciLang!==LANG){const d=D,v=VIEW;loadScience().then(()=>{if(D===d&&VIEW===v)openLesson(id,start);}).catch(()=>toast(tr("That path didn't load. Try again.")));return;}
   const full=LES().find(l=>l.id===id),L=lessonView(full);hush();cur=L;S.last={path:D.id,lesson:id,n:full.slides.length,label:lname(L)+" · "+L.title,lang:LANG};$("home").hidden=true;$("tabs").hidden=true;const J=$("journey");if(J.hidden){J.hidden=false;J.classList.add("open");setTimeout(()=>J.classList.remove("open"),350);}navTo(3);
   $("jtitle").textContent=lname(L)+" · "+L.title;
@@ -1490,7 +1495,7 @@ function openLesson(id,start){
   /* A new scroller for every lesson: an iPhone can keep showing the old position when the content of a used one is replaced. */
   const used=$("scroller"),sc=used.cloneNode(false);used.replaceWith(sc);sc.addEventListener("keydown",lessonKeys);
   L.slides.forEach((s,i)=>{const sec=document.createElement("section");sec.className="slide s-"+surfOf(s);if(isQuiz(s))sec.classList.add("ask");sec.dataset.i=i;sec.setAttribute("aria-label",tr("Slide {0} of {1}: {2}",i+1,L.slides.length,s.title));
-    sec.innerHTML=(T[s.template]||(typeof SCI!=="undefined"&&SCI.tpl[s.template])||T.picture)(s,L);sc.appendChild(sec);wireSlide(sec,s,L);});
+    sec.innerHTML=(T[s.template]||(typeof SCI!=="undefined"&&SCI.tpl[s.template])||(typeof LINKS!=="undefined"&&LINKS.tpl[s.template])||T.picture)(s,L);sc.appendChild(sec);wireSlide(sec,s,L);});
   sc.querySelectorAll(".slide").forEach(fitSlide);
   if(io)io.disconnect();
   io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.55){const i=+e.target.dataset.i;e.target.classList.add("in");setIdx(i);refreshDynamic(e.target,L);}else if(!e.isIntersecting){e.target.classList.remove("in");if(e.target.unzoom)e.target.unzoom();}}),{root:sc,threshold:[0,.6]});
@@ -1558,7 +1563,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));HOME=null;save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.30-dc92a762"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.30-98e3dddd"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
@@ -1568,7 +1573,7 @@ async function checkUpdate(manual){
     else{const page=await (await freshFile("./")).text();
       if(!page.includes(`BUILD="${v}"`)){if(manual)toast(tr("Update is on its way. Try in a minute."));}
       else{const lib=await (await freshFile("library.json")).json();
-        await Promise.allSettled(["feed.json","science.js",simFile(),...(LANG==="pl"?["feed.pl.json"]:[])].map(freshFile));
+        await Promise.allSettled(["feed.json","science.js","links.js",simFile(),...(LANG==="pl"?["feed.pl.json"]:[])].map(freshFile));
         await Promise.allSettled(lib.paths.flatMap(p=>[freshFile(pathFile(p)),...(p.flag?[freshFile("flags/"+p.flag+".svg")]:[])]));
         updateReady=true;applyUpdate();}}
   }catch(e){if(manual)toast(tr("Couldn't check. Are you online?"));}
@@ -1847,12 +1852,14 @@ function renderPath(){
    ${doneN||at?`<div class="pprog"><span class="segs" aria-hidden="true">${ls.map(l=>`<i class="${S.done[l.id]?"on":""}"></i>`).join("")}</span><span>${tr("{0} of {1} lessons done",doneN,ls.length)}${sc.answered?" · "+tr("{0} of {1} answers right",sc.right,sc.answered):""}</span></div>`:`<p class="promise">${esc(D.promise||"")}</p>`}
    ${nextL?`<section class="next"><span class="nk">${tr(at?"Continue":doneN?"Up next":"Start here")} · ${lname(nextL)}</span><h2>${esc(nextL.title)}</h2>${nextL.hook?`<p>${esc(nextL.hook)}</p>`:""}<button class="big-btn" type="button" id="go">${at?tr("Continue")+" · "+tr("{0} min left",minOf(nextL.slides.length-at)):tr("Start")+" · "+minOf(nextL.slides.length)+" min"}</button></section>`
     :`<section class="next"><span class="nk">${tr("Path complete")}</span><h2>${tr(["You finished it","You've heard of it","You understand it","You can explain it"][m.lvl])}</h2><p>${tr(m.lvl<3?"Run a lesson again to raise your level. Questions also come back in Today.":"That's the top level. Questions still come back in Today, so it stays with you.")}</p></section>`}
+   ${ls.some(l=>l.slides.some(s=>s.template==="link_tool"))?`<button class="toolbtn" type="button" id="tool">${art("tag")}<span><b>${tr("Link builder")}</b>${tr("Label a link and copy it")}</span></button>`:""}
    <ol class="trail">${ls.map(l=>{const st=S.done[l.id]?"done":l===nextL?"now":"",x=lessonScore(l);return `<li class="${st}"><button class="tl-b" type="button" data-l="${l.id}"><span class="n">${S.done[l.id]?TICK:l.final?"★":l.n}</span><span><b>${esc(l.title)}</b><small>${S.done[l.id]&&x.total?tr("{0} of {1} right",x.right,x.total):`${minOf(l.slides.length)} min`}</small></span>${st==="now"?`<em>${tr("Next")}</em>`:""}</button></li>`;}).join("")}</ol>
    ${drafts?`<p class="small-note">${drafts===ls.length?tr("These lessons are still drafts."):drafts+" "+plur(drafts,"draft")} ${tr(`Slides marked "Draft" haven't been fact-checked yet.`)}</p>`:""}
    ${doneN||at||sc.answered?`<div class="confirm" id="reset-row"><button class="ghost" type="button" id="reset">${tr("Reset this path")}</button></div>`:""}
   </div>`;
   $("home").querySelector("[data-back]").addEventListener("click",()=>navBack(()=>{VIEW={screen:"world",world:D.world};renderHome();navTo(1);}));
   if($("go"))$("go").addEventListener("click",()=>openLesson(nextL.id));
+  if($("tool"))$("tool").addEventListener("click",()=>loadLinks().then(()=>LINKS.open(()=>{if($("tool"))$("tool").focus();})).catch(()=>toast(tr("That path didn't load. Try again."))));
   $("home").querySelectorAll("[data-l]").forEach(b=>b.addEventListener("click",()=>openLesson(b.dataset.l,S.done[b.dataset.l]?0:null)));
   if($("reset"))$("reset").addEventListener("click",()=>{const row=$("reset-row");row.innerHTML=`<span>${tr("Erase progress, answers and notes for this path?")}</span><button class="ghost" type="button" id="r-yes" style="background:#C2361F;color:#fff;border-color:#C2361F">${tr("Erase")}</button><button class="ghost" type="button" id="r-no">${tr("Keep")}</button>`;
     $("r-yes").addEventListener("click",()=>{ls.forEach(l=>{delete S.done[l.id];delete S.time[l.id];delete S.pos[l.id];l.slides.forEach(s=>{for(const k of ["ans","notes","tries","an","rec"])delete S[k][s.id];});});if(S.last&&S.last.path===D.id)S.last=null;HOME=null;save();renderHome();toast(tr("Path progress erased"));});$("r-no").addEventListener("click",renderHome);});
