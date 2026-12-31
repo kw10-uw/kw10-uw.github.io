@@ -518,6 +518,24 @@
         "title": "Ptaki",
         "subtitle": "Dinozaury, które śpiewają, podróżują i myślą"
       }
+    },
+    {
+      "id": "why-games-look-real",
+      "world": "games",
+      "project": null,
+      "title": "Why games look real",
+      "subtitle": "Twelve effects, switched on one by one",
+      "lessons": 8,
+      "slides": 118,
+      "minutes": 30,
+      "checked": true,
+      "updated": "2026-12-31",
+      "art": "scene",
+      "icon": "<g transform=\"translate(-11.78 -2.07) scale(1.007)\"><clipPath id=\"s0\"><ellipse cx=\"112\" cy=\"138\" rx=\"74\" ry=\"13\" fill=\"#6B4FD8\"></ellipse></clipPath><ellipse cx=\"112\" cy=\"138\" rx=\"74\" ry=\"13\" fill=\"#5f40b7\"></ellipse><g clip-path=\"url(#s0)\"><g transform=\"translate(-4.0 -3.0)\"><ellipse cx=\"112\" cy=\"138\" rx=\"74\" ry=\"13\" fill=\"#6B4FD8\"></ellipse></g></g><ellipse cx=\"112\" cy=\"138\" rx=\"74\" ry=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.57\"></ellipse><clipPath id=\"s1\"><circle cx=\"96\" cy=\"72\" r=\"60\" fill=\"#A9D6F5\"></circle></clipPath><circle cx=\"96\" cy=\"72\" r=\"60\" fill=\"#8ea6cd\"></circle><g clip-path=\"url(#s1)\"><g transform=\"translate(-4.0 -3.0)\"><circle cx=\"96\" cy=\"72\" r=\"60\" fill=\"#A9D6F5\"></circle></g></g><circle cx=\"96\" cy=\"72\" r=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.57\"></circle><clipPath id=\"s2\"><path d=\"M38 82Q62 62 88 80T154 76A60 60 0 0 1 38 86Z\" fill=\"#7DB84A\"></path></clipPath><path d=\"M38 82Q62 62 88 80T154 76A60 60 0 0 1 38 86Z\" fill=\"#6d904b\"></path><g clip-path=\"url(#s2)\"><g transform=\"translate(-4.0 -3.0)\"><path d=\"M38 82Q62 62 88 80T154 76A60 60 0 0 1 38 86Z\" fill=\"#7DB84A\"></path></g></g><path d=\"M38 82Q62 62 88 80T154 76A60 60 0 0 1 38 86Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.57\" stroke-linejoin=\"round\"></path><circle cx=\"118\" cy=\"44\" r=\"12\" fill=\"#FFC94A\"></circle><path d=\"M54 54Q62 34 80 27\" fill=\"none\" stroke=\"#FFFBF2\" stroke-width=\"5\" stroke-linecap=\"round\"></path></g>",
+      "pl": {
+        "title": "Dlaczego gry wyglądają tak realistycznie",
+        "subtitle": "Dwanaście efektów włączanych po kolei"
+      }
     }
   ]
 }

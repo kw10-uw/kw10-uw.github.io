@@ -1,0 +1,2855 @@
+{
+ "id": "why-games-look-real",
+ "world": "games",
+ "project": null,
+ "title": "Why games look real",
+ "subtitle": "Twelve effects, switched on one by one",
+ "promise": "After this path you can see how a game picture is made, and tell an AI exactly which light, surface and mood you want. Checked in December 2026.",
+ "rhythm": "One lesson a day: about a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Triangles and frames",
+   "intro": 1,
+   "reused": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Normal map",
+   "intro": 2,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Roughness",
+   "intro": 2,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Smooth noise",
+   "intro": 3,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Soft shadows",
+   "intro": 4,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Ambient occlusion",
+   "intro": 4,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "HDRI sky",
+   "intro": 5,
+   "reused": [
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Reflection",
+   "intro": 5,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Glowing skin",
+   "intro": 6,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Beams of light",
+   "intro": 6,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Particles",
+   "intro": 7,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Colour grade",
+   "intro": 7,
+   "reused": [
+    8
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "why-games-look-real-1",
+   "n": 1,
+   "title": "Why does a flat screen look deep?",
+   "hook": "There is nothing behind the glass.",
+   "explain": "A game builds shapes from triangles, shades each one by its angle to the light, and redraws the picture many times a second.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Why does a flat screen look deep?",
+     "body": "On this path you switch twelve effects on and off, one at a time, and learn what to ask for.",
+     "fields": {
+      "hook": "There is nothing behind the glass."
+     },
+     "art": "scene",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "Switch on the light",
+     "body": "Same shapes, same colours. Tap “With light”, then drag across the picture to move the sun.",
+     "fields": {
+      "sim": "flat",
+      "options": [
+       "Without light",
+       "With light"
+      ],
+      "notes": [
+       "Every point has just its own colour. It looks cut out of paper.",
+       "Sides facing the sun are brighter, the others darker. Now drag."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Your eye reads the shading",
+     "body": "Nothing here is really deep. Making some places darker is enough for you to see a shape. Artists call it shading, and games use the same trick.",
+     "fields": {
+      "image_desc": "a flat circle and a shaded ball",
+      "caption": "Same circle, one of them shaded"
+     },
+     "art": "flatpic",
+     "source": "Wikipedia, Shading",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What makes a side bright?",
+     "body": "",
+     "fields": {
+      "question": "One side of a crate is bright, another dark. What decides that?",
+      "options": [
+       "The weight of the crate",
+       "The angle to the light",
+       "The size of the screen"
+      ],
+      "correct": 1,
+      "explanation": "The more a side faces the light, the brighter the game paints it."
+     },
+     "art": null,
+     "source": "Wikipedia, Shading",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "Everything is made of triangles",
+     "body": "Most things in a 3D game are a net of small triangles, called a mesh. A triangle is always flat, so it is quick to draw.",
+     "fields": {
+      "image_desc": "a ball built from triangles",
+      "caption": "A ball with corners"
+     },
+     "art": "mesh",
+     "source": "Wikipedia, Polygon mesh",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "look",
+     "surface": "draft",
+     "title": "How many until it is round?",
+     "body": "Add triangles with the slider.",
+     "fields": {
+      "sim": "tris",
+      "options": [
+       "Triangles"
+      ],
+      "notes": [
+       "A gemstone rather than a ball.",
+       "Getting there. Look at the edge: it still has corners.",
+       "It looks round, but it is still flat pieces. And each one costs time."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sky",
+     "title": "One picture, three steps",
+     "body": "The part of the program that decides the colour is called a shader.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Shape",
+        "text": "Place all the triangles"
+       },
+       {
+        "label": "Light",
+        "text": "Work out how bright each one is"
+       },
+       {
+        "label": "Screen",
+        "text": "Colour the dots you see"
+       }
+      ]
+     },
+     "art": "scene",
+     "source": "Wikipedia, Polygon mesh · Wikipedia, Shading",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "How many pictures a second?",
+     "body": "A game shows one still picture after another. Each is called a frame.",
+     "fields": {
+      "sim": "fps",
+      "ask": "Try all three.",
+      "options": [
+       "12",
+       "30",
+       "60"
+      ],
+      "end": "More frames, smoother motion",
+      "why": "The ball moves equally fast each time. Only the number of pictures changes."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "night",
+     "title": "That is all the time there is",
+     "body": "Sixty frames a second is often named as the minimum for smooth play. So all the light, shadow and shine must be ready in less than a blink.",
+     "fields": {
+      "value": "16.7",
+      "unit": "milliseconds",
+      "context": "for one picture, at 60 a second"
+     },
+     "art": "frames",
+     "source": "Wikipedia, Frame rate",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The game starts to stutter",
+     "body": "",
+     "fields": {
+      "question": "One picture takes 30 milliseconds instead of 16. What do you see?",
+      "options": [
+       "Fewer pictures a second",
+       "Darker pictures",
+       "Smaller pictures"
+      ],
+      "correct": 0,
+      "explanation": "About 33 instead of 60. That is why games fake so much: a good fake is faster."
+     },
+     "art": null,
+     "source": "Wikipedia, Frame rate",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like a flip book",
+     "body": "You draw a little figure on every page and let them flick past.",
+     "fields": {
+      "familiar": "A flip book",
+      "concept": "A game",
+      "pairs": [
+       {
+        "familiar": "One page",
+        "real": "One frame"
+       },
+       {
+        "familiar": "Flicking faster",
+        "real": "More frames a second"
+       }
+      ],
+      "where_it_breaks": "The pages are drawn in advance. A game draws each one while you play."
+     },
+     "art": "frames",
+     "source": "Wikipedia, Frame rate",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Become the sun",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Take an egg or a ball and the torch of your phone, in a dark room.",
+      "steps": [
+       "Shine from the front: how deep does it look?",
+       "Move the light slowly to the side",
+       "Watch where the dark part starts"
+      ],
+      "check_in": "From which side does it look roundest?"
+     },
+     "art": "flatpic",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "sky",
+     "title": "Make it look 3D",
+     "body": "Tap both instructions and compare the pictures.",
+     "fields": {
+      "vague": "Make it look 3D.",
+      "clear": "One sun from the side, about 35 degrees high. Shade every surface by its angle to the light. Add shadows on the ground. Keep it at 60 frames a second on a phone.",
+      "got": "The shapes are 3D, but nobody asked for light. So they look like stickers.",
+      "why": "You say where the light is, what it does, and how fast the game must be.",
+      "demo": "flat"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing step?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "Triangles make the shape",
+       "Light decides how bright each one is",
+       "The dots on the screen get their colour",
+       "And all again, 60 times a second"
+      ],
+      "gap": 1,
+      "options": [
+       "The player chooses the colours",
+       "Light decides how bright each one is",
+       "The triangles turn into photos"
+      ],
+      "correct": 1,
+      "explanation": "Shape, light, screen. The rest of this path is about better light."
+     },
+     "art": null,
+     "source": "Wikipedia, Polygon mesh · Wikipedia, Shading",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: how do you paint a bump?",
+     "body": "The wall is flat. Your eye says it isn’t.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-2",
+   "n": 2,
+   "title": "How do you paint a bump?",
+   "hook": "The wall is flat. Your eye says it isn’t.",
+   "explain": "A normal map tells the light which way each spot leans, and a roughness map tells it how blurry the shine is.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "How do you paint a bump?",
+     "body": "Two invisible pictures make new things look worn and flat walls look like brick.",
+     "fields": {
+      "hook": "The wall is flat. Your eye says it isn’t."
+     },
+     "art": "bumps",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "sky",
+     "title": "More triangles? Too slow",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: triangles and time",
+      "then": "Every triangle costs time, and a frame has 16.7 milliseconds.",
+      "now": "So scratches, bricks and wrinkles are not built. They are faked with light."
+     },
+     "art": null,
+     "source": "Wikipedia, Normal mapping",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "why-games-look-real-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "Give the thumb its fingerprint",
+     "body": "Turn the bumps up, then drag across the picture to move the sun.",
+     "fields": {
+      "sim": "bumps",
+      "options": [
+       "Strength of the bumps"
+      ],
+      "notes": [
+       "Smooth. The crate and the thumb look like plastic toys.",
+       "Ridges and planks. The light moves over them as if they were real.",
+       "Too strong. Now it looks carved, and the trick shows."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "The surface is still flat",
+     "body": "A normal map stores, for every spot, which way it seems to lean. The light believes it and paints a bright and a dark side. No triangle was added.",
+     "fields": {
+      "image_desc": "real bumps, and a flat surface with leaning arrows",
+      "caption": "1: real bumps. 2: only the arrows lean."
+     },
+     "art": "bumps",
+     "source": "Wikipedia, Normal mapping",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "What the light reads",
+     "body": "Look at the scene the way the light sees it.",
+     "fields": {
+      "sim": "bluemap",
+      "options": [
+       "Picture",
+       "Directions"
+      ],
+      "notes": [
+       "This is what the player sees.",
+       "Each colour is a direction. Facing you: light blue. Up: green. To the right: pink."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A strange blue file",
+     "body": "",
+     "fields": {
+      "question": "In a game folder you find a pale blue brick picture. What is it?",
+      "options": [
+       "A normal map",
+       "A broken photo",
+       "A picture for the night level"
+      ],
+      "correct": 0,
+      "explanation": "Pale blue means “facing you”, and most of a wall does. The edges of the bricks have other colours."
+     },
+     "art": null,
+     "source": "Wikipedia, Normal mapping",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Where does the trick fail?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A wall has a strong normal map with deep bricks. From where do you notice that it is flat?",
+      "options": [
+       "Straight from the front",
+       "From the side, along the edge",
+       "From far away"
+      ],
+      "correct": 1,
+      "reveal": "Only the light is faked. The outline stays perfectly straight, so the edge gives it away."
+     },
+     "art": "bumps",
+     "source": "Wikipedia, Normal mapping",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Polished or dusty?",
+     "body": "Change how rough the metal ball is.",
+     "fields": {
+      "sim": "shine",
+      "options": [
+       "Roughness"
+      ],
+      "notes": [
+       "A mirror. You can see the clouds in it.",
+       "Brushed metal. The sky is still there, but blurred.",
+       "Dull, like an old pan. The sky has melted into one even colour."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Tiny bumps blur the shine",
+     "body": "Every surface shines a little, even concrete. On a smooth one the bright spot is small and sharp. On a rough one it is wide and soft.",
+     "fields": {
+      "image_desc": "two balls, one with a small and one with a wide highlight",
+      "caption": "Same ball, different shine"
+     },
+     "art": "shine",
+     "source": "Wikipedia, Phong reflection model · Wikipedia, Physically based rendering · Wikipedia, Reflection in computer graphics",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A small, sharp highlight",
+     "body": "",
+     "fields": {
+      "question": "An apple has a tiny, very bright spot. What does it tell you?",
+      "options": [
+       "The apple is smooth",
+       "The apple is rough",
+       "The apple is heavy"
+      ],
+      "correct": 0,
+      "explanation": "The smoother the skin, the smaller and sharper the reflection of the lamp."
+     },
+     "art": null,
+     "source": "Wikipedia, Phong reflection model",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Match the material",
+     "body": "Choose metal or not, set the roughness, then compare.",
+     "fields": {
+      "sim": "match",
+      "options": [
+       "polished steel",
+       "a rubber ball",
+       "a shiny plastic toy"
+      ],
+      "notes": [
+       "Metal and very smooth: it mirrors the sky and the ground.",
+       "Not metal and rough: colour, but hardly any shine.",
+       "Not metal but smooth: its own colour, with a sharp highlight."
+      ],
+      "end": "Three materials, two settings",
+      "why": "You never changed the shape. Metal or not, and how rough: that already covers a lot."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "A material is a stack of pictures",
+     "body": "Game makers wrap these around a model and call them maps.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Colour",
+        "text": "What it is painted with"
+       },
+       {
+        "label": "Normal map",
+        "text": "Where it seems to bump"
+       },
+       {
+        "label": "Roughness map",
+        "text": "Where it shines and where not"
+       }
+      ]
+     },
+     "art": "sticker",
+     "source": "Wikipedia, Normal mapping · Wikipedia, Phong reflection model · Wikipedia, Texture mapping",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "night",
+     "title": "Older than you may think",
+     "body": "Both ideas come from students’ theses, long before games could use them.",
+     "fields": {
+      "events": [
+       {
+        "date": "1974",
+        "event": "Edwin Catmull wraps pictures around shapes"
+       },
+       {
+        "date": "1975",
+        "event": "Bui Tuong Phong describes the highlight"
+       },
+       {
+        "date": "today",
+        "event": "Your phone does both live"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Phong reflection model · Wikipedia, Texture mapping",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Look at a spoon and a wall",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Find three things around you and describe them like a game maker.",
+      "steps": [
+       "Metal, or not?",
+       "Smooth or rough? Look at the highlight",
+       "Which bumps could be faked?"
+      ],
+      "check_in": "Which one was hardest to describe?"
+     },
+     "art": "balls",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "sky",
+     "title": "Make the ball look like old metal",
+     "body": "Tap both instructions and compare the pictures.",
+     "fields": {
+      "vague": "Make the ball look like old metal.",
+      "clear": "Metal, base roughness 0.45. Add rust spots that are not metal, brown, roughness 0.95. Add a normal map to the thumb and the crate, medium strength.",
+      "got": "A perfect mirror. It is metal, but nothing about it is old.",
+      "why": "Old means uneven: some spots shine and others don’t. That is what a roughness map is for.",
+      "demo": "surface"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: where do endless worlds come from?",
+     "body": "Nobody drew them.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-3",
+   "n": 3,
+   "title": "Where do endless worlds come from?",
+   "hook": "Nobody drew them.",
+   "explain": "Smooth random numbers, added in layers from big to small, make hills, clouds, wood and rust. One seed always gives the same world.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Where do endless worlds come from?",
+     "body": "You make a hundred islands with one button.",
+     "fields": {
+      "hook": "Nobody drew them."
+     },
+     "art": "noise",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Who draws a whole planet?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "In Minecraft the world keeps going as you walk. Where does the next hill come from?",
+      "options": [
+       "An artist drew it",
+       "The game calculates it",
+       "It is a photo of a real hill"
+      ],
+      "correct": 1,
+      "reveal": "It is made while you explore. The word for it is procedural: made by a rule."
+     },
+     "art": "layers",
+     "source": "Wikipedia, Minecraft",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "Three ways to be random",
+     "body": "Each picture is a row of hills made by chance.",
+     "fields": {
+      "sim": "hills",
+      "options": [
+       "Pure chance",
+       "Smooth noise",
+       "Layers"
+      ],
+      "notes": [
+       "Every spot rolls its own dice. Nature doesn’t look like this.",
+       "Neighbours stay close to each other. Soft hills, but a little boring.",
+       "Big hills, plus smaller ones, plus tiny ones. Suddenly it is a landscape."
+      ],
+      "end": "This is procedural noise",
+      "why": "Noise here has nothing to do with sound. It means chance that changes smoothly."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "Too clean for Hollywood",
+     "body": "After working on the film Tron, Ken Perlin was unhappy with how machine-like computer pictures looked. In 1983 he invented smooth noise. It won him an Academy Award.",
+     "fields": {
+      "image_desc": "video tape with a star",
+      "caption": "A film award for a formula"
+     },
+     "art": "tape",
+     "source": "Wikipedia, Perlin noise",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What makes noise smooth?",
+     "body": "",
+     "fields": {
+      "question": "What is special about smooth noise?",
+      "options": [
+       "It is quieter",
+       "Neighbouring spots are similar",
+       "It contains no chance"
+      ],
+      "correct": 1,
+      "explanation": "In nature a hill doesn’t jump. One step further, the ground is almost as high."
+     },
+     "art": null,
+     "source": "Wikipedia, Perlin noise",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "From big to small",
+     "body": "Each layer is twice as fine and half as strong. Such a layer is called an octave.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Large",
+        "text": "Mountains and valleys"
+       },
+       {
+        "label": "Medium",
+        "text": "Hills and hollows"
+       },
+       {
+        "label": "Small",
+        "text": "Stones and bumps"
+       }
+      ]
+     },
+     "art": "layers",
+     "source": "Wikipedia, Perlin noise",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Make an island",
+     "body": "Change the scale and the detail, then ask for a new seed three times.",
+     "fields": {
+      "sim": "island",
+      "options": [
+       "Scale",
+       "Detail"
+      ],
+      "end": "One number, one world",
+      "why": "Low is water, then sand, grass, rock and snow. The map itself is stored nowhere, only the rule and the seed."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "sky",
+     "title": "The seed is a recipe number",
+     "body": "Give the rule the same seed, and you get exactly the same world. Two friends with the same version of Minecraft can explore the same world by sharing one number.",
+     "fields": {
+      "image_desc": "a rolling die",
+      "caption": "Chance you can repeat"
+     },
+     "art": "dice",
+     "source": "Wikipedia, Minecraft",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The world is gone. Or is it?",
+     "body": "",
+     "fields": {
+      "question": "You lost your island but wrote down the seed and the settings. What now?",
+      "options": [
+       "It is lost for good",
+       "You get a similar one",
+       "You get exactly the same one"
+      ],
+      "correct": 2,
+      "explanation": "Same rule, same seed, same settings: the same result, every time."
+     },
+     "art": null,
+     "source": "Wikipedia, Minecraft",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "look",
+     "surface": "draft",
+     "title": "Noise can also rust",
+     "body": "Smooth noise decides where the metal ball has rust.",
+     "fields": {
+      "sim": "rust",
+      "options": [
+       "Rust"
+      ],
+      "notes": [
+       "Too clean. Fresh from the factory.",
+       "Patches, not dots. It looks as if it had stood in the rain.",
+       "A lot of rust. Now it tells a different story."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "night",
+     "title": "Drawn or calculated?",
+     "body": "Most games mix both.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Drawn by hand",
+        "value": "Every corner has a meaning, but it takes long"
+       },
+       {
+        "label": "Made by a rule",
+        "value": "Endless and tiny to store, but it can feel empty"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Procedural texture",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like baking without a mould",
+     "body": "The recipe is short, and yet no two loaves look alike.",
+     "fields": {
+      "familiar": "Baking bread",
+      "concept": "Procedural noise",
+      "pairs": [
+       {
+        "familiar": "The recipe",
+        "real": "The rule"
+       },
+       {
+        "familiar": "The oven that day",
+        "real": "The seed"
+       }
+      ],
+      "where_it_breaks": "You can’t bake the same loaf twice. With the same seed you can."
+     },
+     "art": "layers",
+     "source": "Wikipedia, Procedural texture",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Find noise outdoors",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Look for patterns that seem random but not messy.",
+      "steps": [
+       "Clouds, bark, a wet pavement, marble",
+       "Find the big shapes first",
+       "Then the smaller ones inside them"
+      ],
+      "check_in": "How many layers could you count?"
+     },
+     "art": "noise",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "draft",
+     "title": "Generate a random island",
+     "body": "What would you get, and what do you really want?",
+     "fields": {
+      "vague": "Generate a random island.",
+      "clear": "Height from smooth noise with 5 octaves, each twice as fine and half as strong. Lower it towards the edges. Water below 0.4, then sand, grass, rock, snow. Show the seed, and give me a button for a new one.",
+      "got": "Perhaps scattered dots, and a different island each time, so you can never get the good one back.",
+      "why": "The right words are smooth noise, octaves and seed. With them the good island can be repeated."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why do things float without shadows?",
+     "body": "Your eye needs something to hold on to.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-4",
+   "n": 4,
+   "title": "Why do things float without shadows?",
+   "hook": "Your eye needs something to hold on to.",
+   "explain": "Shadows tell you where a thing stands. Big lights make soft edges, and ambient occlusion darkens the corners light can hardly reach.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Why do things float without shadows?",
+     "body": "First a small test for your eyes.",
+     "fields": {
+      "hook": "Your eye needs something to hold on to."
+     },
+     "art": "float",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "On the ground or in the air?",
+     "body": "Guess for four balls. After each guess the shadows come on.",
+     "fields": {
+      "sim": "float",
+      "ask": "Where is the ball?",
+      "notes": [
+       "It lies on the ground: the shadow starts right under it.",
+       "It hangs in the air: its shadow lies apart from it."
+      ],
+      "why": "Without shadows it was hard to tell. A ball that sits higher in the picture could also just be further away."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A shadow is what light can’t see",
+     "body": "Imagine a camera where the lamp is. Whatever it sees is lit. Whatever is hidden behind something lies in shadow. Games really check it that way.",
+     "fields": {
+      "image_desc": "a sun looking at a crate",
+      "caption": "Seen from the lamp there are no shadows"
+     },
+     "art": "lampview",
+     "source": "Wikipedia, Shadow mapping",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "You are the lamp",
+     "body": "",
+     "fields": {
+      "question": "You look from exactly where the only lamp is. How many shadows appear?",
+      "options": [
+       "None",
+       "One for each thing",
+       "Only the long ones"
+      ],
+      "correct": 0,
+      "explanation": "Every shadow is hidden exactly behind the thing that casts it."
+     },
+     "art": null,
+     "source": "Wikipedia, Shadow mapping",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Make the sun bigger",
+     "body": "Watch the edges of the shadows.",
+     "fields": {
+      "sim": "sunsize",
+      "options": [
+       "Size of the light"
+      ],
+      "notes": [
+       "A tiny light: edges like cut with scissors.",
+       "A real sun: sharp near the object, softer further away.",
+       "A huge light, like a cloudy sky: hardly any edge at all."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "The soft edge has a name",
+     "body": "From the edge of a shadow you would see only part of the sun. So it is only partly dark there. This zone is the penumbra, and games call the result soft shadows.",
+     "fields": {
+      "image_desc": "a thumb with a dark and a pale shadow",
+      "caption": "Dark core, pale edge"
+     },
+     "art": "soft",
+     "source": "Wikipedia, Umbra and penumbra",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Hand over the table",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Hold your hand under a lamp and look at its shadow on the table. Don’t touch the lamp, it can be hot.",
+      "steps": [
+       "Start close to the table",
+       "Lift your hand slowly towards the lamp",
+       "Watch the edge of the shadow"
+      ],
+      "check_in": "Where was the edge sharpest?"
+     },
+     "art": "soft",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A cloudy day",
+     "body": "",
+     "fields": {
+      "question": "Why do you hardly see shadows on a cloudy day?",
+      "options": [
+       "There is no light",
+       "Light comes from the whole sky",
+       "Clouds swallow shadows"
+      ],
+      "correct": 1,
+      "explanation": "The cloudy sky is one enormous lamp. Something is always lit from somewhere."
+     },
+     "art": null,
+     "source": "Wikipedia, Umbra and penumbra",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Darken the corners",
+     "body": "The sun’s shadows are off here. Look under the ball and beside the crate.",
+     "fields": {
+      "sim": "corners",
+      "options": [
+       "Off",
+       "On",
+       "Only the effect"
+      ],
+      "notes": [
+       "Things stand there like stickers.",
+       "A soft dark rim where things touch. They get weight.",
+       "White: open to the sky. Dark: hard for light to reach."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Ambient occlusion",
+     "body": "Light also comes from the sky, from all sides. Corners, cracks and the inside of a tube get less of it. Ambient occlusion works out how open each spot is.",
+     "fields": {
+      "image_desc": "a dark corner beside a crate",
+      "caption": "The darkness in the corner of a room"
+     },
+     "art": "corner",
+     "source": "Wikipedia, Ambient occlusion",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "night",
+     "title": "Two kinds of dark",
+     "body": "In games the second one became known with Crysis in 2007, in a fast version.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Shadow",
+        "value": "Something blocks one lamp. It moves with the lamp."
+       },
+       {
+        "label": "Ambient occlusion",
+        "value": "Little sky reaches the corner. It stays when the lamp moves."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Ambient occlusion · Wikipedia, Screen space ambient occlusion · Wikipedia, Shadow mapping",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Everything seems to hover",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "It is a cloudy scene without hard shadows, and all the furniture seems to hover. What do you add?",
+      "options": [
+       "Ambient occlusion",
+       "A brighter sun",
+       "More triangles"
+      ],
+      "correct": 0,
+      "reveal": "It darkens the narrow gap under each leg, and the furniture stands firmly again."
+     },
+     "art": "corner",
+     "source": "Wikipedia, Ambient occlusion",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "sky",
+     "title": "Add realistic shadows",
+     "body": "Tap both instructions and compare the pictures.",
+     "fields": {
+      "vague": "Make it darker, more realistic.",
+      "clear": "One sun. Shadows sharp where things touch the ground and softer further away. Add ambient occlusion in corners and under objects, subtle. Shadows never fully black.",
+      "got": "The whole picture got darker. Nothing stands more firmly than before.",
+      "why": "You separate two things: the shadow of the sun, and the darkness in corners.",
+      "demo": "ground"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: what does a shiny ball see?",
+     "body": "Everything except itself.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-5",
+   "n": 5,
+   "title": "What does a shiny ball see?",
+   "hook": "Everything except itself.",
+   "explain": "A picture of the whole sky lights the scene and appears in shiny things. Flat mirrors like puddles are drawn by showing the scene again, upside down.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "What does a shiny ball see?",
+     "body": "Change the sky, and everything under it changes too.",
+     "fields": {
+      "hook": "Everything except itself."
+     },
+     "art": "dome",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "Four skies, one scene",
+     "body": "Each sky brings its own light. Watch the ball, the crate and the grass.",
+     "fields": {
+      "sim": "skies",
+      "options": [
+       "Noon",
+       "Sunset",
+       "Night",
+       "Studio"
+      ],
+      "notes": [
+       "Blue light from above, so even the shade is a little blue.",
+       "Everything turns warm, and the ball shows a violet sky.",
+       "Cold and dark. A weak blue light, like the moon, still makes shadows.",
+       "A photo studio: grey, with bright lamps mirrored in the ball."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "A sky wrapped around the world",
+     "body": "Someone photographs a real place in all directions. The game wraps the picture around the scene like a dome and lets it shine. This is called an HDRI sky.",
+     "fields": {
+      "image_desc": "a dome of sky over a shiny ball",
+      "caption": "One photo, a thousand little lamps"
+     },
+     "art": "dome",
+     "source": "Wikipedia, Image-based lighting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "look",
+     "surface": "draft",
+     "title": "With and without the sky",
+     "body": "The sun stays on in both. Look at the side facing away from it.",
+     "fields": {
+      "sim": "skylight",
+      "options": [
+       "Sun only",
+       "Sun and sky"
+      ],
+      "notes": [
+       "The shade gets the same plain light everywhere, and the ball mirrors only grey.",
+       "Now the shade has colours too, and everything belongs together."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What does the sky picture do?",
+     "body": "",
+     "fields": {
+      "question": "An HDRI sky is more than a background. What else does it do?",
+      "options": [
+       "It plays the sound of wind",
+       "It lights the whole scene",
+       "It makes the game faster"
+      ],
+      "correct": 1,
+      "explanation": "Every part of the picture shines with its own colour. That is why objects suddenly fit the place."
+     },
+     "art": null,
+     "source": "Wikipedia, Image-based lighting",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The world in a spoon",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Take a clean spoon to the window.",
+      "steps": [
+       "Find the window in it",
+       "Turn around slowly with it",
+       "Breathe on it and look again"
+      ],
+      "check_in": "What did your breath do to the reflection?"
+     },
+     "art": "spoon",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Crouch down by the puddle",
+     "body": "The slider moves your eyes from low down to high above.",
+     "fields": {
+      "sim": "puddle",
+      "options": [
+       "Looking down"
+      ],
+      "notes": [
+       "From low down the puddle is almost a mirror.",
+       "Half mirror, half water: you begin to see the ground through it.",
+       "From above you mostly see the dark bottom."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Flat view, strong mirror",
+     "body": "Water, glass and even a road reflect much more when you look along them. It is a law of physics, and good games copy it.",
+     "fields": {
+      "image_desc": "the thumb mirrored in a puddle",
+      "caption": "Try it at the next lake"
+     },
+     "art": "puddle",
+     "source": "Wikipedia, Fresnel equations",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A trick with a second room",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Old games had perfect mirrors on slow machines. How?",
+      "options": [
+       "They filmed real mirrors",
+       "They built the room twice",
+       "The player drew them"
+      ],
+      "correct": 1,
+      "reveal": "Behind the “mirror” was a hole, and behind it the whole room again, reversed. Some older games really did that."
+     },
+     "art": "puddle",
+     "source": "Wikipedia, Reflection in computer graphics",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "night",
+     "title": "Three ways to reflect",
+     "body": "",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Sky picture",
+        "value": "Fast. Good for balls and cars, but it shows only the surroundings."
+       },
+       {
+        "label": "Planar reflection",
+        "value": "The scene drawn again, mirrored. Perfect for one flat surface."
+       },
+       {
+        "label": "Ray tracing",
+        "value": "Follows the light. Very accurate, but slower, even on new graphics cards."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Image-based lighting · Wikipedia, Ray tracing · Wikipedia, Reflection in computer graphics",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like playing billiards backwards",
+     "body": "Ray tracing asks: where did the light in this dot come from?",
+     "fields": {
+      "familiar": "Billiards",
+      "concept": "Ray tracing",
+      "pairs": [
+       {
+        "familiar": "A ball’s path",
+        "real": "A ray of light"
+       },
+       {
+        "familiar": "The cushion",
+        "real": "A shiny surface"
+       }
+      ],
+      "where_it_breaks": "A ball slows down and stops. Light goes on until it hits something."
+     },
+     "art": "rays",
+     "source": "Wikipedia, Ray tracing",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A calm lake for a phone game",
+     "body": "",
+     "fields": {
+      "question": "One flat lake should mirror trees on a phone. What do you want?",
+      "options": [
+       "Planar reflection",
+       "Ray tracing everywhere",
+       "A darker lake"
+      ],
+      "correct": 0,
+      "explanation": "One flat surface is exactly what it is good at. Ray tracing for the whole scene would cost far more time."
+     },
+     "art": null,
+     "source": "Wikipedia, Ray tracing · Wikipedia, Reflection in computer graphics",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "sky",
+     "title": "Make everything reflective",
+     "body": "Tap both instructions and compare the pictures.",
+     "fields": {
+      "vague": "Make everything reflective.",
+      "clear": "Light the scene with an evening HDRI sky. The metal ball reflects the sky. The puddle uses a planar reflection, small ripples, stronger at a low angle. Everything else stays matt.",
+      "got": "A cold studio, and only the ball and the puddle are mirrors. The AI had to guess what “everything” means.",
+      "why": "You choose the sky first, then say which things may shine. Matt things make shiny ones special.",
+      "demo": "sky"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why does your ear glow?",
+     "body": "Light goes in, and comes out red.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-6",
+   "n": 6,
+   "title": "Why does your ear glow in the sun?",
+   "hook": "Light goes in, and comes out red.",
+   "explain": "Skin and wax let light in and scatter it, and dusty air shows the path of the light. Both make a scene feel warm and full.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Why does your ear glow in the sun?",
+     "body": "Two effects in which light passes through things.",
+     "fields": {
+      "hook": "Light goes in, and comes out red."
+     },
+     "art": "hand",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Light up your finger",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Switch on the torch of your phone and make the room dark.",
+      "steps": [
+       "Hold a fingertip over the light, only for a few seconds",
+       "Look at the edges",
+       "Try the same with a coin"
+      ],
+      "check_in": "Which one glowed, and in which colour?"
+     },
+     "art": "hand",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "The same with our thumb",
+     "body": "The sun is behind it. Let the light in, then drag to move the sun.",
+     "fields": {
+      "sim": "glow",
+      "options": [
+       "Light passing through"
+      ],
+      "notes": [
+       "Dark and hard, like painted wood.",
+       "Warm and soft. The edges glow, as if there were life inside.",
+       "Too much. Now it is a paper lantern."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Light takes a walk inside",
+     "body": "Light enters skin, bounces around and comes out somewhere else. This is called subsurface scattering. Marble, leaves, wax and milk do it too.",
+     "fields": {
+      "image_desc": "a glowing candle",
+      "caption": "That is why candles look so soft"
+     },
+     "art": "wax",
+     "source": "Wikipedia, Subsurface scattering",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Most of what you see is from inside",
+     "body": "Only about 6 percent bounces straight off the skin. That is why skin without this effect can look like plastic.",
+     "fields": {
+      "value": "94%",
+      "unit": "of the light",
+      "context": "from skin has been inside it first"
+     },
+     "art": "hand",
+     "source": "Wikipedia, Subsurface scattering",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Which one needs it?",
+     "body": "",
+     "fields": {
+      "question": "Which thing looks wrong without subsurface scattering?",
+      "options": [
+       "A steel helmet",
+       "A glass of milk",
+       "A brick"
+      ],
+      "correct": 1,
+      "explanation": "Milk lets light in. Without the effect it looks like white paint."
+     },
+     "art": null,
+     "source": "Wikipedia, Subsurface scattering",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Fill the room with dust",
+     "body": "The sun shines through four narrow windows.",
+     "fields": {
+      "sim": "dust",
+      "options": [
+       "Dust in the air"
+      ],
+      "notes": [
+       "Clean air. You only see where the light lands.",
+       "Now the light itself becomes visible. The room feels old and quiet.",
+       "Too thick. The beams swallow the picture."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "A beam needs something to hit",
+     "body": "A beam is invisible until something floats in it: fog, smoke, dust. Each speck shines a little. Games call it volumetric light, players say god rays.",
+     "fields": {
+      "image_desc": "two beams of light with specks of dust",
+      "caption": "Dust draws the beam"
+     },
+     "art": "beams",
+     "source": "Wikipedia, Volumetric lighting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Why no beams on the Moon?",
+     "body": "",
+     "fields": {
+      "question": "Sunlight falls through a hatch on the Moon. Why do you see no beam?",
+      "options": [
+       "The sun is too weak",
+       "Nothing floats in between",
+       "Beams are always blue"
+      ],
+      "correct": 1,
+      "explanation": "No air, no fog, no hanging dust. The light passes, but nothing shows it to you."
+     },
+     "art": null,
+     "source": "Wikipedia, Volumetric lighting",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Do sunbeams spread out?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Beams between the clouds seem to spread like a fan. Do they really?",
+      "options": [
+       "Yes, the sun is close",
+       "No, they are almost parallel",
+       "Only in the evening"
+      ],
+      "correct": 1,
+      "reveal": "It is perspective, like a straight road that seems to get narrower far away."
+     },
+     "art": "road",
+     "source": "Wikipedia, Crepuscular rays",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Where to put the beams",
+     "body": "They cost a lot of time, so use them where they say something.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Guide",
+        "text": "Let a beam point to the way out"
+       },
+       {
+        "label": "Mood",
+        "text": "Morning, a church, an old attic"
+       },
+       {
+        "label": "Contrast",
+        "text": "They need darkness around them"
+       }
+      ]
+     },
+     "art": "beams",
+     "source": "Wikipedia, Volumetric lighting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "night",
+     "title": "Through the thing, or through the air",
+     "body": "",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Subsurface scattering",
+        "value": "Light inside a thing: skin, wax, leaves"
+       },
+       {
+        "label": "Volumetric light",
+        "value": "Light inside the air: fog, smoke, dust"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Subsurface scattering · Wikipedia, Volumetric lighting",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The hero looks like a doll",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The face has good colours, bumps and shadows, but still looks like plastic. What is missing?",
+      "options": [
+       "More triangles",
+       "Fog in the room",
+       "Light that enters the skin"
+      ],
+      "correct": 2,
+      "reveal": "Subsurface scattering softens the edges of shadows on skin and lets ears and nostrils glow."
+     },
+     "art": "hand",
+     "source": "Wikipedia, Subsurface scattering",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "sky",
+     "title": "Make the light magical",
+     "body": "Tap both instructions and compare the pictures.",
+     "fields": {
+      "vague": "Make the light magical.",
+      "clear": "A dark brick room. Low evening sun through four narrow windows. Volumetric light with thin dust, visible beams, the rest stays dark. Subsurface scattering on the thumb only, warm red at the edges.",
+      "got": "Brighter and more colourful. Magical is a feeling, and the AI can only guess which one.",
+      "why": "A place, a time of day, a light source, and what should stay dark. Now it has a mood.",
+      "demo": "glow"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why do films feel different from games?",
+     "body": "Part of the answer is the camera.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-7",
+   "n": 7,
+   "title": "Why do films feel different from games?",
+   "hook": "Part of the answer is the camera.",
+   "explain": "Particles fill the air, motion blur copies a real camera, and a colour grade gives the whole picture one mood.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-7-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Why do films feel different from games?",
+     "body": "Sparks, streaks and colours: the last three effects.",
+     "fields": {
+      "hook": "Part of the answer is the camera."
+     },
+     "art": "camera",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-7-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "Fire, snow, sparks",
+     "body": "Try all three, and change how many there are and how long they live.",
+     "fields": {
+      "sim": "sparks",
+      "options": [
+       "Fire",
+       "Snow",
+       "Sparks"
+      ],
+      "end": "All of it is small dots",
+      "why": "Fire is dots that rise, shrink and turn red. Snow falls slowly. Sparks are thrown and fall back."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "A particle system",
+     "body": "Fire has no fixed shape, so it is very hard to model. Instead, a source sends out many small pictures, and each lives by simple rules. The film Star Trek II used it in 1982.",
+     "fields": {
+      "image_desc": "a box throwing out dots that shrink",
+      "caption": "Born, fly, fade"
+     },
+     "art": "emitter",
+     "source": "Wikipedia, Particle system",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Four rules for any particle",
+     "body": "With these four you can describe rain, smoke or magic.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Birth",
+        "text": "Where, and how many a second"
+       },
+       {
+        "label": "Motion",
+        "text": "Up, down, or thrown"
+       },
+       {
+        "label": "Change",
+        "text": "Smaller, paler, another colour"
+       },
+       {
+        "label": "End",
+        "text": "After how many seconds"
+       }
+      ]
+     },
+     "art": "fire",
+     "source": "Wikipedia, Particle system",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The smoke stops too early",
+     "body": "",
+     "fields": {
+      "question": "Smoke disappears right above the chimney. Which setting do you change?",
+      "options": [
+       "How long a particle lives",
+       "The size of the house",
+       "The colour of the sky"
+      ],
+      "correct": 0,
+      "explanation": "With a longer life each puff gets further before it fades."
+     },
+     "art": null,
+     "source": "Wikipedia, Particle system",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-7-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "look",
+     "surface": "sky",
+     "title": "Freeze a jump",
+     "body": "One frame of a jump. Change how long the camera stays open.",
+     "fields": {
+      "sim": "shutter",
+      "options": [
+       "Exposure time"
+      ],
+      "notes": [
+       "Perfectly sharp. He could just as well be hanging there.",
+       "A short streak. You see the path he is taking.",
+       "A long streak. Fast, but the hero is hard to recognise."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A camera needs time to look",
+     "body": "A film camera collects light for a short moment. Whatever moves in that moment is smeared. A game picture is frozen, so games add motion blur on purpose.",
+     "fields": {
+      "image_desc": "a running thumb with pale copies behind it",
+      "caption": "Many moments in one picture"
+     },
+     "art": "blur",
+     "source": "Wikipedia, Motion blur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "vote",
+     "surface": "signal",
+     "title": "Do you like motion blur?",
+     "body": "Players argue about this one.",
+     "fields": {
+      "options": [
+       "Yes, it feels like a film",
+       "No, I want to see clearly",
+       "Only in racing games"
+      ],
+      "end": "Whatever you choose, give players a switch for it."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-7-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Hard to aim",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "In a fast game players miss because everything smears when they turn. What do you do?",
+      "options": [
+       "Blur only fast objects",
+       "Blur everything more",
+       "Slow the players down"
+      ],
+      "correct": 0,
+      "reveal": "The swinging sword may streak. The view the player aims with should stay sharp."
+     },
+     "art": "blur",
+     "source": "Wikipedia, Motion blur",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-7-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "look",
+     "surface": "sky",
+     "title": "Give it a mood",
+     "body": "Pick a mood, then change it with the sliders.",
+     "fields": {
+      "sim": "mood",
+      "options": [
+       "Neutral",
+       "Warm",
+       "Cold",
+       "Cinema"
+      ],
+      "labels": [
+       "Temperature",
+       "Contrast",
+       "Colour strength"
+      ],
+      "notes": [
+       "As the scene is.",
+       "Holidays, memories, safety.",
+       "Danger, loneliness, winter.",
+       "Orange light, blue-green shadows."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "night",
+     "title": "The last brush over everything",
+     "body": "A colour grade changes the finished picture, not the things in it. Films do it all the time. Orange and blue-green are popular, because the two colours lift each other.",
+     "fields": {
+      "image_desc": "the same landscape in two colour moods",
+      "caption": "Same place, another film"
+     },
+     "art": "grade",
+     "source": "Wikipedia, Color grading",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like music for the eyes",
+     "body": "You hardly notice it, but it tells you how to feel.",
+     "fields": {
+      "familiar": "Film music",
+      "concept": "Colour grade",
+      "pairs": [
+       {
+        "familiar": "Sad music",
+        "real": "Cold colours"
+       },
+       {
+        "familiar": "Added at the end",
+        "real": "Laid over the picture"
+       }
+      ],
+      "where_it_breaks": "Music can’t hide anything. Too strong a grade can."
+     },
+     "art": "grade",
+     "source": "Wikipedia, Color grading",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 5: the sky",
+     "body": "",
+     "fields": {
+      "question": "What changes the light on the things themselves?",
+      "options": [
+       "The HDRI sky",
+       "The colour grade",
+       "The frame rate"
+      ],
+      "correct": 0,
+      "explanation": "The sky lights the scene. The grade only recolours the finished picture.",
+      "recall_of": "why-games-look-real-5-04"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Color grading · Wikipedia, Image-based lighting",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "why-games-look-real-7-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "look_ai",
+     "surface": "sky",
+     "title": "Make it cinematic",
+     "body": "Tap both instructions and compare the pictures.",
+     "fields": {
+      "vague": "Make it cinematic.",
+      "clear": "Low evening sun. Colour grade: warm orange light, blue-green shadows, a little more contrast. Fine dust particles in the air, about 30, slow. Motion blur only on fast objects, with a switch.",
+      "got": "Stronger colours and hard contrast. Loud, but not a film.",
+      "why": "Cinematic is not one button. It is light, colour, air and camera. This picture stands still, so it has no blur.",
+      "demo": "mood"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-7-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Final: direct your own scene",
+     "body": "Twelve effects, and time for only some of them.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "why-games-look-real-final",
+   "n": 8,
+   "title": "Can you direct your own scene?",
+   "hook": "Twelve effects, and time for only some of them.",
+   "explain": "You see which effect is missing, choose what is worth its time, and describe your look so that an AI can build it.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "why-games-look-real-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Can you direct your own scene?",
+     "body": "No new facts. Just you, one scene and everything you can switch on.",
+     "fields": {
+      "hook": "Twelve effects, and time for only some of them."
+     },
+     "art": "director",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "why-games-look-real-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "look",
+     "surface": "sky",
+     "title": "Spot the missing effect",
+     "body": "In five pictures one effect is missing.",
+     "fields": {
+      "sim": "missing",
+      "options": [
+       "The shadows",
+       "Reflection in the puddle",
+       "Surface bumps",
+       "Light in the skin",
+       "The beams of light",
+       "Streaks of motion"
+      ],
+      "notes": [
+       "Without shadows it was hard to tell where things stand.",
+       "The puddle was only dry ground.",
+       "No fingerprint, no planks: everything was smooth.",
+       "With the sun behind it, the thumb looked like wood.",
+       "The room was clean, and the light invisible."
+      ],
+      "why": "Now you see in games what most players only feel."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The pale blue picture",
+     "body": "",
+     "fields": {
+      "question": "What does a normal map tell the light?",
+      "options": [
+       "Which way each spot leans",
+       "What colour a thing has",
+       "How heavy it is"
+      ],
+      "correct": 0,
+      "explanation": "So flat things look bumpy without a single extra triangle.",
+      "recall_of": "why-games-look-real-2-05"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Normal mapping",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "why-games-look-real-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "A world for two",
+     "body": "",
+     "fields": {
+      "question": "You want your friend to see exactly your random world. What do you send?",
+      "options": [
+       "Every picture of it",
+       "The seed",
+       "Nothing, it is impossible"
+      ],
+      "correct": 1,
+      "explanation": "Same rule, same seed, same world.",
+      "recall_of": "why-games-look-real-3-08"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Minecraft",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "why-games-look-real-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The table seems to hover",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The sun is shining, there are shadows, but in the shade the table legs still seem to hover. What helps?",
+      "options": [
+       "Ambient occlusion",
+       "Motion blur",
+       "A new seed"
+      ],
+      "correct": 0,
+      "reveal": "In the shade there is no second shadow. Only the darkness in the gap shows that the leg stands."
+     },
+     "art": "corner",
+     "source": "Wikipedia, Ambient occlusion",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A candle like a stone",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The candle in your game looks like painted stone. What do you ask the AI for?",
+      "options": [
+       "A better candle",
+       "More contrast",
+       "Subsurface scattering in the wax"
+      ],
+      "correct": 2,
+      "reveal": "The effect has a name, and the place is clear. That leaves little to guess."
+     },
+     "art": "wax",
+     "source": "Wikipedia, Subsurface scattering",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "night",
+     "title": "How to choose",
+     "body": "Good looks come from a few effects that fit together.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Mood first",
+        "text": "What should the player feel?"
+       },
+       {
+        "label": "Then light",
+        "text": "Sun, sky, shadows"
+       },
+       {
+        "label": "Then extras",
+        "text": "Only what the mood needs"
+       }
+      ]
+     },
+     "art": "budget",
+     "source": "Wikipedia, Color grading · Wikipedia, Frame rate",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-final-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "You need three milliseconds",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Your forest at noon is too slow for a phone. Which effect goes first?",
+      "options": [
+       "The shadows of the trees",
+       "Beams of light nobody sees",
+       "The colour of the leaves"
+      ],
+      "correct": 1,
+      "reveal": "At noon the beams hardly show, but they cost time in every frame."
+     },
+     "art": "budget",
+     "source": "Wikipedia, Frame rate",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "why-games-look-real-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "look",
+     "surface": "sky",
+     "title": "Twelve effects, 16.7 milliseconds",
+     "body": "Switch on what your scene needs. The costs are examples we made up.",
+     "fields": {
+      "sim": "budget",
+      "options": [
+       "Noise",
+       "Normal map",
+       "Roughness",
+       "Occlusion",
+       "Sky light",
+       "Shadows",
+       "Reflection",
+       "Skin glow",
+       "Particles",
+       "Light beams",
+       "Motion",
+       "Colours"
+      ],
+      "end": "Your look is saved",
+      "why": "Every choice costs something, and that makes it a style. The next slide turns it into words."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "look_brief",
+     "surface": "draft",
+     "title": "Your look as an instruction",
+     "body": "Made from the effects you chose. Change what you like.",
+     "fields": {
+      "lines": [
+       "Build a small 3D scene I can open in a browser on a phone.",
+       "Mood: a quiet evening after rain. One low sun from the side."
+      ],
+      "parts": [
+       "Ground: smooth noise with 4 octaves for grass and earth, fixed seed.",
+       "Normal maps for fine bumps, medium strength.",
+       "Roughness maps: smooth metal, matt wood, uneven wear.",
+       "Subtle ambient occlusion in corners and under objects.",
+       "Light and reflections from an evening HDRI sky.",
+       "Soft shadows: sharp at the contact, softer further away.",
+       "Planar reflection in the puddle, stronger at a low angle.",
+       "Subsurface scattering on skin only, warm red.",
+       "Particles: about 40 slow specks of dust.",
+       "Volumetric light with thin fog, only where the sun comes in.",
+       "Motion blur on fast objects only, with a switch.",
+       "Colour grade: warm light, blue-green shadows, slightly more contrast."
+      ],
+      "last": [
+       "Keep 60 frames a second. If it gets slower, tell me which effect costs the most.",
+       "Give me a switch for every effect, so that I can compare."
+      ],
+      "usual": [
+       "noise",
+       "nmap",
+       "rough",
+       "ao",
+       "skyl",
+       "shad",
+       "grade"
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "why-games-look-real-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "From an idea to a picture",
+     "body": "",
+     "fields": {
+      "order": true,
+      "chain": [
+       "Decide on a mood",
+       "Set the light and the sky",
+       "Add the effects it needs",
+       "Check that it still runs smoothly"
+      ],
+      "explanation": "Effects come third. Without a mood you can’t tell which ones you need."
+     },
+     "art": null,
+     "source": "Wikipedia, Color grading · Wikipedia, Frame rate",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "why-games-look-real-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "night",
+     "title": "Your level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "why-games-look-real-final-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "night",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "why-games-look-real-final-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "sky",
+     "title": "Where next?",
+     "body": "You know what makes a picture look real. What goes into it is the next question.",
+     "fields": {
+      "next": [
+       {
+        "title": "Building a game world",
+        "why": "Places that tell a story. This path is planned next."
+       },
+       {
+        "title": "What makes a game fun",
+        "why": "Because a pretty game can still be dull"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "scene": "<rect x=\"10\" y=\"14\" width=\"180\" height=\"126\" rx=\"12\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M12 104H188V128q0 10-10 10H22q-10 0-10-10Z\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"32\" y=\"80\" width=\"32\" height=\"32\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M37 85l22 22M59 85l-22 22\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(100 112) scale(1.35)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"154\" cy=\"94\" r=\"18\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M144 88q8-9 18-4\" fill=\"none\" stroke=\"#8ED8FF\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><path d=\"M183 40l8 0M149 40l-8 0M166 57l0 8M166 23l0 -8M177.9 51.9l5.6 5.6M154.1 51.9l-5.6 5.6M177.9 28.1l5.6 -5.6M154.1 28.1l-5.6 -5.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"166\" cy=\"40\" r=\"11\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "flatpic": "<rect x=\"14\" y=\"20\" width=\"76\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"52\" cy=\"74\" r=\"25\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 75h18M110 66l9 9-9 9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"126\" y=\"20\" width=\"62\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"157\" cy=\"74\" r=\"24\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M172 56a24 24 0 0 1-32 34a28 28 0 0 0 32-34Z\" fill=\"#B0186A\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"158\" cy=\"106\" rx=\"21\" ry=\"5\" fill=\"#1B1440\" opacity=\"0.35\"/>",
+  "mesh": "<path d=\"M100 22L60 40 84 66Z\" fill=\"#FF9CCB\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 22L84 66H124Z\" fill=\"#FFC1DD\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 22L140 40 124 66Z\" fill=\"#FF9CCB\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 40L46 86 84 66Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140 40L155 86 124 66Z\" fill=\"#E0408C\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 86L78 130 84 66Z\" fill=\"#E0408C\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 66L78 130H124Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 66H124V130Z\" fill=\"#FF8DC0\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M155 86L124 130V66Z\" fill=\"#B0186A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"22\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"100\" cy=\"22\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"40\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"60\" cy=\"40\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"40\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"140\" cy=\"40\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"46\" cy=\"86\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"46\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"86\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"155\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"66\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"84\" cy=\"66\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"124\" cy=\"66\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"124\" cy=\"66\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"130\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"78\" cy=\"130\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"124\" cy=\"130\" r=\"5\" fill=\"#FFFFFF\"/><circle cx=\"124\" cy=\"130\" r=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "frames": "<rect x=\"12\" y=\"42\" width=\"40\" height=\"68\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(32 100) scale(0.75)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"58\" y=\"42\" width=\"40\" height=\"68\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(78 84) scale(0.75)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"104\" y=\"42\" width=\"40\" height=\"68\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(124 80) scale(0.75)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"150\" y=\"42\" width=\"40\" height=\"68\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(170 96) scale(0.75)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M10 126h172M174 118l10 8-10 8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "sticker": "<circle cx=\"76\" cy=\"84\" r=\"48\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M44 62l64 8M34 86h84M46 110l62-6\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M112 26l68 14-14 68-66-22Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M124 46l38 8M120 62l38 8M116 78l34 8\" fill=\"none\" stroke=\"#D9A066\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "bumps": "<rect x=\"14\" y=\"88\" width=\"76\" height=\"44\" rx=\"4\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M14 88q10-14 19 0t19 0 19 0 19 0\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M104 74v58\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"116\" y=\"88\" width=\"72\" height=\"44\" rx=\"4\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M122 88l8-22M140 88l-8-22M158 88l8-22M176 88l-8-22\" fill=\"none\" stroke=\"#FF5FA8\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 8\"/><text x=\"52\" y=\"60\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"currentColor\">1</text><text x=\"152\" y=\"50\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"currentColor\">2</text>",
+  "bluemap": "<rect x=\"26\" y=\"18\" width=\"148\" height=\"122\" rx=\"8\" fill=\"#8F94FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"36\" y=\"28\" width=\"60\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M39 31h54\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M93 33v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"28\" width=\"60\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M107 31h54\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M161 33v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"66\" width=\"30\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M39 69h24\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M63 71v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"74\" y=\"66\" width=\"56\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M77 69h50\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M127 71v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"138\" y=\"66\" width=\"26\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M141 69h20\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M161 71v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"104\" width=\"60\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M39 107h54\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M93 109v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"104\" width=\"60\" height=\"30\" rx=\"3\" fill=\"#8F94FF\" stroke=\"#6A5BE0\" stroke-width=\"3\"/><path d=\"M107 107h54\" fill=\"none\" stroke=\"#A8F0B0\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M161 109v20\" fill=\"none\" stroke=\"#FF9CCB\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "shine": "<circle cx=\"58\" cy=\"82\" r=\"40\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"46\" cy=\"66\" r=\"7\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"144\" cy=\"82\" r=\"40\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"134\" cy=\"70\" rx=\"24\" ry=\"20\" fill=\"#FFFFFF\" opacity=\"0.45\"/><path d=\"M26 134h64M112 134h64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "balls": "<circle cx=\"46\" cy=\"60\" r=\"24\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"92\" r=\"24\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"60\" r=\"24\" fill=\"#C2361F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M34 50q8-10 20-8M150 50q6-7 14-6\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M96 82l16 20M90 92l14 16M106 78l14 16\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "noise": "<rect x=\"14\" y=\"20\" width=\"172\" height=\"52\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M24 58l8-26 8 30 8-34 8 22 8-14 8 24 8-32 8 30 8-18 8 12 8-28 8 34 8-22 8 14 8-26 8 28 8-20\" fill=\"none\" stroke=\"#C2361F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"88\" width=\"172\" height=\"52\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M24 122q18-34 38-10t38-6 36-6 40 12\" fill=\"none\" stroke=\"#46C46B\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "layers": "<path d=\"M12 60q44-44 88 0t88-6\" fill=\"none\" stroke=\"#7A3E8E\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 94q14-18 28 0t30-4 28 6 30-8 28 6 32-4\" fill=\"none\" stroke=\"#FF5FA8\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 124l8-7 8 8 8-9 8 8 8-6 8 8 8-9 8 7 8-6 8 8 8-8 8 6 8-7 8 8 8-8 8 7 8-6 8 7 8-8 8 6 8-7\" fill=\"none\" stroke=\"#FF7A1A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"182\" y=\"34\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"28\" fill=\"currentColor\">+</text>",
+  "dice": "<g class=\"bob\"><rect x=\"52\" y=\"38\" width=\"82\" height=\"82\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"74\" cy=\"60\" r=\"7\" fill=\"#1B1440\"/><circle cx=\"112\" cy=\"60\" r=\"7\" fill=\"#1B1440\"/><circle cx=\"93\" cy=\"79\" r=\"7\" fill=\"#1B1440\"/><circle cx=\"74\" cy=\"98\" r=\"7\" fill=\"#1B1440\"/><circle cx=\"112\" cy=\"98\" r=\"7\" fill=\"#1B1440\"/></g><path d=\"M146 60q22 18 0 40M160 48q34 32 0 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "tape": "<rect x=\"40\" y=\"34\" width=\"120\" height=\"92\" rx=\"12\" fill=\"#6B7180\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"74\" cy=\"76\" r=\"18\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"126\" cy=\"76\" r=\"18\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M74 94h52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"100\" y=\"58\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"10\" fill=\"#14181F\"></text><path d=\"M66 126l8-18h52l8 18\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M166 20l4.2 9.1 9.799999999999999 1.4000000000000001-7.0 7.0 2.1 9.799999999999999-9.1-4.8999999999999995-9.1 4.8999999999999995 2.1-9.799999999999999-7.0-7.0 9.799999999999999-1.4000000000000001Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "float": "<path d=\"M10 128H190\" fill=\"none\" stroke=\"#46C46B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"72\" r=\"24\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"60\" cy=\"128\" rx=\"24\" ry=\"6\" fill=\"#1B1440\" opacity=\"0.8\"/><circle cx=\"144\" cy=\"100\" r=\"24\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"138\" cy=\"126\" rx=\"28\" ry=\"6\" fill=\"#1B1440\" opacity=\"0.8\"/><g class=\"bob\"><path d=\"M60 102v12M52 108l8 8 8-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "lampview": "<path d=\"M54 34l8 0M14 34l-8 0M34 54l0 8M34 14l0 -8M48.0 48.0l5.6 5.6M20.0 48.0l-5.6 5.6M48.0 20.0l5.6 -5.6M20.0 20.0l-5.6 -5.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"34\" r=\"14\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M48 46L98 74M44 56L88 128\" fill=\"none\" stroke=\"#FF7A1A\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 8\"/><rect x=\"96\" y=\"74\" width=\"36\" height=\"36\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M101 79l26 26M127 79l-26 26\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M132 74l56 40v18H100\" fill=\"#1B144066\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 132h184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "soft": "<path d=\"M64 38l8 0M12 38l-8 0M38 64l0 8M38 12l0 -8M56.2 56.2l5.6 5.6M19.8 56.2l-5.6 5.6M56.2 19.8l5.6 -5.6M19.8 19.8l-5.6 -5.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"38\" r=\"20\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(100 112) scale(1.3)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M92 114h16l78 26H112Z\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".35\"/><path d=\"M94 114h10l60 18H118Z\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M8 114h76M116 114h76\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "corner": "<path d=\"M20 20V126H184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 122V70q6 44 54 52Z\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M24 122V94q4 22 30 28Z\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".6\"/><rect x=\"116\" y=\"88\" width=\"34\" height=\"34\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M121 93l24 24M145 93l-24 24\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"134\" cy=\"125\" rx=\"30\" ry=\"4\" fill=\"#1B1440\" opacity=\"0.5\"/>",
+  "dome": "<path d=\"M14 126a86 86 0 0 1 172 0Z\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 66q14-12 26-2M118 50q16-12 30 0\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"84\" r=\"11\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"108\" r=\"18\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M88 104q12-12 24 0\" fill=\"none\" stroke=\"#5AA9FF\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 126h184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "spoon": "<ellipse cx=\"82\" cy=\"60\" rx=\"34\" ry=\"44\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M82 104v44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M82 104v44\" fill=\"none\" stroke=\"#C9CED8\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 58q26-22 52 0q-26 14-52 0Z\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g><g transform=\"translate(82 86) scale(0.7)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M136 40q18 20 0 44M150 30q30 32 0 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "puddle": "<g transform=\"translate(100 82) scale(1.2)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><ellipse cx=\"100\" cy=\"112\" rx=\"82\" ry=\"28\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(100 88) scale(1.1 -.95)\" opacity=\".75\"><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M30 118q12-6 24 0M146 106q12-6 24 0\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "rays": "<rect x=\"120\" y=\"20\" width=\"14\" height=\"116\" rx=\"4\" fill=\"#C9CED8\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(46 128) scale(1.1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M56 92L118 66L60 34\" fill=\"none\" stroke=\"#C2361F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 30l-12 3 8 10\" fill=\"none\" stroke=\"#C2361F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 130h184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "hand": "<path d=\"M60 146V92q-24-18-14-26 8-4 20 12V34q0-9 8-9t8 9v30V26q0-9 8-9t8 9v38V32q0-8 8-8t8 8v36V46q0-8 7-8t7 8v58q0 24-14 42Z\" fill=\"#FF8A5C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><circle cx=\"154\" cy=\"118\" r=\"15\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M154 92v-9M178 118h9M172 100l7-7M172 136l7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "wax": "<rect x=\"78\" y=\"66\" width=\"44\" height=\"74\" rx=\"6\" fill=\"#FFE9C4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M78 84h44v-12q0-6-6-6H84q-6 0-6 6Z\" fill=\"#FFB870\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 66V52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><path d=\"M100 50q-15-14 0-36 15 22 0 36Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M56 140h88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "beams": "<rect x=\"14\" y=\"14\" width=\"60\" height=\"74\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"26\" y=\"26\" width=\"15\" height=\"48\" rx=\"2\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"48\" y=\"26\" width=\"15\" height=\"48\" rx=\"2\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><path d=\"M42 28L190 112v28H112L42 72Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".55\"/></g><circle cx=\"90\" cy=\"74\" r=\"3\" fill=\"#FF7A1A\"/><circle cx=\"118\" cy=\"98\" r=\"3\" fill=\"#FF7A1A\"/><circle cx=\"136\" cy=\"88\" r=\"3\" fill=\"#FF7A1A\"/><circle cx=\"150\" cy=\"120\" r=\"3\" fill=\"#FF7A1A\"/><circle cx=\"108\" cy=\"112\" r=\"3\" fill=\"#FF7A1A\"/><path d=\"M8 142h184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "road": "<path d=\"M100 30L30 146H170Z\" fill=\"#6B7180\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 40V146\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 8\"/><path d=\"M6 30h188\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><path d=\"M117 24l8 0M83 24l-8 0M100 41l0 8M100 7l0 -8M111.9 35.9l5.6 5.6M88.1 35.9l-5.6 5.6M111.9 12.100000000000001l5.6 -5.6M88.1 12.100000000000001l-5.6 -5.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"24\" r=\"11\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "fire": "<g class=\"pulse\"><path d=\"M100 20q34 36 34 74a34 34 0 0 1-68 0q0-18 14-30 2 14 10 16 8-28 10-60Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 74q16 16 14 32a14 14 0 0 1-28 0q0-14 14-32Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"56\" cy=\"48\" r=\"4\" fill=\"#FF7A1A\"/><circle cx=\"146\" cy=\"40\" r=\"4\" fill=\"#FF7A1A\"/><circle cx=\"152\" cy=\"72\" r=\"4\" fill=\"#FF7A1A\"/><circle cx=\"48\" cy=\"82\" r=\"4\" fill=\"#FF7A1A\"/><path d=\"M58 136l84 10M142 136l-84 10\" fill=\"none\" stroke=\"#7A3E1D\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "emitter": "<rect x=\"20\" y=\"104\" width=\"42\" height=\"30\" rx=\"6\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"74\" cy=\"92\" r=\"9\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"72\" r=\"8\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"54\" r=\"7\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"146\" cy=\"42\" r=\"5\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"166\" cy=\"36\" r=\"4\" fill=\"#C2361F\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"82\" cy=\"66\" r=\"6\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"38\" r=\"5\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M8 136h184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "blur": "<g opacity=\"0.2\"><g transform=\"translate(44 112) scale(1.2)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g opacity=\"0.3\"><g transform=\"translate(70 112) scale(1.2)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g opacity=\"0.45\"><g transform=\"translate(98 112) scale(1.2)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(130 112) scale(1.2)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M14 60h30M8 82h26M16 104h20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 116h184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "camera": "<rect x=\"30\" y=\"48\" width=\"116\" height=\"78\" rx=\"12\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"58\" y=\"32\" width=\"46\" height=\"20\" rx=\"6\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"88\" cy=\"88\" r=\"28\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"88\" cy=\"88\" r=\"12\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><path d=\"M160 62h28M160 86h34M160 110h22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "grade": "<rect x=\"14\" y=\"28\" width=\"80\" height=\"62\" rx=\"6\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M18 86l24-26 18 16 14-12 16 22Z\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"106\" y=\"28\" width=\"80\" height=\"62\" rx=\"6\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M110 86l24-26 18 16 14-12 16 22Z\" fill=\"#1F6B75\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 104v36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"116\" r=\"8\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 104v36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"128\" r=\"8\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M140 104v36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"110\" r=\"8\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/>",
+  "budget": "<circle cx=\"76\" cy=\"82\" r=\"52\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M76 82V42M76 82l26 14\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 30a52 52 0 0 1 45 78L76 82Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\" opacity=\".7\"/><circle cx=\"76\" cy=\"82\" r=\"52\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"144\" y=\"36\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"144\" y=\"60\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"144\" y=\"84\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"144\" y=\"108\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\"/>",
+  "director": "<rect x=\"38\" y=\"66\" width=\"124\" height=\"74\" rx=\"8\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><path d=\"M38 66l118-28 5 20-118 28Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 60l10 18M92 53l10 18M122 46l10 18\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(100 132) scale(1.1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>"
+ }
+}

@@ -10,7 +10,7 @@ self.addEventListener("install", e => e.waitUntil((async () => {
   const lib = await (await c.match("library.json")).json();
   await Promise.allSettled(lib.paths.flatMap(p => [c.add("paths/" + encodeURIComponent(p.id) + ".json"), ...(p.flag ? [c.add("flags/" + p.flag + ".svg")] : [])]));
   // The simulations of the Science world.
-  await Promise.allSettled(["science.js", "sims/text.json", "links.js", "games.js"].map(u => c.add(u)));
+  await Promise.allSettled(["science.js", "sims/text.json", "links.js", "games.js", "look.js"].map(u => c.add(u)));
   // The paintings on the question cards, so Home is whole offline from the start.
   const feed = await (await c.match("feed.json")).json();
   await Promise.allSettled([...new Set(feed.filter(q => q.img).map(q => "paintings/" + q.img))].map(u => c.add(u)));
