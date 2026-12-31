@@ -1,0 +1,3034 @@
+{
+ "id": "what-makes-a-game-fun",
+ "world": "games",
+ "project": null,
+ "title": "What makes a game fun",
+ "subtitle": "Play, take it apart, make it better",
+ "promise": "After this path you can say why a game feels good or bad, and tell an AI exactly what to change. Checked in December 2026.",
+ "rhythm": "One lesson a day: about a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Goal, rules, feedback",
+   "intro": 1,
+   "reused": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "Core loop",
+   "intro": 1,
+   "reused": [
+    2,
+    8
+   ]
+  },
+  {
+   "name": "Game feel",
+   "intro": 2,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Input lag",
+   "intro": 2,
+   "reused": []
+  },
+  {
+   "name": "Coyote time",
+   "intro": 3,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Input buffering",
+   "intro": 3,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Juice",
+   "intro": 4,
+   "reused": [
+    8
+   ]
+  },
+  {
+   "name": "Flow",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "Playtesting",
+   "intro": 5,
+   "reused": []
+  },
+  {
+   "name": "Near-miss effect",
+   "intro": 6,
+   "reused": []
+  },
+  {
+   "name": "Risk and reward",
+   "intro": 7,
+   "reused": []
+  },
+  {
+   "name": "Balance",
+   "intro": 7,
+   "reused": []
+  }
+ ],
+ "lessons": [
+  {
+   "id": "what-makes-a-game-fun-1",
+   "n": 1,
+   "title": "What makes something a game?",
+   "hook": "Four parts, and one of them is you.",
+   "explain": "A game has a goal, rules, feedback and a player who wants to play, tied into a loop worth repeating.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "What makes something a game?",
+     "body": "In this path you play, take games apart, and learn to tell an AI exactly what you want.",
+     "fields": {
+      "hook": "Four parts, and one of them is you."
+     },
+     "art": "gamecover",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Is this a game?",
+     "body": "Tap to jump. Play for about ten seconds.",
+     "fields": {
+      "sim": "bare",
+      "ask": "So, is it a game? No answer is wrong here.",
+      "options": [
+       "Yes",
+       "Not sure",
+       "No"
+      ],
+      "end": "Something is missing",
+      "why": "You can jump, but there is nothing to jump over, nothing to reach and no way to lose."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A toy, not a game yet",
+     "body": "A toy lets you do things. A game also asks something of you. So what exactly do we have to add?",
+     "fields": {
+      "image_desc": "thumb on empty ground",
+      "caption": "You can move, but why would you?"
+     },
+     "art": "empty",
+     "source": "Wikipedia, Game",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "night",
+     "title": "Four parts of every game",
+     "body": "Designer Jane McGonigal says all games share these four.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Goal",
+        "text": "What you try to reach"
+       },
+       {
+        "label": "Rules",
+        "text": "What limits you on the way"
+       },
+       {
+        "label": "Feedback",
+        "text": "How you know how it is going"
+       },
+       {
+        "label": "Free choice",
+        "text": "Nobody makes you play"
+       }
+      ]
+     },
+     "art": "fourparts",
+     "source": "Wikipedia, Game",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Which part is this?",
+     "body": "",
+     "fields": {
+      "question": "“Three lives, then it is over.” What is it?",
+      "options": [
+       "A goal",
+       "A rule",
+       "Feedback"
+      ],
+      "correct": 1,
+      "explanation": "It limits you. The heart that disappears on the screen is the feedback."
+     },
+     "art": null,
+     "source": "Wikipedia, Game",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "sky",
+     "title": "We make it hard on purpose",
+     "body": "Golf would be easy if you carried the ball to the hole. Philosopher Bernard Suits called playing a game the voluntary attempt to overcome unnecessary obstacles.",
+     "fields": {
+      "image_desc": "golf ball far from the hole",
+      "caption": "The long way round is the fun part"
+     },
+     "art": "golf",
+     "source": "Wikipedia, Bernard Suits",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "play",
+     "surface": "sky",
+     "title": "Take one part away",
+     "body": "Here is the full game. Switch one part off and play again. Try all three.",
+     "fields": {
+      "sim": "parts",
+      "options": [
+       "Goal",
+       "Rules",
+       "Feedback"
+      ],
+      "notes": [
+       "No goal: you run and run. When are you done?",
+       "No rules: nothing can stop you, so reaching the flag means little.",
+       "No feedback: no counter, no sound, no reaction. How are you doing?"
+      ],
+      "end": "Each part does its own job",
+      "why": "Take one away and the game still runs. It just stops mattering."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "What broke?",
+     "body": "",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Without a goal",
+        "value": "You wander around"
+       },
+       {
+        "label": "Without rules",
+        "value": "You can’t lose, so winning means nothing"
+       },
+       {
+        "label": "Without feedback",
+        "value": "You can’t tell if you are any good"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Game",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "An app nobody opens",
+     "body": "",
+     "fields": {
+      "question": "A running app shows your steps and nothing else. What does it lack most?",
+      "options": [
+       "A goal",
+       "Feedback",
+       "Brighter colours"
+      ],
+      "correct": 0,
+      "explanation": "The number is already feedback. But a number means little until you want to reach something."
+     },
+     "art": null,
+     "source": "Wikipedia, Game",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "You do the same thing again and again",
+     "body": "Run, jump, collect, look for the next gap. Many games have something you repeat. Designers call it the core loop.",
+     "fields": {
+      "image_desc": "loop with thumb, coin and star",
+      "caption": "A fun loop makes a fun game"
+     },
+     "art": "loop",
+     "source": "Wikipedia, Compulsion loop",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Three loops you know",
+     "body": "Each fits in one line. That is a good test of your own idea.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Tetris",
+        "text": "Turn a piece, fill a line, it clears"
+       },
+       {
+        "label": "Football",
+        "text": "Win the ball, move up, shoot"
+       },
+       {
+        "label": "Our thumb",
+        "text": "Run, jump, collect"
+       }
+      ]
+     },
+     "art": "loop",
+     "source": "Wikipedia, Compulsion loop · Wikipedia, Tetris",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "Finish the loop",
+     "body": "Run, jump, collect coins. But what are they for?",
+     "fields": {
+      "sim": "loop",
+      "ask": "Every 5 coins buy something. What should it be?",
+      "options": [
+       "Nothing, just a number",
+       "A new look",
+       "A higher jump and new obstacles"
+      ],
+      "notes": [
+       "Two rounds in, you have already seen everything. Pick another reward.",
+       "Nice to look at, but you still play the same way.",
+       "Now the reward changes the next round. That is what keeps a loop alive."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "night",
+     "title": "A loop is like a chorus",
+     "body": "You hear it again and again, so it had better be good.",
+     "fields": {
+      "familiar": "A chorus",
+      "concept": "A core loop",
+      "pairs": [
+       {
+        "familiar": "It keeps coming back",
+        "real": "You keep repeating it"
+       },
+       {
+        "familiar": "Verses lead into it",
+        "real": "Levels surround it"
+       }
+      ],
+      "where_it_breaks": "A chorus stays the same. A good loop changes a little each time."
+     },
+     "art": "chorus",
+     "source": "Wikipedia, Compulsion loop",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Find a loop this week",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Open a game you like and look for its loop.",
+      "steps": [
+       "Play for two minutes",
+       "Write down what you kept doing, in three verbs",
+       "Ask what changes from round to round"
+      ],
+      "check_in": "Could you do it in three verbs?"
+     },
+     "art": "loop",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "Make me a fun running game",
+     "body": "Tap both instructions and play what each one gives you.",
+     "fields": {
+      "demo": "parts",
+      "vague": "Make me a fun running game.",
+      "clear": "Goal: reach the flag. Rule: falling costs one of three lives. Feedback: a sound and a counter for each coin. Loop: run, jump, collect.",
+      "got": "It runs, but the AI had to invent everything you didn’t say. Here it left things out.",
+      "why": "Goal, rules, feedback, loop. Four short sentences, and nothing important is left to chance."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "What’s the missing step?",
+     "body": "",
+     "fields": {
+      "chain": [
+       "Something to reach",
+       "Something that limits you",
+       "Something that tells you how it’s going",
+       "A loop worth repeating"
+      ],
+      "gap": 2,
+      "options": [
+       "Beautiful graphics",
+       "Something that tells you how it’s going",
+       "A long story"
+      ],
+      "correct": 1,
+      "explanation": "Goal, rules, feedback, loop. Graphics and story help, but many good games manage without them."
+     },
+     "art": null,
+     "source": "Wikipedia, Game",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why does a good jump feel good?",
+     "body": "You feel it before you can explain it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-2",
+   "n": 2,
+   "title": "Why does a good jump feel good?",
+   "hook": "You feel it before you can explain it.",
+   "explain": "Three numbers shape a jump: how high, how long to the top, and how strongly gravity pulls on the way down. And it must answer at once.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Why does a good jump feel good?",
+     "body": "After this lesson you can describe a simple jump with three numbers.",
+     "fields": {
+      "hook": "You feel it before you can explain it."
+     },
+     "art": "curve",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "sky",
+     "title": "The loop has to feel good",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: the core loop",
+      "then": "You repeat the same few actions all the time.",
+      "now": "In our game you jump hundreds of times. If the jump feels bad, everything feels bad."
+     },
+     "art": null,
+     "source": "Wikipedia, Compulsion loop",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Two jumps, same height",
+     "body": "Jump at least three times with each.",
+     "fields": {
+      "sim": "ab",
+      "options": [
+       "Jump A",
+       "Jump B"
+      ],
+      "ask": "Which one do you like more?",
+      "end": "Your pick: {0}",
+      "why": "Both go equally high. Only the timing is different, and you felt it at once."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "That is game feel",
+     "body": "Game feel is what controlling something in a game feels like. Designer Steve Swink made the term popular. It is hard to define and easy to notice.",
+     "fields": {
+      "image_desc": "thumb above a game controller",
+      "caption": "A good test: is moving around already fun?"
+     },
+     "art": "feel",
+     "source": "Wikipedia, Game feel",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "night",
+     "title": "When games learned to jump",
+     "body": "In some games you can still steer in the air. In Donkey Kong you can’t.",
+     "fields": {
+      "events": [
+       {
+        "date": "1980",
+        "event": "Space Panic: ladders, but no jumping"
+       },
+       {
+        "date": "1981",
+        "event": "Donkey Kong: jump over the gaps"
+       },
+       {
+        "date": "1985",
+        "event": "Super Mario Bros.: jumping is everything"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Donkey Kong · Wikipedia, Platformer",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What makes the difference?",
+     "body": "",
+     "fields": {
+      "question": "What decides most how a jump feels?",
+      "options": [
+       "The colour of the hero",
+       "How it moves up and down",
+       "The background"
+      ],
+      "correct": 1,
+      "explanation": "Jump A and jump B looked the same. Only the movement changed."
+     },
+     "art": null,
+     "source": "Wikipedia, Game feel",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "sky",
+     "title": "A jump is a curve",
+     "body": "Three numbers draw it: how high you go, how long it takes to reach the top, and how strongly gravity pulls you down.",
+     "fields": {
+      "image_desc": "jump curve with a steep fall",
+      "caption": "Slowly up, quickly down"
+     },
+     "art": "curve",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "sketch",
+     "surface": "draft",
+     "title": "Draw a thrown ball",
+     "body": "You throw a ball up and catch it. Draw its height over time with your finger.",
+     "fields": {
+      "curve": "ball",
+      "x": "time",
+      "y": "height",
+      "end": "Up and down take the same time",
+      "why": "The dotted line is an ideal ball without air. A game can break this rule, and many do."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "play",
+     "surface": "sky",
+     "title": "Fix this jump",
+     "body": "This one feels like jumping on the Moon. Try it three times.",
+     "fields": {
+      "sim": "tune",
+      "notes": [
+       "Too floaty. Give gravity more pull on the way down.",
+       "Better. Now set how long it takes to reach the top, and jump over the crates."
+      ],
+      "end": "Your jump: {0} s to the top, falling gravity × {1}",
+      "why": "Now you can write it down. We keep these numbers for the end of the path."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "night",
+     "title": "Games pull harder than Earth",
+     "body": "Real gravity makes most heroes feel floaty. Stronger gravity gives more control. This assumes a hero one metre tall.",
+     "fields": {
+      "mode": "size_bars",
+      "rows": [
+       {
+        "label": "Earth",
+        "value": "9.8 m/s²"
+       },
+       {
+        "label": "Super Meat Boy",
+        "value": "41 m/s²"
+       },
+       {
+        "label": "Super Mario Bros.",
+        "value": "91 m/s²"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "It rises too slowly",
+     "body": "",
+     "fields": {
+      "question": "The hero takes a full second to reach the top. What do you change?",
+      "options": [
+       "Jump height",
+       "Time to the top",
+       "Running speed"
+      ],
+      "correct": 1,
+      "explanation": "Our jump B needed about a third of a second. Same height, much livelier."
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "One jump, three heroes",
+     "body": "A feather, a cat and a rock should not jump alike. Set the numbers for each.",
+     "fields": {
+      "sim": "heroes",
+      "options": [
+       "Feather",
+       "Cat",
+       "Rock"
+      ],
+      "end": "Three numbers, three characters",
+      "why": "The feather hangs in the air, the cat springs up, the rock drops. There is no single right jump."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "And it must answer at once",
+     "body": "The time between your tap and the reaction is called input lag. Below a tenth of a second usually counts as playable. Less is better.",
+     "fields": {
+      "image_desc": "clock between a tap and a jump",
+      "caption": "Late answers feel broken"
+     },
+     "art": "lag",
+     "source": "Wikipedia, Input lag",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "Feel the delay",
+     "body": "Same jump, later reaction. Jump three times with each.",
+     "fields": {
+      "sim": "lag",
+      "options": [
+       "No delay",
+       "0.1 s",
+       "0.2 s"
+      ],
+      "end": "When did you notice?",
+      "why": "The jump never changed. But when the answer comes late, you stop trusting your own timing."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "Make the jump feel better",
+     "body": "The clear version uses your own numbers.",
+     "fields": {
+      "demo": "jump",
+      "vague": "Make the jump feel better.",
+      "clear": "Keep the jump height. Reach the top after {rise} s. Make gravity {fall} times stronger on the way down. Start the jump in the same frame as the tap.",
+      "got": "It jumps higher. The AI had to guess what “better” means to you.",
+      "why": "Now there is little left to guess. And if it still feels wrong, you know which number to change."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "Three numbers and one rule",
+     "body": "",
+     "fields": {
+      "chain": [
+       "How high",
+       "How long to the top",
+       "How strongly gravity pulls down",
+       "No delay after the tap"
+      ],
+      "gap": 2,
+      "options": [
+       "How strongly gravity pulls down",
+       "How many levels there are",
+       "What colour the sky is"
+      ],
+      "correct": 0,
+      "explanation": "That is enough to describe a simple jump. An AI can build it, and you can correct it."
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey · Wikipedia, Input lag",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why do good games cheat for you?",
+     "body": "They do it quietly, and in your favour.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-3",
+   "n": 3,
+   "title": "Why do good games cheat for you?",
+   "hook": "They do it quietly, and in your favour.",
+   "explain": "A fair game goes by what you meant: it allows slightly late and slightly early taps, and near misses.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Why do good games cheat for you?",
+     "body": "Play first. Then we show you how often the game helped you.",
+     "fields": {
+      "hook": "They do it quietly, and in your favour."
+     },
+     "art": "referee",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "“But I pressed jump!”",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A player is sure they jumped in time, but the hero falls. What is the most likely reason?",
+      "options": [
+       "The tap came just after the edge",
+       "The phone is broken",
+       "The player is lying"
+      ],
+      "correct": 0,
+      "reveal": "Too late by a blink. The game is right by its rules, but it feels unfair. Good games solve this."
+     },
+     "art": "coyote",
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Does this game play fair?",
+     "body": "Jump over 12 gaps. Try to jump as late as you dare.",
+     "fields": {
+      "sim": "fair",
+      "notes": [
+       "Now try to jump later, right at the edge.",
+       "Same gaps, same jump. This time every late or early tap was ignored."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Coyote time",
+     "body": "You may still jump for a short moment after leaving the edge. It is named after Wile E. Coyote, the cartoon character who falls only once he notices there is no ground.",
+     "fields": {
+      "image_desc": "thumb hanging in the air beside a cliff",
+      "caption": "A little extra time past the edge"
+     },
+     "art": "coyote",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey · Wikipedia, Celeste",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "What if you tap too early?",
+     "body": "Remembering an early tap is called input buffering.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "A strict game",
+        "value": "You tap just before landing. Nothing happens."
+       },
+       {
+        "label": "A kind game",
+        "value": "It remembers the tap and jumps as you land."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey · Wikipedia, Celeste",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Which kindness is this?",
+     "body": "",
+     "fields": {
+      "question": "You tap a moment before landing, and the hero jumps anyway. What is it?",
+      "options": [
+       "Coyote time",
+       "Input buffering",
+       "Input lag"
+      ],
+      "correct": 1,
+      "explanation": "Before landing: the tap is remembered. After the edge: that would be coyote time."
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Hard and fair at once",
+     "body": "Celeste is a hard game about climbing a mountain. Its team wanted it to feel difficult yet fair, so what you meant counts more than perfect timing.",
+     "fields": {
+      "image_desc": "friendly game letting a late jump count",
+      "caption": "Kind rules, hard levels"
+     },
+     "art": "referee",
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "play",
+     "surface": "draft",
+     "title": "How big is this spike?",
+     "body": "Tap the highest spot where you think the spikes would hurt you.",
+     "fields": {
+      "sim": "spike",
+      "end": "Smaller than it looks",
+      "why": "The red boxes are the area that counts, called hitboxes. We made them smaller than the spikes, so brushing a tip does no harm."
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "night",
+     "title": "Three quiet kindnesses",
+     "body": "",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Late tap",
+        "text": "Still counts for a moment"
+       },
+       {
+        "label": "Early tap",
+        "text": "Is remembered until you land"
+       },
+       {
+        "label": "Near miss",
+        "text": "The danger is smaller than its picture"
+       }
+      ]
+     },
+     "art": "referee",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like a friendly referee",
+     "body": "Small slips go unpunished, so the match can flow.",
+     "fields": {
+      "familiar": "A referee",
+      "concept": "The game’s rules",
+      "pairs": [
+       {
+        "familiar": "Ignores a tiny slip",
+        "real": "Accepts a late tap"
+       },
+       {
+        "familiar": "Keeps the match flowing",
+        "real": "Keeps you playing"
+       }
+      ],
+      "where_it_breaks": "A referee is neutral. A game for one player is on your side."
+     },
+     "art": "referee",
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "How much is too much?",
+     "body": "Set how long you can still jump after the edge. Then try to jump late.",
+     "fields": {
+      "sim": "kind",
+      "options": [
+       "Time after the edge"
+      ],
+      "notes": [
+       "Strict. The game ignores almost every late tap.",
+       "Kind, and hard to notice. This is what you want.",
+       "Now the hero jumps from thin air, or simply runs across. The help has become visible."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "When to leave it out",
+     "body": "",
+     "fields": {
+      "question": "In which game must quiet help be exactly the same for everybody?",
+      "options": [
+       "A story for one player",
+       "A race between two friends",
+       "A puzzle for small children"
+      ],
+      "correct": 1,
+      "explanation": "If the game secretly helps only one of them, the other has a good reason to be angry."
+     },
+     "art": null,
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "One word made a difference",
+     "body": "Celeste has a mode that makes it easier. It was first called “Cheat Mode”. That sounded too judgmental, so it became “Assist Mode”.",
+     "fields": {
+      "image_desc": "a crossed-out label and a new one",
+      "caption": "Same help, kinder name"
+     },
+     "art": "assist",
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Catch a game being kind",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Take any game where you jump, and test how strict it is.",
+      "steps": [
+       "Run towards an edge",
+       "Press jump a little too late, on purpose",
+       "Do it ten times"
+      ],
+      "check_in": "How often did it still count?"
+     },
+     "art": "coyote",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "The controls feel unfair",
+     "body": "Tap both instructions and jump as late as you can.",
+     "fields": {
+      "demo": "kind",
+      "vague": "The controls feel unfair. Fix it.",
+      "clear": "Allow a jump up to 0.1 s after leaving the edge. Remember a tap for 0.1 s before landing. Make the hitbox of spikes a fifth smaller than the picture.",
+      "got": "Everything is slower and the gaps are smaller. Easier, but late taps still don’t count.",
+      "why": "Same speed, same challenge, but fair. This sample has gaps only, no spikes."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why does a small hit feel big?",
+     "body": "Same rules, completely different feeling.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-4",
+   "n": 4,
+   "title": "Why does a small hit feel big?",
+   "hook": "Same rules, completely different feeling.",
+   "explain": "The game answers every action with something you see and hear, and it saves the biggest answers for the biggest moments.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Why does a small hit feel big?",
+     "body": "A crate breaks. In one game you smile, in another you don’t.",
+     "fields": {
+      "hook": "Same rules, completely different feeling."
+     },
+     "art": "smash",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Break some crates",
+     "body": "Jump and land on top of them.",
+     "fields": {
+      "sim": "smash",
+      "end": "It works. Do you care?",
+      "why": "The crate is gone and you bounced off it, exactly as the rules say. That was all."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "The game did not answer you",
+     "body": "You did something, and the world stayed silent. In lesson 1 we called the answer feedback. Now let’s make it feel good.",
+     "fields": {
+      "image_desc": "thumb and an empty outline of a crate",
+      "caption": "Correct, and completely dull"
+     },
+     "art": "dull",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Same rules, more punch",
+     "body": "Switch on one effect at a time and break another crate.",
+     "fields": {
+      "sim": "juice",
+      "options": [
+       "Squash",
+       "Bits",
+       "Shake",
+       "Pause",
+       "Sound"
+      ],
+      "end": "Designers call this juice",
+      "why": "The rules did not change at all. The crate gives no more points than before."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "vote",
+     "surface": "signal",
+     "title": "Which effect did the most?",
+     "body": "Pick your favourite.",
+     "fields": {
+      "options": [
+       "Something I saw",
+       "Something I heard",
+       "The short pause"
+      ],
+      "end": "Go back and switch the pause off. Do you miss it?"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What is juice?",
+     "body": "",
+     "fields": {
+      "question": "What does “juice” mean in a game?",
+      "options": [
+       "More answer to each action",
+       "More rules to learn",
+       "More levels to play"
+      ],
+      "correct": 0,
+      "explanation": "Strictly speaking, the rules don’t need it. It makes actions feel significant."
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "sky",
+     "title": "Squash and stretch",
+     "body": "An old trick from animated films. A ball flattens when it hits the floor and stretches as it flies. It gives a drawing weight.",
+     "fields": {
+      "image_desc": "a stretched ball falling and a flat ball landing",
+      "caption": "In flight, and on landing"
+     },
+     "art": "squash",
+     "source": "Wikipedia, Principles of animation",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "What stays the same?",
+     "body": "",
+     "fields": {
+      "question": "A squashed ball gets flatter. Why must it also get wider?",
+      "options": [
+       "To look like the same ball",
+       "To be easier to hit",
+       "To roll faster"
+      ],
+      "correct": 0,
+      "explanation": "Its volume must not change. If it only got flatter, it would seem to shrink."
+     },
+     "art": null,
+     "source": "Wikipedia, Principles of animation",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "The pause you barely notice",
+     "body": "At the moment of a hit everything stops, just for an instant. Your eye gets time to see it. This is called hit stop.",
+     "fields": {
+      "image_desc": "thumb, crate and a pause sign",
+      "caption": "A tiny stop makes a hit feel strong"
+     },
+     "art": "hitstop",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "play",
+     "surface": "sky",
+     "title": "Find the right pause",
+     "body": "Set how long the hero stops when you break a crate.",
+     "fields": {
+      "sim": "pause",
+      "options": [
+       "Length of the pause"
+      ],
+      "notes": [
+       "Almost no pause. The hit is over before you see it.",
+       "Strong. You feel it more than you see it.",
+       "Too long. It looks as if the game got stuck."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Strong answers and clear answers",
+     "body": "You need both, and clear comes first.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Strong",
+        "value": "Shaking, flying bits, a loud sound"
+       },
+       {
+        "label": "Clear",
+        "value": "You see what happened, and whether it was good for you"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "Too much of it",
+     "body": "Four times as many bits, and the screen shakes on every jump. Break eight crates.",
+     "fields": {
+      "sim": "much",
+      "options": [
+       "Everything at full",
+       "Just enough"
+      ],
+      "end": "Where was the hero?",
+      "why": "When everything is loud, you can’t see what matters. Compare the two versions."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "night",
+     "title": "Save the big answer",
+     "body": "Too many effects hide how the game works.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Small action",
+        "text": "A small answer, like dust on landing"
+       },
+       {
+        "label": "Good hit",
+        "text": "Bits, a sound, a short pause"
+       },
+       {
+        "label": "Rare moment",
+        "text": "Everything you have"
+       }
+      ]
+     },
+     "art": "juice",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Players keep losing track",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Testers say they can’t see what is going on. Which effect do you turn down first?",
+      "options": [
+       "The one when a boss falls",
+       "The one that shows damage",
+       "The one on every step"
+      ],
+      "correct": 2,
+      "reveal": "It happens all the time and says nothing new. The rare and the important ones should stay."
+     },
+     "art": "juice",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Not good for everyone",
+     "body": "Some movement on a screen can make people feel sick. Offer a switch for shaking. And not everybody hears the sound, so show it as well.",
+     "fields": {
+      "image_desc": "shaking phone and a switch",
+      "caption": "Every strong effect needs a switch"
+     },
+     "art": "switch",
+     "source": "Wikipedia, Game accessibility · Wikipedia, Simulator sickness",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "Make the hits cooler",
+     "body": "Tap both instructions and break some crates.",
+     "fields": {
+      "demo": "hit",
+      "vague": "Make the hits cooler.",
+      "clear": "On a hit: stop the action for 0.07 s, squash the hero by a third, throw 18 bits, shake the screen lightly for 0.3 s. No shake on normal jumps. Add a setting that turns shaking off.",
+      "got": "More of everything, all the time. It is loud, and you lose sight of the hero.",
+      "why": "Each effect has a size and a moment. The switch for shaking is not in this sample."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-4-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: too easy or too hard?",
+     "body": "The best spot is narrow, and it keeps moving.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-5",
+   "n": 5,
+   "title": "Too easy or too hard?",
+   "hook": "The best spot is narrow, and it keeps moving.",
+   "explain": "A good game keeps the challenge close to your skill, teaches one thing at a time, and gets tested on real players.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "Too easy or too hard?",
+     "body": "Find your own level, then build one for somebody else.",
+     "fields": {
+      "hook": "The best spot is narrow, and it keeps moving."
+     },
+     "art": "band",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "sky",
+     "title": "Fair is not the same as easy",
+     "body": "",
+     "fields": {
+      "from": "Lesson 3: quiet kindness",
+      "then": "The game counts what you meant to do.",
+      "now": "It can be kind and still be hard. Now decide how hard."
+     },
+     "art": null,
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Find your own level",
+     "body": "Clear a hurdle and it gets faster. Fall and it slows down. There are 24 hurdles.",
+     "fields": {
+      "sim": "level",
+      "why": "Each dot is a fall. If you have a few of them, this is about your limit."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "night",
+     "title": "Between boring and annoying",
+     "body": "Too easy, and your mind wanders. Too hard, and you give up. In between you can forget the time. Psychologist Mihaly Csikszentmihalyi called that state flow.",
+     "fields": {
+      "image_desc": "a wavy line inside a yellow band",
+      "caption": "Skill grows, so the challenge must too"
+     },
+     "art": "band",
+     "source": "Wikipedia, Flow",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Does the right level guarantee fun?",
+     "body": "Flow is a direction to aim for, not a recipe.",
+     "fields": {
+      "mode": "myth_vs_fact",
+      "rows": [
+       {
+        "label": "Myth",
+        "value": "Get the difficulty right, and everybody has fun."
+       },
+       {
+        "label": "Fact",
+        "value": "Even with a fitting challenge, clear goals and quick feedback, flow is not guaranteed."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Flow",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Two friends, one game",
+     "body": "",
+     "fields": {
+      "question": "One friend is bored, the other is stuck on the same level. Why?",
+      "options": [
+       "The game is broken",
+       "They have different skills",
+       "One of them hates games"
+      ],
+      "correct": 1,
+      "explanation": "Difficulty is never only in the game. It sits between the game and the player."
+     },
+     "art": null,
+     "source": "Wikipedia, Flow",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "sky",
+     "title": "Pong already did it",
+     "body": "In Pong, a tennis game from 1972, the ball gets faster the longer you keep it in play. Miss it, and the speed goes back.",
+     "fields": {
+      "image_desc": "two paddles and a ball",
+      "caption": "Simple, and it still works"
+     },
+     "art": "paddles",
+     "source": "Wikipedia, Pong",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "night",
+     "title": "Games that adapt in secret",
+     "body": "Changing the level while you play is called dynamic difficulty.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Resident Evil 4",
+        "value": "Grades how you play and changes the enemies. Most players never knew."
+       },
+       {
+        "label": "Crash Bandicoot",
+        "value": "Slows obstacles down after you have lost many times."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Dynamic game difficulty balancing",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "vote",
+     "surface": "signal",
+     "title": "Should a game tell you?",
+     "body": "The game just made itself easier for you. What should it do?",
+     "fields": {
+      "options": [
+       "Say so openly",
+       "Stay quiet",
+       "Ask me first"
+      ],
+      "end": "There is no single right answer. Each choice has a price."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The trick that backfired",
+     "body": "",
+     "fields": {
+      "question": "Players noticed that a game gets easier after bad play. What did they do?",
+      "options": [
+       "They stopped playing",
+       "They complained to the makers",
+       "They played badly on purpose"
+      ],
+      "correct": 2,
+      "explanation": "They did it just before the hard levels. Players will find every gap in your rules."
+     },
+     "art": null,
+     "source": "Wikipedia, Dynamic game difficulty balancing",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A level that teaches without words",
+     "body": "The first level of Super Mario Bros. was designed as a tutorial. An enemy walks slowly towards you, and jumping over it is the easy way out.",
+     "fields": {
+      "image_desc": "thumb in a shallow pit with a floor",
+      "caption": "A pit with a floor: safe to fail"
+     },
+     "art": "teach",
+     "source": "Wikipedia, World 1-1",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "night",
+     "title": "Teach one thing at a time",
+     "body": "Some pits in that Mario level have a floor, so you can jump out again.",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Safe",
+        "text": "Meet it where failing costs nothing"
+       },
+       {
+        "label": "Test",
+        "text": "Now a mistake counts"
+       },
+       {
+        "label": "Mix",
+        "text": "Join it with something you know"
+       }
+      ]
+     },
+     "art": "teach",
+     "source": "Wikipedia, Level · Wikipedia, World 1-1",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "Put the level in order",
+     "body": "Which piece should a new player meet first?",
+     "fields": {
+      "sim": "order",
+      "options": [
+       "A gap with a floor",
+       "A real gap",
+       "A gap, then a crate",
+       "Two gaps in a row"
+      ],
+      "notes": [
+       "Safe, test, mix. That is a lesson without words.",
+       "Would a beginner get through?"
+      ],
+      "why": "The first gap has a floor, so a beginner can fail there and try again. Tap the game to play once more."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "sketch",
+     "surface": "draft",
+     "title": "Draw the difficulty of a game",
+     "body": "From the first level to the last: how hard should it be?",
+     "fields": {
+      "curve": "waves",
+      "x": "levels",
+      "y": "difficulty",
+      "end": "Up, a rest, and up again",
+      "why": "This is one good shape, not a measured one. After a hard part, an easier one lets players enjoy how good they have become."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Everyone quits at level 4",
+     "body": "",
+     "fields": {
+      "question": "Levels 1 to 3 are fine, then people quit. What do you do first?",
+      "options": [
+       "Watch someone play level 4",
+       "Delete level 4",
+       "Add a prize"
+      ],
+      "correct": 0,
+      "explanation": "Watching real players is called playtesting. You see where they fail, instead of guessing."
+     },
+     "art": null,
+     "source": "Wikipedia, Playtest",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "Make it more challenging",
+     "body": "Tap both instructions and see how long you last.",
+     "fields": {
+      "demo": "level",
+      "vague": "Make it more challenging.",
+      "clear": "Level 1 teaches the jump with no way to fail. Each level adds one new thing. After every third level, an easy one. Speed up a little after each success, and slow down by 10 percent after a fall.",
+      "got": "Everything is faster and closer together from the first second. Hard, but not interesting.",
+      "why": "Now the challenge follows the player. This sample shows only the speed."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: why one more try?",
+     "body": "It is late. You wanted to stop.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-6",
+   "n": 6,
+   "title": "Why one more try?",
+   "hook": "It is late. You wanted to stop.",
+   "explain": "Surprise rewards and near misses pull hard. Use them with care, and give players reasons they are glad about.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Why one more try?",
+     "body": "What pulls you back, and where does it become a trap?",
+     "fields": {
+      "hook": "It is late. You wanted to stop."
+     },
+     "art": "onemore",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Two chests",
+     "body": "The left one always gives 5 coins. The right one gives 0, 2, or sometimes 30.",
+     "fields": {
+      "sim": "chests",
+      "why": "On average both chests pay about the same. Did the surprise pull you anyway?"
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "The pull of maybe",
+     "body": "A reward that may come at any moment keeps you looking. Psychologist B. F. Skinner studied this with animals that pressed a lever for food.",
+     "fields": {
+      "image_desc": "one chest with a number, one with a question mark",
+      "caption": "Sure thing, or surprise?"
+     },
+     "art": "chests",
+     "source": "Wikipedia, Compulsion loop · Wikipedia, Operant conditioning",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Where have you met this before?",
+     "body": "",
+     "fields": {
+      "question": "Which one pays like the right chest?",
+      "options": [
+       "A monthly salary",
+       "A slot machine",
+       "A vending machine"
+      ],
+      "correct": 1,
+      "explanation": "You never know which try will pay, so people keep pulling the lever."
+     },
+     "art": null,
+     "source": "Wikipedia, Operant conditioning",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "play",
+     "surface": "sky",
+     "title": "Spin the wheel",
+     "body": "You want the star. Spin as often as you like, up to six times.",
+     "fields": {
+      "sim": "wheel",
+      "end": "We rigged it",
+      "why": "The star could never win, and most spins stopped right beside it. A near miss can make people want to go on, though it promises nothing."
+     },
+     "art": null,
+     "source": "Wikipedia, Near-miss effect",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Almost!",
+     "body": "",
+     "fields": {
+      "question": "A fair wheel stopped beside the star. What does that tell you?",
+      "options": [
+       "The star is due now",
+       "Nothing about the next spin",
+       "The star is less likely"
+      ],
+      "correct": 1,
+      "explanation": "The wheel remembers nothing. It only feels as if you were getting closer."
+     },
+     "art": null,
+     "source": "Wikipedia, Near-miss effect",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "The maker who switched it off",
+     "body": "Flappy Bird was made in two to three days. Its developer said it earned 50,000 dollars a day. In 2014 he removed it, saying he felt guilty about how addictive it was.",
+     "fields": {
+      "image_desc": "phone and a calendar page crossed out",
+      "caption": "Removed on 10 February 2014"
+     },
+     "art": "delete",
+     "source": "Wikipedia, Flappy Bird",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Two reasons to come back",
+     "body": "Both bring players back. Which one would you rather feel?",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "I want to",
+        "value": "I’m getting better, I’m curious, my friends are there"
+       },
+       {
+        "label": "I have to",
+        "value": "I’d lose my streak, the offer ends tonight"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Fear of missing out · Wikipedia, Self-determination theory",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Want to, or have to?",
+     "body": "",
+     "fields": {
+      "question": "“Log in today or lose your 40-day streak!” What kind of reason is this?",
+      "options": [
+       "I want to",
+       "I have to"
+      ],
+      "correct": 1,
+      "explanation": "It offers nothing new. It only threatens to take something away."
+     },
+     "art": null,
+     "source": "Wikipedia, Fear of missing out",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "sky",
+     "title": "Paying for maybe",
+     "body": "A loot box is a box with random items. Often you buy it with real money, without knowing what is inside. Belgium treats paid loot boxes as gambling.",
+     "fields": {
+      "image_desc": "a closed box with a question mark",
+      "caption": "You pay first and see later"
+     },
+     "art": "lootbox",
+     "source": "Wikipedia, Loot box",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "night",
+     "title": "Rewards to be proud of",
+     "body": "",
+     "fields": {
+      "is_cycle": false,
+      "steps": [
+       {
+        "label": "Progress",
+        "text": "Show how far I have come"
+       },
+       {
+        "label": "Skill",
+        "text": "Reward me for something hard"
+       },
+       {
+        "label": "Something new",
+        "text": "Let me play in a new way"
+       }
+      ]
+     },
+     "art": "openchest",
+     "source": "Wikipedia, Self-determination theory",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Tricks from the casino, used kindly",
+     "body": "The maker of Vampire Survivors used to work in the gambling industry. His treasure chests flash like a slot machine. But the game itself was released at a very low price.",
+     "fields": {
+      "image_desc": "an open chest with stars and coins",
+      "caption": "All the show, for a small price"
+     },
+     "art": "openchest",
+     "source": "Wikipedia, Vampire Survivors",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like the next bend in a path",
+     "body": "You walk on, because you want to see what is behind it.",
+     "fields": {
+      "familiar": "A walk",
+      "concept": "A goal in a game",
+      "pairs": [
+       {
+        "familiar": "The next bend",
+        "real": "The next level"
+       },
+       {
+        "familiar": "The view on top",
+        "real": "A reward you earned"
+       }
+      ],
+      "where_it_breaks": "A path doesn’t move the bend away as you get closer. Some games do."
+     },
+     "art": "bend",
+     "source": "Wikipedia, Self-determination theory",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Why did you stop?",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "After your next game, take one minute.",
+      "steps": [
+       "Finish the sentence: I stopped because…",
+       "Write down what almost made you stay",
+       "Ask: want to, or have to?"
+      ],
+      "check_in": "Were you glad you played?"
+     },
+     "art": "onemore",
+     "source": null,
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "Make it addictive",
+     "body": "This one is about your goal as well as your words.",
+     "fields": {
+      "vague": "Make it addictive.",
+      "clear": "After each run show how far I got and my best result. Every third run opens a new ability. No daily streaks, no timers, no paid random items. Offer a good place to stop every five minutes.",
+      "got": "You may well get streaks, countdowns and random prizes: common tricks for exactly that goal.",
+      "why": "You name the reasons to return, and the tricks you don’t want."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Next: what is an interesting choice?",
+     "body": "If one answer is always best, it was never a choice.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-7",
+   "n": 7,
+   "title": "What is an interesting choice?",
+   "hook": "If one answer is always best, it was never a choice.",
+   "explain": "You know what you can win and lose, and the right answer depends on you and the situation.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-7-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "signal",
+     "title": "What is an interesting choice?",
+     "body": "Choose doors, pick roads and balance three weapons.",
+     "fields": {
+      "hook": "If one answer is always best, it was never a choice."
+     },
+     "art": "choice",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Left or right?",
+     "body": "Choose a door, five times in a row.",
+     "fields": {
+      "sim": "doors",
+      "end": "Did that feel like deciding?",
+      "why": "You knew nothing about the doors, and both always hid the same 3 coins."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Three choices that are none",
+     "body": "",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Blind",
+        "value": "You know nothing, so you just guess"
+       },
+       {
+        "label": "Obvious",
+        "value": "One option is always better"
+       },
+       {
+        "label": "Empty",
+        "value": "Whatever you pick, the same thing happens"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Game mechanics",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Which kind is this?",
+     "body": "",
+     "fields": {
+      "question": "The same sword, with 10 damage or with 12. What is wrong here?",
+      "options": [
+       "It is blind",
+       "It is obvious",
+       "Nothing is wrong"
+      ],
+      "correct": 1,
+      "explanation": "Nobody takes the weaker one. Make it lighter or faster, and it becomes a real choice."
+     },
+     "art": null,
+     "source": "Wikipedia, Game mechanics",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "High road or low road",
+     "body": "You have three lives and eight choices. The high road has gaps.",
+     "fields": {
+      "sim": "roads",
+      "end": "Coins collected: {0}",
+      "why": "Did you choose differently with one life left? Same roads, but not the same decision."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Risk against reward",
+     "body": "You know what you can win and what you can lose. The right answer depends on you, and on how things are going. That makes it interesting.",
+     "fields": {
+      "image_desc": "a safe road with one coin and a high road with five",
+      "caption": "Safe and small, or risky and big"
+     },
+     "art": "roads",
+     "source": "Wikipedia, Game mechanics",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "play",
+     "surface": "draft",
+     "title": "How many coins make it interesting?",
+     "body": "A hundred made-up players choose a road. Change the reward on the high one.",
+     "fields": {
+      "sim": "crowd",
+      "options": [
+       "Coins on the high road"
+      ],
+      "notes": [
+       "Few people risk it. The choice is obvious.",
+       "People disagree. Now it is a real choice.",
+       "Nearly everybody takes it. The choice is obvious again."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "One life left",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "The high road still has 5 coins and the same gaps, but you have one life left. What changed?",
+      "options": [
+       "Nothing, the numbers are the same",
+       "The reward got smaller",
+       "You have more to lose"
+      ],
+      "correct": 2,
+      "reveal": "Good choices change with the situation, without a single new rule."
+     },
+     "art": "roads",
+     "source": "Wikipedia, Game mechanics",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "sky",
+     "title": "Like packing a small backpack",
+     "body": "Everything you take leaves less room for something else.",
+     "fields": {
+      "familiar": "Packing",
+      "concept": "A choice in a game",
+      "pairs": [
+       {
+        "familiar": "Little space",
+        "real": "Little gold, few slots"
+       },
+       {
+        "familiar": "Umbrella or book?",
+        "real": "Shield or bow?"
+       }
+      ],
+      "where_it_breaks": "At home you can repack. Good games often make you live with it."
+     },
+     "art": "backpack",
+     "source": "Wikipedia, Opportunity cost",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Each beats one and loses to one",
+     "body": "In rock, paper, scissors no option is best, so you have to read the other player. Many games are built on circles like this.",
+     "fields": {
+      "image_desc": "rock, paper and scissors in a circle",
+      "caption": "A circle without a best answer"
+     },
+     "art": "circle",
+     "source": "Wikipedia, Rock paper scissors",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The French add a well",
+     "body": "",
+     "fields": {
+      "question": "Rock and scissors fall into the well, paper covers it. Which move is useless?",
+      "options": [
+       "Rock",
+       "Paper",
+       "Scissors"
+      ],
+      "correct": 0,
+      "explanation": "The well beats everything rock beats, and it beats rock too. One new option can break a game."
+     },
+     "art": null,
+     "source": "Wikipedia, Rock paper scissors",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "play",
+     "surface": "sky",
+     "title": "Balance three weapons",
+     "body": "Each is strong against one and weak against another. Change their strength until each wins about half its fights.",
+     "fields": {
+      "sim": "weapons",
+      "options": [
+       "Sword",
+       "Bow",
+       "Shield"
+      ],
+      "notes": [
+       "Weaken the strongest or help the weakest, then run it again. Aim for 45 to 55 percent."
+      ],
+      "why": "No weapon is the best one any more. A thousand simulated fights take a computer a blink."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "One best answer kills a game",
+     "body": "If one weapon always wins, everyone uses it. Then designers make it weaker, called a nerf, or make the others stronger, called a buff.",
+     "fields": {
+      "image_desc": "three bars, the tallest pushed down",
+      "caption": "Nerf: down. Buff: up."
+     },
+     "art": "nerf",
+     "source": "Wikipedia, Game balance",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "The bow is too strong",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You weaken the bow, and its fans are furious. What else could have brought the balance back?",
+      "options": [
+       "Make the others stronger",
+       "Hide the numbers",
+       "Give the bow a new colour"
+      ],
+      "correct": 0,
+      "reveal": "The bow is just as balanced, and nobody loses anything. But if you only ever do this, all the numbers keep growing."
+     },
+     "art": "nerf",
+     "source": "Wikipedia, Game balance",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "say_ai",
+     "surface": "sky",
+     "title": "Add more weapons",
+     "body": "What would you get, and what do you really want?",
+     "fields": {
+      "vague": "Add more weapons.",
+      "clear": "Three weapons. Each beats one and loses to one. Simulate 1,000 fights. No weapon may win more than 55 percent of its own fights. Show me the table with the results.",
+      "got": "Perhaps ten swords that differ only in damage. Nine of them nobody will use.",
+      "why": "You ask for a real choice, and for a way to check it. The table shows whether it worked."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-7-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "sky",
+     "title": "Final: repair a bad game",
+     "body": "You know everything you need.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "what-makes-a-game-fun-final",
+   "n": 8,
+   "title": "Can you repair a bad game?",
+   "hook": "It works. Nobody wants to play it.",
+   "explain": "You find five faults and fix each with an instruction an AI can follow.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "what-makes-a-game-fun-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Can you repair a bad game?",
+     "body": "No new facts. Just you, a bad game and what you have learned.",
+     "fields": {
+      "hook": "It works. Nobody wants to play it."
+     },
+     "art": "toolbox",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "play",
+     "surface": "sky",
+     "title": "Play it once",
+     "body": "It has five faults. How many can you feel?",
+     "fields": {
+      "sim": "bad",
+      "end": "Not much fun, is it?",
+      "why": "Every part of it works. Let’s find out what is wrong, one thing at a time."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "The hero hangs in the air",
+     "body": "",
+     "fields": {
+      "question": "The jump feels like the Moon. Which number do you raise?",
+      "options": [
+       "The size of the hero",
+       "Gravity on the way down",
+       "The time to the top"
+      ],
+      "correct": 1,
+      "explanation": "More pull on the way down, and less time to the top.",
+      "recall_of": "what-makes-a-game-fun-2-10"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "“I pressed in time!”",
+     "body": "",
+     "fields": {
+      "question": "The tap came just after the edge. Which kindness helps?",
+      "options": [
+       "Input buffering",
+       "Hit stop",
+       "Coyote time"
+      ],
+      "correct": 2,
+      "explanation": "Coyote time forgives a tap after the edge. Input buffering helps before landing.",
+      "recall_of": "what-makes-a-game-fun-3-05"
+     },
+     "role": "recall",
+     "art": null,
+     "source": "Wikipedia, Celeste",
+     "checked": true,
+     "kind": "recall"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Crates like cardboard",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Breaking a crate feels like nothing. What do you add first?",
+      "options": [
+       "Shaking on every step",
+       "A few bits and a short sound",
+       "More crates"
+      ],
+      "correct": 1,
+      "reveal": "A small answer to each hit. Save the shaking for bigger moments."
+     },
+     "art": "smash",
+     "source": "Pichlmair and Johansen, Designing Game Feel: A Survey",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Everyone fails at the first gap",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "New players fall into the very first gap and quit. What belongs in front of it?",
+      "options": [
+       "A sign that explains jumping",
+       "Two harder gaps",
+       "The same gap with a floor"
+      ],
+      "correct": 2,
+      "reveal": "Safe first, then the test. People learn a jump by jumping, not by reading."
+     },
+     "art": "teach",
+     "source": "Wikipedia, World 1-1",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A boss wants a daily streak",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "“Add a daily streak, then players will come back.” What do you suggest instead?",
+      "options": [
+       "A bigger warning when it breaks",
+       "Something new to try in every visit",
+       "A streak you can buy back"
+      ],
+      "correct": 1,
+      "reveal": "A streak makes people come because they have to. Something new makes them want to."
+     },
+     "art": "onemore",
+     "source": "Wikipedia, Fear of missing out · Wikipedia, Self-determination theory",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "repair",
+     "surface": "sky",
+     "title": "Fix it with your own words",
+     "body": "Choose the instruction that solves each fault.",
+     "fields": {
+      "faults": [
+       {
+        "title": "the jump is floaty",
+        "options": [
+         "Make the jump nicer.",
+         "Shorten the time to the top and make gravity stronger on the way down.",
+         "Make the hero jump twice as high."
+        ],
+        "correct": 1,
+        "notes": [
+         "Nicer how? The AI would have to guess.",
+         "Two clear changes, with your own numbers from lesson 2. We also made the jump a little lower.",
+         "It would hang in the air even longer."
+        ]
+       },
+       {
+        "title": "late taps don’t count",
+        "options": [
+         "Allow a jump up to 0.1 s after the edge.",
+         "Remove all the gaps.",
+         "Show “Too late!” in red."
+        ],
+        "correct": 0,
+        "notes": [
+         "Coyote time. Now jump late on purpose.",
+         "Then half the challenge is gone.",
+         "That only rubs it in."
+        ]
+       },
+       {
+        "title": "the game never answers",
+        "options": [
+         "Add as many effects as possible.",
+         "Write a longer story.",
+         "On a hit: 18 bits, a sound and a pause of 0.06 s."
+        ],
+        "correct": 2,
+        "notes": [
+         "Then nobody sees what matters.",
+         "The crates would still be silent.",
+         "Exact and in the right place. Break a crate."
+        ]
+       },
+       {
+        "title": "it is too hard from the start",
+        "options": [
+         "Start at a slower speed, with smaller gaps.",
+         "Give the player 100 lives.",
+         "Tell players to practise."
+        ],
+        "correct": 0,
+        "notes": [
+         "Now a beginner can succeed first and struggle later.",
+         "Falling a hundred times is not more fun.",
+         "It is the game’s job to teach."
+        ]
+       },
+       {
+        "title": "the coins are worth nothing",
+        "options": [
+         "Double the number of coins.",
+         "Every 10 coins: choose a higher jump or one more life.",
+         "Make the coins bigger."
+        ],
+        "correct": 1,
+        "notes": [
+         "Twice as many of something useless.",
+         "A reward that changes the next round, and a real choice. It goes into your plan; this small game stays as it is.",
+         "Easier to see, still useless."
+        ]
+       }
+      ],
+      "why": "Play the old game once more, and then yours. The rules are almost the same."
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "brief",
+     "surface": "draft",
+     "title": "Your instructions for an AI",
+     "body": "The whole path as one text. Change what you like and paste it into an AI.",
+     "fields": {
+      "lines": [
+       "Make a small game I can play in a browser.",
+       "Goal: reach the flag. Falling costs one of three lives.",
+       "Loop: run, jump, collect. Every 10 coins I choose a higher jump or one more life.",
+       "Jump: about twice as high as the hero, top after {rise} s, gravity {fall} times stronger on the way down, no delay after the tap.",
+       "Fairness: allow a jump up to 0.1 s after the edge, remember a tap for 0.1 s before landing.",
+       "Feedback: on a hit 18 bits, a sound, a pause of 0.06 s. Shaking can be turned off.",
+       "Difficulty: each new thing first where I can’t fail. After three levels, an easy one.",
+       "No daily streaks, no countdowns, no paid random items.",
+       "Put all these numbers in one place at the top, so that I can change them."
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "missing_link",
+     "surface": "signal",
+     "title": "How to work with an AI",
+     "body": "",
+     "fields": {
+      "order": true,
+      "chain": [
+       "Play, and notice what feels wrong",
+       "Find the part that causes it",
+       "Ask for one exact change",
+       "Play again"
+      ],
+      "explanation": "One change at a time. Otherwise you won’t know which one helped."
+     },
+     "art": null,
+     "source": "Wikipedia, Playtest",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "night",
+     "title": "Your level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "night",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "what-makes-a-game-fun-final-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "sky",
+     "title": "Where next?",
+     "body": "You know what makes a game fun. There is more to explore.",
+     "fields": {
+      "next": [
+       {
+        "title": "Why games look real",
+        "why": "Twelve effects, one scene. This path is planned next."
+       },
+       {
+        "title": "How AI writes",
+        "why": "What happens to your instruction once you send it"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "gamecover": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(52 126) scale(1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"98\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M103 103l18 18M121 103l-18 18\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"66\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"112\" cy=\"58\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"66\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M158 126V46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M158 46l34 13-34 13Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "empty": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(70 126) scale(1.2)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-5 -18h10\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M118 66q-2-16 14-16t14 14q0 10-13 14v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"133\" cy=\"102\" r=\"4\" fill=\"currentColor\"/>",
+  "fourparts": "<rect x=\"16\" y=\"14\" width=\"80\" height=\"60\" rx=\"12\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"104\" y=\"14\" width=\"80\" height=\"60\" rx=\"12\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"16\" y=\"84\" width=\"80\" height=\"60\" rx=\"12\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"104\" y=\"84\" width=\"80\" height=\"60\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 66V24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 24l34 13-34 13Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M124 32h40M124 45h40M124 58h24\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 118l12 12 26-28\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(144 138) scale(0.95)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "golf": "<path d=\"M6 128q60-26 194-8v36H6Z\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"150\" cy=\"126\" rx=\"15\" ry=\"5\" fill=\"#1B1440\"/><path d=\"M150 126V44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 44l34 13-34 13Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><circle cx=\"40\" cy=\"108\" r=\"9\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M56 98Q92 40 134 108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 9\"/>",
+  "loop": "<path d=\"M100 26a52 52 0 1 1-50 38\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 74l11-14 16 9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(100 40) scale(0.9)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"148\" cy=\"92\" r=\"13\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M62 101l5.1 11.05 11.899999999999999 1.7000000000000002-8.5 8.5 2.55 11.899999999999999-11.05-5.949999999999999-11.05 5.949999999999999 2.55-11.899999999999999-8.5-8.5 11.899999999999999-1.7000000000000002Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "feel": "<rect x=\"30\" y=\"74\" width=\"140\" height=\"66\" rx=\"30\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M66 90v34M49 107h34\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"98\" r=\"9\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"146\" cy=\"116\" r=\"9\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(100 66) scale(1.05)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M58 54q-10-16 4-30M142 54q10-16-4-30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "curve": "<path d=\"M18 136H186M18 136V16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 128Q70-34 112 60\" fill=\"none\" stroke=\"#FF5FA8\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 60Q124 92 128 128\" fill=\"none\" stroke=\"#B0186A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(94 44) scale(0.75)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M34 144h60M112 144h16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "lag": "<circle cx=\"66\" cy=\"78\" r=\"46\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><path d=\"M66 78V46M66 78l20 12\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M126 78h36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 64l16 14-16 14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(180 98) scale(0.8)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "referee": "<path d=\"M8 126h84v24H8Z\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><g transform=\"translate(116 104) scale(1.1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M92 126h50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 8\"/><circle cx=\"156\" cy=\"42\" r=\"25\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M144 42l9 9 16-18\" fill=\"none\" stroke=\"#46C46B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "coyote": "<rect x=\"6\" y=\"88\" width=\"92\" height=\"62\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"6\" y=\"88\" width=\"92\" height=\"10\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(124 88) scale(1.1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-5 -17q5-6 10 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M124 98v36M112 122l12 14 12-14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"3 7\"/><text x=\"164\" y=\"52\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"40\" fill=\"#FF5FA8\">!</text>",
+  "assist": "<rect x=\"18\" y=\"24\" width=\"164\" height=\"44\" rx=\"12\" fill=\"#D9D2EA\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"100\" y=\"53\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"21\" fill=\"#6B6488\">Cheat Mode</text><path d=\"M34 47H166\" fill=\"none\" stroke=\"#C2361F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"18\" y=\"88\" width=\"164\" height=\"48\" rx=\"12\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"100\" y=\"119\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"#1B1440\">Assist Mode</text></g>",
+  "smash": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><rect x=\"34\" y=\"88\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M39 93l6 6M45 93l-6 6\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"bob\"><rect x=\"66\" y=\"54\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M71 59l4 4M75 59l-4 4\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"bob\"><rect x=\"128\" y=\"50\" width=\"15\" height=\"15\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M133 55l5 5M138 55l-5 5\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"bob\"><rect x=\"152\" y=\"86\" width=\"17\" height=\"17\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M157 91l7 7M164 91l-7 7\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M100 116l-9-26 22 12 16-20-3 26 20 6Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(100 66) scale(0.95)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "dull": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(52 126) scale(1.1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-5 -17h10\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M112 126V98h28v28Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 6\"/><text x=\"152\" y=\"72\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"34\" fill=\"currentColor\">...</text>",
+  "juice": "<rect x=\"62\" y=\"48\" width=\"76\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"68\" y=\"78\" width=\"64\" height=\"58\" rx=\"7\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M112 48l16-34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 43l4.5 9.75 10.5 1.5-7.5 7.5 2.25 10.5-9.75-5.25-9.75 5.25 2.25-10.5-7.5-7.5 10.5-1.5Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M162 71l5.1 11.05 11.899999999999999 1.7000000000000002-8.5 8.5 2.55 11.899999999999999-11.05-5.949999999999999-11.05 5.949999999999999 2.55-11.899999999999999-8.5-8.5 11.899999999999999-1.7000000000000002Z\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"112\" r=\"8\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"166\" cy=\"42\" r=\"7\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><circle cx=\"88\" cy=\"98\" r=\"6\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"108\" cy=\"114\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/></g>",
+  "squash": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"56\" cy=\"44\" rx=\"17\" ry=\"26\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"136\" cy=\"111\" rx=\"36\" ry=\"14\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M56 78v26M46 96l10 12 10-12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "hitstop": "<g transform=\"translate(64 92) scale(1.4)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"92\" width=\"40\" height=\"40\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M103 97l30 30M133 97l-30 30\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><rect x=\"126\" y=\"16\" width=\"58\" height=\"58\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"142\" y=\"30\" width=\"9\" height=\"30\" rx=\"3\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"159\" y=\"30\" width=\"9\" height=\"30\" rx=\"3\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"0\"/></g>",
+  "switch": "<rect x=\"28\" y=\"14\" width=\"68\" height=\"130\" rx=\"14\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"35\" y=\"26\" width=\"54\" height=\"106\" rx=\"6\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M14 52q-8 22 0 44M110 52q8 22 0 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><rect x=\"128\" y=\"56\" width=\"60\" height=\"34\" rx=\"17\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"170\" cy=\"73\" r=\"12\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M136 112h44M136 126h28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "band": "<path d=\"M20 140H186M20 140V14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 122L150 18L182 18L182 46L62 138L30 138Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><path d=\"M42 128l24-16 16 4 24-34 20 2 36-42\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"58\" y=\"42\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"#C2361F\">!?</text><text x=\"154\" y=\"118\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"22\" fill=\"currentColor\">z z</text>",
+  "paddles": "<rect x=\"16\" y=\"16\" width=\"168\" height=\"122\" rx=\"10\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"98\" y=\"26\" width=\"5\" height=\"12\" rx=\"1\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"98\" y=\"48\" width=\"5\" height=\"12\" rx=\"1\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"98\" y=\"70\" width=\"5\" height=\"12\" rx=\"1\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"98\" y=\"92\" width=\"5\" height=\"12\" rx=\"1\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"98\" y=\"114\" width=\"5\" height=\"12\" rx=\"1\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"30\" y=\"54\" width=\"9\" height=\"38\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"161\" y=\"78\" width=\"9\" height=\"38\" rx=\"2\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"0\"/><path d=\"M58 104l72-42\" fill=\"none\" stroke=\"#FF5FA8\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 9\"/><g class=\"pulse\"><rect x=\"130\" y=\"52\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"0\"/></g>",
+  "teach": "<rect x=\"4\" y=\"110\" width=\"62\" height=\"40\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"66\" y=\"132\" width=\"48\" height=\"18\" rx=\"3\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"114\" y=\"110\" width=\"82\" height=\"40\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"4\" y=\"110\" width=\"62\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"66\" y=\"132\" width=\"48\" height=\"7\" rx=\"2\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"114\" y=\"110\" width=\"82\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(90 132) scale(0.95)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M104 96q14-34 34-16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 70l10 11-14 5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "watch": "<rect x=\"20\" y=\"14\" width=\"68\" height=\"130\" rx=\"14\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"27\" y=\"26\" width=\"54\" height=\"106\" rx=\"6\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"0\"/><g transform=\"translate(54 112) scale(0.9)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><path d=\"M108 72Q142 34 188 72Q142 110 108 72Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"148\" cy=\"72\" r=\"17\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"153\" cy=\"66\" r=\"5\" fill=\"#FFFFFF\"/></g><path d=\"M116 124h62M116 138h40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "onemore": "<rect x=\"66\" y=\"14\" width=\"68\" height=\"130\" rx=\"14\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"73\" y=\"26\" width=\"54\" height=\"106\" rx=\"6\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"0\"/><g class=\"pulse\"><path d=\"M86 78a16 16 0 1 1 6 12M80 66l5 13 13-4\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M168 18a21 21 0 1 0 18 32a17 17 0 0 1-18-32Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 35l2.6999999999999997 5.8500000000000005 6.3 0.9-4.5 4.5 1.3499999999999999 6.3-5.8500000000000005-3.15-5.8500000000000005 3.15 1.3499999999999999-6.3-4.5-4.5 6.3-0.9Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M26 89l2.1 4.55 4.8999999999999995 0.7000000000000001-3.5 3.5 1.05 4.8999999999999995-4.55-2.4499999999999997-4.55 2.4499999999999997 1.05-4.8999999999999995-3.5-3.5 4.8999999999999995-0.7000000000000001Z\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "chests": "<path d=\"M8 104q0-24 24-24h40q24 0 24 24Z\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"6\" y=\"104\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"44\" y=\"96\" width=\"16\" height=\"22\" rx=\"4\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M104 104q0-24 24-24h40q24 0 24 24Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"102\" y=\"104\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#FF9CCB\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"140\" y=\"96\" width=\"16\" height=\"22\" rx=\"4\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"52\" y=\"60\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"30\" fill=\"currentColor\">5</text><g class=\"bob\"><text x=\"150\" y=\"60\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"38\" fill=\"currentColor\">?</text></g>",
+  "delete": "<rect x=\"34\" y=\"14\" width=\"68\" height=\"130\" rx=\"14\" fill=\"#1B1440\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"41\" y=\"26\" width=\"54\" height=\"106\" rx=\"6\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"0\"/><g class=\"bob\"><path d=\"M52 74q18-20 36 0-18 18-36 0Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"70\" r=\"3\" fill=\"#14181F\"/></g><rect x=\"114\" y=\"40\" width=\"74\" height=\"66\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"114\" y=\"40\" width=\"74\" height=\"18\" rx=\"8\" fill=\"#C2361F\" stroke=\"currentColor\" stroke-width=\"4\"/><text x=\"151\" y=\"90\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"30\" fill=\"#1B1440\">10</text><path d=\"M120 118l62 24M182 118l-62 24\" fill=\"none\" stroke=\"#C2361F\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "lootbox": "<rect x=\"50\" y=\"62\" width=\"100\" height=\"78\" rx=\"8\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M42 62h116l-14-26H56Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pulse\"><text x=\"100\" y=\"120\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"48\" fill=\"#FFE066\">?</text></g><circle cx=\"28\" cy=\"106\" r=\"13\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"106\" r=\"13\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 28V12M66 28L56 14M134 28l10-14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "openchest": "<path d=\"M56 96q0-24 24-24h40q24 0 24 24Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"54\" y=\"96\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#FF9CCB\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"92\" y=\"88\" width=\"16\" height=\"22\" rx=\"4\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><path d=\"M60 32l4.2 9.1 9.799999999999999 1.4000000000000001-7.0 7.0 2.1 9.799999999999999-9.1-4.8999999999999995-9.1 4.8999999999999995 2.1-9.799999999999999-7.0-7.0 9.799999999999999-1.4000000000000001Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 10l5.3999999999999995 11.700000000000001 12.6 1.8-9.0 9.0 2.6999999999999997 12.6-11.700000000000001-6.3-11.700000000000001 6.3 2.6999999999999997-12.6-9.0-9.0 12.6-1.8Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M142 32l4.2 9.1 9.799999999999999 1.4000000000000001-7.0 7.0 2.1 9.799999999999999-9.1-4.8999999999999995-9.1 4.8999999999999995 2.1-9.799999999999999-7.0-7.0 9.799999999999999-1.4000000000000001Z\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"28\" cy=\"122\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"122\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"20\" cy=\"98\" r=\"7\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/>",
+  "bend": "<path d=\"M0 156Q18 92 92 92T166 40L186 40Q178 116 104 116T64 156Z\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 40q8-30 40-30v60q-34 6-40-30Z\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(58 118) scale(0.9)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M176 42V12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M176 12l34 13-34 13Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "choice": "<rect x=\"18\" y=\"40\" width=\"66\" height=\"104\" rx=\"26\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"116\" y=\"40\" width=\"66\" height=\"104\" rx=\"26\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"70\" cy=\"96\" r=\"5\" fill=\"#FFE066\"/><circle cx=\"168\" cy=\"96\" r=\"5\" fill=\"#FFE066\"/><g class=\"bob\"><text x=\"100\" y=\"34\" text-anchor=\"middle\" font-family=\"Fraunces,serif\" font-weight=\"700\" font-size=\"34\" fill=\"currentColor\">?</text></g>",
+  "roads": "<rect x=\"4\" y=\"126\" width=\"192\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"4\" y=\"126\" width=\"192\" height=\"8\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"66\" y=\"66\" width=\"38\" height=\"14\" rx=\"4\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"138\" y=\"66\" width=\"46\" height=\"14\" rx=\"4\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"74\" cy=\"50\" r=\"8\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"50\" r=\"8\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"121\" cy=\"38\" r=\"8\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"148\" cy=\"50\" r=\"8\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"50\" r=\"8\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"112\" r=\"8\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><g transform=\"translate(30 126) scale(1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "circle": "<circle cx=\"100\" cy=\"36\" r=\"26\" fill=\"#A7ADBA\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"46\" cy=\"118\" r=\"26\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"154\" cy=\"118\" r=\"26\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M88 44l12-20 14 14-6 14Z\" fill=\"#6B7180\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"104\" width=\"20\" height=\"27\" rx=\"2\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M144 106l20 22M164 106l-20 22\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M74 62L62 84M76 124h48M140 88l-14-26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 72l1 14 13-7M114 116l12 8-12 8M124 74l1-13 12 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "nerf": "<rect x=\"20\" y=\"96\" width=\"40\" height=\"48\" rx=\"6\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"80\" y=\"30\" width=\"40\" height=\"114\" rx=\"6\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"140\" y=\"86\" width=\"40\" height=\"58\" rx=\"6\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><path d=\"M100 42v34M88 66l12 14 12-14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M12 144h176\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "chorus": "<path d=\"M66 112V38l74-16v74\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 58l74-16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><ellipse cx=\"50\" cy=\"114\" rx=\"18\" ry=\"13\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"124\" cy=\"98\" rx=\"18\" ry=\"13\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "backpack": "<path d=\"M62 60q0-42 38-42t38 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"42\" y=\"46\" width=\"116\" height=\"98\" rx=\"26\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"60\" y=\"88\" width=\"80\" height=\"46\" rx=\"10\" fill=\"#FFE066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M60 104h80\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\"><path d=\"M88 46V18l24-6v34Z\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M42 78h116\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "toolbox": "<rect x=\"24\" y=\"66\" width=\"152\" height=\"76\" rx=\"10\" fill=\"#C2361F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M70 66V46q0-12 12-12h36q12 0 12 12v20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"88\" width=\"152\" height=\"12\" rx=\"0\" fill=\"#8E2412\" stroke=\"currentColor\" stroke-width=\"3\"/><rect x=\"88\" y=\"82\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><path d=\"M42 60l22-40M36 26l14-14 26 18-12 14Z\" fill=\"#8ED8FF\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>"
+ }
+}

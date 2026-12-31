@@ -89,6 +89,16 @@
         "title": "Nauka",
         "tagline": "Zgadnij, sprawdź i zobacz, co się stanie"
       }
+    },
+    {
+      "id": "games",
+      "title": "Games",
+      "tagline": "Play it, change it, see why it works",
+      "art": "gamepad",
+      "pl": {
+        "title": "Gry",
+        "tagline": "Zagraj, zmień coś i sprawdź, co to daje"
+      }
     }
   ],
   "paths": [
@@ -454,6 +464,25 @@
         "title": "Linki z UTM",
         "subtitle": "Oznaczaj, nazywaj, porównuj i porządkuj linki kampanii",
         "svg": "<path d=\"M82 80Q40 92 26 132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M46 80L80 46h84q8 0 8 8v52q0 8-8 8H80Z\" fill=\"#FFC94A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"82\" cy=\"80\" r=\"8\" fill=\"#FFFFFF\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"102\" y=\"62\" width=\"54\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"77\" width=\"40\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/><rect x=\"102\" y=\"92\" width=\"48\" height=\"7\" rx=\"3.5\" fill=\"#1D1B2E\"/></g>"
+      }
+    },
+    {
+      "id": "what-makes-a-game-fun",
+      "world": "games",
+      "project": null,
+      "title": "What makes a game fun",
+      "subtitle": "Play, take it apart, make it better",
+      "lessons": 8,
+      "slides": 129,
+      "minutes": 32,
+      "checked": true,
+      "updated": "2026-12-31",
+      "art": "gamecover",
+      "svg": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(52 126) scale(1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"98\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M103 103l18 18M121 103l-18 18\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"66\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"112\" cy=\"58\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"66\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M158 126V46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M158 46l34 13-34 13Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+      "pl": {
+        "title": "Skąd się bierze frajda w grach",
+        "subtitle": "Zagraj, rozłóż na części i popraw",
+        "svg": "<rect x=\"8\" y=\"126\" width=\"184\" height=\"24\" rx=\"4\" fill=\"#7A3E8E\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"8\" y=\"126\" width=\"184\" height=\"9\" rx=\"3\" fill=\"#46C46B\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(52 126) scale(1)\"><path d=\"M-8 -4v4M8 -4v4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -6V-30a17 17 0 0 1 34 0V-6Z\" fill=\"#FF7A1A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><circle cx=\"6\" cy=\"-29\" r=\"2.6\" fill=\"#1B1440\"/><path d=\"M-6 -20q6 6 12 0\" fill=\"none\" stroke=\"#1B1440\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"98\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#D9A066\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M103 103l18 18M121 103l-18 18\" fill=\"none\" stroke=\"#8A5A2B\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"66\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"112\" cy=\"58\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"66\" r=\"9\" fill=\"#FFC93C\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M158 126V46\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M158 46l34 13-34 13Z\" fill=\"#FF5FA8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>"
       }
     },
     {

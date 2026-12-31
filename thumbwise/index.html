@@ -151,6 +151,7 @@ h2.t{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(25px,3.
 .polaroid{align-self:center;background:#fff;padding:10px 10px 6px;border-radius:4px;box-shadow:0 8px 0 #2A18101F,0 2px 14px #2A181026;transform:rotate(-2deg);width:min(100%,290px);position:relative;color:var(--ink)}
 .polaroid::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:20px;margin-left:-35px;background:#FFC94AB3;transform:rotate(3deg)}
 .polaroid .ph{height:clamp(120px,24vh,200px);background:#FFF1D6;border-radius:2px;display:flex;justify-content:center;padding:8px}
+.polaroid .art{color:var(--ink)}/* the card is light on dark slides too */
 .polaroid .cap{font-family:var(--hand);font-size:20px;font-weight:700;text-align:center;padding:4px 0 2px}
 
 /* compare */
@@ -598,6 +599,12 @@ html[lang=pl] .tcard b{white-space:normal;max-width:6.6em}
 
 /* ================= Art: a quiet museum room. Colours from Vermeer's Milkmaid: plaster, dark room, lapis, straw ================= */
 .wt-arts{background:#DDDBD3;color:#1D1C1A}
+.w-games-sky{--bg:#DDF3FF;--fg:#1B1440;--mut:#1B1440CC;--acc:#B0186A;--acc2:#1F7A3C;--panel:#FFFFFF;background-color:#DDF3FF;background-image:radial-gradient(#FFFFFF 5px,transparent 5.5px);background-size:44px 44px}
+.w-games-night{--bg:#1B1440;--fg:#FFF7DC;--mut:#FFF7DCCC;--acc:#FFE066;--acc2:#8ED8FF;--panel:#FFF7DC16;background-color:#1B1440;background-image:radial-gradient(#FFE06640 1.3px,transparent 1.8px);background-size:34px 34px}
+.w-games-signal{--bg:#FFE066;--fg:#1B1440;--mut:#1B1440CC;--acc:#B0186A;--acc2:#1F7A3C;--panel:#FFFFFF;background-color:#FFE066}
+.w-games-draft{--bg:#FFFDF6;--fg:#1B1440;--mut:#1B1440CC;--acc:#B0186A;--acc2:#1F7A3C;--panel:#FFFFFF;background-color:#FFFDF6;background-image:radial-gradient(#1B144022 1.1px,transparent 1.6px);background-size:22px 22px}
+#journey[data-world=games] .qbox,#journey[data-world=games] .opt{border-color:#1B1440}#journey[data-world=games] .qbox{box-shadow:5px 5px 0 #1B1440}#journey[data-world=games] .opt{box-shadow:0 4px 0 #1B1440}#journey[data-world=games] .chip.qz{background:#1B1440;color:#FFE066}#journey[data-world=games] .s-dark .chip.qz{background:#FFE066;color:#1B1440}#journey[data-world=games] .chbar span i{background:#FF5FA8}
+.wt-games{background:#FF9CCB;color:#1B1440}
 .w-science-lab{--bg:#F8F9F3;--fg:#14181F;--mut:#14181FC2;--acc:#C93A1B;--acc2:#2E7D4C;--panel:#FFFFFF;background-color:#F8F9F3;background-image:linear-gradient(#14181F10 1px,transparent 1px),linear-gradient(90deg,#14181F10 1px,transparent 1px);background-size:24px 24px}
 .w-science-dark{--bg:#14181F;--fg:#F4F7E6;--mut:#F4F7E6C8;--acc:#D6F23C;--acc2:#8FB8FF;--panel:#F4F7E614;background-color:#14181F;background-image:radial-gradient(#D6F23C1F 1.2px,transparent 1.7px);background-size:24px 24px}
 .w-science-signal{--bg:#D6F23C;--fg:#14181F;--mut:#14181FCC;--acc:#B32E12;--acc2:#2E7D4C;--panel:#FFFFFF;background-color:#D6F23C}
@@ -1070,6 +1077,7 @@ vinegar:()=>svg(`<path d="M80 152V70q0-16 10-24V18h20v28q10 8 10 24v82Z" fill="$
 burst:()=>svg(`<g class="shake"><path d="M76 152V76q0-16 12-26V24h24v26q12 10 12 26v76Z" fill="#7A4B2A" ${st}/><path d="M90 90l12 14-8 10 14 16" fill="none" stroke="${C.butter}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="pulse" stroke="${C.tom}" stroke-width="5" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>`<path d="M100 8v-0" transform="rotate(${a} 100 36)"/><line x1="100" y1="4" x2="100" y2="14" transform="rotate(${a} 100 30)"/>`).join("")}</g>`),
 kombucha:()=>svg(`<path d="M50 24h100v114a14 14 0 0 1-14 14H64a14 14 0 0 1-14-14Z" fill="${C.glass}" ${st}/><path d="M54 62h92v76a10 10 0 0 1-10 10H64a10 10 0 0 1-10-10Z" fill="#C98A2B" opacity=".8"/><g class="bob"><rect x="54" y="52" width="92" height="16" rx="8" fill="${C.cream}" ${st}/></g>${ups([[76,144,4],[100,140,3],[124,146,4]],"#fff")}<path d="M44 24h112" stroke="currentColor" stroke-width="5"/>`),
 koji:()=>svg(`<path d="M24 84h152q-6 62-76 62T24 84Z" fill="${C.blue}" ${st}/><ellipse cx="100" cy="84" rx="76" ry="14" fill="${C.cream}" ${st}/>${[[60,80],[84,74],[110,80],[136,76],[96,88],[124,90],[72,90]].map(([x,y],i)=>`<g class="pulse d${i%4}"><circle cx="${x}" cy="${y-8}" r="9" fill="#fff" stroke="${C.green}" stroke-width="2" stroke-dasharray="2 3"/></g>`).join("")}`),
+gamepad:()=>svg(`<path d="M50 52h100c30 0 42 34 42 62 0 26-26 28-40 8l-8-12H56l-8 12c-14 20-40 18-40-8 0-28 12-62 42-62Z" fill="#FF9CCB" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="M58 68v28M44 82h28" stroke="#1B1440" stroke-width="9" stroke-linecap="round"/><g class="bob"><circle cx="138" cy="72" r="8" fill="#FFE066" stroke="#1B1440" stroke-width="4"/><circle cx="154" cy="90" r="8" fill="#8ED8FF" stroke="#1B1440" stroke-width="4"/></g><path d="M100 52V30q0-12 14-12h14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>`),
 speech:()=>svg(`<g class="bob"><path d="M20 24h160a10 10 0 0 1 10 10v70a10 10 0 0 1-10 10H80l-30 26v-26H20a10 10 0 0 1-10-10V34a10 10 0 0 1 10-10Z" fill="#fff" ${st}/><path d="M36 52h128M36 70h100M36 88h116" stroke="${C.tom}" stroke-width="6" stroke-linecap="round"/></g>`),
 gears:()=>svg(`<g class="spin-s" style="transform-origin:78px 86px"><circle cx="78" cy="86" r="34" fill="${C.butter}" ${st}/>${[0,45,90,135,180,225,270,315].map(r=>`<rect x="72" y="42" width="12" height="14" rx="2" fill="${C.butter}" ${st} transform="rotate(${r} 78 86)"/>`).join("")}<circle cx="78" cy="86" r="11" fill="${C.cream}" ${st}/></g><g class="spin" style="transform-origin:140px 56px"><circle cx="140" cy="56" r="22" fill="${C.tom}" ${st}/>${[0,60,120,180,240,300].map(r=>`<rect x="135" y="26" width="10" height="11" rx="2" fill="${C.tom}" ${st} transform="rotate(${r} 140 56)"/>`).join("")}<circle cx="140" cy="56" r="7" fill="${C.cream}" ${st}/></g>`),
 planet:()=>svg(`<g class="bob"><circle cx="100" cy="80" r="40" fill="#C9B6FF" ${st}/><path d="M78 64q12 6 6 18M112 96q10-4 14 6" fill="none" ${st} opacity=".5"/><ellipse cx="100" cy="84" rx="78" ry="16" fill="none" stroke="${C.butter}" stroke-width="7" transform="rotate(-14 100 84)"/></g>${[[24,24],[176,30],[30,136],[168,140]].map(([x,y])=>`<circle class="pulse" cx="${x}" cy="${y}" r="3" fill="currentColor"/>`).join("")}`),
@@ -1444,7 +1452,7 @@ function wireSlide(sec,s,L){
   const t=sec.querySelector("[data-try]");
   if(t){const set=()=>{t.classList.add("saved");t.textContent=tr("Saved to your experiments ✓");};if(S.tries[s.id])set();
     t.addEventListener("click",()=>{S.tries[s.id]=!S.tries[s.id];save();if(S.tries[s.id]){set();toast(tr("Saved: we'll remind you"));}else{t.classList.remove("saved");t.textContent=tr("I'll try this");}});}
-  if(D.world==="science")SCI.wire(sec,s,L);if(/^link_/.test(s.template))LINKS.wire(sec,s);
+  if(D.world==="science"||D.world==="games")SCI.wire(sec,s,L);if(D.world==="games")GAMES.wire(sec,s);if(/^link_/.test(s.template))LINKS.wire(sec,s);
   const fin=sec.querySelector(".fin");
   if(fin){sec.classList.add(fin.classList.contains("path")?"f-path":"f-lesson");fin.addEventListener("click",ev=>{const b=ev.target.closest("button");
     if(!b){fin.skipped=true;fin.getAnimations({subtree:true}).forEach(a=>{try{a.finish();}catch(e){}});return;} /* a tap anywhere skips to the end */
@@ -1469,7 +1477,7 @@ function refreshDynamic(sec,L){
 
 /* ================= journey ================= */
 /* Worlds with their own surfaces; the dark ones reuse the shared dark-slide rules. */
-const WSURF={"space":["starfield","deep"],"how-things-work":["blueprint","night"],"history":["dark-paper"],"animals":["forest","sea","dark"],"arts":["room","lapis"],"science":["dark"]};
+const WSURF={"space":["starfield","deep"],"how-things-work":["blueprint","night"],"history":["dark-paper"],"animals":["forest","sea","dark"],"arts":["room","lapis"],"science":["dark"],"games":["night"]};
 const surfOf=s=>{const w=D.world,x=s.surface;return WSURF[w]?(WSURF[w].includes(x)?"dark ":"x ")+`w-${w}-${x}`:SURF[x]||x||"kitchen";};
 /* The strip behind the phone's clock takes the colour of the screen below it. */
 function paint(el){if(innerWidth>=600)return;const c=getComputedStyle(el).backgroundColor;document.documentElement.style.backgroundColor=document.body.style.backgroundColor=c;
@@ -1478,15 +1486,18 @@ const SURF={passport:"passport geo",atlas:"atlas geo",marigold:"marigold geo",na
 let io=null;
 /* Science has its own slides and simulations, in science.js: loaded with their text when the first Science lesson opens, and saved for offline use by sw.js. */
 let sciLang="";
+const loadCode=(f,has)=>has()?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src=f;s.onload=ok;s.onerror=()=>{s.remove();no(new Error(f));};document.head.appendChild(s);});
+/* Games: the platform game and its slides are in games.js; it borrows the vote and the missing link from science.js. */
+const loadGames=()=>loadCode("science.js",()=>typeof SCI!=="undefined").then(()=>loadCode("games.js",()=>typeof GAMES!=="undefined"));
 const simFile=()=>`sims/text${LANG==="pl"?".pl":""}.json`;
 function loadScience(){const l=LANG;if(sciLang===l)return Promise.resolve();
-  const code=typeof SCI!=="undefined"?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="science.js";s.onload=ok;s.onerror=()=>{s.remove();no(new Error("science.js"));};document.head.appendChild(s);});
-  return Promise.all([fetch(simFile()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}),code]).then(([d])=>{if(l!==LANG)return loadScience();SCI.setData(d);sciLang=l;});}
+  return Promise.all([fetch(simFile()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}),loadCode("science.js",()=>typeof SCI!=="undefined")]).then(([d])=>{if(l!==LANG)return loadScience();SCI.setData(d);sciLang=l;});}
 /* The UTM link builder: slides whose template starts with link_, and a button on the path page. */
-function loadLinks(){return typeof LINKS!=="undefined"?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="links.js";s.onload=ok;s.onerror=()=>{s.remove();no(new Error("links.js"));};document.head.appendChild(s);});}
+const loadLinks=()=>loadCode("links.js",()=>typeof LINKS!=="undefined");
 const hasLinks=l=>l.slides.some(s=>/^link_/.test(s.template));
 function openLesson(id,start){
   if(typeof LINKS==="undefined"&&hasLinks(LES().find(l=>l.id===id))){const d=D,v=VIEW;loadLinks().then(()=>{if(D===d&&VIEW===v)openLesson(id,start);}).catch(()=>toast(tr("That path didn't load. Try again.")));return;}
+  if(D.world==="games"&&typeof GAMES==="undefined"){const d=D,v=VIEW;loadGames().then(()=>{if(D===d&&VIEW===v)openLesson(id,start);}).catch(()=>toast(tr("That path didn't load. Try again.")));return;}
   if(D.world==="science"&&sciLang!==LANG){const d=D,v=VIEW;loadScience().then(()=>{if(D===d&&VIEW===v)openLesson(id,start);}).catch(()=>toast(tr("That path didn't load. Try again.")));return;}
   const full=LES().find(l=>l.id===id),L=lessonView(full);hush();cur=L;S.last={path:D.id,lesson:id,n:full.slides.length,label:lname(L)+" · "+L.title,lang:LANG};$("home").hidden=true;$("tabs").hidden=true;const J=$("journey");if(J.hidden){J.hidden=false;J.classList.add("open");setTimeout(()=>J.classList.remove("open"),350);}navTo(3);
   $("jtitle").textContent=lname(L)+" · "+L.title;
@@ -1495,7 +1506,7 @@ function openLesson(id,start){
   /* A new scroller for every lesson: an iPhone can keep showing the old position when the content of a used one is replaced. */
   const used=$("scroller"),sc=used.cloneNode(false);used.replaceWith(sc);sc.addEventListener("keydown",lessonKeys);
   L.slides.forEach((s,i)=>{const sec=document.createElement("section");sec.className="slide s-"+surfOf(s);if(isQuiz(s))sec.classList.add("ask");sec.dataset.i=i;sec.setAttribute("aria-label",tr("Slide {0} of {1}: {2}",i+1,L.slides.length,s.title));
-    sec.innerHTML=(T[s.template]||(typeof SCI!=="undefined"&&SCI.tpl[s.template])||(typeof LINKS!=="undefined"&&LINKS.tpl[s.template])||T.picture)(s,L);sc.appendChild(sec);wireSlide(sec,s,L);});
+    sec.innerHTML=(T[s.template]||(typeof SCI!=="undefined"&&SCI.tpl[s.template])||(typeof LINKS!=="undefined"&&LINKS.tpl[s.template])||(typeof GAMES!=="undefined"&&GAMES.tpl[s.template])||T.picture)(s,L);sc.appendChild(sec);wireSlide(sec,s,L);});
   sc.querySelectorAll(".slide").forEach(fitSlide);
   if(io)io.disconnect();
   io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.55){const i=+e.target.dataset.i;e.target.classList.add("in");setIdx(i);refreshDynamic(e.target,L);}else if(!e.isIntersecting){e.target.classList.remove("in");if(e.target.unzoom)e.target.unzoom();}}),{root:sc,threshold:[0,.6]});
@@ -1563,7 +1574,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));HOME=null;save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.31-52ef3e71"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.31-d41d5625"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
@@ -1573,7 +1584,7 @@ async function checkUpdate(manual){
     else{const page=await (await freshFile("./")).text();
       if(!page.includes(`BUILD="${v}"`)){if(manual)toast(tr("Update is on its way. Try in a minute."));}
       else{const lib=await (await freshFile("library.json")).json();
-        await Promise.allSettled(["feed.json","science.js","links.js",simFile(),...(LANG==="pl"?["feed.pl.json"]:[])].map(freshFile));
+        await Promise.allSettled(["feed.json","science.js","links.js","games.js",simFile(),...(LANG==="pl"?["feed.pl.json"]:[])].map(freshFile));
         await Promise.allSettled(lib.paths.flatMap(p=>[freshFile(pathFile(p)),...(p.flag?[freshFile("flags/"+p.flag+".svg")]:[])]));
         updateReady=true;applyUpdate();}}
   }catch(e){if(manual)toast(tr("Couldn't check. Are you online?"));}
@@ -1650,7 +1661,7 @@ let FEED=[],HOME=null,fromFeed=false,opening=null,onCard=null;
 function loadFeed(){const l=LANG,get=f=>fetch(f).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});
   return get(`feed${l==="pl"?".pl":""}.json`).catch(e=>l==="pl"?get("feed.json").then(a=>a.map(c=>({...c,en:true}))):Promise.reject(e)).then(a=>{if(l===LANG){FEED=a;HOME=null;}});}
 /* The looks a card can have in each world, used in turn. */
-const LOOKS={space:["s-dark w-space-starfield","s-dark w-space-deep","w-space-signal"],"how-things-work":["s-dark w-how-things-work-blueprint","w-how-things-work-signal"],history:["s-dark w-history-dark-paper","w-history-signal"],animals:["s-dark w-animals-forest","w-animals-signal","s-dark w-animals-sea"],arts:["s-dark w-arts-room","s-dark w-arts-lapis"],countries:["s-marigold geo","s-atlas geo"],"food-science":["s-kitchen","s-signal"],work:["s-ink"],science:["w-science-signal","s-dark w-science-dark"]};
+const LOOKS={space:["s-dark w-space-starfield","s-dark w-space-deep","w-space-signal"],"how-things-work":["s-dark w-how-things-work-blueprint","w-how-things-work-signal"],history:["s-dark w-history-dark-paper","w-history-signal"],animals:["s-dark w-animals-forest","w-animals-signal","s-dark w-animals-sea"],arts:["s-dark w-arts-room","s-dark w-arts-lapis"],countries:["s-marigold geo","s-atlas geo"],"food-science":["s-kitchen","s-signal"],work:["s-ink"],science:["w-science-signal","s-dark w-science-dark"],games:["w-games-signal","s-dark w-games-night"]};
 const qArt=c=>c.img?cimg(c.img):c.svg?svg(c.svg):(ART[c.art]||(()=>""))();
 const learnedToday=()=>!!S.days[dayKey()];
 /* Questions not shown on this phone yet, then the ones shown longest ago. Neighbours come from different topics while there is a choice. */
@@ -1765,7 +1776,7 @@ function renderLibrary(){
 /* ================= me: the thumbprint ================= */
 /* One line of the thumbprint: number i of n */
 const ridgePath=(i,n)=>{const r=122-i*(122-26)/Math.max(1,n-1),b=[262,284,270,290,276,286,268][i%7]-i*2;return `M${140-r} ${b}V142a${r} ${r} 0 0 1 ${2*r} 0V${b-((i*13)%22)}`;};
-const RIDGE={work:"#FFF6E4","food-science":"#FF7466","how-things-work":"#5AA9FF",space:"#C9B6FF",history:"#F5BE3D",countries:"#5FD0C5",animals:"#9BD86C",arts:"#FF9ECF",science:"#D6F23C"};
+const RIDGE={work:"#FFF6E4","food-science":"#FF7466","how-things-work":"#5AA9FF",space:"#C9B6FF",history:"#F5BE3D",countries:"#5FD0C5",animals:"#9BD86C",arts:"#FF9ECF",science:"#D6F23C",games:"#FF9CCB"};
 /* Strength grows with right answers and with how many there are, so one lucky answer isn't mastery. New topics never lower it. */
 const strength=c=>c.answered?c.right/(c.answered+5):0;
 const levelOf=c=>{const x=strength(c);return tr(x>=.75?"Great":x>=.55?"Strong":x>=.25?"Getting there":"Just started");};
@@ -1844,7 +1855,7 @@ function renderPath(){
   const sc=ls.map(lessonScore).reduce((a,x)=>({right:a.right+x.right,answered:a.answered+x.answered}),{right:0,answered:0});
   const drafts=ls.filter(l=>!l.checked).length;
   S.prog[D.id]={done:doneN,total:ls.length};save();
-  $("home").className="view "+({work:"s-desk",countries:"s-atlas geo",space:"w-space-draft","how-things-work":"w-how-things-work-draft",history:"w-history-paper",animals:"w-animals-draft",arts:"w-arts-wall",science:"w-science-lab"}[D.world]||"s-kitchen");
+  $("home").className="view "+({work:"s-desk",countries:"s-atlas geo",space:"w-space-draft","how-things-work":"w-how-things-work-draft",history:"w-history-paper",animals:"w-animals-draft",arts:"w-arts-wall",science:"w-science-lab",games:"w-games-sky"}[D.world]||"s-kitchen");
   const at=nextL&&S.pos[nextL.id]||0;
   $("home").innerHTML=`<div class="home-in">
    ${backBtn(worldOf(D.world).title)}
