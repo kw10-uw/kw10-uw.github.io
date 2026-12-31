@@ -532,6 +532,9 @@ html,body{overscroll-behavior:none}button{-webkit-tap-highlight-color:transparen
 .worow{display:flex;align-items:center;gap:12px;width:100%;border:2px solid #1E1B3A33;background:none;border-radius:18px;padding:10px 14px;text-align:left;font-size:14px}.worow .wt-art{width:56px;height:44px;flex:none}.worow b{display:block;font-size:16px}
 .wt-food-science.feat,.wt-food-science.mc,.wt-food-science.top{background:#FFD9A0}.wt-countries.mc,.wt-countries.top{background:#BFE0EA}.wt-history.top,.wt-history.mc,.wt-history.feat{background:#E3A83B;color:#33230F}
 .later{display:flex;flex-wrap:wrap;gap:8px}.later span{display:flex;align-items:center;gap:8px;border:2px dashed #1E1B3A66;border-radius:999px;padding:5px 14px 5px 8px;font-size:14px;font-weight:600}.later .art{width:34px;height:27px}
+/* Icon outlines have two colours: dark on light, cream on dark. A new topic with a dark tile joins the last line. */
+.art.ico{color:#1E1B3A}
+.wt-work .ico,.wt-how-things-work .ico,.wt-space .ico,.wt-animals .ico{color:#FFF6E4}
 .pcard .pmeta{font-size:13px;text-transform:none;letter-spacing:0;opacity:.8}
 
 .pcard{position:relative;padding-right:98px;min-height:104px}.pcard .pa{position:absolute;right:12px;top:12px;width:78px;height:62px}
@@ -1574,7 +1577,7 @@ function wireBackup(){
     try{mergeProgress(JSON.parse(await f.text()));HOME=null;save();renderHome();toast(tr("Progress restored"));}catch(err){toast(tr("That file isn't a Thumbwise backup"));}});}
 
 /* ================= updates: check on open and on return, reload only outside a lesson ================= */
-const BUILD="2026.12.31-d41d5625"; /* tools/web/build.py fills this in */
+const BUILD="2026.12.31-345daf22"; /* tools/web/build.py fills this in */
 let updating=false,updateReady=false,lastCheck=0;
 const freshFile=u=>fetch(u,{cache:"reload"}).then(r=>{if(!r.ok)throw new Error(r.status);return r;});
 async function checkUpdate(manual){
@@ -1622,8 +1625,10 @@ function keepOffline(){if(LANG!=="pl"||BUILD==="dev"||!("serviceWorker" in navig
   if(!navigator.serviceWorker.controller){navigator.serviceWorker.addEventListener("controllerchange",keepOffline,{once:true});return;}
   try{if(localStorage.getItem("thumbwise-pl")===BUILD)return;}catch(e){}
   Promise.all([fetch("feed.pl.json"),fetch("sims/text.pl.json"),...LIB.paths.filter(p=>p.pl).map(p=>fetch(pathFile(p)))]).then(()=>{try{localStorage.setItem("thumbwise-pl",BUILD);}catch(e){}}).catch(()=>{});}
-const cimg=f=>`<img class="cimg" src="${psrc(f)}" alt="">`,wart=w=>w.img?cimg(w.img):art(w.art);
-const artOf=p=>p.img?cimg(p.img):p.flag?flagImg(p.flag):p.svg?svg(p.svg):(ART[p.art]||ART[worldOf(p.world).art]||(()=>""))();
+const cimg=f=>`<img class="cimg" src="${psrc(f)}" alt="">`,wart=w=>w.img?cimg(w.img):w.icon?ico(w.icon):art(w.art);
+/* Library icons (docs/16-icons.md). Each copy on the page gets its own ids for the shading. */
+let icoN=0;const ico=s=>{const n=`ic${++icoN}s`;return `<svg class="art ico" viewBox="0 0 200 160" aria-hidden="true"><g class="bob">${s.replace(/id="s(\d+)"/g,`id="${n}$1"`).replace(/url\(#s(\d+)\)/g,`url(#${n}$1)`)}</g></svg>`;};
+const artOf=p=>p.img?cimg(p.img):p.flag?flagImg(p.flag):p.icon?ico(p.icon):p.svg?svg(p.svg):(ART[p.art]||ART[worldOf(p.world).art]||(()=>""))();
 const worldOf=id=>(LIB.worlds.find(w=>w.id===id)||{title:id});
 function pathProgress(p){const pr=S.prog&&S.prog[p.id];return pr?pr:{done:0,total:p.lessons};}
 function loadPath(id){if(PATHS[id])return Promise.resolve(PATHS[id]);
