@@ -1,0 +1,2736 @@
+{
+ "id": "internet",
+ "world": "how-things-work",
+ "project": null,
+ "title": "The internet",
+ "subtitle": "How a video reaches your phone",
+ "promise": "After this path you can explain how a video is cut into packets, how your phone finds the right computer, how data crosses oceans and walls, how it stays secret, and where it is stored.",
+ "rhythm": "One lesson a day: a week from the play button to the picture.",
+ "concepts": [
+  {
+   "name": "Packets",
+   "intro": 1,
+   "reused": [
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Routers",
+   "intro": 1,
+   "reused": [
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Resending lost packets",
+   "intro": 1,
+   "reused": [
+    4
+   ]
+  },
+  {
+   "name": "IP addresses",
+   "intro": 2,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Domain names (DNS)",
+   "intro": 2,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Client and server",
+   "intro": 2,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Optical fibre",
+   "intro": 3,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Undersea cables",
+   "intro": 3,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Radio waves",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Wi-Fi and mobile cells",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Encryption",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Data centres",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Nearby copies (CDN)",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "internet-1",
+   "n": 1,
+   "title": "How does a video travel the internet?",
+   "hook": "It is cut into thousands of small pieces.",
+   "explain": "Data is cut into packets, routers pass them on one step at a time, and your phone puts them back in order.",
+   "ask": "How does a video travel the internet to your phone?",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "How does a video travel the internet?",
+     "body": "You press play. The video does not come to your phone in one piece.",
+     "fields": {
+      "hook": "It can be cut into thousands of small pieces."
+     },
+     "art": "phone-video",
+     "source": "Cloudflare Learning Center, 'What is MTU (maximum transmission unit)?' · Cloudflare Learning Center, 'What is a packet?'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "night",
+     "title": "First, the video is cut up",
+     "body": "Each small piece is called a packet. The device that receives the packets joins them together again.",
+     "fields": {
+      "value": "1,500",
+      "unit": "bytes",
+      "context": "often the largest size of one packet"
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is MTU (maximum transmission unit)?' · Cloudflare Learning Center, 'What is a packet?'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: how many pieces?",
+     "body": "",
+     "fields": {
+      "question": "A clip is 3 million bytes. How many 1,500-byte packets, at least?",
+      "min": 100,
+      "max": 5000,
+      "answer": 2000,
+      "unit": "packets",
+      "explanation": "3,000,000 ÷ 1,500 = 2,000. The real number is a little higher, because part of each packet is not video."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is MTU (maximum transmission unit)?'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "Every packet has two parts",
+     "body": "The header says where the packet is going. It often has a number too. The payload is the data itself: here, a tiny bit of video.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Header: address and number",
+        "x": 33.3,
+        "y": 44.7
+       },
+       {
+        "text": "Payload: a bit of video",
+        "x": 52.5,
+        "y": 44.7
+       }
+      ]
+     },
+     "art": "packet",
+     "source": "Cloudflare Learning Center, 'What is a packet?' · MDN Web Docs, 'How the web works' · Wikipedia, 'Packet switching'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Routers pass it on, step by step",
+     "body": "A router is a machine that joins networks together. On its way, one packet may go through several of them.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Receive",
+        "text": "A packet reaches the router"
+       },
+       {
+        "label": "Read",
+        "text": "The router reads its header"
+       },
+       {
+        "label": "Choose",
+        "text": "It looks up a path in a table"
+       },
+       {
+        "label": "Pass on",
+        "text": "It sends the packet further"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is routing?'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "night",
+     "title": "Like parcels in the post",
+     "body": "A sorting centre reads the label and sends the parcel on. It does not need to open the box.",
+     "fields": {
+      "familiar": "A parcel in the post",
+      "concept": "A packet on the internet",
+      "pairs": [
+       {
+        "familiar": "Label on the box",
+        "real": "Header"
+       },
+       {
+        "familiar": "Things in the box",
+        "real": "Payload"
+       },
+       {
+        "familiar": "Sorting centre",
+        "real": "Router"
+       }
+      ],
+      "where_it_breaks": "A lost parcel is gone. A lost packet can simply be sent again."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a packet?' · Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'Transmission Control Protocol'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: at the router",
+     "body": "",
+     "fields": {
+      "question": "What does a router read to decide where to send a packet?",
+      "options": [
+       "The packet's payload",
+       "The whole video",
+       "The packet's header"
+      ],
+      "correct": 2,
+      "explanation": "The header holds the address. The router compares it with its table and sends the packet on."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'Packet switching'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "One video, more than one route",
+     "body": "Each packet is sent on separately. So pieces of the same video sometimes take different routes. The shortest route is not always the fastest.",
+     "fields": {
+      "labels": [
+       {
+        "text": "The sender",
+        "x": 26.9,
+        "y": 41.8
+       },
+       {
+        "text": "One packet goes this way",
+        "x": 46.5,
+        "y": 14.5
+       },
+       {
+        "text": "Another goes this way",
+        "x": 46.5,
+        "y": 68.1
+       },
+       {
+        "text": "Your phone",
+        "x": 64.8,
+        "y": 41.8
+       }
+      ]
+     },
+     "art": "routes",
+     "source": "Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'Packet switching'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Wrong order? Your phone sorts it out",
+     "body": "Piece 3 may arrive before piece 1. That is fine. The numbers in the headers show how to put the pieces back in order.",
+     "fields": {
+      "image_desc": "Three numbered packets arrive as 3, 1, 2 and are put in the order 1, 2, 3",
+      "caption": "Arrived as 3, 1, 2. Sorted by number."
+     },
+     "art": "reorder",
+     "source": "MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: one piece is missing",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You download a photo. Pieces 1 and 3 arrive, but piece 2 gets lost. The photo must be complete. What needs to be sent again?",
+      "options": [
+       "The whole photo",
+       "Only piece 2",
+       "Pieces 2 and 3"
+      ],
+      "correct": 1,
+      "reveal": "Pieces 1 and 3 are already there, so only piece 2 is needed. This is one good thing about small pieces: a small loss needs only a small repair."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Transmission Control Protocol'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "night",
+     "title": "No reply? Send it again",
+     "body": "A set of rules called TCP does this. The receiver confirms what has arrived. If no confirmation comes in time, the sender sends the packet again.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Piece 1 has arrived",
+        "x": 29.3,
+        "y": 21.2
+       },
+       {
+        "text": "Piece 2, sent again",
+        "x": 44.1,
+        "y": 69.3
+       },
+       {
+        "text": "Piece 3 has arrived",
+        "x": 62.9,
+        "y": 21.2
+       },
+       {
+        "text": "Piece 2 is missing",
+        "x": 46.1,
+        "y": 21.2
+       }
+      ]
+     },
+     "art": "lost-packet",
+     "source": "Cloudflare Learning Center, 'What is the User Datagram Protocol (UDP)?' · Wikipedia, 'Transmission Control Protocol'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Complete or fast?",
+     "body": "Waiting for a lost piece takes time. A second set of rules, UDP, does not wait. Live voice and video are often sent this way.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "TCP: complete first",
+        "value": "Lost pieces are sent again, but this can cause delays"
+       },
+       {
+        "label": "UDP: speed first",
+        "value": "Lost pieces are not sent again, so some may be missing"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is the User Datagram Protocol (UDP)?' · Wikipedia, 'Transmission Control Protocol'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: a live call",
+     "body": "",
+     "fields": {
+      "question": "A live call uses UDP. One packet gets lost. What does UDP do?",
+      "options": [
+       "Carries on without it",
+       "Waits until it arrives",
+       "Sends it a second time"
+      ],
+      "correct": 0,
+      "explanation": "UDP does not send lost packets again. In a live call, a small gap is often better than waiting."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is the User Datagram Protocol (UDP)?'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "night",
+     "title": "The first ARPANET message: “LO”",
+     "body": "On 29 October 1969, a student at UCLA typed “login” to a computer at a research institute. After two letters, the system crashed. About an hour later, it worked.",
+     "fields": {
+      "image_desc": "An old computer terminal with the letters LO on its screen",
+      "caption": "ARPANET, one of the first packet networks"
+     },
+     "art": "old-terminal",
+     "source": "Wikipedia, 'ARPANET'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "You can now follow a video",
+     "body": "It is cut up, passed on step by step, and put back in order on your phone.",
+     "fields": {
+      "chain": [
+       "The video is cut into packets",
+       "Each header says where its packet is going",
+       "Routers pass packets on, one step at a time",
+       "Your phone puts them back in order",
+       "Lost pieces: TCP sends them again, UDP does not"
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a packet?' · Cloudflare Learning Center, 'What is routing?' · Cloudflare Learning Center, 'What is the User Datagram Protocol (UDP)?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: how does your phone find a website?",
+     "body": "Computers find each other by number, not by name.",
+     "fields": {},
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "internet-2",
+   "n": 2,
+   "title": "How does your phone find a website?",
+   "hook": "Computers find each other by number, not by name.",
+   "explain": "A name like example.com is looked up in DNS, which gives the number of the server; then the browser asks that server for the page.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "How does your phone find a website?",
+     "body": "You type a name. Before the page can appear, your phone has to find the right number.",
+     "fields": {
+      "hook": "Computers find each other by number, not by name."
+     },
+     "art": "address-book",
+     "source": "Cloudflare Learning Center, 'What is DNS?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Packets need an address",
+     "body": "Data can only be passed on if the machines know where it should go.",
+     "fields": {
+      "from": "Lesson 1: packets and routers",
+      "then": "Data is cut into packets, and routers pass each one towards its destination.",
+      "now": "Each packet carries the number of the computer it is going to. But you only typed a name."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is routing?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "internet-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "night",
+     "title": "The number is an IP address",
+     "body": "It can look like this: 192.0.2.1. As the internet grew, these older addresses ran short. A newer, longer kind gives vastly more.",
+     "fields": {
+      "value": "4.3",
+      "unit": "billion",
+      "context": "addresses, about, in the older system called IPv4"
+     },
+     "art": "globe",
+     "source": "Wikipedia, 'IP address'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "blueprint",
+     "title": "Like the contacts on your phone",
+     "body": "You tap a friend's name, and the phone uses the number. The Domain Name System, or DNS, does this for websites.",
+     "fields": {
+      "familiar": "Your contact list",
+      "concept": "The Domain Name System (DNS)",
+      "pairs": [
+       {
+        "familiar": "A friend's name",
+        "real": "A name like example.com"
+       },
+       {
+        "familiar": "Their phone number",
+        "real": "An IP address"
+       }
+      ],
+      "where_it_breaks": "Your contacts fit on one phone. DNS is spread over many servers."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: what comes back?",
+     "body": "",
+     "fields": {
+      "question": "You type a website's name. What does DNS give your browser?",
+      "options": [
+       "The text of the page",
+       "A copy of the website",
+       "The number of the server"
+      ],
+      "correct": 2,
+      "explanation": "DNS gives the IP address, not the page. The browser must still ask that server for it."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "One helper asks three servers",
+     "body": "The helper is a server called a resolver. It asks step by step, and each answer tells it where to go next.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Root: points to .com",
+        "x": 56.4,
+        "y": 12.3
+       },
+       {
+        "text": ".com server: points to example.com's nameserver",
+        "x": 56.4,
+        "y": 41.3
+       },
+       {
+        "text": "Example.com's nameserver: gives the number",
+        "x": 56.4,
+        "y": 70.3
+       },
+       {
+        "text": "Resolver: asks for you",
+        "x": 30.5,
+        "y": 41.3
+       }
+      ]
+     },
+     "art": "resolver",
+     "source": "Cloudflare Learning Center, 'What is DNS?'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "The resolver is looking for example.com. One of these sentences is wrong. Which one?",
+      "options": [
+       "The root server points to the .com server",
+       "The .com server gives the website's number",
+       "The domain's nameserver is asked last"
+      ],
+      "correct": 1,
+      "reveal": "The .com server does not give the website's number. It gives the address of the domain's nameserver. That last server gives the number of example.com."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "night",
+     "title": "Thirteen root names, far more machines",
+     "body": "The search starts at the root. It has only 13 server names, but copies of these servers run in many places.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Root server names",
+        "value": "13, with letters from a to m"
+       },
+       {
+        "label": "Running copies, December 2025",
+        "value": "1,954 copies"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · Wikipedia, 'Root name server'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: mixed-up packets",
+     "body": "",
+     "fields": {
+      "question": "Packets reach your phone in the wrong order. What happens?",
+      "options": [
+       "Your phone sorts them",
+       "The page appears mixed up",
+       "The routers take them back"
+      ],
+      "correct": 0,
+      "explanation": "Each packet also carries its place in the order, such as 1, 2 or 3. So your phone can sort them.",
+      "recall_of": "internet-1-08"
+     },
+     "art": null,
+     "source": "MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "blueprint",
+     "title": "Saved answers save a search",
+     "body": "The full search is not needed every time. Your browser keeps the numbers it has found, but only for a set time.",
+     "fields": {
+      "image_desc": "An open address book with an arrow from a line on the left page to a line on the right page",
+      "caption": "A saved answer: this name, that number"
+     },
+     "art": "address-book",
+     "source": "Cloudflare Learning Center, 'What is DNS?'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Now the browser asks for the page",
+     "body": "The number is known. Your phone, the client, can now contact the server: the computer that stores the page.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Ask",
+        "text": "The browser requests a copy of the page"
+       },
+       {
+        "label": "Agree",
+        "text": "All is well: the server says \"200 OK\""
+       },
+       {
+        "label": "Send",
+        "text": "The server sends the files in packets"
+       },
+       {
+        "label": "Build",
+        "text": "The browser puts the page together"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "ask-answer",
+     "source": "MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "night",
+     "title": "The web is not the internet",
+     "body": "People often mix up these two words. The web uses the internet to reach you. The web opened to the public in 1993.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The internet",
+        "value": "Computer networks around the world, joined together"
+       },
+       {
+        "label": "The web",
+        "value": "Pages and other things you open over those networks"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'World Wide Web'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A new case: DNS is silent",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Your connection works, but DNS does not answer. You type the name of a site you have never opened. What happens?",
+      "options": [
+       "The page opens without its pictures",
+       "The browser cannot find the server",
+       "The page opens, but more slowly"
+      ],
+      "correct": 1,
+      "reveal": "The browser needs the number before it can ask for the page, and it has no saved answer. The website's server may be working well. Your browser just does not know where it is."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "From a name to a page",
+     "body": "First your phone finds the number. Only then can it ask for the page.",
+     "fields": {
+      "chain": [
+       "You type a name like example.com",
+       "A resolver asks the root, .com and the domain's nameserver",
+       "Your browser gets the server's number",
+       "It asks that server for the page",
+       "The page comes back in packets"
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "night",
+     "title": "Next: how the internet crosses an ocean",
+     "body": "Not by satellite, for almost all of it.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "internet-3",
+   "n": 3,
+   "title": "How does the internet cross an ocean?",
+   "hook": "Not by satellite, for almost all of it.",
+   "explain": "Light flashes through glass fibres in cables on the sea floor, made strong again along the way.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "How does the internet cross an ocean?",
+     "body": "It goes under the water, as light inside very thin threads of glass.",
+     "fields": {
+      "hook": "Not by satellite, for almost all of it."
+     },
+     "art": "sea-cable",
+     "source": "TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "night",
+     "title": "Almost everything goes under water",
+     "body": "This is an estimate. Satellites do only a small part of the work: less than 5%, says one source.",
+     "fields": {
+      "value": "99",
+      "unit": "%",
+      "context": "of data crossing the oceans goes through cables"
+     },
+     "art": null,
+     "source": "ITU, 'Submarine cable resilience' (backgrounder) · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Your packets go to sea",
+     "body": "The world has more than 500 or 600 sea cables, depending on who counts. Both numbers include planned ones.",
+     "fields": {
+      "from": "Lesson 1: packets and routers",
+      "then": "Data is cut into packets. Routers pass them from one network to the next.",
+      "now": "When the next network is across an ocean, the packets almost always travel through a cable on the sea floor."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a packet?' · Cloudflare Learning Center, 'What is routing?' · ITU, 'Submarine cable resilience' (backgrounder) · TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "internet-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "blueprint",
+     "title": "The first Atlantic messages were very slow",
+     "body": "The 1858 telegraph cable worked for only three or four weeks. Today, data can cross the Atlantic and come back in under 60 thousandths of a second.",
+     "fields": {
+      "events": [
+       {
+        "date": "1858",
+        "event": "Queen's 98 words take 16 hours"
+       },
+       {
+        "date": "1866",
+        "event": "New cable: 8 words a minute"
+       },
+       {
+        "date": "1995",
+        "event": "Sea cables get new light amplifiers"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Submarine communications cable' · Wikipedia, 'Transatlantic telegraph cable'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: how thick is the cable?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A cable carries data between continents. Out in the deep sea, about how wide is it?",
+      "options": [
+       "Like a pencil",
+       "Like a garden hose",
+       "Like a dinner plate"
+      ],
+      "correct": 1,
+      "reveal": "It is typically about 25 mm across, and it lies directly on the ocean floor. In shallow water near the shore, cables are larger and heavier."
+     },
+     "art": null,
+     "source": "TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Many layers protect the glass",
+     "body": "The data travels only in the glass fibres, each about as thin as a hair. The drawing is simplified: real cables differ, and not all have steel wires.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Glass fibres carry the light",
+        "x": 44.9,
+        "y": 38.5
+       },
+       {
+        "text": "Copper or aluminium tube",
+        "x": 51.2,
+        "y": 41.3
+       },
+       {
+        "text": "Steel wires",
+        "x": 57.2,
+        "y": 30.8
+       },
+       {
+        "text": "Outer protective layer",
+        "x": 46.3,
+        "y": 77.6
+       }
+      ]
+     },
+     "art": "cable-inside",
+     "source": "ITU, 'Submarine cable resilience' (backgrounder) · TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "blueprint",
+     "title": "Why the light does not escape",
+     "body": "A fibre has a core and a clear layer around it, the cladding. Light that meets the border at a low angle is fully reflected, so it stays inside.",
+     "fields": {
+      "image_desc": "A glass fibre seen from the side. A red line of light zigzags along the pale core, between two blue bands of cladding.",
+      "caption": "Light bounces along inside the core"
+     },
+     "art": "fibre",
+     "source": "Wikipedia, 'Optical fiber'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: how fast is the signal?",
+     "body": "",
+     "fields": {
+      "question": "How many kilometres does a signal travel through fibre in one second?",
+      "min": 0,
+      "max": 300000,
+      "answer": 200000,
+      "unit": "km",
+      "explanation": "It is about 200,000 km. At that speed, 6,000 km of cable takes about 0.03 seconds, one way."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Optical fiber'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "night",
+     "title": "Tired light gets a boost",
+     "body": "Light fades on a long trip. So on long routes, a repeater makes it stronger every 70 to 150 km. Its electricity comes through the cable itself.",
+     "fields": {
+      "image_desc": "An orange box on a cable on the sea floor. A small wave of light goes in on the left and a taller one comes out on the right.",
+      "caption": "Weak light in, strong light out"
+     },
+     "art": "repeater",
+     "source": "Wikipedia, 'Optical fiber' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: who picks the way?",
+     "body": "",
+     "fields": {
+      "question": "Which machine decides where a packet goes next?",
+      "options": [
+       "A repeater",
+       "A laser",
+       "A router"
+      ],
+      "correct": 2,
+      "explanation": "A router reads the front of the packet and chooses where to send it. Lasers send the light, and repeaters make it stronger.",
+      "recall_of": "internet-1-06"
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a packet?' · Cloudflare Learning Center, 'What is routing?' · TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-3-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "night",
+     "title": "So why not use satellites?",
+     "body": "With satellites this far away, a question and its answer need about half a second. Low satellites are much quicker. Still, cables carry far more data at lower cost.",
+     "fields": {
+      "image_desc": "The Earth on the left and a satellite far away on the right, with two dotted lines of signal between them.",
+      "caption": "Geostationary satellite: 35,786 km above the equator"
+     },
+     "art": "satellite-far",
+     "source": "TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Satellite Internet access'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "blueprint",
+     "title": "Boats are worse than sharks",
+     "body": "Cables have roughly 200 faults a year. Sharks have bitten cables, but accidents with boats are the big problem.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Accidents like fishing boats and dragged anchors",
+        "value": "About two thirds of all faults"
+       },
+       {
+        "label": "Fish bites, sharks included",
+        "value": "No faults from 2007 to 2014"
+       }
+      ]
+     },
+     "art": null,
+     "source": "TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Fishing for a broken cable",
+     "body": "Stations on the shore use electrical tests to find the break. A ship marks the place with a buoy. On sandy ground, a special hook can catch the cable.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Repair ship",
+        "x": 46.3,
+        "y": 35.0
+       },
+       {
+        "text": "Hook catches the cable",
+        "x": 62.1,
+        "y": 69.0
+       },
+       {
+        "text": "Broken cable",
+        "x": 36.7,
+        "y": 78.4
+       }
+      ]
+     },
+     "art": "repair-ship",
+     "source": "Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Your turn: protect a new cable",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You plan a cable across an ocean. You can bury only one part of it under the seabed. Which part do you choose?",
+      "options": [
+       "The part near the shore",
+       "The part in the deep middle",
+       "The part farthest from boats"
+      ],
+      "correct": 0,
+      "reveal": "Accidents with fishing boats and anchors cause about two thirds of faults. Cables near the shore are buried for protection. In the deep sea, they simply lie on the floor."
+     },
+     "art": null,
+     "source": "TeleGeography, 'Submarine Cable Frequently Asked Questions'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "You can now follow data across oceans",
+     "body": "Light flashes through glass on the sea floor, and is made strong again along the way.",
+     "fields": {
+      "chain": [
+       "About 99% of data across oceans uses cables",
+       "Lasers send light into glass fibres",
+       "Reflection keeps the light in the core",
+       "Repeaters make fading light strong again",
+       "Ships repair cables when they break"
+      ]
+     },
+     "art": null,
+     "source": "TeleGeography, 'Submarine Cable Frequently Asked Questions' · Wikipedia, 'Optical fiber' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "night",
+     "title": "Next: how does Wi-Fi get through walls?",
+     "body": "It is radio, on waves about 5 to 12 centimetres long.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Electromagnetic interference at 2.4 GHz'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "internet-4",
+   "n": 4,
+   "title": "How does Wi-Fi get through walls?",
+   "hook": "It is radio, on waves about 5 to 12 centimetres long.",
+   "explain": "A router turns data into radio waves; low frequencies reach further, high ones carry more; mobile networks split the land into cells.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "How does Wi-Fi get through walls?",
+     "body": "Your phone and your router talk without a cable. A wall can make that much harder.",
+     "fields": {
+      "hook": "It is radio, on waves about 5 to 12 centimetres long."
+     },
+     "art": "wifi-wall",
+     "source": "Wikipedia, 'Electromagnetic interference at 2.4 GHz' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "blueprint",
+     "title": "The last few metres are radio",
+     "body": "The packets have reached your home. Now they must get to your phone.",
+     "fields": {
+      "from": "Lesson 1: packets and routers",
+      "then": "Data is cut into packets, and routers send them on towards your phone.",
+      "now": "A wireless router links the wired network to your devices. It sends the data as radio waves."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a packet?' · Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "internet-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Waves you could measure with a ruler",
+     "body": "Wi-Fi uses several bands of radio. Each has a frequency, given in gigahertz (GHz). The higher the frequency, the shorter the wave.",
+     "fields": {
+      "labels": [
+       {
+        "text": "2.4 GHz: about 12 cm",
+        "x": 44.4,
+        "y": 38.0
+       },
+       {
+        "text": "5.8 GHz: about 5 cm",
+        "x": 41.5,
+        "y": 78.2
+       }
+      ]
+     },
+     "art": "wavelengths",
+     "source": "Wikipedia, 'Electromagnetic interference at 2.4 GHz' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: inside the cable",
+     "body": "",
+     "fields": {
+      "question": "Wi-Fi uses radio waves. What travels through an optical fibre?",
+      "options": [
+       "Electricity",
+       "Sound",
+       "Light"
+      ],
+      "correct": 2,
+      "explanation": "A thin glass or plastic fibre carries light from one end to the other. Wi-Fi sends data by radio instead.",
+      "recall_of": "internet-3-06"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Optical fiber' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "A wall takes part of the signal",
+     "body": "Many common materials absorb radio waves or bounce them back. What gets through is weaker. Metal affects Wi-Fi very strongly.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Router sends radio waves",
+        "x": 32.9,
+        "y": 62.7
+       },
+       {
+        "text": "Wall absorbs or reflects some",
+        "x": 52.1,
+        "y": 14.5
+       },
+       {
+        "text": "Weaker signal reaches the phone",
+        "x": 59.0,
+        "y": 44.9
+       }
+      ]
+     },
+     "art": "wifi-wall",
+     "source": "Wikipedia, 'Electromagnetic interference at 2.4 GHz' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Try it: walk away from the router",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Test your own walls. Open one video next to the router, and another one two rooms away.",
+      "materials": [
+       "A phone on Wi-Fi",
+       "Two videos you have not watched yet"
+      ],
+      "steps": [
+       "Switch off mobile data, so only Wi-Fi is used.",
+       "Stand next to the router and start one video.",
+       "Count the seconds until it plays.",
+       "Go two rooms away and do the same with the other.",
+       "Switch mobile data back on."
+      ],
+      "reveal": "Far away, it may start later or look less sharp: distance and walls can both cut the speed. No difference? That is possible too. Indoors, Wi-Fi reaches about 20 metres.",
+      "check_in": "Did you notice a difference?"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "night",
+     "title": "Reach further, or carry more?",
+     "body": "No band wins at everything. Lower frequencies generally reach further. Higher ones have more capacity: room for more data.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "2.4 GHz",
+        "value": "Walls absorb less of it. Longer range, less capacity."
+       },
+       {
+        "label": "5 GHz",
+        "value": "Walls absorb more of it. Shorter range, more capacity."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like music from the flat next door",
+     "body": "When a neighbour plays music, the deep bass comes through the wall. The high notes mostly do not.",
+     "fields": {
+      "familiar": "Music through a wall",
+      "concept": "Wi-Fi through a wall",
+      "pairs": [
+       {
+        "familiar": "Deep bass",
+        "real": "2.4 GHz band"
+       },
+       {
+        "familiar": "High notes",
+        "real": "5 GHz band"
+       }
+      ],
+      "where_it_breaks": "Music is sound, Wi-Fi is radio. And walls absorb some of both bands."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the far bedroom",
+     "body": "",
+     "fields": {
+      "question": "Two walls stand in the way. Which band will usually reach further?",
+      "options": [
+       "2.4 GHz",
+       "5 GHz",
+       "6 GHz"
+      ],
+      "correct": 0,
+      "explanation": "Lower frequencies generally have a longer range, and walls absorb 2.4 GHz less than 5 GHz. The price is less capacity."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "Everyone shares the same air",
+     "body": "A band is split into channels. Nearby devices on one channel must take turns. Sometimes two still start together, and their signals collide.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Listen",
+        "text": "Is anyone sending on this channel?"
+       },
+       {
+        "label": "Wait",
+        "text": "If it is busy, hold back."
+       },
+       {
+        "label": "Send",
+        "text": "When it is quiet, start sending."
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Wikipedia, 'Electromagnetic interference at 2.4 GHz' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "night",
+     "title": "Outdoors, the land becomes cells",
+     "body": "Mobile networks divide the land into cells, each served by base stations. Neighbours typically use different frequencies. Cells further apart can use the same ones again.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Blue: one set of frequencies",
+        "x": 29.0,
+        "y": 25.2
+       },
+       {
+        "text": "Yellow neighbour: a different set",
+        "x": 41.3,
+        "y": 41.3
+       },
+       {
+        "text": "Blue again: not next door",
+        "x": 63.6,
+        "y": 58.3
+       }
+      ]
+     },
+     "art": "cells",
+     "source": "Wikipedia, 'Cellular network'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a video on the train",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You watch a video over the mobile network. The train carries you out of one cell and into the next. What is meant to happen?",
+      "options": [
+       "The video starts from zero",
+       "The next cell takes over",
+       "The first cell follows you"
+      ],
+      "correct": 1,
+      "reveal": "This is called a handover. Your phone usually gets a new channel on the next base station automatically. The network is designed so that the connection does not break."
+     },
+     "art": "phone-video",
+     "source": "Wikipedia, 'Cellular network'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Cells can be large or small",
+     "body": "Low frequencies suit the countryside, where one cell covers a lot of land. Higher ones cover less but have more capacity. A small cell can serve one floor.",
+     "fields": {
+      "value": "up to 30",
+      "unit": "km",
+      "context": "cell radius; another figure for countryside: up to 8 km"
+     },
+     "art": "building",
+     "source": "Wikipedia, 'Cellular network'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "You now understand the signal at home",
+     "body": "Wi-Fi and mobile networks face the same choice: reach further, or carry more.",
+     "fields": {
+      "chain": [
+       "A router sends data as radio waves",
+       "Walls absorb or reflect part of the signal",
+       "Low frequencies reach further, high ones carry more",
+       "Devices on one channel take turns",
+       "Mobile networks split the land into cells"
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'Cellular network' · Wikipedia, 'Electromagnetic interference at 2.4 GHz' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "night",
+     "title": "Next: who can read what you send?",
+     "body": "Your password passes through machines you will never see.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "internet-5",
+   "n": 5,
+   "title": "Who can read what you send online?",
+   "hook": "Your password passes through machines you will never see.",
+   "explain": "Encryption scrambles data with keys, so machines on the way see where it goes, but not what it says. The padlock does not prove a site is honest.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "night",
+     "title": "Who can read what you send online?",
+     "body": "With encryption, those machines can see where your data goes, but not what it says.",
+     "fields": {
+      "hook": "Your password passes through machines you will never see."
+     },
+     "art": "sealed-envelope",
+     "source": "Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "blueprint",
+     "title": "Many machines handle your data",
+     "body": "The address has to be readable. Your password does not.",
+     "fields": {
+      "from": "Lesson 1: packets and routers",
+      "then": "Packets pass from router to router. Each router reads the address to choose the next step.",
+      "now": "Those packets can hold your password. On an insecure network, such as public Wi-Fi, others on the same network can capture them."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "internet-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Encryption scrambles the message",
+     "body": "The result looks random to anyone without the key. Here, both sides use one shared key. That is called symmetric encryption.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Lock",
+        "text": "A key turns the text into random-looking data"
+       },
+       {
+        "label": "Travel",
+        "text": "Machines pass it on, but cannot read it"
+       },
+       {
+        "label": "Unlock",
+        "text": "The same key makes it readable again"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "padlock",
+     "source": "Cloudflare Learning Center, 'How does public key encryption work?' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: at the router",
+     "body": "",
+     "fields": {
+      "question": "An encrypted packet reaches a router. What can the router still read?",
+      "options": [
+       "What the message says",
+       "Where the packet goes",
+       "Nothing in the packet"
+      ],
+      "correct": 1,
+      "explanation": "The router needs the address to send the packet on. The message inside looks like random data."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'How does public key encryption work?' · Cloudflare Learning Center, 'What is routing?' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "Two keys instead of one",
+     "body": "How can you share a key with a site you have never visited? One answer is a pair of keys. What the public key locks, only the private key opens.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Public key: closes the lock",
+        "x": 41.5,
+        "y": 20.1
+       },
+       {
+        "text": "Private key: only this opens it",
+        "x": 41.5,
+        "y": 61.4
+       }
+      ]
+     },
+     "art": "two-keys",
+     "source": "Cloudflare Learning Center, 'How does public key encryption work?' · Wikipedia, 'Diffie–Hellman key exchange'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a stranger copies your message",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "You lock a message with a site's public key. A stranger copies the locked message and has the same public key. Can the stranger open it?",
+      "options": [
+       "Yes, the public key opens it too",
+       "Yes, but only on the same Wi-Fi",
+       "No, the private key is needed"
+      ],
+      "correct": 2,
+      "reveal": "The public key can lock the message, but it cannot open it again. Only the private key can do that, and the site keeps that one. The stranger holds random-looking data."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'How does public key encryption work?' · Cloudflare Learning Center, 'What happens in a TLS handshake?'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "night",
+     "title": "Agreeing on a secret in public",
+     "body": "Both start with yellow. Each mixes in a secret colour and swaps the mixture. Then each adds their own secret again. A listener never sees the final colour.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Same yellow, known to everyone",
+        "x": 31.4,
+        "y": 14.5
+       },
+       {
+        "text": "The two mixtures are swapped",
+        "x": 46.3,
+        "y": 46.0
+       },
+       {
+        "text": "Both get the same colour",
+        "x": 61.2,
+        "y": 74.4
+       }
+      ]
+     },
+     "art": "paint-mix",
+     "source": "Wikipedia, 'Diffie–Hellman key exchange'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "From paint to a calculation",
+     "body": "Your browser and the server can do this with a calculation. Each reaches the same secret, so the secret itself is not sent. This method was published in 1976.",
+     "fields": {
+      "familiar": "Mixing paint",
+      "concept": "Agreeing on a secret key",
+      "pairs": [
+       {
+        "familiar": "The swapped mixtures",
+        "real": "Values sent in public"
+       },
+       {
+        "familiar": "Your secret colour",
+        "real": "A value kept private"
+       },
+       {
+        "familiar": "The same final colour",
+        "real": "The shared secret"
+       }
+      ],
+      "where_it_breaks": "Computers use numbers, not colours."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What happens in a TLS handshake?' · Wikipedia, 'Diffie–Hellman key exchange'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "The handshake that starts a visit",
+     "body": "This happens when you open a page over HTTPS. The certificate, signed by a trusted third party, helps show that the server is who it says it is.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Check",
+        "text": "The browser checks the site's certificate"
+       },
+       {
+        "label": "Agree",
+        "text": "Both sides calculate the same secret"
+       },
+       {
+        "label": "Scramble",
+        "text": "Shared session keys protect what follows"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What happens in a TLS handshake?' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "night",
+     "title": "What HTTPS hides, and what it cannot",
+     "body": "Someone watching the connection cannot read the page. But they can still learn a few things about your visit.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Hidden",
+        "value": "The content, the full page address and the cookies"
+       },
+       {
+        "label": "Still visible",
+        "value": "The server's IP address, how much data and for how long. Sometimes the site's name too."
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: finding the number",
+     "body": "",
+     "fields": {
+      "question": "The server's IP address stays visible. Which system found that number for you?",
+      "options": [
+       "DNS",
+       "HTTPS",
+       "Wi-Fi"
+      ],
+      "correct": 0,
+      "explanation": "DNS turns a name like example.com into the server's number. HTTPS then protects what you and that server send each other.",
+      "recall_of": "internet-2-04"
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A padlock does not prove honesty",
+     "body": "In 2019 the FBI warned that criminals were using website certificates too. The connection to a fake site can be encrypted, and the site can still steal your password.",
+     "fields": {
+      "image_desc": "A closed yellow padlock hanging on a large grey fishing hook",
+      "caption": "An encrypted connection can lead to a trap"
+     },
+     "art": "padlock-hook",
+     "source": "FBI Internet Crime Complaint Center, 'Cyber Actors Exploit \"Secure\" Websites In Phishing Campaigns'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A new case: the bank email",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "An email from \"your bank\" leads to a page with a padlock. It asks for your password. What does the padlock tell you?",
+      "options": [
+       "The page belongs to your bank",
+       "The connection is encrypted",
+       "The page was checked for tricks"
+      ],
+      "correct": 1,
+      "reveal": "The padlock tells you the connection is encrypted. It is not a reason to trust the site. The site at the other end can still read what you type, and it may be fake."
+     },
+     "art": null,
+     "source": "FBI Internet Crime Complaint Center, 'Cyber Actors Exploit \"Secure\" Websites In Phishing Campaigns'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "blueprint",
+     "title": "On the way, or end to end?",
+     "body": "HTTPS protects data on its way to a service. A messaging service may then be able to read it. End-to-end encryption keeps the service out too.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Encrypted only in transit",
+        "value": "The service in the middle can read your messages"
+       },
+       {
+        "label": "End-to-end encrypted",
+        "value": "Only the sender and the recipients can read them"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, 'End-to-end encryption' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "night",
+     "title": "You now know who can read it",
+     "body": "Encryption protects your data on the way. It does not tell you who deserves your trust.",
+     "fields": {
+      "chain": [
+       "Many machines pass your data on",
+       "Both sides calculate the same secret",
+       "Keys turn your data into random-looking data",
+       "Machines on the way see where it goes, not what it says",
+       "A padlock does not prove a site is honest"
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'How does public key encryption work?' · Cloudflare Learning Center, 'What happens in a TLS handshake?' · Cloudflare Learning Center, 'What is routing?' · FBI Internet Crime Complaint Center, 'Cyber Actors Exploit \"Secure\" Websites In Phishing Campaigns' · Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: where is the cloud?",
+     "body": "It lives in buildings, and they need cooling.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, 'Data center'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "internet-6",
+   "n": 6,
+   "title": "Where is the cloud?",
+   "hook": "It lives in buildings, and they need cooling.",
+   "explain": "Files live on servers in data centres, copies are kept close to you, and the player picks a quality that fits your connection.",
+   "ask": "Where is the cloud, really?",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "Where is the cloud?",
+     "body": "Not in the sky. The cloud is many computers, kept together in special places on the ground.",
+     "fields": {
+      "hook": "It lives in buildings, and they need cooling."
+     },
+     "art": "data-centre",
+     "source": "Wikipedia, 'Data center'",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "The number leads to a real machine",
+     "body": "You already know how your phone finds a server. But where does that server stand?",
+     "fields": {
+      "from": "Lesson 2: names and numbers",
+      "then": "DNS turns a name like example.com into the number of a server.",
+      "now": "A server is a computer that stores and processes data. Many of them stand together in a data centre."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · IEA, 'Energy and AI: Energy demand from AI'",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "internet-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "night",
+     "title": "Inside a data centre",
+     "body": "The largest can hold thousands of servers. Batteries and generators stand ready in case the power fails. Visitors usually cannot just walk in.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Servers store and process data",
+        "x": 46.3,
+        "y": 55.6
+       },
+       {
+        "text": "Cooling keeps the temperature right",
+        "x": 46.3,
+        "y": 24.6
+       }
+      ]
+     },
+     "art": "data-centre",
+     "source": "IEA, 'Energy and AI: Energy demand from AI' · Wikipedia, 'Data center'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "blueprint",
+     "title": "The cloud needs a lot of electricity",
+     "body": "That is about 415 terawatt hours. It covers all data centres and all their work, not only video. By 2030, it may more than double.",
+     "fields": {
+      "value": "1.5",
+      "unit": "%",
+      "context": "of the world's electricity in 2024, by one estimate"
+     },
+     "art": null,
+     "source": "IEA, 'Energy and AI: Energy demand from AI'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: your saved photo",
+     "body": "",
+     "fields": {
+      "question": "You save a photo in the cloud. Where is it kept?",
+      "options": [
+       "On a server in a data centre",
+       "On a satellite above the Earth",
+       "On the router in your home"
+      ],
+      "correct": 0,
+      "explanation": "Servers are computers that store data. Data centres are the buildings or rooms that hold them."
+     },
+     "art": null,
+     "source": "IEA, 'Energy and AI: Energy demand from AI' · Wikipedia, 'Data center'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-6-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Keep the cold air away from the hot",
+     "body": "Working servers give off hot air. So rows of racks face each other. In one common layout, the fronts of the servers share a cool aisle, and the hot air stays behind them.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Cool aisle in the middle",
+        "x": 46.3,
+        "y": 41.3
+       },
+       {
+        "text": "Fronts of the servers face it",
+        "x": 34.8,
+        "y": 46.9
+       },
+       {
+        "text": "Racks full of servers",
+        "x": 63.3,
+        "y": 32.4
+       }
+      ]
+     },
+     "art": "aisles",
+     "source": "Wikipedia, 'Data center'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "night",
+     "title": "Cooling has a price",
+     "body": "Cooling by evaporating water needs less electricity, but it consumes water. Systems that use little water directly need more power.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Efficient, very large data centres",
+        "value": "About 7% of their electricity goes to cooling"
+       },
+       {
+        "label": "Less efficient company data centres",
+        "value": "Over 30% goes to cooling"
+       }
+      ]
+     },
+     "art": null,
+     "source": "IEA, 'Energy and AI: Energy demand from AI' · Wikipedia, 'Data center'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "blueprint",
+     "title": "A copy waits closer to you",
+     "body": "Long trips take time. So groups of servers around the world keep copies. This is called a content delivery network. The original stays on its own server.",
+     "fields": {
+      "labels": [
+       {
+        "text": "The original video",
+        "x": 46.3,
+        "y": 43.0
+       },
+       {
+        "text": "A copy near some viewers",
+        "x": 30.9,
+        "y": 15.7
+       },
+       {
+        "text": "A copy near other viewers",
+        "x": 60.7,
+        "y": 72.6
+       }
+      ]
+     },
+     "art": "nearby-copies",
+     "source": "Cloudflare Learning Center, 'What is a CDN?' · Wikipedia, 'Adaptive bitrate streaming'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: no copy nearby",
+     "body": "",
+     "fields": {
+      "question": "Your video is stored across an ocean. How will it probably reach your continent?",
+      "options": [
+       "By satellite, through space",
+       "By radio, from coast to coast",
+       "By cable, along the sea floor"
+      ],
+      "correct": 2,
+      "explanation": "About 99% of data crossing the oceans goes through cables. A copy near you makes the trip shorter.",
+      "recall_of": "internet-3-01"
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a CDN?' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-6-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "Like a library in your own town",
+     "body": "The national library may be hours away. If your local library has a copy of the book, you save the trip.",
+     "fields": {
+      "familiar": "Borrowing a book",
+      "concept": "Loading a video",
+      "pairs": [
+       {
+        "familiar": "The national library",
+        "real": "Server with the original"
+       },
+       {
+        "familiar": "Your local library",
+        "real": "Server near you"
+       },
+       {
+        "familiar": "Its copy",
+        "real": "Copy of the video"
+       }
+      ],
+      "where_it_breaks": "A library book has one reader at a time. One copied video serves many viewers."
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a CDN?' · Wikipedia, 'Adaptive bitrate streaming'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "night",
+     "title": "Why store the same thing twice?",
+     "body": "A video is a row of pictures, called frames. Some are stored whole. Others can leave out what has not changed. Your phone rebuilds the full picture.",
+     "fields": {
+      "labels": [
+       {
+        "text": "A whole picture",
+        "x": 30.5,
+        "y": 13.4
+       },
+       {
+        "text": "Only what changed",
+        "x": 48.2,
+        "y": 13.4
+       },
+       {
+        "text": "What you see",
+        "x": 48.2,
+        "y": 61.4
+       }
+      ]
+     },
+     "art": "frames",
+     "source": "Wikipedia, 'Video compression picture types'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "A new case: two short clips",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Two clips have the same length and sharpness. One shows a crowd dancing. The other shows a person talking in front of a still wall. Which file is probably smaller?",
+      "options": [
+       "The dancing crowd",
+       "The talking person",
+       "Both are the same"
+      ],
+      "correct": 1,
+      "reveal": "The wall does not change, so it does not need to be sent again in every frame. In a dancing crowd, much more changes from one frame to the next."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Video compression picture types'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "blueprint",
+     "title": "The player picks the quality",
+     "body": "The same video is ready in different qualities, cut into parts of a few seconds. The player on your phone chooses each next part.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Start",
+        "text": "It usually asks for the lowest quality"
+       },
+       {
+        "label": "Measure",
+        "text": "It checks how fast the data arrives"
+       },
+       {
+        "label": "Climb",
+        "text": "Fast enough? It moves to better quality"
+       },
+       {
+        "label": "Drop",
+        "text": "Slower again? It asks for lower quality"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "quality-steps",
+     "source": "Wikipedia, 'Adaptive bitrate streaming'",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "internet-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Try it: choose the quality yourself",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Take over the player's job for a minute. Use Wi-Fi, and compare the lowest quality with the highest.",
+      "materials": [
+       "A phone or computer on Wi-Fi",
+       "A video player with a quality setting"
+      ],
+      "steps": [
+       "Start a video and watch the first seconds closely.",
+       "Find the quality setting and choose the lowest.",
+       "Now choose the highest.",
+       "Set it back to automatic."
+      ],
+      "reveal": "The first seconds may look less sharp, because players usually start low and move up. Saw no change? Your connection may be fast. On a weak one, lower quality helps to avoid stops.",
+      "check_in": "Could you see the difference?"
+     },
+     "art": "phone-video",
+     "source": "Wikipedia, 'Adaptive bitrate streaming'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "night",
+     "title": "You now know where the cloud is",
+     "body": "It is many buildings full of servers. And the video you watch may come from a copy closer to you.",
+     "fields": {
+      "chain": [
+       "Files live on servers in data centres",
+       "Servers need electricity and cooling",
+       "Copies closer to you shorten the trip",
+       "Some frames store only what changed",
+       "The player picks a quality that fits"
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is a CDN?' · IEA, 'Energy and AI: Energy demand from AI' · Wikipedia, 'Adaptive bitrate streaming' · Wikipedia, 'Data center' · Wikipedia, 'Video compression picture types'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-6-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "draft",
+     "title": "Next: can you follow a video home?",
+     "body": "No new lesson. Just you and the play button.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "internet-final",
+   "n": 7,
+   "title": "Can you follow a video home?",
+   "hook": "No new lesson. Just you and the play button.",
+   "explain": "Use every idea on new cases.",
+   "ask": "Can you follow a video through the internet?",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "internet-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "blueprint",
+     "title": "Can you follow a video home?",
+     "body": "A few questions, some new situations, and then the whole trip.",
+     "fields": {
+      "hook": "No new lesson. Just you and the play button."
+     },
+     "art": "phone-video",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "internet-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 1: 3 before 1",
+     "body": "",
+     "fields": {
+      "question": "Why can packet 3 of a video arrive before packet 1?",
+      "options": [
+       "Higher numbers always go first",
+       "They may take different routes",
+       "Your phone asks for it first"
+      ],
+      "correct": 1,
+      "explanation": "Each packet is sent on separately, so routes can differ. The numbers in the headers let your phone restore the order.",
+      "recall_of": "internet-1-07"
+     },
+     "art": "reorder",
+     "source": "MDN Web Docs, 'How the web works' · Wikipedia, 'Packet switching'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: DNS stops, the site opens",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "You opened a website ten minutes ago. Now DNS stops answering, but your connection works. You open the same website again, and it loads. What is the most likely reason?",
+      "options": [
+       "Your browser saved its number",
+       "Routers can read website names",
+       "The site no longer needs a number"
+      ],
+      "correct": 0,
+      "reveal": "Browsers keep the numbers they have found, but only for a set time. With the saved number, yours can contact the server without asking DNS. When that time is over, it has to ask again."
+     },
+     "art": "address-book",
+     "source": "Cloudflare Learning Center, 'What is DNS?' · Cloudflare Learning Center, 'What is routing?' · MDN Web Docs, 'How the web works'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 3: a long way under water",
+     "body": "",
+     "fields": {
+      "question": "How many thousandths of a second does 8,000 km of fibre take, one way?",
+      "min": 0,
+      "max": 200,
+      "answer": 40,
+      "unit": "ms",
+      "explanation": "A signal in fibre covers about 200,000 km in one second. So 8,000 km takes about 0.04 seconds, or 40 milliseconds (ms).",
+      "recall_of": "internet-3-07"
+     },
+     "art": "sea-cable",
+     "source": "Wikipedia, 'Optical fiber'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: slow Wi-Fi at home",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "It is evening in a block of flats. You sit next to your router, but the Wi-Fi is slow. Many nearby devices use the same channel. What is a likely reason?",
+      "options": [
+       "Radio waves get longer at night",
+       "Walls absorb more in the evening",
+       "The devices have to take turns"
+      ],
+      "correct": 2,
+      "reveal": "Within range, only one device can send on a channel at a time. The others wait until it is quiet. Networks can share a channel, so your neighbours' devices may be in the queue too."
+     },
+     "art": null,
+     "source": "Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 5: on café Wi-Fi",
+     "body": "",
+     "fields": {
+      "question": "You read a page over HTTPS on café Wi-Fi. What can others learn?",
+      "options": [
+       "How much data you received",
+       "What you typed on the page",
+       "The full address of the page"
+      ],
+      "correct": 0,
+      "explanation": "HTTPS hides the content and the full page address. The amount of data and the server's IP address can still be seen.",
+      "recall_of": "internet-5-09"
+     },
+     "art": "padlock",
+     "source": "Wikipedia, 'HTTPS'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A video was uploaded across the ocean, but it starts quickly on your phone. A friend asks how that is possible. Which explanation is best?",
+      "options": [
+       "It probably came by satellite",
+       "A copy may be stored nearby",
+       "The player needs no server"
+      ],
+      "correct": 1,
+      "reveal": "Groups of servers around the world keep copies, and a shorter trip takes less time. Without a copy nearby, the video would almost certainly cross the ocean by cable, not by satellite."
+     },
+     "art": "data-centre",
+     "source": "Cloudflare Learning Center, 'What is a CDN?' · Wikipedia, 'Adaptive bitrate streaming' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "internet-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 6: a weaker signal",
+     "body": "",
+     "fields": {
+      "question": "Your connection slows down during a film. What does the player ask for?",
+      "options": [
+       "The whole film from the start",
+       "Only the frames that are whole",
+       "The next parts in lower quality"
+      ],
+      "correct": 2,
+      "explanation": "The film is ready in several qualities, cut into short parts. The player picks a quality that fits, to avoid stops.",
+      "recall_of": "internet-6-12"
+     },
+     "art": null,
+     "source": "Wikipedia, 'Adaptive bitrate streaming'",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "internet-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "blueprint",
+     "title": "A whole video in five steps",
+     "body": "You can now follow a video from a server to your screen.",
+     "fields": {
+      "chain": [
+       "DNS turns a name into a server's number",
+       "A server, perhaps one near you, sends the video in packets",
+       "Routers pass them on. Oceans are crossed mostly by cable",
+       "Wi-Fi brings them by radio. With HTTPS, encryption hides what they say",
+       "Your phone sorts them, and the player picks the next quality"
+      ]
+     },
+     "art": "phone-video",
+     "source": "Cloudflare Learning Center, 'How does public key encryption work?' · Cloudflare Learning Center, 'What is DNS?' · Cloudflare Learning Center, 'What is a CDN?' · Cloudflare Learning Center, 'What is a packet?' · Cloudflare Learning Center, 'What is routing?' · IEA, 'Energy and AI: Energy demand from AI' · MDN Web Docs, 'How the web works' · Wikipedia, 'Adaptive bitrate streaming' · Wikipedia, 'HTTPS' · Wikipedia, 'Submarine communications cable' · Wikipedia, 'Wi-Fi'",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "internet-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "draft",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "internet-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "night",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "internet-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "blueprint",
+     "title": "Where next?",
+     "body": "You followed a video home. There is more to explore.",
+     "fields": {
+      "next": [
+       {
+        "title": "How GPS finds you",
+        "why": "Your phone can find a server. How does it find you?"
+       },
+       {
+        "title": "Flight",
+        "why": "Data crosses oceans mostly under water. How do planes cross them?"
+       },
+       {
+        "title": "Electricity",
+        "why": "Data centres need a lot of it. Find out what it is"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Cloudflare Learning Center, 'What is DNS?' · IEA, 'Energy and AI: Energy demand from AI' · Wikipedia, 'Submarine communications cable'",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "phone-video": "<g class=\"bob\"><rect x=\"4\" y=\"18\" width=\"34\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"6\" y=\"20\" width=\"30\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"21.0\" y=\"42\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">1</text><rect x=\"18\" y=\"64\" width=\"34\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"66\" width=\"30\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"35.0\" y=\"88\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">2</text><rect x=\"4\" y=\"110\" width=\"34\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"6\" y=\"112\" width=\"30\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"21.0\" y=\"134\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">3</text></g><path d=\"M50 34Q80 40 98 60M64 78H94M50 124Q80 116 98 98\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"3 10\"/><rect x=\"108\" y=\"6\" width=\"80\" height=\"148\" rx=\"9\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"15\" width=\"68\" height=\"128\" rx=\"3\" fill=\"#A9D3F0\"/><path d=\"M132.4 59.3L166.4 78L132.4 96.7Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 124H174\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M122 124H146\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "packet": "<rect x=\"20\" y=\"44\" width=\"160\" height=\"84\" rx=\"8\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"44\" width=\"52\" height=\"84\" rx=\"8\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M32 66H60M32 84H60M32 102H50\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M111.6 66.2L147.6 86L111.6 105.8Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "routes": "<path d=\"M34 82L76 34L124 34L166 82\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M34 82L76 128L124 128L166 82\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M76 34L124 128M76 128L124 34\" fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"3 8\"/><circle cx=\"76\" cy=\"34\" r=\"13\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 34H82M76 28V40\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"124\" cy=\"34\" r=\"13\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 34H130M124 28V40\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"76\" cy=\"128\" r=\"13\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 128H82M76 122V134\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"124\" cy=\"128\" r=\"13\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 128H130M124 122V134\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"2\" y=\"56\" width=\"34\" height=\"24\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"68.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M24 68.0H28\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"2\" y=\"82\" width=\"34\" height=\"24\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"12\" cy=\"94.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M24 94.0H28\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"158\" y=\"48\" width=\"38\" height=\"68\" rx=\"9\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"57\" width=\"26\" height=\"48\" rx=\"3\" fill=\"#A9D3F0\"/><g class=\"pulse\"><rect x=\"92\" y=\"24\" width=\"18\" height=\"16\" rx=\"3\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><rect x=\"92\" y=\"120\" width=\"18\" height=\"16\" rx=\"3\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "reorder": "<rect x=\"8\" y=\"16\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"18\" width=\"44\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"32.0\" y=\"52\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">3</text><rect x=\"76\" y=\"16\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"78\" y=\"18\" width=\"44\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"100.0\" y=\"52\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">1</text><rect x=\"144\" y=\"16\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"18\" width=\"44\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"168.0\" y=\"52\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">2</text><path d=\"M100 66L100 92M105.1 84.6L100 92 94.9 84.6\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"106\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"108\" width=\"44\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"32.0\" y=\"142\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">1</text><rect x=\"76\" y=\"106\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"78\" y=\"108\" width=\"44\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"100.0\" y=\"142\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">2</text><rect x=\"144\" y=\"106\" width=\"48\" height=\"40\" rx=\"4\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"108\" width=\"44\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"168.0\" y=\"142\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">3</text>",
+  "lost-packet": "<rect x=\"6\" y=\"24\" width=\"46\" height=\"40\" rx=\"4\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"8\" y=\"26\" width=\"42\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"29.0\" y=\"60\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">1</text><g class=\"pulse\"><rect x=\"76\" y=\"24\" width=\"46\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-dasharray=\"6 7\"/><text x=\"99\" y=\"51\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#E8553A\">?</text></g><rect x=\"146\" y=\"24\" width=\"46\" height=\"40\" rx=\"4\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148\" y=\"26\" width=\"42\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"169.0\" y=\"60\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">3</text><path d=\"M194 118Q170 134 128 130\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M137 122L127 130 137 139\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"66\" y=\"110\" width=\"50\" height=\"40\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"68\" y=\"112\" width=\"46\" height=\"7\" fill=\"#3F7FC4\"/><text x=\"91.0\" y=\"146\" font-size=\"14\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">2</text>",
+  "old-terminal": "<rect x=\"34\" y=\"14\" width=\"132\" height=\"92\" rx=\"10\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"48\" y=\"26\" width=\"104\" height=\"62\" rx=\"6\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"70\" font-size=\"36\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#7ED492\">LO</text><g class=\"pulse\"><rect x=\"120\" y=\"44\" width=\"14\" height=\"28\" fill=\"#7ED492\"/></g><path d=\"M20 146L38 114H162L180 146Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 126H150M44 136H156\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 6\"/>",
+  "address-book": "<path d=\"M100 40Q64 20 20 32V136Q64 124 100 144Q136 124 180 136V32Q136 20 100 40Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 40V144\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36 54H82M36 74H82M36 94H82M36 114H76\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 54H164M118 74H164M118 94H164M118 114H156\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 9\"/><path d=\"M84 74L114 74M107.4 69.5L114 74 107.4 78.5\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "resolver": "<circle cx=\"34\" cy=\"80\" r=\"22\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"34\" y=\"88\" font-size=\"24\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">?</text><rect x=\"96\" y=\"8\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"60\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"112\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 70L90 32M62 80H90M58 92L90 130\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"142\" y=\"36\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">1</text><text x=\"142\" y=\"88\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">2</text><text x=\"142\" y=\"140\" font-size=\"22\" font-weight=\"800\" font-family=\"sans-serif\" text-anchor=\"middle\" fill=\"#1B2A33\">3</text>",
+  "ask-answer": "<rect x=\"4\" y=\"34\" width=\"80\" height=\"72\" rx=\"8\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"6\" y=\"36\" width=\"76\" height=\"16\" fill=\"#3F7FC4\"/><circle cx=\"15\" cy=\"44\" r=\"3\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"25\" cy=\"44\" r=\"3\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M18 68H68M18 84H54\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"30\" width=\"56\" height=\"26\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"43.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M162 43.0H188\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"58\" width=\"56\" height=\"26\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"71.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M162 71.0H188\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"86\" width=\"56\" height=\"26\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"99.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M162 99.0H188\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 56L132 56M124.6 50.9L132 56 124.6 61.1\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M132 88L92 88M99.4 93.1L92 88 99.4 82.9\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "sea-cable": "<rect x=\"0\" y=\"30\" width=\"200\" height=\"130\" rx=\"8\" fill=\"#A9D3F0\"/><path d=\"M2 30Q36 28 44 60Q52 112 84 132H122Q150 116 158 62Q166 28 198 30V158H2Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 32Q48 40 54 76Q62 120 88 128H118Q142 116 150 72Q156 40 180 32\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"8\" y=\"6\" width=\"26\" height=\"24\" rx=\"3\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"166\" y=\"6\" width=\"26\" height=\"24\" rx=\"3\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 34Q70 28 78 34T94 34T110 34T126 34T142 34\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "cable-inside": "<circle cx=\"100\" cy=\"80\" r=\"72\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"58\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"149.0\" cy=\"80.0\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"145.3\" cy=\"98.8\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"134.6\" cy=\"114.6\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"118.8\" cy=\"125.3\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"100.0\" cy=\"129.0\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"81.2\" cy=\"125.3\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"65.4\" cy=\"114.6\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"54.7\" cy=\"98.8\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"51.0\" cy=\"80.0\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"54.7\" cy=\"61.2\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"65.4\" cy=\"45.4\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"81.2\" cy=\"34.7\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"100.0\" cy=\"31.0\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"118.8\" cy=\"34.7\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"134.6\" cy=\"45.4\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"145.3\" cy=\"61.2\" r=\"8\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"80\" r=\"38\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"25\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"16\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"94\" cy=\"75\" r=\"4\" fill=\"#3F7FC4\" stroke=\"none\"/><circle cx=\"106\" cy=\"75\" r=\"4\" fill=\"#3F7FC4\" stroke=\"none\"/><circle cx=\"94\" cy=\"86\" r=\"4\" fill=\"#3F7FC4\" stroke=\"none\"/><circle cx=\"106\" cy=\"86\" r=\"4\" fill=\"#3F7FC4\" stroke=\"none\"/>",
+  "fibre": "<rect x=\"-6\" y=\"40\" width=\"212\" height=\"80\" rx=\"0\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-4\" y=\"58\" width=\"208\" height=\"44\" fill=\"#F6EBDD\"/><path d=\"M0 58H200M0 102H200\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"flick\"><path d=\"M2 98L68 61L134 99L192 66\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M180 65L193 65 188 78\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "repeater": "<path d=\"M0 90H200\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"66\" y=\"64\" width=\"68\" height=\"52\" rx=\"14\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 50q6-10 12 0t12 0\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M148 44q8-30 16 0t16 0\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 74L112 88H102L108 106L88 90H98Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 116Q50 108 100 116T200 116V160H0Z\" fill=\"#F5C04A\"/>",
+  "repair-ship": "<rect x=\"0\" y=\"76\" width=\"200\" height=\"84\" rx=\"6\" fill=\"#A9D3F0\"/><path d=\"M34 54H166L150 84H52Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"28\" width=\"50\" height=\"26\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"41\" r=\"5\" fill=\"#3F7FC4\" stroke=\"none\"/><circle cx=\"100\" cy=\"41\" r=\"5\" fill=\"#3F7FC4\" stroke=\"none\"/><path d=\"M150 54V18L172 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172 30V118\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172 118q0 14-12 12\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M6 146Q60 148 112 142Q148 138 160 130\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M178 138L198 146\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 84q10-8 20 0M172 84q10-8 20 0\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "satellite-far": "<circle cx=\"28\" cy=\"112\" r=\"30\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 100q14-10 22 2t-10 18Q12 118 14 100Z\" fill=\"#5DA36F\" stroke=\"none\"/><g class=\"bob\"><rect x=\"150\" y=\"14\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"122\" y=\"17\" width=\"24\" height=\"16\" rx=\"2\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"176\" y=\"17\" width=\"22\" height=\"16\" rx=\"2\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M56 92L148 38\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 9\"/><path d=\"M60 108L158 46\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 9\"/>",
+  "wifi-wall": "<g><g transform=\"translate(44 112) scale(0.9)\"><path d=\"M-24-4V-34M24-4V-34\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-6\" width=\"76\" height=\"26\" rx=\"8\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"7\" r=\"4\" fill=\"#5DA36F\" stroke=\"none\"/><circle cx=\"-8\" cy=\"7\" r=\"4\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M8 7H26\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g class=\"pulse\"><path d=\"M62 62Q82 82 74 108M80 46Q110 78 98 116\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"112\" y=\"8\" width=\"24\" height=\"144\" rx=\"2\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M112 32H136M112 56H136M112 80H136M112 104H136M112 128H136M124 8V32M124 56V80M124 104V128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"pulse\"><path d=\"M148 72Q156 86 152 104\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"160\" y=\"60\" width=\"34\" height=\"60\" rx=\"9\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"166\" y=\"69\" width=\"22\" height=\"40\" rx=\"3\" fill=\"#A9D3F0\"/>",
+  "wavelengths": "<path d=\"M8 46Q29 6 50 46T92 46T134 46T176 46Q184 60 194 62\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 118q9-34 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M50 74H134M50 66V82M134 66V82\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 146H98M62 139V153M98 139V153\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "cells": "<path d=\"M83.0 51.0L66.0 80.4L32.0 80.4L15.0 51.0L32.0 21.6L66.0 21.6Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134.0 80.5L117.0 109.9L83.0 109.9L66.0 80.5L83.0 51.1L117.0 51.1Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M185.0 51.0L168.0 80.4L134.0 80.4L117.0 51.0L134.0 21.6L168.0 21.6Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M83.0 110.0L66.0 139.4L32.0 139.4L15.0 110.0L32.0 80.6L66.0 80.6Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M185.0 110.0L168.0 139.4L134.0 139.4L117.0 110.0L134.0 80.6L168.0 80.6Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 67L49 39L58 67M44 55H54\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"49\" cy=\"37\" r=\"3\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M91 96L100 68L109 96M95 84H105\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"66\" r=\"3\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M142 67L151 39L160 67M146 55H156\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"151\" cy=\"37\" r=\"3\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M40 126L49 98L58 126M44 114H54\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"49\" cy=\"96\" r=\"3\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M142 126L151 98L160 126M146 114H156\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"151\" cy=\"96\" r=\"3\" fill=\"#E8553A\" stroke=\"none\"/>",
+  "padlock": "<g transform=\"translate(100 78) scale(1.4)\"><path d=\"M-20 0V-22a20 20 0 0 1 40 0V0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-32\" y=\"-4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"16\" r=\"7\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M0 18V32\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "two-keys": "<g transform=\"translate(66 42) rotate(0) scale(1.1)\"><circle cx=\"-28\" cy=\"0\" r=\"17\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"0\" r=\"5\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M-12-5H42V14H32V5H24V12H14V5H-12Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(66 116) rotate(0) scale(1.1)\"><circle cx=\"-28\" cy=\"0\" r=\"17\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-28\" cy=\"0\" r=\"5\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M-12-5H42V14H32V5H24V12H14V5H-12Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M126 42L148 42M140.6 36.9L148 42 140.6 47.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M126 116L148 116M140.6 110.9L148 116 140.6 121.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(176 40) scale(0.5)\"><path d=\"M-20 0V-22a20 20 0 0 1 40 0V0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-32\" y=\"-4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"16\" r=\"7\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M0 18V32\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(176 114) scale(.5)\"><path d=\"M-20 0V-22a20 20 0 0 1 38-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-32\" y=\"-4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"16\" r=\"7\" fill=\"#1B2A33\" stroke=\"none\"/></g>",
+  "paint-mix": "<g transform=\"translate(38 28) scale(1)\"><path d=\"M-18-14H18L15 20H-15Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"18\" ry=\"7\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(162 28) scale(1)\"><path d=\"M-18-14H18L15 20H-15Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"18\" ry=\"7\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(38 78) scale(1)\"><path d=\"M-18-14H18L15 20H-15Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"18\" ry=\"7\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(162 78) scale(1)\"><path d=\"M-18-14H18L15 20H-15Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"18\" ry=\"7\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M62 78Q100 78 138 120M138 78Q100 78 62 120\" fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 8\"/><g transform=\"translate(38 134) scale(1)\"><path d=\"M-18-14H18L15 20H-15Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"18\" ry=\"7\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(162 134) scale(1)\"><path d=\"M-18-14H18L15 20H-15Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"18\" ry=\"7\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "sealed-envelope": "<rect x=\"18\" y=\"34\" width=\"164\" height=\"96\" rx=\"6\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M18 38L100 96L182 38\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(100 84) scale(0.62)\"><path d=\"M-20 0V-22a20 20 0 0 1 40 0V0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-32\" y=\"-4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"16\" r=\"7\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M0 18V32\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M34 116H64\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "padlock-hook": "<path d=\"M112 4V34\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(96 64) scale(1.15)\"><path d=\"M-20 0V-22a20 20 0 0 1 40 0V0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-32\" y=\"-4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"16\" r=\"7\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M0 18V32\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M112 34V108Q112 150 72 146Q46 142 50 116\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 128L50 112L64 124\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "data-centre": "<path d=\"M8 146V62H192V146Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"38\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"38\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"136\" y=\"38\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"spin\" style=\"transform-origin:44px 50px\"><path d=\"M36 50H52M44 42V58\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"spin\" style=\"transform-origin:100px 50px\"><path d=\"M92 50H108M100 42V58\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"spin\" style=\"transform-origin:156px 50px\"><path d=\"M148 50H164M156 42V58\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"22\" y=\"80\" width=\"42\" height=\"25\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"92.5\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M44 92.5H56\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"22\" y=\"107\" width=\"42\" height=\"25\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"119.5\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M44 119.5H56\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"79\" y=\"80\" width=\"42\" height=\"25\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89\" cy=\"92.5\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M101 92.5H113\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"79\" y=\"107\" width=\"42\" height=\"25\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89\" cy=\"119.5\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M101 119.5H113\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"136\" y=\"80\" width=\"42\" height=\"25\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"92.5\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M158 92.5H170\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"136\" y=\"107\" width=\"42\" height=\"25\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"119.5\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M158 119.5H170\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 28q-6-8 0-14M100 28q-6-8 0-14M170 28q-6-8 0-14\" fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "aisles": "<rect x=\"6\" y=\"20\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"34.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M28 34.0H44\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"50\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"64.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M28 64.0H44\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"80\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"94.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M28 94.0H44\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"110\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"124.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M28 124.0H44\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"148\" y=\"20\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"34.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M170 34.0H186\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"148\" y=\"50\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"64.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M170 64.0H186\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"148\" y=\"80\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"94.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M170 94.0H186\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"148\" y=\"110\" width=\"46\" height=\"28\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"124.0\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M170 124.0H186\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"pulse\"><path d=\"M94 36L62 36M71.1 42.2L62 36 71.1 29.8\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 36L138 36M128.9 29.8L138 36 128.9 42.2\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 66L62 66M71.1 72.2L62 66 71.1 59.8\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 66L138 66M128.9 59.8L138 66 128.9 72.2\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 96L62 96M71.1 102.2L62 96 71.1 89.8\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 96L138 96M128.9 89.8L138 96 128.9 102.2\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 126L62 126M71.1 132.2L62 126 71.1 119.8\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 126L138 126M128.9 119.8L138 126 128.9 132.2\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "frames": "<rect x=\"8\" y=\"14\" width=\"52\" height=\"44\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"30\" r=\"8\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M14 52H54\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"74\" y=\"14\" width=\"52\" height=\"44\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"30\" r=\"8\" fill=\"#E8553A\" stroke=\"none\"/><rect x=\"140\" y=\"14\" width=\"52\" height=\"44\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"30\" r=\"8\" fill=\"#E8553A\" stroke=\"none\"/><rect x=\"8\" y=\"100\" width=\"52\" height=\"44\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"116\" r=\"8\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M14 138H54\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"74\" y=\"100\" width=\"52\" height=\"44\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"116\" r=\"8\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M80 138H120\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"100\" width=\"52\" height=\"44\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"116\" r=\"8\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M146 138H186\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 66L100 92M105.1 84.6L100 92 94.9 84.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "nearby-copies": "<circle cx=\"100\" cy=\"82\" r=\"64\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 48Q82 28 98 48T84 84Q56 88 58 48ZM116 78Q146 68 148 96T122 124Q104 104 116 78Z\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M100 82L42 38M100 82L166 44M100 82L156 134M100 82L38 128\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"3 8\"/><rect x=\"21\" y=\"22\" width=\"30\" height=\"24\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"29\" cy=\"34\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M36 34H44\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"151\" y=\"26\" width=\"30\" height=\"24\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"159\" cy=\"38\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M166 38H174\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"145\" y=\"124\" width=\"30\" height=\"24\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"153\" cy=\"136\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M160 136H168\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"19\" y=\"118\" width=\"30\" height=\"24\" rx=\"4\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"27\" cy=\"130\" r=\"3\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M34 130H42\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"84\" y=\"66\" width=\"32\" height=\"34\" rx=\"4\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M92.6 74.2L108.6 83L92.6 91.8Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "quality-steps": "<rect x=\"10\" y=\"112\" width=\"36\" height=\"34\" rx=\"4\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"58\" y=\"84\" width=\"36\" height=\"62\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"106\" y=\"52\" width=\"36\" height=\"94\" rx=\"4\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"16\" width=\"36\" height=\"130\" rx=\"4\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M28 98L76 68L124 36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"4 9\"/>"
+ }
+}
