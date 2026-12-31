@@ -1,0 +1,2561 @@
+{
+ "id": "birds",
+ "world": "animals",
+ "project": null,
+ "title": "Birds",
+ "subtitle": "Dinosaurs that sing, travel and think",
+ "promise": "After this path you can explain why birds are dinosaurs, how feathers make flight possible, how birds find their way, why they sing, how clever a crow is, and how a tiny bird survives a winter night.",
+ "rhythm": "One lesson a day: a week with the birds outside your window.",
+ "concepts": [
+  {
+   "name": "Birds as dinosaurs",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Archaeopteryx",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Feathers",
+   "intro": 1,
+   "reused": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Flight muscles and hollow bones",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Wing shapes",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Migration",
+   "intro": 3,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Inner compass",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Syrinx",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Learning to sing",
+   "intro": 4,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Tools and planning",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Hiding food",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Keeping warm",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "birds-1",
+   "n": 1,
+   "title": "Are birds really dinosaurs?",
+   "hook": "Yes. The sparrow outside is one.",
+   "explain": "Birds descend from small, feathered, meat-eating dinosaurs, and they are the only dinosaurs that survived.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Are birds really dinosaurs?",
+     "body": "Fossils tell the story of how one group of dinosaurs is still with us.",
+     "fields": {
+      "hook": "Yes. The sparrow outside is one."
+     },
+     "art": "sparrow",
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Dinosaurs are still all around us",
+     "body": "Every one of these birds is a living dinosaur. No other kind of dinosaur is alive today.",
+     "fields": {
+      "value": "11,000+",
+      "unit": "species",
+      "context": "of birds are alive today"
+     },
+     "art": "sparrow",
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Birds sit inside the dinosaur family",
+     "body": "Birds are not just related to dinosaurs. They are one small twig on the dinosaurs' own branch. Only a few scientists still disagree.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Birds",
+        "x": 62.1,
+        "y": 10.9
+       },
+       {
+        "text": "Another kind of dinosaur",
+        "x": 47.3,
+        "y": 12.7
+       },
+       {
+        "text": "The dinosaurs' branch",
+        "x": 46.3,
+        "y": 68.1
+       }
+      ]
+     },
+     "art": "family-tree",
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Origin of birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "sea",
+     "title": "Like the last branch of a family",
+     "body": "Imagine a big old family with many branches. Only one branch still has living members. They still belong to the family.",
+     "fields": {
+      "familiar": "A big old family",
+      "concept": "The dinosaurs",
+      "pairs": [
+       {
+        "familiar": "The whole family",
+        "real": "All dinosaurs"
+       },
+       {
+        "familiar": "The last living branch",
+        "real": "Birds"
+       },
+       {
+        "familiar": "Branches with nobody left",
+        "real": "All other dinosaurs"
+       }
+      ],
+      "where_it_breaks": "A family branch is a few people. Birds are thousands of species."
+     },
+     "art": null,
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: find the dinosaur",
+     "body": "",
+     "fields": {
+      "question": "Which of these animals is a living dinosaur?",
+      "options": [
+       "A crocodile",
+       "A pigeon",
+       "A lizard"
+      ],
+      "correct": 1,
+      "explanation": "A pigeon is a bird, and birds are the only dinosaurs alive today. Looking like a dinosaur is not enough."
+     },
+     "art": null,
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "forest",
+     "title": "The first feathers looked like hair",
+     "body": "Small meat-eating dinosaurs, such as Sinosauropteryx, probably had the first feathers. They were short and grew on the head, neck and body.",
+     "fields": {
+      "image_desc": "Drawing of a small two-legged dinosaur with feathers. It does not show one exact species.",
+      "caption": "A feathered dinosaur, not one exact species"
+     },
+     "art": "feathered-dino",
+     "source": "Natural History Museum, How did birds and other dinosaurs learn to fly? · UC Berkeley, Understanding Evolution: The origin of birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Archaeopteryx: between reptile and bird",
+     "body": "It lived about 150 million years ago in what is now southern Germany. It had feathers, but also parts you won't see on a sparrow.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Small teeth",
+        "x": 65.5,
+        "y": 27.9
+       },
+       {
+        "text": "Claws on the wing",
+        "x": 38.1,
+        "y": 10.0
+       },
+       {
+        "text": "Feathers",
+        "x": 43.9,
+        "y": 44.0
+       },
+       {
+        "text": "Long bony tail",
+        "x": 32.9,
+        "y": 56.5
+       }
+      ]
+     },
+     "art": "archaeopteryx",
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Archaeopteryx",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Three more things they share",
+     "body": "Feathers are not the only clue. Fossils of other dinosaurs show more links with birds.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Hollow bones",
+        "value": "Many bird bones are hollow. Hollow bones are found in dinosaurs too."
+       },
+       {
+        "label": "Wishbone",
+        "value": "Two collar bones joined into one. Non-bird dinosaurs had it too."
+       },
+       {
+        "label": "Sitting on eggs",
+        "value": "Several fossils of Citipati lie over their eggs, much like a bird on a nest."
+       }
+      ]
+     },
+     "art": null,
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Bird anatomy · Wikipedia, Origin of birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Spot the mistake: Archaeopteryx",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A friend says: \"Archaeopteryx had small teeth, claws on its wings and a short tail without bones.\" Which part is wrong?",
+      "options": [
+       "The teeth",
+       "The claws",
+       "The tail"
+      ],
+      "correct": 2,
+      "reveal": "Its tail was long and bony, like the tails of other dinosaurs of its time. The small teeth and the claws are right."
+     },
+     "art": null,
+     "source": "Wikipedia, Archaeopteryx",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "sea",
+     "title": "Feathers came long before flight",
+     "body": "Experts think so. So what were they for? One idea is keeping warm. Another is showing off, perhaps to attract a mate. It is not settled yet.",
+     "fields": {
+      "image_desc": "Drawing of one blue feather with a stiff shaft down the middle.",
+      "caption": "A feather today. The first were simpler."
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Natural History Museum, How did birds and other dinosaurs learn to fly? · Wikipedia, Feathered dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "What we don't know about Archaeopteryx",
+     "body": "For a long time it was known as the oldest bird. Two big questions are still open.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Was it the first bird?",
+        "value": "Maybe not. Older fossils may also belong to the bird line."
+       },
+       {
+        "label": "Could it flap its wings to fly?",
+        "value": "Unclear. Perhaps it could only glide."
+       }
+      ]
+     },
+     "art": "archaeopteryx",
+     "source": "Wikipedia, Archaeopteryx",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "forest",
+     "title": "Only one line of dinosaurs survived",
+     "body": "Both dates are rounded. About 66 million years ago there was a great extinction. Birds are the only dinosaurs known to have lived through it.",
+     "fields": {
+      "events": [
+       {
+        "date": "150 million",
+        "event": "years ago: Archaeopteryx lives"
+       },
+       {
+        "date": "66 million",
+        "event": "years ago: only bird dinosaurs survive"
+       },
+       {
+        "date": "Today",
+        "event": "Over 11,000 bird species"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Archaeopteryx · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the first feathers",
+     "body": "",
+     "fields": {
+      "question": "Why do experts think the first feathers were not for flying?",
+      "options": [
+       "Feathers came long before flight",
+       "Feathers are too heavy for flight",
+       "Feathers grew only on the tail"
+      ],
+      "correct": 0,
+      "explanation": "Dinosaurs had feathers long before any of them flew. Warmth and showing off are two ideas about their first use."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Natural History Museum, How did birds and other dinosaurs learn to fly? · UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Feathered dinosaur",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You can now explain why birds are dinosaurs",
+     "body": "The next sparrow you see is a small, living dinosaur.",
+     "fields": {
+      "chain": [
+       "Birds are a twig on the dinosaurs' branch",
+       "Small meat-eating dinosaurs probably had the first feathers",
+       "Archaeopteryx had feathers, teeth and a bony tail",
+       "Of all the dinosaurs, only birds survived"
+      ]
+     },
+     "art": null,
+     "source": "Natural History Museum, How did birds and other dinosaurs learn to fly? · UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Archaeopteryx · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: how do feathers make birds fly?",
+     "body": "Tiny hooks hold a feather together.",
+     "fields": {},
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-2",
+   "n": 2,
+   "title": "How do feathers make a bird fly?",
+   "hook": "Tiny hooks hold a feather together.",
+   "explain": "Tiny hooks hold a feather together, big chest muscles move the wings, and wing shape decides how a bird flies.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "How do feathers make a bird fly?",
+     "body": "Feathers cannot do it alone. Flight also needs strong muscles and wings of the right shape.",
+     "fields": {
+      "hook": "Hooks too small to see hold a feather together."
+     },
+     "art": "swallow",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "First feathers, then flight",
+     "body": "",
+     "fields": {
+      "from": "Lesson 1: feathers came before flight",
+      "then": "Many dinosaurs probably had feathers, but most of them could not fly.",
+      "now": "Still, feathers were an essential step towards flight. Today we look closely at one."
+     },
+     "art": null,
+     "source": "Natural History Museum, How did birds and other dinosaurs learn to fly?",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "sea",
+     "title": "A feather has branches",
+     "body": "A stiff shaft runs through the middle. Side branches, called barbs, grow from it. The base of the shaft is hollow and has no barbs.",
+     "fields": {
+      "image_desc": "A light blue feather with a dark central shaft and blue side branches",
+      "caption": "The blue lines are barbs"
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Look closer: tiny hooks",
+     "body": "Smaller branches, called barbules, grow from each barb. Tiny hooks on them lock into nearby barbules. The result keeps out wind and water.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Barb",
+        "x": 29.5,
+        "y": 41.3
+       },
+       {
+        "text": "Barbule with a hook",
+        "x": 50.9,
+        "y": 37.4
+       },
+       {
+        "text": "A nearby barbule",
+        "x": 55.9,
+        "y": 73.0
+       }
+      ]
+     },
+     "art": "feather-hooks",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "A bit like a zip",
+     "body": "An open jacket lets the wind in. Close the zip, and two loose sides become one surface.",
+     "fields": {
+      "familiar": "A zip on a jacket",
+      "concept": "Hooks in a feather",
+      "pairs": [
+       {
+        "familiar": "Teeth of the zip",
+        "real": "Hooks on the barbules"
+       },
+       {
+        "familiar": "A closed jacket",
+        "real": "A wind-proof feather"
+       }
+      ],
+      "where_it_breaks": "A zip closes with one slider. A feather hooks together in many tiny places."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the tiny hooks",
+     "body": "",
+     "fields": {
+      "question": "What do the tiny hooks in a feather do?",
+      "options": [
+       "Trap heat near the body",
+       "Lock the barbules together",
+       "Sense where feathers are"
+      ],
+      "correct": 1,
+      "explanation": "The locked hooks keep out wind and water. Other feathers do the other two jobs: down traps heat, and filoplumes sense position."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sea",
+     "title": "How air holds a bird up",
+     "body": "The upward push is called lift. Flapping adds the forward push, and most of that comes from the down-stroke.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Air",
+        "text": "Air flows over and under the wing"
+       },
+       {
+        "label": "Shape",
+        "text": "The wing's shape makes use of that flow"
+       },
+       {
+        "label": "Lift",
+        "text": "Overall, the air pushes the wing up"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "swallow",
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "The muscles that move the wings",
+     "body": "The pectorals are a bird's largest muscles, and they control the wings. A muscle beneath them, the supracoracoideus, raises the wing between beats.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Pectoral: controls the wing",
+        "x": 39.6,
+        "y": 49.3
+       },
+       {
+        "text": "Supracoracoideus: raises the wing",
+        "x": 49.4,
+        "y": 44.9
+       },
+       {
+        "text": "Keel: flight muscles attach here",
+        "x": 46.3,
+        "y": 68.1
+       }
+      ]
+     },
+     "art": "flight-muscles",
+     "source": "Wikipedia, Bird anatomy · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: how heavy are they?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Think of a bird that can fly. How much of its body weight are the pectorals, the largest muscles?",
+      "options": [
+       "About 1–5%",
+       "About 50–60%",
+       "About 15–25%"
+      ],
+      "correct": 2,
+      "reveal": "About 15–25% of the body weight. In a person of 60 kg, the same share would be 9 to 15 kg of muscle."
+     },
+     "art": null,
+     "source": "Wikipedia, Bird anatomy",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Hollow bones, with supports inside",
+     "body": "Many bird bones are hollow, which reduces weight. The number differs between species. Large birds that glide and soar tend to have the most.",
+     "fields": {
+      "image_desc": "A bone cut open: a dark hollow space with criss-cross struts inside",
+      "caption": "Criss-cross struts keep the bone strong"
+     },
+     "art": "hollow-bone",
+     "source": "Wikipedia, Bird anatomy · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 1: the survivors",
+     "body": "",
+     "fields": {
+      "question": "Which of these animals are living dinosaurs?",
+      "options": [
+       "Birds",
+       "Lizards",
+       "Crocodiles"
+      ],
+      "correct": 0,
+      "explanation": "Birds are the only dinosaurs still alive. Their line survived the mass extinction about 66 million years ago.",
+      "recall_of": "birds-1-04"
+     },
+     "art": null,
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Different wings, different flying",
+     "body": "Many small birds have fairly short, rounded wings. So do some forest hawks. This shape helps with tight turns. Short, pointed wings with fast beats suit high speed.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Far longer than wide",
+        "x": 34.3,
+        "y": 12.7
+       },
+       {
+        "text": "Short and broad: tight turns",
+        "x": 39.1,
+        "y": 42.6
+       },
+       {
+        "text": "Pointed: high speed",
+        "x": 38.1,
+        "y": 68.6
+       }
+      ]
+     },
+     "art": "wing-shapes",
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: the hummingbird's wings",
+     "body": "",
+     "fields": {
+      "question": "How many wing beats a second can some hummingbirds reach?",
+      "min": 5,
+      "max": 150,
+      "answer": 80,
+      "unit": "beats a second",
+      "explanation": "Hummingbirds beat about 43 times a second, and some reach 80. By flapping alone, they can stay in one place in the air."
+     },
+     "art": "hummingbird",
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Try it: watch three birds",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Watch three flying birds for a few minutes, outside or from a window. Stand in a safe place, and never look at the sun.",
+      "steps": [
+       "Pick one bird and follow it.",
+       "Look at its wings: long, broad or pointed?",
+       "Does it flap all the time, or also glide?",
+       "Do the same with two more birds.",
+       "Compare: which two flew most differently?"
+      ],
+      "reveal": "Short, broad wings help with tight turns. Short, pointed wings suit high speed. Not sure which shape you saw? \"Somewhere in between\" is a good answer too.",
+      "check_in": "Which wing shape did you see most?"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "You can now explain a bird's flight",
+     "body": "Feathers, muscles, bones and wing shape all play a part.",
+     "fields": {
+      "chain": [
+       "Tiny hooks hold a feather together",
+       "Air flowing past the wing pushes it up",
+       "Big chest muscles move the wings",
+       "Hollow bones reduce weight",
+       "Wing shape helps decide how a bird flies"
+      ]
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Wikipedia, Bird anatomy · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: how do birds find their way?",
+     "body": "One young bird flew for 11 days without a stop.",
+     "fields": {},
+     "art": null,
+     "source": "USGS, Juvenile Bar-tailed Godwit B6 Sets World Record",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-3",
+   "n": 3,
+   "title": "How do birds find their way?",
+   "hook": "One young bird flew for 11 days without a stop.",
+   "explain": "Migrating birds use the sun, the stars, landmarks and the Earth's magnetic field, and how the magnetic sense works is still being studied.",
+   "ask": "How do migrating birds find their way?",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "How do birds find their way?",
+     "body": "A long journey starts with a hard question: which way? Birds have more than one answer.",
+     "fields": {
+      "hook": "One young bird flew for 11 days without a stop."
+     },
+     "art": "swallow",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Audubon, These 5 Birds Are All Winners in the Migration Olympics",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Four months old, 11 days in the air",
+     "body": "B6, a bar-tailed godwit, flew from Alaska to Tasmania, in Australia. The US Geological Survey called it the longest recorded non-stop flight by any animal.",
+     "fields": {
+      "value": "13,600",
+      "unit": "km",
+      "context": "roughly, flown non-stop in 11 days in October 2022"
+     },
+     "art": null,
+     "source": "Audubon, These 5 Birds Are All Winners in the Migration Olympics · USGS, Juvenile Bar-tailed Godwit B6 Sets World Record",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A stork with an arrow",
+     "body": "Aristotle suggested that swallows hibernate. In 1822, a stork in Germany gave a different clue: it carried an arrow made of wood from central Africa.",
+     "fields": {
+      "image_desc": "A white stork with a wooden arrow stuck in it",
+      "caption": "A German stork with an African arrow"
+     },
+     "art": "stork-arrow",
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "From one end of Earth to the other",
+     "body": "The Arctic tern has the longest migration of any bird. The dotted line only links the start and the end. It is not the real route.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Arctic: it breeds here",
+        "x": 41.5,
+        "y": 6.7
+       },
+       {
+        "text": "Antarctic: outside the breeding season",
+        "x": 41.5,
+        "y": 74.8
+       }
+      ]
+     },
+     "art": "tern-route",
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: a year of flying",
+     "body": "",
+     "fields": {
+      "question": "About how far did some tracked Arctic terns travel in one year?",
+      "min": 10000,
+      "max": 120000,
+      "answer": 80000,
+      "unit": "km",
+      "explanation": "They logged more than 50,000 miles, about 80,000 km. These were some tracked birds from the Netherlands, not every tern."
+     },
+     "art": null,
+     "source": "Audubon, These 5 Birds Are All Winners in the Migration Olympics",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Power is not the whole story",
+     "body": "A strong bird can still get lost. So what does it steer by?",
+     "fields": {
+      "from": "Lesson 2: the muscles that move the wings",
+      "then": "Chest muscles control the wings. They make up about 15–25% of a flying bird's weight.",
+      "now": "About 1,800 bird species migrate over long distances. They need a direction too."
+     },
+     "art": null,
+     "source": "Wikipedia, Bird anatomy · Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Day and night offer different clues",
+     "body": "Some birds migrate by day, others by night. What they can see is not the same.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "By day",
+        "value": "The sun, and landmarks such as mountains, rivers and lakes"
+       },
+       {
+        "label": "By night",
+        "value": "The stars. Many songbird species travel in the dark"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "The birds that followed the turning sky",
+     "body": "A researcher named Emlen tested indigo buntings. He found that they respond to the way the whole northern night sky turns.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Cage",
+        "text": "Indigo buntings are placed in a cage"
+       },
+       {
+        "label": "Shift",
+        "text": "Emlen shifts the night sky"
+       },
+       {
+        "label": "Turn",
+        "text": "The buntings change direction every time"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "night-flight",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: wing shapes",
+     "body": "",
+     "fields": {
+      "question": "Which wing shape helps many small birds make tight turns?",
+      "options": [
+       "Long and narrow",
+       "Short and rounded",
+       "Short and pointed"
+      ],
+      "correct": 1,
+      "explanation": "Short, rounded wings are good for tight turns. Short, pointed wings are built for speed.",
+      "recall_of": "birds-2-11"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "A compass inside the bird",
+     "body": "Birds can also sense the Earth's magnetic field. It is as if they carry a compass needle. Many birds use the sun as a compass too.",
+     "fields": {
+      "image_desc": "A round compass with a red and white needle",
+      "caption": "Birds have a sense, not a needle"
+     },
+     "art": "compass",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Like finding your way in a city",
+     "body": "In a new city, you check more than one thing. Birds do too, and they use one kind of clue to correct the others.",
+     "fields": {
+      "familiar": "Walking through a new city",
+      "concept": "Migrating with several clues",
+      "pairs": [
+       {
+        "familiar": "Streets you can follow",
+        "real": "Rivers and mountains"
+       },
+       {
+        "familiar": "Compass on your phone",
+        "real": "Magnetic sense"
+       }
+      ],
+      "where_it_breaks": "You learned to use these tools. Some young birds inherit their direction."
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Revisiting Perdeck's massive avian migration experiments, Biology Letters 2024 · Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: the starlings that were moved",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "In autumn, researchers took more than 14,000 migrating starlings from the Netherlands and released them somewhere else. Which birds could still find their goal area?",
+      "options": [
+       "The adults",
+       "The young birds",
+       "Both groups equally"
+      ],
+      "correct": 0,
+      "reveal": "The adults corrected their course. The young birds followed inherited information, and missed the goal area. That information normally takes them to their winter home, but not when someone moves the starting point."
+     },
+     "art": null,
+     "source": "Revisiting Perdeck's massive avian migration experiments, Biology Letters 2024",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "How do birds sense the magnetic field?",
+     "body": "This is not settled. In migrating birds, the magnetic compass depends on light. But there is no conclusive proof of which molecule does the sensing.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Idea 1: they see it",
+        "value": "Molecules called cryptochromes may link it to sight"
+       },
+       {
+        "label": "Idea 2: they do not see it",
+        "value": "Some studies suggest that sight is not involved"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Magnetoreception in birds (review on PMC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Flying in a V can save energy",
+     "body": "This is about geese that fly in a V, compared with flying alone. Finding the way is only half the job: the birds also have to last the distance.",
+     "fields": {
+      "value": "12–20",
+      "unit": "%",
+      "context": "less energy, by one estimate, than flying alone"
+     },
+     "art": "v-flight",
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You know how birds find their way",
+     "body": "They use several clues, not one. And part of the puzzle is still open.",
+     "fields": {
+      "chain": [
+       "By day: the sun, rivers and mountains",
+       "By night: the stars",
+       "Another clue: the Earth's magnetic field",
+       "Young starlings follow inherited information; adults can correct their course",
+       "How the magnetic sense works is still being studied"
+      ]
+     },
+     "art": "night-flight",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Magnetoreception in birds (review on PMC) · Revisiting Perdeck's massive avian migration experiments, Biology Letters 2024",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: Why do birds sing?",
+     "body": "Some birds can sing two notes at once.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-4",
+   "n": 4,
+   "title": "Why do birds sing?",
+   "hook": "Some birds can sing two notes at once.",
+   "explain": "Song says 'this place is mine' and 'choose me'; it is made in the syrinx, and songbirds have to learn it.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Why do birds sing?",
+     "body": "A song carries a message. And songbirds have to learn how to sing it.",
+     "fields": {
+      "hook": "Some birds can sing two notes at once."
+     },
+     "art": "singer",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "sea",
+     "title": "Not every bird sound is a song",
+     "body": "Birds also make calls. Calls and songs do different jobs.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Call",
+        "value": "Usually short and simple. It can warn of danger or tell others where a bird is"
+       },
+       {
+        "label": "Song",
+        "value": "Longer and more complex. It is linked to territory and finding a mate"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "One song, two main messages",
+     "body": "Song has two main jobs: to attract a mate and to defend a territory. In human words: \"choose me\" and \"this place is mine\".",
+     "fields": {
+      "image_desc": "A small bird on a branch with an open beak and music notes around it",
+      "caption": "A bird singing from a branch"
+     },
+     "art": "singer",
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a cat in the garden",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "A cat walks into the garden. A small bird makes one short, sharp sound. What is it most likely?",
+      "options": [
+       "A song to attract a mate",
+       "A call to warn of danger",
+       "A song to practise its notes"
+      ],
+      "correct": 1,
+      "reveal": "Calls are usually short, and one of their jobs is to tell others about a threat nearby. Songs are longer and more complex."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "forest",
+     "title": "The syrinx: a voice with two sides",
+     "body": "Birds make sound with an organ called the syrinx. It sits at the bottom of the windpipe, above the lungs. Songbirds control each side separately.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Windpipe",
+        "x": 46.3,
+        "y": 15.4
+       },
+       {
+        "text": "One side of the syrinx",
+        "x": 41.0,
+        "y": 53.8
+       },
+       {
+        "text": "The other side",
+        "x": 51.6,
+        "y": 53.8
+       },
+       {
+        "text": "Lung",
+        "x": 30.0,
+        "y": 69.9
+       }
+      ]
+     },
+     "art": "syrinx",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird anatomy · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: two notes at once",
+     "body": "",
+     "fields": {
+      "question": "How can a songbird sing two different notes at the same time?",
+      "options": [
+       "It sings with its beak and its lungs in turn",
+       "It sings one note and the echo adds another",
+       "It controls the two sides of its syrinx separately"
+      ],
+      "correct": 2,
+      "explanation": "Because each side is controlled on its own, two unrelated notes can sound together."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Finding the way, finding the song",
+     "body": "Some things a young bird can do without being shown. For a songbird, its song is not one of them.",
+     "fields": {
+      "from": "Lesson 3: how birds find their way",
+      "then": "Many young birds make their first migration without their parents showing them the way.",
+      "now": "Young songbirds must learn their songs. Young birds pick up some of the details from their fathers."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sea",
+     "title": "How a songbird learns its song",
+     "body": "The first practice is a bit like a baby's babbling. Some songbirds, such as mockingbirds, also learn to copy other species.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Nest",
+        "text": "Learning starts before the bird leaves the nest"
+       },
+       {
+        "label": "Practice",
+        "text": "The first tries are messy"
+       },
+       {
+        "label": "Own song",
+        "text": "Similar to its neighbours' songs, but distinct"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "song-lesson",
+     "source": "Birdsong (review, author manuscript on PMC) · Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 2: inside a feather",
+     "body": "",
+     "fields": {
+      "question": "What locks the tiny parts of a feather together?",
+      "options": [
+       "Microscopic hooks",
+       "A sticky liquid",
+       "Very thin muscles"
+      ],
+      "correct": 0,
+      "explanation": "The hooks catch on each other. Together they form a barrier that keeps out wind and water.",
+      "recall_of": "birds-2-05"
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Do only male birds sing?",
+     "body": "No. It depends a lot on where in the world you listen.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Eurasia and the Americas, outside the tropics",
+        "value": "Almost all song comes from males"
+       },
+       {
+        "label": "Tropics, and deserts of Australia and Africa",
+        "value": "It is more typical for females to sing as much as males"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Birds can have dialects too",
+     "body": "Small differences in learned songs add up over generations and become dialects. Songs often start to differ when the landscape keeps groups of one species apart.",
+     "fields": {
+      "image_desc": "An adult bird sings to a smaller young bird on the same branch",
+      "caption": "Young birds learn details from their fathers"
+     },
+     "art": "song-lesson",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Think ahead: singing in the city",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A city is full of low, humming noise. How do you think birds sing there, compared with quieter places?",
+      "options": [
+       "Softer and lower",
+       "Louder and higher",
+       "Softer and higher"
+      ],
+      "correct": 1,
+      "reveal": "In cities, where the background noise is low in pitch, birds sing louder and at a higher pitch."
+     },
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "sea",
+     "title": "Singing before dawn: a clue, not proof",
+     "body": "Birds often sing before dawn. A 2023 study found a link between males' dawn singing and the absence of females. But a link alone does not prove a cause.",
+     "fields": {
+      "image_desc": "A sparrow sitting on a branch",
+      "caption": "Early singing is called the dawn chorus"
+     },
+     "art": "sparrow",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "You now know why birds sing",
+     "body": "A song outside your window may be saying \"this place is mine\" or \"choose me\".",
+     "fields": {
+      "chain": [
+       "Calls are usually short; songs are longer and more complex",
+       "Song helps to attract a mate and defend a territory",
+       "Birds make sound with the syrinx, which has two sides",
+       "Songbirds have to learn their songs",
+       "Learned differences can grow into dialects"
+      ]
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird anatomy · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-4-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: How clever is a crow?",
+     "body": "Some crows make their own tools.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-5",
+   "n": 5,
+   "title": "How clever is a crow?",
+   "hook": "Some crows make their own tools.",
+   "explain": "Some crows make tools, some remember a dangerous face, jays hide food, and small bird brains are packed with nerve cells.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "How clever is a crow?",
+     "body": "Crows can also learn which face means danger. And bird brains are packed with nerve cells.",
+     "fields": {
+      "hook": "Some crows make their own tools."
+     },
+     "art": "crow",
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011) · Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Betty turns a wire into a hook",
+     "body": "Betty, a New Caledonian crow, had a straight wire. Food was in a small bucket inside a tube. She bent the wire and lifted the bucket out.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Betty",
+        "x": 37.2,
+        "y": 46.7
+       },
+       {
+        "text": "Wire bent into a hook",
+        "x": 54.9,
+        "y": 31.5
+       },
+       {
+        "text": "Small bucket with food",
+        "x": 60.7,
+        "y": 69.0
+       }
+      ]
+     },
+     "art": "crow-hook",
+     "source": "Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Was it just luck?",
+     "body": "",
+     "fields": {
+      "question": "Betty got the food ten times. How often did she bend the wire?",
+      "min": 0,
+      "max": 10,
+      "answer": 9,
+      "unit": "times",
+      "explanation": "Nine of her ten successes came with a hook. She usually tried the straight wire first."
+     },
+     "art": null,
+     "source": "Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Wild crows make hooks too",
+     "body": "Wild New Caledonian crows use sticks to get insects out of logs. They have also been seen making hooks. Making a tool is rarer than just using one.",
+     "fields": {
+      "image_desc": "A dark crow standing, seen from the side",
+      "caption": "A crow, seen from the side"
+     },
+     "art": "crow",
+     "source": "Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Learned songs, learned tools",
+     "body": "Songs are not the only thing a bird can learn from other birds.",
+     "fields": {
+      "from": "Lesson 4: why birds sing",
+      "then": "Songbirds must learn their songs. Young birds pick up some of the details from their fathers.",
+      "now": "Tool use in crows is a mix: part natural ability, part learning from other crows."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Crows remember a dangerous face",
+     "body": "In a study at the University of Washington, researchers trapped some American crows, then tested crows with masks. Trapped birds were better at telling the \"dangerous\" mask from neutral ones.",
+     "fields": {
+      "image_desc": "A crow with an open beak calls at a grey mask of a human face",
+      "caption": "A crow scolds the mask"
+     },
+     "art": "crow-mask",
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sea",
+     "title": "How the warning spread",
+     "body": "The scolding spread at least 1.2 km from where it began. The number of scolding crows kept growing for five years after the trapping.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Trapping",
+        "text": "Some crows are caught"
+       },
+       {
+        "label": "Scolding",
+        "text": "Crows call at the dangerous mask"
+       },
+       {
+        "label": "Crowd",
+        "text": "The calls usually bring more crows"
+       },
+       {
+        "label": "Young birds",
+        "text": "They watch their parents and join in"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Quick check: the young crows",
+     "body": "",
+     "fields": {
+      "question": "Some young crows were never trapped. Why did they scold the dangerous mask?",
+      "options": [
+       "They were born afraid of every mask",
+       "They found the old traps by themselves",
+       "They saw their parents do it and joined in"
+      ],
+      "correct": 2,
+      "explanation": "These birds hatched after the trapping had ended. They learned about the danger from others, not from being caught."
+     },
+     "art": null,
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Thousands of hidden snacks",
+     "body": "One jay can gather about 5,000 acorns and hide them for later. One source says a single chickadee, a small bird, can store up to 80,000 seeds.",
+     "fields": {
+      "image_desc": "A small bird on a branch next to a tree trunk with seeds hidden in holes",
+      "caption": "Seeds hidden in a tree"
+     },
+     "art": "seed-store",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 4: why sing?",
+     "body": "",
+     "fields": {
+      "question": "What are the two main jobs of bird song?",
+      "options": [
+       "To find food and to keep warm",
+       "To attract a mate and defend a territory",
+       "To call the young and to mark the time"
+      ],
+      "correct": 1,
+      "explanation": "In human words, a song says \"choose me\" and \"this place is mine\".",
+      "recall_of": "birds-4-02"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Does a jay know what others know?",
+     "body": "Another bird watches a western scrub-jay hide food. When the watcher leaves, the jay moves the food to a new place. Why? Scientists still debate this.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "One idea",
+        "value": "The jay understands what the other bird knows"
+       },
+       {
+        "label": "A simpler idea",
+        "value": "The jay only reacts to what it can see itself"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Western scrub-jay social cognition (review on PMC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: a raven has to wait",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Ravens learned that a small stone releases a treat from a box. Now they can take a stone, but must wait before using it. What did they do?",
+      "options": [
+       "They saved the stones",
+       "They ignored the stones",
+       "They broke the box open"
+      ],
+      "correct": 0,
+      "reveal": "They saved them, as if they had a plan. The waits were 15 minutes and then 17 hours. But only five adult birds took part, and a longer wait made the reward less attractive."
+     },
+     "art": null,
+     "source": "Audubon, Like Humans and Apes, Ravens Have the Foresight to Save for the Future",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Small brain, tightly packed",
+     "body": "Bird brains pack nerve cells two to four times more densely than mammal brains. Songbirds and parrots have about twice as many as similarly sized primates. (Simplified drawing.)",
+     "fields": {
+      "labels": [
+       {
+        "text": "Bird: nerve cells close together",
+        "x": 33.8,
+        "y": 44.9
+       },
+       {
+        "text": "Mammal: nerve cells further apart",
+        "x": 56.9,
+        "y": 41.3
+       }
+      ]
+     },
+     "art": "brain-packed",
+     "source": "Bird brains: Does absolute size matter? (commentary on PMC) · Wikipedia, Bird intelligence",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "You now know how clever crows are",
+     "body": "One question is still open: how much do birds understand about what others know?",
+     "fields": {
+      "chain": [
+       "New Caledonian crows make hooks as tools",
+       "Crows learn about danger from each other",
+       "Jays hide thousands of acorns for later",
+       "Ravens saved a tool they could use later",
+       "Bird brains are densely packed with nerve cells"
+      ]
+     },
+     "art": null,
+     "source": "Audubon, Like Humans and Apes, Ravens Have the Foresight to Save for the Future · RSPB, Eight ways birds beat bitter weather · Social learning spreads knowledge about dangerous humans among American crows (2011) · Western scrub-jay social cognition (review on PMC) · Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Next: How does a tiny bird survive winter?",
+     "body": "It can weigh as little as two or three coins.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-6",
+   "n": 6,
+   "title": "How does a tiny bird survive winter?",
+   "hook": "It can weigh as little as two or three coins.",
+   "explain": "Fluffed feathers trap warm air, small birds eat most of the short day, some cool down at night, and a heat exchange in the legs saves warmth.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "How does a tiny bird survive winter?",
+     "body": "It needs a warm coat, plenty of food and a few ways to lose less heat.",
+     "fields": {
+      "hook": "It can weigh as little as two or three coins."
+     },
+     "art": "fluffy",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Birds Survive the Cold, Feathers + Food = Warmth · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "A few grams against the cold",
+     "body": "That is 2 to 5 US nickels, coins of about 5 grams. Yet a bird's body is usually at about 41 °C, and it needs that heat to stay active.",
+     "fields": {
+      "value": "10–25",
+      "unit": "g",
+      "context": "the weight of most winter visitors to bird feeders"
+     },
+     "art": "feeder",
+     "source": "Cornell Lab of Ornithology, All About Birds: How Birds Survive the Cold, Feathers + Food = Warmth · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "The same feathers, a second job",
+     "body": "",
+     "fields": {
+      "from": "Lesson 2: tiny hooks in a feather",
+      "then": "Tiny hooks lock parts of a feather together and keep out wind and water.",
+      "now": "Under that outer layer lies soft down. These short feathers sit close to the body and hold its heat in."
+     },
+     "art": null,
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Same bird, more air",
+     "body": "In the cold, a bird fluffs up its feathers. Hundreds of small air pockets form between them. The body warms this air, and the feathers hold it there.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Slim: less trapped air",
+        "x": 33.3,
+        "y": 52.9
+       },
+       {
+        "text": "Fluffed up: more trapped air",
+        "x": 50.1,
+        "y": 41.3
+       }
+      ]
+     },
+     "art": "fluffy",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "A bit like a puffy jacket",
+     "body": "A thick winter jacket is full of air. The jacket makes no heat. It helps you keep your own.",
+     "fields": {
+      "familiar": "A puffy winter jacket",
+      "concept": "A fluffed-up bird",
+      "pairs": [
+       {
+        "familiar": "Air in the filling",
+        "real": "Air between the feathers"
+       },
+       {
+        "familiar": "Your warm body",
+        "real": "The bird's warm body"
+       }
+      ],
+      "where_it_breaks": "You put a jacket on. A bird fluffs up feathers it already has."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Predict: slim, then round",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "It is a freezing morning. An hour ago, a small bird on a branch looked slim. Now it looks like a ball. What has it probably gained?",
+      "options": [
+       "More feathers on its body",
+       "More fat under its skin",
+       "More air in its feathers"
+      ],
+      "correct": 2,
+      "reveal": "It has fluffed up. Its feathers now hold more air, and its own body warms that air. The more air it traps, the warmer it stays."
+     },
+     "art": null,
+     "source": "Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Eat by day, burn by night",
+     "body": "A coat only saves heat. The heat itself comes from food. In winter, the smallest birds, like blue tits, need all the daylight hours to feed.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Day",
+        "text": "Eat, and build up fat"
+       },
+       {
+        "label": "Night",
+        "text": "May shiver, and may burn most of it"
+       },
+       {
+        "label": "Next day",
+        "text": "Eat again, before the next night"
+       }
+      ],
+      "is_cycle": true
+     },
+     "art": null,
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "sea",
+     "title": "Two places to store energy",
+     "body": "The smallest birds eat a lot: as much as 30% of their body weight, one source says. Birds can also save energy for later.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Inside the body: fat",
+        "value": "Can be more than 10% of a chickadee's winter weight"
+       },
+       {
+        "label": "Outside the body: hidden food",
+        "value": "Mostly seeds for chickadees, in case food is hard to find later"
+       }
+      ]
+     },
+     "art": "seed-store",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather · Wikipedia, Black-capped chickadee",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "From lesson 3: the other way out",
+     "body": "",
+     "fields": {
+      "question": "In 1822, a stork in Germany carried an African arrow. What did this suggest?",
+      "options": [
+       "Some birds travel very far",
+       "Some birds sleep all winter",
+       "Some birds hide their food"
+      ],
+      "correct": 0,
+      "explanation": "The arrow's wood came from central Africa, so the stork had been far away. Some birds leave. This lesson is about those that stay.",
+      "recall_of": "birds-3-02"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "forest",
+     "title": "A heat exchange in the leg",
+     "body": "In a bird's leg, warm and cold blood flow close together. Heat passes from the warm blood to the cold, so much of it returns to the body.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Warm blood going down",
+        "x": 43.9,
+        "y": 12.7
+       },
+       {
+        "text": "Heat passes across",
+        "x": 46.3,
+        "y": 38.0
+       },
+       {
+        "text": "Cold blood coming back up",
+        "x": 48.7,
+        "y": 61.0
+       }
+      ]
+     },
+     "art": "warm-leg",
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Warmer together",
+     "body": "On cold nights, some birds press close together and share heat. Birds also look for shelter, for example in a tree hole.",
+     "fields": {
+      "image_desc": "Four round, fluffy birds sitting side by side on a branch",
+      "caption": "Each bird helps to warm the others"
+     },
+     "art": "huddle",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Guess: turning down the heat",
+     "body": "",
+     "fields": {
+      "question": "By up to how many °C can a chickadee cool down on cold nights?",
+      "min": 0,
+      "max": 30,
+      "answer": 12,
+      "unit": "°C",
+      "explanation": "Black-capped chickadees can lower their body temperature by as much as 12 °C. A cooler body loses less heat."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Wikipedia, Black-capped chickadee",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "How you can help",
+     "body": "Put food in a hanging feeder and offer fresh water, because other water may be frozen. Wash feeders and bird baths at least once a week.",
+     "fields": {
+      "image_desc": "A small blue bird next to a hanging feeder full of seeds",
+      "caption": "Food, fresh water and a weekly wash"
+     },
+     "art": "feeder",
+     "source": "RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "You know how tiny birds survive winter",
+     "body": "They make heat from food, and they work hard to keep it.",
+     "fields": {
+      "chain": [
+       "Fluffed feathers trap warm air",
+       "The smallest birds feed all through the daylight",
+       "At night, they live on the fat they stored",
+       "Some cool down or huddle to save heat",
+       "In the legs, warm blood heats cold blood"
+      ]
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, All About Birds: How Birds Survive the Cold, Feathers + Food = Warmth · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Next: What can you read in a bird?",
+     "body": "No new lesson. Just you and the birds outside.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-final",
+   "n": 7,
+   "title": "What can you read in a bird?",
+   "hook": "No new lesson. Just you and the birds outside.",
+   "explain": "Use every idea on new cases.",
+   "ask": "Can you explain the birds outside your window?",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "What can you read in a bird?",
+     "body": "A few questions, some new situations, and then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and the birds outside."
+     },
+     "art": "sparrow",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 1: a fossil with feathers",
+     "body": "",
+     "fields": {
+      "question": "Archaeopteryx had feathers. Which of its parts would no bird have today?",
+      "options": [
+       "Hollow bones",
+       "A wishbone",
+       "Small teeth"
+      ],
+      "correct": 2,
+      "explanation": "Archaeopteryx had small teeth, unlike modern birds. Hollow bones and a wishbone are things that birds and other dinosaurs share.",
+      "recall_of": "birds-1-06"
+     },
+     "art": null,
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Archaeopteryx · Wikipedia, Bird anatomy · Wikipedia, Origin of birds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lesson 2: the muscles behind the wings",
+     "body": "",
+     "fields": {
+      "question": "A flying bird weighs 400 g. About how heavy are its largest muscles?",
+      "min": 0,
+      "max": 400,
+      "answer": 80,
+      "unit": "g",
+      "explanation": "The pectorals are about 15–25% of a flying bird's weight. For this bird, that is 60 to 100 g. The middle is 80.",
+      "recall_of": "birds-2-08"
+     },
+     "art": "swallow",
+     "source": "Wikipedia, Bird anatomy",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: a night without stars",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A songbird is migrating at night. Thick cloud hides the stars, and the ground is dark. Which clue could still help it find its direction?",
+      "options": [
+       "The Earth's magnetic field",
+       "The sun's place in the sky",
+       "The way the night sky turns"
+      ],
+      "correct": 0,
+      "reveal": "Birds can sense the magnetic field as well as read the sky. They have more than one system, and use one kind of clue to correct the others. How the magnetic sense works is still not settled.",
+      "recall_of": "birds-3-09"
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Magnetoreception in birds (review on PMC)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 4: one species, two songs",
+     "body": "",
+     "fields": {
+      "question": "One songbird species sings differently on each side of a mountain. Why, most likely?",
+      "options": [
+       "The two groups grew different voice organs",
+       "Small learned differences added up over time",
+       "One group makes only short, simple calls"
+      ],
+      "correct": 1,
+      "explanation": "Songbirds learn their songs. When groups are kept apart, small differences can build up over generations. The result is a dialect.",
+      "recall_of": "birds-4-10"
+     },
+     "art": "singer",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "New case: user or maker?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Three clever birds each want some food. Which one is making a tool, not just using one?",
+      "options": [
+       "A crow pokes a stick into a log",
+       "A raven uses a stone on a box",
+       "A crow bends a wire into a hook"
+      ],
+      "correct": 2,
+      "reveal": "Bending the wire makes a new tool: a hook. The other two birds only use a thing, a stick or a stone. That is clever too, but making tools is rarer. Wild New Caledonian crows have also been seen making hooks.",
+      "recall_of": "birds-5-03"
+     },
+     "art": "crow",
+     "source": "Audubon, Like Humans and Apes, Ravens Have the Foresight to Save for the Future · Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lesson 6: standing on ice",
+     "body": "",
+     "fields": {
+      "question": "How does a bird standing on ice lose less heat through its legs?",
+      "options": [
+       "Warm blood heats the cold blood coming back",
+       "It grows new down on its legs every night",
+       "Blood stops flowing to its legs in the cold"
+      ],
+      "correct": 0,
+      "explanation": "Warm and cold blood flow close together in the leg. Heat passes across, so much of it returns to the body.",
+      "recall_of": "birds-6-09"
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Pick the best explanation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A tiny bird eats all day in winter. After a freezing night, it weighs less than it did the evening before. Which explanation is best?",
+      "options": [
+       "It let the air out of its feathers",
+       "It burned fat to get through the night",
+       "It lost many feathers in the cold"
+      ],
+      "correct": 1,
+      "reveal": "Birds build up energy stores by eating. On a cold night, a bird may shiver for hours and burn most of its fat. The next day it must eat again. In winter, the smallest birds need all the daylight for that.",
+      "recall_of": "birds-6-06"
+     },
+     "art": "feeder",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Read a bird in five steps",
+     "body": "You can now look at a living dinosaur and explain what you see and hear.",
+     "fields": {
+      "chain": [
+       "Feathers: they probably came long before flight",
+       "Wings: big muscles move them, and shape hints at how it flies",
+       "Journeys: sun, stars and a magnetic sense show the way",
+       "Song and mind: songbirds learn songs, crows learn dangerous faces",
+       "Winter: trapped air and stored fat help it survive the night"
+      ]
+     },
+     "art": "swallow",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Cornell Lab of Ornithology, Bird Academy: Bird Song · Natural History Museum, How did birds and other dinosaurs learn to fly? · Smithsonian, Keeping Warm in Winter Is for the Birds · Social learning spreads knowledge about dangerous humans among American crows (2011) · Wikipedia, Bird anatomy · Wikipedia, Bird flight · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "draft",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "birds-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "birds-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "forest",
+     "title": "Where next?",
+     "body": "You can read a bird. There is more to explore.",
+     "fields": {
+      "next": [
+       {
+        "title": "Bees",
+        "why": "You can explain a bird. What can you read in a bee?"
+       },
+       {
+        "title": "Octopuses",
+        "why": "You have met clever crows. How clever is an octopus?"
+       },
+       {
+        "title": "Flight",
+        "why": "You know what lifts a bird. What lifts a plane?"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Bird flight · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "swallow": "<g class=\"bob\" transform=\"translate(104 78) rotate(-14) scale(1.2)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "sparrow": "<path d=\"M10 138H190\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"bob\" transform=\"translate(94 76) scale(1.12)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#6B4226\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#6B4226\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "archaeopteryx": "<path d=\"M84 84L8 104L4 118L14 126L88 104Z\" fill=\"#D9B48A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 94L12 114\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 118L88 142M112 118L116 142M80 142H94M108 142H124\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 92Q86 62 122 68Q130 40 154 34L160 52Q146 62 142 84Q134 116 100 118Q76 116 72 92Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 34Q160 22 176 34L194 44Q192 54 176 53L156 54Q142 48 146 34Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M174 53l3 6 3-6M182 52l3 6 3-6\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"37\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"163.3\" cy=\"35.7\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M118 80Q96 70 66 30Q58 44 62 54Q50 52 48 60Q58 66 60 72Q50 74 54 82Q80 104 114 100Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 30l-8-6M66 30l0-10M66 30l8-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "feathered-dino": "<path d=\"M70 78Q30 66 4 40Q8 70 60 104Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M88 104L80 126L92 144H104M112 104L122 124L112 144H126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 88Q70 58 110 66Q128 58 136 34L154 40Q152 78 128 98Q96 118 56 88Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M132 36Q140 16 164 22L192 32Q194 46 176 46L150 48Q136 48 132 36Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M164 46l3 6 3-6M174 46l3 6 3-6\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"30\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"155.3\" cy=\"28.7\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M112 84Q134 92 142 116Q126 116 118 108Q114 116 104 110Q100 96 112 84Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 26l-8-10M130 34l-12-6M126 46l-12-2M20 58l-8 8M34 72l-6 10M50 84l-4 10\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "family-tree": "<path d=\"M100 152V104Q100 84 60 76Q30 70 30 44M100 104Q104 74 142 68Q170 62 170 40M118 78Q104 60 102 42\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 40Q14 14 40 18L54 26Q48 40 30 38Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"24\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"22.7\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M82 40Q86 14 112 18L128 26Q120 40 102 38Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"24\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"109.3\" cy=\"22.7\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/><g transform=\"translate(166 26) rotate(0) scale(0.42)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "feather": "<g class=\"wig\"><path d=\"M48 128Q36 92 62 60Q104 14 176 10Q180 46 158 70L146 72L148 82Q104 136 56 134Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 104L72 78M70 104L97 106\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M82 93L84 67M82 93L109 95\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 82L96 56M94 82L121 84\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 71L108 45M106 71L133 73\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 60L120 34M118 60L145 62\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 49L132 23M130 49L157 51\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 38L144 12M142 38L169 40\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 152L170 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 128q-14-2-18-12M52 134q0 12-10 18M50 122q-14-8-14-18\" fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "feather-hooks": "<path d=\"M30 6V154M170 6V154\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 10L112 34q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 46L112 70q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 82L112 106q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 118L112 142q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 22L88 44\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 58L88 80\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 94L88 116\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 130L88 152\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "hollow-bone": "<path d=\"M6 48Q24 30 44 46H156Q176 30 194 48Q186 62 194 78Q196 108 176 112Q164 114 156 108H44Q24 122 6 106Q-2 92 10 78Q0 62 6 48Z\" fill=\"#E3C9A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 58H150V96H50Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 94L74 60L92 94L110 60L128 94L146 60\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "flight-muscles": "<path d=\"M20 74Q40 34 100 36Q160 34 180 74Q150 62 100 64Q50 62 20 74Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 64Q100 54 142 64Q148 110 100 150Q52 110 58 64Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 70Q92 64 96 74V136Q62 110 64 70Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 70Q108 64 104 74V136Q138 110 136 70Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 74Q92 72 94 78V104Q80 94 80 74Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 74Q108 72 106 78V104Q120 94 120 74Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M96 66H104V142L100 148L96 142Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "wing-shapes": "<path d=\"M4 34Q100 4 196 34Q150 32 110 38Q104 50 100 50Q96 50 90 38Q50 32 4 34Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 82Q60 64 92 76Q96 70 100 70Q104 70 108 76Q140 64 144 82Q142 98 108 94L112 108H88L92 94Q58 98 56 82Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 142Q70 112 92 124Q96 116 100 116Q104 116 108 124Q130 112 166 142Q130 132 108 138L106 156H94L92 138Q70 132 34 142Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "hummingbird": "<path d=\"M176 154Q186 110 168 84\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 60Q164 52 178 62L186 80Q170 92 156 82Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M176 70l16-8M178 80l16 2\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M66 74Q28 56 20 18Q62 24 84 66Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 66Q56 30 74 8Q96 34 90 64Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M58 96L22 126L40 128L42 142L74 104Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 98Q60 62 90 58Q96 38 112 42Q126 48 122 62Q116 94 84 106Q62 112 52 98Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 62Q112 84 92 92Q98 72 108 64Z\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M124 54L156 68\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"112\" cy=\"52\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"113.3\" cy=\"50.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/>",
+  "night-flight": "<rect x=\"4\" y=\"6\" width=\"192\" height=\"148\" rx=\"12\" fill=\"#22365C\"/><circle cx=\"158\" cy=\"38\" r=\"18\" fill=\"#F5C04A\" stroke=\"none\"/><circle cx=\"150\" cy=\"34\" r=\"15\" fill=\"#22365C\" stroke=\"none\"/><path d=\"M28 23L30.1 27.9L35 30L30.1 32.1L28 37L25.9 32.1L21 30L25.9 27.9Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M66 17L67.5 20.5L71 22L67.5 23.5L66 27L64.5 23.5L61 22L64.5 20.5Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M104 28L105.8 32.2L110 34L105.8 35.8L104 40L102.2 35.8L98 34L102.2 32.2Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M24 79L25.5 82.5L29 84L25.5 85.5L24 89L22.5 85.5L19 84L22.5 82.5Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M182 80L183.8 84.2L188 86L183.8 87.8L182 92L180.2 87.8L176 86L180.2 84.2Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M130 62L131.2 64.8L134 66L131.2 67.2L130 70L128.8 67.2L126 66L128.8 64.8Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M60 127L61.5 130.5L65 132L61.5 133.5L60 137L58.5 133.5L55 132L58.5 130.5Z\" fill=\"#F5C04A\" stroke=\"none\"/><g class=\"bob\"><g transform=\"translate(96 92) rotate(-6) scale(0.75)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "compass": "<circle cx=\"100\" cy=\"80\" r=\"70\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"56\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 32L114 80H86Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 128L86 80H114Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"7\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 12V22M100 138V148M32 80H42M158 80H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "tern-route": "<circle cx=\"100\" cy=\"80\" r=\"70\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 48Q66 24 92 34Q96 56 78 66Q70 92 84 108Q70 122 62 100Q42 80 40 48Z\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M112 46Q142 32 158 54Q156 80 142 84Q140 112 124 112Q116 90 112 78Q102 62 112 46Z\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M66 18Q100 6 134 18Q100 30 66 18Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M62 138Q100 126 138 138Q100 156 62 138Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M100 24Q82 60 98 88T102 130\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"2 9\"/><path d=\"M100 120L103 134M106.4 125.7L103 134 96.5 127.8\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"bob\"><g transform=\"translate(104 60) rotate(0) scale(0.36)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "v-flight": "<g class=\"bob\"><path d=\"M85 23Q93 18 100 30Q107 18 115 23Q106 26 100 38Q94 26 85 23Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M59 51Q67 46 74 58Q81 46 89 51Q80 54 74 66Q68 54 59 51Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M111 51Q119 46 126 58Q133 46 141 51Q132 54 126 66Q120 54 111 51Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M33 79Q41 74 48 86Q55 74 63 79Q54 82 48 94Q42 82 33 79Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 79Q145 74 152 86Q159 74 167 79Q158 82 152 94Q146 82 137 79Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M7 107Q15 102 22 114Q29 102 37 107Q28 110 22 122Q16 110 7 107Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M163 107Q171 102 178 114Q185 102 193 107Q184 110 178 122Q172 110 163 107Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "syrinx": "<path d=\"M84 6H116V74Q120 92 150 112L138 136Q108 118 100 100Q92 118 62 136L50 112Q80 92 84 74Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 20H114M86 34H114M86 48H114M86 62H114\" fill=\"none\" stroke=\"#A9D3F0\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 80Q78 96 62 106L70 122Q92 108 96 94Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 80Q122 96 138 106L130 122Q108 108 104 94Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 122Q20 98 48 112L62 138Q56 158 24 156Q4 150 8 122Z\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M192 122Q180 98 152 112L138 138Q144 158 176 156Q196 150 192 122Z\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "singer": "<path d=\"M10 144H130\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(76 86) scale(1)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-34L72-42L54-28L70-18L49-20Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><g class=\"rise\"><ellipse cx=\"158\" cy=\"44\" rx=\"6\" ry=\"5\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M163 44V24L172 28\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"178\" cy=\"82\" rx=\"6\" ry=\"5\" fill=\"#3F7FC4\" stroke=\"none\"/><path d=\"M183 82V62L192 66\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"110\" rx=\"6\" ry=\"5\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M155 110V90L164 94\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "song-lesson": "<path d=\"M4 142H196\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(56 84) scale(1)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-34L72-42L54-28L70-18L49-20Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><g class=\"rise\"><ellipse cx=\"116\" cy=\"34\" rx=\"6\" ry=\"5\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M121 34V14L130 18\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"138\" cy=\"52\" rx=\"6\" ry=\"5\" fill=\"#F08A3C\" stroke=\"none\"/><path d=\"M143 52V32L152 36\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(154 110) scale(-1 1)\"><g transform=\"translate(0 0) scale(0.55)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "crow": "<g class=\"bob\" transform=\"translate(96 82) scale(1.35)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#5F6B80\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "crow-hook": "<path d=\"M136 60H184V152H136Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 60V152H184V60\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M146 118H174L170 142H150Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 118Q160 96 170 118\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(58 88) scale(0.95)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#5F6B80\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><path d=\"M112 62H160V96q0 12-10 10\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "crow-mask": "<path d=\"M118 54H128M184 54H196\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M124 24Q156 12 188 24Q194 78 156 114Q118 78 124 24Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"141\" cy=\"54\" rx=\"9\" ry=\"6\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"171\" cy=\"54\" rx=\"9\" ry=\"6\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M130 42q10-7 20-1M182 42q-10-7-20-1M145 90H167M156 60V74\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(50 94) scale(0.85)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#5F6B80\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-34L72-42L54-28L70-18L49-20Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><path d=\"M106 58l6-8M108 74h8M106 90l7 5\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "brain-packed": "<ellipse cx=\"48\" cy=\"86\" rx=\"36\" ry=\"28\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"26.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"36.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"46.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"56.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"66.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"31.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"41.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"51.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"61.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"71.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"26.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"36.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"46.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"56.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"66.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"31.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"41.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"51.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"61.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"71.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"26.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"36.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"46.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"56.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"66.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><ellipse cx=\"144\" cy=\"80\" rx=\"48\" ry=\"58\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"130.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"150.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"120.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"140.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"160.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"180.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"110.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"130.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"150.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"170.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"120.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"140.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"160.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"180.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/>",
+  "seed-store": "<path d=\"M66 154Q74 90 62 6H138Q126 90 134 154Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"88\" cy=\"34\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"88\" cy=\"34\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"114\" cy=\"54\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"114\" cy=\"54\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"84\" cy=\"76\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"84\" cy=\"76\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"110\" cy=\"98\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"110\" cy=\"98\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"90\" cy=\"124\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"90\" cy=\"124\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><g transform=\"translate(34 74)\"><g transform=\"translate(0 0) scale(0.55)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g><path d=\"M4 106H64\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "fluffy": "<path d=\"M2 138H198\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(46 100) scale(0.62)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><g class=\"pulse\"><circle cx=\"136\" cy=\"82\" r=\"48\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M106 112Q136 134 168 106Q176 74 156 68Q124 78 106 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M106 50Q136 22 168 50Q140 58 106 50Z\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M182 74L198 80L182 86Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"166\" cy=\"70\" r=\"5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"167.3\" cy=\"68.7\" r=\"1.75\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M92 66l-8-4M88 84h-9M92 102l-8 4M104 118l-5 7M124 130v5\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 130V137M146 129V137\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "warm-leg": "<path d=\"M62 4H138V40Q126 48 124 64V122L156 146H44L76 122V64Q74 48 62 40Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 10V124Q100 134 110 124\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 124V10\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 50h12M94 74h12M94 98h12\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M83 60l7 9 7-9M103 84l7-9 7 9\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "huddle": "<path d=\"M4 132H196\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"bob\"><circle cx=\"30\" cy=\"98\" r=\"27\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 112Q30 128 48 112Q30 98 12 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"22\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"23.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"38\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M25 97H35L30 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"76\" cy=\"98\" r=\"27\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 112Q76 128 94 112Q76 98 58 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"68\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"84\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"85.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M71 97H81L76 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"98\" r=\"27\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M104 112Q122 128 140 112Q122 98 104 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"114\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"115.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"131.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M117 97H127L122 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"98\" r=\"27\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 112Q168 128 186 112Q168 98 150 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"160\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"161.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"176\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"177.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M163 97H173L168 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/></g>",
+  "feeder": "<path d=\"M100 4V24\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 44L100 18L146 44Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"68\" y=\"44\" width=\"64\" height=\"82\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"71\" y=\"74\" width=\"58\" height=\"50\" fill=\"#F5C04A\"/><circle cx=\"80\" cy=\"84\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"94\" cy=\"92\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"108\" cy=\"82\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"120\" cy=\"96\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"84\" cy=\"106\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"100\" cy=\"110\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"116\" cy=\"112\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><rect x=\"10\" y=\"126\" width=\"150\" height=\"10\" rx=\"4\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\" transform=\"translate(34 104)\"><g transform=\"translate(0 0) scale(0.42)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "stork-arrow": "<path d=\"M92 104V152M108 104V152M84 152H94M100 152H112\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 92Q56 62 110 66Q134 66 138 30L152 32Q156 88 120 106Q74 116 40 92Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 92Q56 72 96 78Q88 104 58 102Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"26\" r=\"13\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M156 20L196 32L156 34Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"149\" cy=\"23\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"150.3\" cy=\"21.7\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M108 6L160 78\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M152 74L168 90L164 68Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 6l-10 2M108 6l2-10M114 14l-10 2\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+ }
+}

@@ -1,0 +1,2561 @@
+{
+ "id": "birds",
+ "world": "animals",
+ "project": null,
+ "title": "Ptaki",
+ "subtitle": "Dinozaury, które śpiewają, podróżują i myślą",
+ "promise": "Na tej ścieżce poznasz ptaki z bliska: dlaczego są dinozaurami, jak pióra pomagają im latać, jak znajdują drogę, po co śpiewają, jak mądra jest wrona i jak maleńki ptak przeżywa zimową noc.",
+ "rhythm": "One lesson a day: a week with the birds outside your window.",
+ "concepts": [
+  {
+   "name": "Ptaki jako dinozaury",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Archeopteryks",
+   "intro": 1,
+   "reused": [
+    2,
+    7
+   ]
+  },
+  {
+   "name": "Pióra",
+   "intro": 1,
+   "reused": [
+    2,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Mięśnie i puste kości",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Kształty skrzydeł",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Wędrówki",
+   "intro": 3,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Wewnętrzny kompas",
+   "intro": 3,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Krtań dolna",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Nauka śpiewu",
+   "intro": 4,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Narzędzia i planowanie",
+   "intro": 5,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Chowanie jedzenia",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Utrzymywanie ciepła",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "birds-1",
+   "n": 1,
+   "title": "Czy ptaki to naprawdę dinozaury?",
+   "hook": "Tak. Wróbel za oknem jest jednym z nich.",
+   "explain": "Ptaki pochodzą od małych, upierzonych, mięsożernych dinozaurów. To jedyne dinozaury, które przetrwały.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Czy ptaki to naprawdę dinozaury?",
+     "body": "Skamieniałości opowiadają, jak jedna grupa dinozaurów przetrwała do dziś.",
+     "fields": {
+      "hook": "Tak. Wróbel za oknem jest jednym z nich."
+     },
+     "art": "sparrow",
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Dinozaury wciąż są wokół nas",
+     "body": "Każdy z tych ptaków to żywy dinozaur. Żadne inne dinozaury dziś nie żyją.",
+     "fields": {
+      "value": "11,000+",
+      "unit": "gatunków",
+      "context": "ptaków żyje dziś na Ziemi"
+     },
+     "art": "sparrow",
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Ptaki należą do rodziny dinozaurów",
+     "body": "Ptaki nie są tylko krewnymi dinozaurów. To mała gałązka na ich własnej gałęzi. Nie zgadza się z tym już tylko garstka naukowców.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ptaki",
+        "x": 62.1,
+        "y": 10.9
+       },
+       {
+        "text": "Inny rodzaj dinozaura",
+        "x": 47.3,
+        "y": 12.7
+       },
+       {
+        "text": "Gałąź dinozaurów",
+        "x": 46.3,
+        "y": 68.1
+       }
+      ]
+     },
+     "art": "family-tree",
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Origin of birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "sea",
+     "title": "Jak ostatnia gałąź rodziny",
+     "body": "Wyobraź sobie wielką, starą rodzinę z wieloma gałęziami. Tylko w jednej ktoś jeszcze żyje. Ci ludzie nadal należą do rodziny.",
+     "fields": {
+      "familiar": "Wielka, stara rodzina",
+      "concept": "Dinozaury",
+      "pairs": [
+       {
+        "familiar": "Cała rodzina",
+        "real": "Wszystkie dinozaury"
+       },
+       {
+        "familiar": "Ostatnia żywa gałąź",
+        "real": "Ptaki"
+       },
+       {
+        "familiar": "Gałęzie, w których nikt nie żyje",
+        "real": "Wszystkie inne dinozaury"
+       }
+      ],
+      "where_it_breaks": "Gałąź rodziny to kilka osób. Ptaki to tysiące gatunków."
+     },
+     "art": null,
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Znajdź dinozaura",
+     "body": "",
+     "fields": {
+      "question": "Które z tych zwierząt jest żywym dinozaurem?",
+      "options": [
+       "Krokodyl",
+       "Gołąb",
+       "Jaszczurka"
+      ],
+      "correct": 1,
+      "explanation": "Gołąb to ptak, a ptaki są jedynymi żyjącymi dziś dinozaurami. Sam wygląd dinozaura nie wystarczy."
+     },
+     "art": null,
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Pierwsze pióra wyglądały jak włosy",
+     "body": "Pierwsze pióra miały prawdopodobnie małe mięsożerne dinozaury, takie jak sinozauropteryks. Były krótkie i rosły na głowie, szyi i tułowiu.",
+     "fields": {
+      "image_desc": "Drawing of a small two-legged dinosaur with feathers. It does not show one exact species.",
+      "caption": "Upierzony dinozaur, nie konkretny gatunek"
+     },
+     "art": "feathered-dino",
+     "source": "Natural History Museum, How did birds and other dinosaurs learn to fly? · UC Berkeley, Understanding Evolution: The origin of birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "Archeopteryks: między gadem a ptakiem",
+     "body": "Żył około 150 milionów lat temu na terenie dzisiejszych południowych Niemiec. Miał pióra, ale też części, których u wróbla nie zobaczysz.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Małe zęby",
+        "x": 65.5,
+        "y": 27.9
+       },
+       {
+        "text": "Pazury na skrzydle",
+        "x": 38.1,
+        "y": 10.0
+       },
+       {
+        "text": "Pióra",
+        "x": 43.9,
+        "y": 44.0
+       },
+       {
+        "text": "Długi kostny ogon",
+        "x": 32.9,
+        "y": 56.5
+       }
+      ]
+     },
+     "art": "archaeopteryx",
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Archaeopteryx",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Trzy kolejne wspólne cechy",
+     "body": "Pióra to nie jedyna wskazówka. Skamieniałości innych dinozaurów pokazują więcej związków z ptakami.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Puste kości",
+        "value": "Wiele kości ptaków jest pustych w środku. Takie kości mają też dinozaury."
+       },
+       {
+        "label": "Kość widełkowa",
+        "value": "Dwa obojczyki zrośnięte w jedną kość. Miały ją też dinozaury, które nie były ptakami."
+       },
+       {
+        "label": "Siedzenie na jajach",
+        "value": "Kilka skamieniałych citipati leży na swoich jajach podobnie jak ptak w gnieździe."
+       }
+      ]
+     },
+     "art": null,
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Bird anatomy · Wikipedia, Origin of birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Znajdź błąd: archeopteryks",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "Ktoś mówi: „Archeopteryks miał małe zęby, pazury na skrzydłach i krótki ogon bez kości”. Co się nie zgadza?",
+      "options": [
+       "Zęby",
+       "Pazury",
+       "Ogon"
+      ],
+      "correct": 2,
+      "reveal": "Ogon był długi i kostny, jak u innych dinozaurów z tamtych czasów. Małe zęby i pazury się zgadzają."
+     },
+     "art": null,
+     "source": "Wikipedia, Archaeopteryx",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-1-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "sea",
+     "title": "Pióra były na długo przed lataniem",
+     "body": "Tak uważają eksperci. Do czego więc służyły? Może grzały. A może służyły do popisów, na przykład żeby zdobyć partnera. Tego jeszcze nie rozstrzygnięto.",
+     "fields": {
+      "image_desc": "Drawing of one blue feather with a stiff shaft down the middle.",
+      "caption": "Dzisiejsze pióro. Pierwsze były prostsze."
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Natural History Museum, How did birds and other dinosaurs learn to fly? · Wikipedia, Feathered dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Czego nie wiemy o archeopteryksie",
+     "body": "Długo uchodził za najstarszego ptaka. Dwa ważne pytania są nadal otwarte.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Czy był pierwszym ptakiem?",
+        "value": "Może nie. Starsze skamieniałości też mogą należeć do linii ptaków."
+       },
+       {
+        "label": "Czy latał, machając skrzydłami?",
+        "value": "Nie wiadomo. Może umiał tylko szybować."
+       }
+      ]
+     },
+     "art": "archaeopteryx",
+     "source": "Wikipedia, Archaeopteryx",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "forest",
+     "title": "Przetrwała tylko jedna linia dinozaurów",
+     "body": "Obie daty są zaokrąglone. Około 66 milionów lat temu doszło do wielkiego wymierania. Ptaki to jedyne znane dinozaury, które je przetrwały.",
+     "fields": {
+      "events": [
+       {
+        "date": "150 milionów",
+        "event": "lat temu: żyje archeopteryks"
+       },
+       {
+        "date": "66 milionów",
+        "event": "lat temu: z dinozaurów zostają ptaki"
+       },
+       {
+        "date": "Dziś",
+        "event": "Ponad 11 000 gatunków ptaków"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Archaeopteryx · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Pierwsze pióra",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego eksperci sądzą, że pierwsze pióra nie służyły do latania?",
+      "options": [
+       "Pióra pojawiły się na długo przed lataniem",
+       "Pióra są za ciężkie do latania",
+       "Pióra rosły tylko na ogonie"
+      ],
+      "correct": 0,
+      "explanation": "Dinozaury miały pióra na długo, zanim którykolwiek z nich latał. Ciepło i popisy to dwa pomysły na ich pierwszą rolę."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Natural History Museum, How did birds and other dinosaurs learn to fly? · UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Feathered dinosaur",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, dlaczego ptaki to dinozaury",
+     "body": "Następny wróbel, którego zobaczysz, to mały, żywy dinozaur.",
+     "fields": {
+      "chain": [
+       "Ptaki to gałązka na gałęzi dinozaurów",
+       "Pierwsze pióra miały prawdopodobnie małe mięsożerne dinozaury",
+       "Archeopteryks miał pióra, zęby i kostny ogon",
+       "Ze wszystkich dinozaurów przetrwały tylko ptaki"
+      ]
+     },
+     "art": null,
+     "source": "Natural History Museum, How did birds and other dinosaurs learn to fly? · UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Archaeopteryx · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: jak pióra pomagają ptakom latać?",
+     "body": "Pióro trzyma się w całości dzięki maleńkim haczykom.",
+     "fields": {},
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-2",
+   "n": 2,
+   "title": "Jak pióra pomagają ptakom latać?",
+   "hook": "Pióro trzyma się w całości dzięki maleńkim haczykom.",
+   "explain": "Maleńkie haczyki spinają pióro, duże mięśnie piersiowe poruszają skrzydłami, a kształt skrzydeł decyduje o tym, jak ptak lata.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Jak pióra pomagają ptakom latać?",
+     "body": "Same pióra nie wystarczą. Do lotu potrzeba też mocnych mięśni i skrzydeł o dobrym kształcie.",
+     "fields": {
+      "hook": "Pióro spinają haczyki tak małe, że ich nie widać."
+     },
+     "art": "swallow",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Najpierw pióra, potem lot",
+     "body": "",
+     "fields": {
+      "from": "Lekcja 1: pióra były przed lataniem",
+      "then": "Wiele dinozaurów miało prawdopodobnie pióra, ale większość nie umiała latać.",
+      "now": "Mimo to pióra były ważnym krokiem w stronę latania. Dziś obejrzysz jedno z bliska."
+     },
+     "art": null,
+     "source": "Natural History Museum, How did birds and other dinosaurs learn to fly?",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "sea",
+     "title": "Pióro ma gałązki",
+     "body": "Przez środek biegnie sztywna oś. Wyrastają z niej boczne gałązki, zwane promieniami. Dolna część osi jest pusta w środku i nie ma promieni.",
+     "fields": {
+      "image_desc": "A light blue feather with a dark central shaft and blue side branches",
+      "caption": "Niebieskie kreski to promienie"
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Spójrz bliżej: maleńkie haczyki",
+     "body": "Z każdego promienia wyrastają mniejsze gałązki, zwane promykami. Maleńkie haczyki łączą je z sąsiednimi promykami. Dzięki temu pióro nie przepuszcza wiatru ani wody.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Promień",
+        "x": 29.5,
+        "y": 41.3
+       },
+       {
+        "text": "Promyk z haczykiem",
+        "x": 50.9,
+        "y": 37.4
+       },
+       {
+        "text": "Sąsiedni promyk",
+        "x": 55.9,
+        "y": 73.0
+       }
+      ]
+     },
+     "art": "feather-hooks",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Trochę jak zamek błyskawiczny",
+     "body": "Rozpięta kurtka przepuszcza wiatr. Gdy zapniesz zamek, z dwóch luźnych stron robi się jedna powierzchnia.",
+     "fields": {
+      "familiar": "Zamek w kurtce",
+      "concept": "Haczyki w piórze",
+      "pairs": [
+       {
+        "familiar": "Ząbki zamka",
+        "real": "Haczyki na promykach"
+       },
+       {
+        "familiar": "Zapięta kurtka",
+        "real": "Pióro, które nie przepuszcza wiatru"
+       }
+      ],
+      "where_it_breaks": "Zamek zapina jeden suwak. Pióro spina się w wielu maleńkich miejscach."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Maleńkie haczyki",
+     "body": "",
+     "fields": {
+      "question": "Co robią maleńkie haczyki w piórze?",
+      "options": [
+       "Zatrzymują ciepło przy ciele",
+       "Spinają ze sobą promyki",
+       "Wyczuwają położenie piór"
+      ],
+      "correct": 1,
+      "explanation": "Spięte haczyki nie przepuszczają wiatru ani wody. Dwa pozostałe zadania mają inne pióra: puch zatrzymuje ciepło, a pióra nitkowate wyczuwają położenie."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sea",
+     "title": "Jak powietrze utrzymuje ptaka",
+     "body": "Pchnięcie w górę to siła nośna. Machanie skrzydłami daje też pchnięcie do przodu, głównie przy ruchu w dół.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Powietrze",
+        "text": "Opływa skrzydło z góry i z dołu"
+       },
+       {
+        "label": "Kształt",
+        "text": "Kształt skrzydła wykorzystuje ten ruch"
+       },
+       {
+        "label": "Siła nośna",
+        "text": "W sumie powietrze pcha skrzydło w górę"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "swallow",
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Mięśnie, które poruszają skrzydłami",
+     "body": "Mięśnie piersiowe są u ptaka największe i to one sterują skrzydłami. Pod nimi leży mięsień nadkruczy, który między uderzeniami unosi skrzydło.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mięsień piersiowy: steruje skrzydłem",
+        "x": 39.6,
+        "y": 49.3
+       },
+       {
+        "text": "Mięsień nadkruczy: unosi skrzydło",
+        "x": 49.4,
+        "y": 44.9
+       },
+       {
+        "text": "Grzebień mostka: tu trzymają się mięśnie",
+        "x": 46.3,
+        "y": 68.1
+       }
+      ]
+     },
+     "art": "flight-muscles",
+     "source": "Wikipedia, Bird anatomy · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Ile ważą te mięśnie?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Pomyśl o ptaku, który umie latać. Jaką część masy jego ciała stanowią mięśnie piersiowe, czyli te największe?",
+      "options": [
+       "Około 1–5%",
+       "Około 50–60%",
+       "Około 15–25%"
+      ],
+      "correct": 2,
+      "reveal": "Około 15–25% masy ciała. U osoby ważącej 60 kg taka sama część to 9–15 kg mięśni."
+     },
+     "art": null,
+     "source": "Wikipedia, Bird anatomy",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Puste kości z podporami w środku",
+     "body": "Wiele kości ptaków jest pustych w środku, więc szkielet jest lżejszy. Ich liczba zależy od gatunku. Najwięcej mają zwykle duże ptaki, które szybują.",
+     "fields": {
+      "image_desc": "A bone cut open: a dark hollow space with criss-cross struts inside",
+      "caption": "Skrzyżowane podpórki wzmacniają kość"
+     },
+     "art": "hollow-bone",
+     "source": "Wikipedia, Bird anatomy · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Kto przetrwał?",
+     "body": "",
+     "fields": {
+      "question": "Które z tych zwierząt to żywe dinozaury?",
+      "options": [
+       "Ptaki",
+       "Jaszczurki",
+       "Krokodyle"
+      ],
+      "correct": 0,
+      "explanation": "Ptaki to jedyne dinozaury, które nadal żyją. Ich linia przetrwała wielkie wymieranie około 66 milionów lat temu.",
+      "recall_of": "birds-1-04"
+     },
+     "art": null,
+     "source": "Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Inne skrzydła, inny lot",
+     "body": "Wiele małych ptaków ma dość krótkie, zaokrąglone skrzydła. Niektóre leśne jastrzębie też. Taki kształt pomaga w ciasnych zakrętach. Krótkie, ostro zakończone skrzydła i szybkie uderzenia służą do szybkiego lotu.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Dużo dłuższe niż szersze",
+        "x": 34.3,
+        "y": 12.7
+       },
+       {
+        "text": "Krótkie i szerokie: ciasne zakręty",
+        "x": 39.1,
+        "y": 42.6
+       },
+       {
+        "text": "Ostro zakończone: duża prędkość",
+        "x": 38.1,
+        "y": 68.6
+       }
+      ]
+     },
+     "art": "wing-shapes",
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Skrzydła kolibra",
+     "body": "",
+     "fields": {
+      "question": "Do ilu uderzeń skrzydeł na sekundę dochodzą niektóre kolibry?",
+      "min": 5,
+      "max": 150,
+      "answer": 80,
+      "unit": "uderzeń na sekundę",
+      "explanation": "Kolibry uderzają skrzydłami około 43 razy na sekundę, a niektóre nawet 80. Samym machaniem potrafią utrzymać się w powietrzu w jednym miejscu."
+     },
+     "art": "hummingbird",
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Poobserwuj trzy ptaki",
+     "body": "",
+     "fields": {
+      "mode": "try_yourself",
+      "prompt": "Przez kilka minut obserwuj trzy lecące ptaki, na dworze albo z okna. Stań w bezpiecznym miejscu i nigdy nie patrz na słońce.",
+      "steps": [
+       "Wybierz jednego ptaka i śledź go wzrokiem.",
+       "Spójrz na skrzydła: długie, szerokie czy ostro zakończone?",
+       "Czy cały czas macha, czy też szybuje?",
+       "Zrób to samo z dwoma następnymi ptakami.",
+       "Porównaj: które dwa latały najbardziej inaczej?"
+      ],
+      "reveal": "Krótkie, szerokie skrzydła pomagają w ciasnych zakrętach. Krótkie, ostro zakończone służą do szybkiego lotu. Trudno rozpoznać kształt? „Coś pomiędzy” to też dobra odpowiedź.",
+      "check_in": "Jaki kształt skrzydeł pojawiał się najczęściej?"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "Już wiesz, jak lata ptak",
+     "body": "Liczą się pióra, mięśnie, kości i kształt skrzydeł.",
+     "fields": {
+      "chain": [
+       "Maleńkie haczyki spinają pióro",
+       "Powietrze opływa skrzydło i pcha je w górę",
+       "Duże mięśnie piersiowe poruszają skrzydłami",
+       "Puste kości zmniejszają masę",
+       "Kształt skrzydeł wpływa na to, jak ptak lata"
+      ]
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Wikipedia, Bird anatomy · Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: jak ptaki znajdują drogę?",
+     "body": "Pewien młody ptak leciał 11 dni bez przerwy.",
+     "fields": {},
+     "art": null,
+     "source": "USGS, Juvenile Bar-tailed Godwit B6 Sets World Record",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-3",
+   "n": 3,
+   "title": "Jak ptaki znajdują drogę?",
+   "hook": "Pewien młody ptak leciał 11 dni bez przerwy.",
+   "explain": "Wędrowne ptaki korzystają ze słońca, gwiazd, krajobrazu i pola magnetycznego Ziemi. To, jak działa zmysł magnetyczny, nadal się bada.",
+   "ask": "Jak wędrowne ptaki znajdują drogę?",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Jak ptaki znajdują drogę?",
+     "body": "Długa podróż zaczyna się od trudnego pytania: w którą stronę? Ptaki mają na nie więcej niż jedną odpowiedź.",
+     "fields": {
+      "hook": "Pewien młody ptak leciał 11 dni bez przerwy."
+     },
+     "art": "swallow",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Audubon, These 5 Birds Are All Winners in the Migration Olympics",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "sea",
+     "title": "Cztery miesiące życia, 11 dni w powietrzu",
+     "body": "Szlamnik o symbolu B6 przeleciał z Alaski na Tasmanię w Australii. Amerykańska służba geologiczna USGS nazwała to najdłuższym zapisanym lotem zwierzęcia bez przerwy.",
+     "fields": {
+      "value": "13,600",
+      "unit": "km",
+      "context": "mniej więcej tyle przeleciał bez przerwy w 11 dni, w październiku 2022"
+     },
+     "art": null,
+     "source": "Audubon, These 5 Birds Are All Winners in the Migration Olympics · USGS, Juvenile Bar-tailed Godwit B6 Sets World Record",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Bocian ze strzałą",
+     "body": "Arystoteles sądził, że jaskółki zapadają w sen zimowy. W 1822 roku bocian w Niemczech przyniósł inną wskazówkę: strzałę z drewna ze środkowej Afryki.",
+     "fields": {
+      "image_desc": "A white stork with a wooden arrow stuck in it",
+      "caption": "Bocian z Niemiec, strzała z Afryki"
+     },
+     "art": "stork-arrow",
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "dark",
+     "title": "Z jednego krańca Ziemi na drugi",
+     "body": "Najdłuższą wędrówkę ze wszystkich ptaków odbywa rybitwa popielata. Kropkowana linia łączy tylko początek i koniec. To nie jest prawdziwa trasa.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Arktyka: tu ma młode",
+        "x": 41.5,
+        "y": 6.7
+       },
+       {
+        "text": "Antarktyka: poza sezonem lęgowym",
+        "x": 41.5,
+        "y": 74.8
+       }
+      ]
+     },
+     "art": "tern-route",
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Rok w powietrzu",
+     "body": "",
+     "fields": {
+      "question": "Ile mniej więcej przeleciały w ciągu roku niektóre śledzone rybitwy popielate?",
+      "min": 10000,
+      "max": 120000,
+      "answer": 80000,
+      "unit": "km",
+      "explanation": "Ponad 50 000 mil, czyli około 80 000 km. Tyle przeleciały niektóre śledzone ptaki z Holandii, a nie każda rybitwa."
+     },
+     "art": null,
+     "source": "Audubon, These 5 Birds Are All Winners in the Migration Olympics",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Sama siła nie wystarczy",
+     "body": "Silny ptak też może się zgubić. Czym więc się kieruje?",
+     "fields": {
+      "from": "Lekcja 2: mięśnie, które poruszają skrzydłami",
+      "then": "Skrzydłami sterują mięśnie piersiowe. To około 15–25% masy latającego ptaka.",
+      "now": "Około 1800 gatunków ptaków wędruje na duże odległości. Potrzebują też kierunku."
+     },
+     "art": null,
+     "source": "Wikipedia, Bird anatomy · Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Dzień i noc dają inne wskazówki",
+     "body": "Niektóre ptaki wędrują w dzień, inne nocą. Widzą wtedy co innego.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "W dzień",
+        "value": "Słońce oraz krajobraz: góry, rzeki i jeziora"
+       },
+       {
+        "label": "W nocy",
+        "value": "Gwiazdy. Wiele gatunków ptaków śpiewających podróżuje po ciemku"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "Ptaki, które śledziły obrót nieba",
+     "body": "Badacz o nazwisku Emlen sprawdzał łuszczyki indygowe. Odkrył, że reagują na to, jak obraca się całe nocne niebo północne.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Klatka",
+        "text": "Łuszczyki indygowe trafiają do klatki"
+       },
+       {
+        "label": "Zmiana",
+        "text": "Emlen przesuwa nocne niebo"
+       },
+       {
+        "label": "Zwrot",
+        "text": "Łuszczyki za każdym razem zmieniają kierunek"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "night-flight",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Kształty skrzydeł",
+     "body": "",
+     "fields": {
+      "question": "Jaki kształt skrzydeł pomaga wielu małym ptakom w ciasnych zakrętach?",
+      "options": [
+       "Długie i wąskie",
+       "Krótkie i zaokrąglone",
+       "Krótkie i ostro zakończone"
+      ],
+      "correct": 1,
+      "explanation": "Krótkie, zaokrąglone skrzydła są dobre do ciasnych zakrętów. Krótkie i ostro zakończone służą do szybkiego lotu.",
+      "recall_of": "birds-2-11"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird flight",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Kompas w środku ptaka",
+     "body": "Ptaki wyczuwają też pole magnetyczne Ziemi. To tak, jakby miały w sobie igłę kompasu. Wielu ptakom za kompas służy także słońce.",
+     "fields": {
+      "image_desc": "A round compass with a red and white needle",
+      "caption": "Ptaki mają zmysł, a nie igłę"
+     },
+     "art": "compass",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Jak szukanie drogi w mieście",
+     "body": "W nowym mieście sprawdzasz więcej niż jedną rzecz. Ptaki też: jedną wskazówką poprawiają inne.",
+     "fields": {
+      "familiar": "Spacer po nowym mieście",
+      "concept": "Wędrówka z kilkoma wskazówkami",
+      "pairs": [
+       {
+        "familiar": "Ulice, którymi można iść",
+        "real": "Rzeki i góry"
+       },
+       {
+        "familiar": "Kompas w telefonie",
+        "real": "Zmysł magnetyczny"
+       }
+      ],
+      "where_it_breaks": "Tych narzędzi trzeba się nauczyć. Niektóre młode ptaki dziedziczą kierunek."
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Revisiting Perdeck's massive avian migration experiments, Biology Letters 2024 · Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Szpaki przewiezione w inne miejsce",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Jesienią badacze zabrali z Holandii ponad 14 000 wędrujących szpaków i wypuścili je gdzie indziej. Które ptaki umiały mimo to trafić do celu?",
+      "options": [
+       "Dorosłe",
+       "Młode",
+       "Jedne i drugie tak samo"
+      ],
+      "correct": 0,
+      "reveal": "Dorosłe poprawiły kurs. Młode trzymały się odziedziczonych informacji i nie trafiły do celu. Te informacje zwykle prowadzą je na zimowisko, ale nie wtedy, gdy ktoś przesunie punkt startu."
+     },
+     "art": null,
+     "source": "Revisiting Perdeck's massive avian migration experiments, Biology Letters 2024",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Jak ptaki wyczuwają pole magnetyczne?",
+     "body": "Tego jeszcze nie rozstrzygnięto. U ptaków wędrownych kompas magnetyczny zależy od światła. Ale nie ma ostatecznego dowodu, która cząsteczka wyczuwa pole.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Pomysł 1: widzą je",
+        "value": "Ze wzrokiem mogą je łączyć cząsteczki zwane kryptochromami"
+       },
+       {
+        "label": "Pomysł 2: nie widzą go",
+        "value": "Niektóre badania sugerują, że wzrok nie bierze w tym udziału"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Magnetoreception in birds (review on PMC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Lot w kluczu oszczędza siły",
+     "body": "Chodzi o gęsi, które lecą w kluczu w kształcie V, a nie samotnie. Znaleźć drogę to dopiero połowa zadania: trzeba jeszcze wytrzymać całą trasę.",
+     "fields": {
+      "value": "12–20",
+      "unit": "%",
+      "context": "mniej energii niż w samotnym locie, według jednego szacunku"
+     },
+     "art": "v-flight",
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, jak ptaki znajdują drogę",
+     "body": "Używają kilku wskazówek, nie jednej. A część zagadki jest nadal otwarta.",
+     "fields": {
+      "chain": [
+       "W dzień: słońce, rzeki i góry",
+       "W nocy: gwiazdy",
+       "Kolejna wskazówka: pole magnetyczne Ziemi",
+       "Młode szpaki trzymają się odziedziczonych informacji, dorosłe umieją poprawić kurs",
+       "To, jak działa zmysł magnetyczny, nadal się bada"
+      ]
+     },
+     "art": "night-flight",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Magnetoreception in birds (review on PMC) · Revisiting Perdeck's massive avian migration experiments, Biology Letters 2024",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: dlaczego ptaki śpiewają?",
+     "body": "Niektóre ptaki potrafią śpiewać dwa dźwięki naraz.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-4",
+   "n": 4,
+   "title": "Dlaczego ptaki śpiewają?",
+   "hook": "Niektóre ptaki potrafią śpiewać dwa dźwięki naraz.",
+   "explain": "Śpiew mówi „to moje miejsce” i „wybierz mnie”. Powstaje w krtani dolnej, a ptaki śpiewające muszą się go nauczyć.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Dlaczego ptaki śpiewają?",
+     "body": "Śpiew niesie wiadomość. A ptaki śpiewające muszą się go nauczyć.",
+     "fields": {
+      "hook": "Niektóre ptaki potrafią śpiewać dwa dźwięki naraz."
+     },
+     "art": "singer",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "sea",
+     "title": "Nie każdy głos ptaka to śpiew",
+     "body": "Ptaki wydają też głosy, które śpiewem nie są. Głosy i śpiew mają inne zadania.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Głos",
+        "value": "Zwykle krótki i prosty. Ostrzega przed niebezpieczeństwem albo mówi innym, gdzie jest ptak"
+       },
+       {
+        "label": "Śpiew",
+        "value": "Dłuższy i bardziej złożony. Wiąże się z terytorium i szukaniem partnera"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Jeden śpiew, dwie główne wiadomości",
+     "body": "Śpiew ma dwa główne zadania: przyciągnąć partnera i bronić terytorium. Po ludzku: „wybierz mnie” i „to moje miejsce”.",
+     "fields": {
+      "image_desc": "A small bird on a branch with an open beak and music notes around it",
+      "caption": "Ptak śpiewa na gałęzi"
+     },
+     "art": "singer",
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Kot w ogrodzie",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Do ogrodu wchodzi kot. Mały ptak wydaje jeden krótki, ostry dźwięk. Co to najpewniej jest?",
+      "options": [
+       "Śpiew, który ma przyciągnąć partnera",
+       "Głos, który ostrzega przed niebezpieczeństwem",
+       "Śpiew, którym ptak ćwiczy nuty"
+      ],
+      "correct": 1,
+      "reveal": "Głosy są zwykle krótkie, a jednym z ich zadań jest ostrzec innych, że coś grozi w pobliżu. Śpiew jest dłuższy i bardziej złożony."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-4-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "forest",
+     "title": "Krtań dolna: głos z dwóch stron",
+     "body": "Ptaki wydają dźwięki narządem zwanym krtanią dolną. Leży ona na dole tchawicy, nad płucami. Ptaki śpiewające sterują każdą jej stroną osobno.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Tchawica",
+        "x": 46.3,
+        "y": 15.4
+       },
+       {
+        "text": "Jedna strona krtani dolnej",
+        "x": 41.0,
+        "y": 53.8
+       },
+       {
+        "text": "Druga strona",
+        "x": 51.6,
+        "y": 53.8
+       },
+       {
+        "text": "Płuco",
+        "x": 30.0,
+        "y": 69.9
+       }
+      ]
+     },
+     "art": "syrinx",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird anatomy · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Dwa dźwięki naraz",
+     "body": "",
+     "fields": {
+      "question": "Jak ptak śpiewający może śpiewać dwa różne dźwięki w tej samej chwili?",
+      "options": [
+       "Śpiewa na zmianę dziobem i płucami",
+       "Śpiewa jeden dźwięk, a drugi dodaje echo",
+       "Steruje osobno dwiema stronami krtani dolnej"
+      ],
+      "correct": 2,
+      "explanation": "Każda strona działa osobno, więc dwa niezwiązane ze sobą dźwięki mogą zabrzmieć razem."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Droga i śpiew",
+     "body": "Niektóre rzeczy młody ptak umie bez pokazywania. U ptaków śpiewających śpiew do nich nie należy.",
+     "fields": {
+      "from": "Lekcja 3: jak ptaki znajdują drogę",
+      "then": "Wiele młodych ptaków leci w pierwszą wędrówkę bez rodziców, którzy pokazaliby im drogę.",
+      "now": "Młode ptaki śpiewające muszą nauczyć się swojego śpiewu. Część szczegółów przejmują od ojców."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sea",
+     "title": "Jak ptak uczy się śpiewać",
+     "body": "Pierwsze próby przypominają trochę gaworzenie niemowlęcia. Niektóre ptaki śpiewające, na przykład przedrzeźniacze, uczą się też naśladować inne gatunki.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Gniazdo",
+        "text": "Nauka zaczyna się, zanim ptak opuści gniazdo"
+       },
+       {
+        "label": "Ćwiczenia",
+        "text": "Pierwsze próby są nieporadne"
+       },
+       {
+        "label": "Własny śpiew",
+        "text": "Podobny do śpiewu sąsiadów, ale własny"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "song-lesson",
+     "source": "Birdsong (review, author manuscript on PMC) · Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Wnętrze pióra",
+     "body": "",
+     "fields": {
+      "question": "Co spina ze sobą maleńkie części pióra?",
+      "options": [
+       "Mikroskopijne haczyki",
+       "Lepki płyn",
+       "Bardzo cienkie mięśnie"
+      ],
+      "correct": 0,
+      "explanation": "Haczyki zaczepiają się o siebie. Razem tworzą barierę, która nie przepuszcza wiatru ani wody.",
+      "recall_of": "birds-2-05"
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "dark",
+     "title": "Czy śpiewają tylko samce?",
+     "body": "Nie. Dużo zależy od tego, w jakiej części świata słuchasz.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Eurazja i obie Ameryki poza tropikami",
+        "value": "Śpiewają prawie wyłącznie samce"
+       },
+       {
+        "label": "Tropiki oraz pustynie Australii i Afryki",
+        "value": "Częściej zdarza się, że samice śpiewają tyle samo co samce"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Ptaki też mają dialekty",
+     "body": "Małe różnice w wyuczonym śpiewie zbierają się przez pokolenia i powstają dialekty. Śpiew często zmienia się tam, gdzie krajobraz rozdziela grupy jednego gatunku.",
+     "fields": {
+      "image_desc": "An adult bird sings to a smaller young bird on the same branch",
+      "caption": "Młode przejmują szczegóły od ojców"
+     },
+     "art": "song-lesson",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Śpiew w mieście",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "W mieście stale słychać niski szum. Jak twoim zdaniem ptaki śpiewają tam w porównaniu z cichszymi miejscami?",
+      "options": [
+       "Ciszej i niżej",
+       "Głośniej i wyżej",
+       "Ciszej i wyżej"
+      ],
+      "correct": 1,
+      "reveal": "W miastach, gdzie szum w tle jest niski, ptaki śpiewają głośniej i wyższym głosem."
+     },
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "sea",
+     "title": "Śpiew przed świtem: poszlaka, nie dowód",
+     "body": "Ptaki często śpiewają przed świtem. Badanie z 2023 roku znalazło związek między śpiewem samców o świcie a nieobecnością samic. Ale sam związek nie dowodzi przyczyny.",
+     "fields": {
+      "image_desc": "A sparrow sitting on a branch",
+      "caption": "Poranny śpiew to chór o świcie"
+     },
+     "art": "sparrow",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-4-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "Już wiesz, dlaczego ptaki śpiewają",
+     "body": "Śpiew za oknem może znaczyć „to moje miejsce” albo „wybierz mnie”.",
+     "fields": {
+      "chain": [
+       "Głosy są zwykle krótkie, śpiew jest dłuższy i bardziej złożony",
+       "Śpiew pomaga przyciągnąć partnera i bronić terytorium",
+       "Dźwięk powstaje w krtani dolnej, która ma dwie strony",
+       "Ptaki śpiewające muszą nauczyć się śpiewu",
+       "Z wyuczonych różnic mogą powstać dialekty"
+      ]
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird anatomy · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-4-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: jak mądra jest wrona?",
+     "body": "Niektóre wrony same robią sobie narzędzia.",
+     "fields": {},
+     "art": null,
+     "source": "Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-5",
+   "n": 5,
+   "title": "Jak mądra jest wrona?",
+   "hook": "Niektóre wrony same robią sobie narzędzia.",
+   "explain": "Niektóre wrony robią narzędzia, inne pamiętają groźną twarz, sójki chowają jedzenie, a małe ptasie mózgi są gęsto wypełnione komórkami nerwowymi.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Jak mądra jest wrona?",
+     "body": "Wrony potrafią się też nauczyć, która twarz oznacza niebezpieczeństwo. A ptasie mózgi są gęsto wypełnione komórkami nerwowymi.",
+     "fields": {
+      "hook": "Niektóre wrony same robią sobie narzędzia."
+     },
+     "art": "crow",
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011) · Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Betty robi z drutu haczyk",
+     "body": "Betty, wrona brodata z Nowej Kaledonii, miała prosty drut. Jedzenie było w wiaderku na dnie rurki. Betty zgięła drut i wyciągnęła wiaderko.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Betty",
+        "x": 37.2,
+        "y": 46.7
+       },
+       {
+        "text": "Drut zgięty w haczyk",
+        "x": 54.9,
+        "y": 31.5
+       },
+       {
+        "text": "Wiaderko z jedzeniem",
+        "x": 60.7,
+        "y": 69.0
+       }
+      ]
+     },
+     "art": "crow-hook",
+     "source": "Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Czy to był przypadek?",
+     "body": "",
+     "fields": {
+      "question": "Betty zdobyła jedzenie dziesięć razy. Ile razy zgięła drut?",
+      "min": 0,
+      "max": 10,
+      "answer": 9,
+      "unit": "razy",
+      "explanation": "Dziewięć z dziesięciu udanych prób to były próby z haczykiem. Zwykle najpierw próbowała prostym drutem."
+     },
+     "art": null,
+     "source": "Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Dzikie wrony też robią haczyki",
+     "body": "Dzikie wrony brodate z Nowej Kaledonii wyciągają patykami owady z pni. Widziano też, jak robią haczyki. Robienie narzędzi jest rzadsze niż samo ich używanie.",
+     "fields": {
+      "image_desc": "A dark crow standing, seen from the side",
+      "caption": "Wrona widziana z boku"
+     },
+     "art": "crow",
+     "source": "Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Wyuczony śpiew, wyuczone narzędzia",
+     "body": "Od innych ptaków można się nauczyć nie tylko śpiewu.",
+     "fields": {
+      "from": "Lekcja 4: dlaczego ptaki śpiewają",
+      "then": "Ptaki śpiewające muszą nauczyć się śpiewu. Młode przejmują część szczegółów od ojców.",
+      "now": "U wron używanie narzędzi to mieszanka: trochę wrodzonych zdolności, trochę nauki od innych wron."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "forest",
+     "title": "Wrony pamiętają groźną twarz",
+     "body": "W badaniu na University of Washington złapano kilka wron amerykańskich, a potem pokazywano wronom maski. Złapane wcześniej ptaki lepiej odróżniały „groźną” maskę od neutralnych.",
+     "fields": {
+      "image_desc": "A crow with an open beak calls at a grey mask of a human face",
+      "caption": "Wrona skrzeczy na maskę"
+     },
+     "art": "crow-mask",
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "sea",
+     "title": "Jak rozeszło się ostrzeżenie",
+     "body": "Skrzeczenie na maskę rozeszło się na co najmniej 1,2 km od miejsca, gdzie się zaczęło. Jeszcze pięć lat po łapaniu przybywało wron, które na nią skrzeczały.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Łapanie",
+        "text": "Kilka wron zostaje złapanych"
+       },
+       {
+        "label": "Skrzek",
+        "text": "Wrony skrzeczą na groźną maskę"
+       },
+       {
+        "label": "Tłum",
+        "text": "Skrzek zwykle przyciąga kolejne wrony"
+       },
+       {
+        "label": "Młode",
+        "text": "Patrzą na rodziców i się przyłączają"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Młode wrony",
+     "body": "",
+     "fields": {
+      "question": "Niektórych młodych wron nikt nigdy nie złapał. Dlaczego skrzeczały na groźną maskę?",
+      "options": [
+       "Od urodzenia bały się każdej maski",
+       "Same znalazły stare pułapki",
+       "Widziały, że robią to rodzice, i się przyłączyły"
+      ],
+      "correct": 2,
+      "explanation": "Te ptaki wykluły się już po zakończeniu łapania. O niebezpieczeństwie dowiedziały się od innych."
+     },
+     "art": null,
+     "source": "Social learning spreads knowledge about dangerous humans among American crows (2011)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Tysiące schowanych przekąsek",
+     "body": "Jedna sójka potrafi zebrać około 5000 żołędzi i schować je na później. Według jednego źródła jedna mała sikora chowa nawet 80 000 nasion.",
+     "fields": {
+      "image_desc": "A small bird on a branch next to a tree trunk with seeds hidden in holes",
+      "caption": "Nasiona schowane w drzewie"
+     },
+     "art": "seed-store",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Po co śpiewać?",
+     "body": "",
+     "fields": {
+      "question": "Jakie są dwa główne zadania ptasiego śpiewu?",
+      "options": [
+       "Znaleźć jedzenie i się ogrzać",
+       "Przyciągnąć partnera i bronić terytorium",
+       "Zwołać młode i odmierzać czas"
+      ],
+      "correct": 1,
+      "explanation": "Po ludzku śpiew mówi „wybierz mnie” i „to moje miejsce”.",
+      "recall_of": "birds-4-02"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "forest",
+     "title": "Czy modrowronka wie, co wiedzą inni?",
+     "body": "Modrowronka (ang. western scrub-jay) chowa jedzenie, a inny ptak to widzi. Gdy ten odleci, modrowronka przenosi zapas. Dlaczego? Naukowcy nadal się spierają.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Jeden pomysł",
+        "value": "Modrowronka rozumie, co wie inny ptak"
+       },
+       {
+        "label": "Prostszy pomysł",
+        "value": "Modrowronka reaguje tylko na to, co widzi"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Western scrub-jay social cognition (review on PMC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Kruk musi poczekać",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Kruki nauczyły się, że mały kamień uwalnia smakołyk z pudełka. Teraz mogą wziąć kamień, ale użyją go dopiero później. Co zrobiły?",
+      "options": [
+       "Zachowały kamienie",
+       "Nie zwróciły uwagi na kamienie",
+       "Rozbiły pudełko"
+      ],
+      "correct": 0,
+      "reveal": "Zachowały je, jakby miały plan. Czekały 15 minut, a potem 17 godzin. Ale w badaniu było tylko pięć dorosłych ptaków, a im dłuższe czekanie, tym mniej kusiła nagroda."
+     },
+     "art": null,
+     "source": "Audubon, Like Humans and Apes, Ravens Have the Foresight to Save for the Future",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Mały mózg, gęsto upakowany",
+     "body": "Komórki nerwowe są u ptaków upakowane dwa do czterech razy gęściej niż u ssaków. Ptaki śpiewające i papugi mają ich około dwa razy więcej niż naczelne podobnej wielkości. (Rysunek uproszczony).",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ptak: komórki nerwowe blisko siebie",
+        "x": 33.8,
+        "y": 44.9
+       },
+       {
+        "text": "Ssak: komórki nerwowe dalej od siebie",
+        "x": 56.9,
+        "y": 41.3
+       }
+      ]
+     },
+     "art": "brain-packed",
+     "source": "Bird brains: Does absolute size matter? (commentary on PMC) · Wikipedia, Bird intelligence",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "forest",
+     "title": "Już wiesz, jak mądre są wrony",
+     "body": "Jedno pytanie zostaje otwarte: ile ptaki rozumieją z tego, co wiedzą inni?",
+     "fields": {
+      "chain": [
+       "Wrony brodate robią haczyki jako narzędzia",
+       "Wrony uczą się od siebie o niebezpieczeństwie",
+       "Sójki chowają na później tysiące żołędzi",
+       "Kruki zachowały narzędzie na później",
+       "Mózgi ptaków są gęsto wypełnione komórkami nerwowymi"
+      ]
+     },
+     "art": null,
+     "source": "Audubon, Like Humans and Apes, Ravens Have the Foresight to Save for the Future · RSPB, Eight ways birds beat bitter weather · Social learning spreads knowledge about dangerous humans among American crows (2011) · Western scrub-jay social cognition (review on PMC) · Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "dark",
+     "title": "Dalej: jak maleńki ptak przeżywa zimę?",
+     "body": "Bywa tak lekki jak dwie lub trzy monety.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-6",
+   "n": 6,
+   "title": "Jak maleńki ptak przeżywa zimę?",
+   "hook": "Bywa tak lekki jak dwie lub trzy monety.",
+   "explain": "Nastroszone pióra zatrzymują ciepłe powietrze, małe ptaki jedzą przez większość krótkiego dnia, niektóre nocą się ochładzają, a wymiana ciepła w nogach ogranicza straty.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Jak maleńki ptak przeżywa zimę?",
+     "body": "Potrzebuje ciepłego okrycia, dużo jedzenia i kilku sposobów na to, żeby tracić mniej ciepła.",
+     "fields": {
+      "hook": "Bywa tak lekki jak dwie lub trzy monety."
+     },
+     "art": "fluffy",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Birds Survive the Cold, Feathers + Food = Warmth · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark",
+     "title": "Kilka gramów przeciw mrozowi",
+     "body": "To tyle co 2–5 amerykańskich pięciocentówek, które ważą około 5 gramów. A ciało ptaka ma zwykle około 41 °C i potrzebuje tego ciepła, żeby działać.",
+     "fields": {
+      "value": "10–25",
+      "unit": "g",
+      "context": "tyle waży większość zimowych gości w karmniku"
+     },
+     "art": "feeder",
+     "source": "Cornell Lab of Ornithology, All About Birds: How Birds Survive the Cold, Feathers + Food = Warmth · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter?",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "Te same pióra, drugie zadanie",
+     "body": "",
+     "fields": {
+      "from": "Lekcja 2: maleńkie haczyki w piórze",
+      "then": "Maleńkie haczyki spinają części pióra i nie przepuszczają wiatru ani wody.",
+      "now": "Pod tą zewnętrzną warstwą leży miękki puch. Te krótkie pióra przylegają do ciała i zatrzymują jego ciepło."
+     },
+     "art": null,
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "birds-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "sea",
+     "title": "Ten sam ptak, więcej powietrza",
+     "body": "Na mrozie ptak stroszy pióra. Powstają między nimi setki małych kieszonek powietrza. Ciało ogrzewa to powietrze, a pióra je zatrzymują.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Smukły ptak: mniej powietrza",
+        "x": 33.3,
+        "y": 52.9
+       },
+       {
+        "text": "Nastroszony ptak: więcej powietrza",
+        "x": 50.1,
+        "y": 41.3
+       }
+      ]
+     },
+     "art": "fluffy",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "analogy",
+     "surface": "forest",
+     "title": "Trochę jak puchowa kurtka",
+     "body": "Gruba zimowa kurtka jest pełna powietrza. Sama nie grzeje. Pomaga ci zatrzymać własne ciepło.",
+     "fields": {
+      "familiar": "Gruba zimowa kurtka",
+      "concept": "Nastroszony ptak",
+      "pairs": [
+       {
+        "familiar": "Powietrze w wypełnieniu",
+        "real": "Powietrze między piórami"
+       },
+       {
+        "familiar": "Twoje ciepłe ciało",
+        "real": "Ciepłe ciało ptaka"
+       }
+      ],
+      "where_it_breaks": "Kurtkę się zakłada. Ptak stroszy pióra, które już ma."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-05",
+     "order": 5,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Najpierw smukły, potem okrągły",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "Mroźny poranek. Godzinę temu mały ptak na gałęzi był smukły. Teraz wygląda jak kulka. Czego mu pewnie przybyło?",
+      "options": [
+       "Piór na ciele",
+       "Tłuszczu pod skórą",
+       "Powietrza między piórami"
+      ],
+      "correct": 2,
+      "reveal": "Ptak nastroszył pióra. Jest w nich teraz więcej powietrza, a ogrzewa je jego własne ciało. Im więcej powietrza zatrzyma, tym jest mu cieplej."
+     },
+     "art": null,
+     "source": "Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-6-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark",
+     "title": "W dzień jedz, w nocy spalaj",
+     "body": "Okrycie tylko oszczędza ciepło. Samo ciepło bierze się z jedzenia. Zimą najmniejsze ptaki, na przykład modraszki, muszą żerować przez cały jasny dzień.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Dzień",
+        "text": "Je i gromadzi tłuszcz"
+       },
+       {
+        "label": "Noc",
+        "text": "Może drżeć i spalić większość tłuszczu"
+       },
+       {
+        "label": "Kolejny dzień",
+        "text": "Znów je, zanim przyjdzie następna noc"
+       }
+      ],
+      "is_cycle": true
+     },
+     "art": null,
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "sea",
+     "title": "Dwa miejsca na zapas energii",
+     "body": "Najmniejsze ptaki jedzą dużo: według jednego źródła nawet 30% masy swojego ciała. Ptaki umieją też odłożyć energię na później.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "W ciele: tłuszcz",
+        "value": "Może to być ponad 10% zimowej masy małej sikory"
+       },
+       {
+        "label": "Poza ciałem: schowane jedzenie",
+        "value": "U sikor głównie nasiona, na wypadek gdyby później było trudno o jedzenie"
+       }
+      ]
+     },
+     "art": "seed-store",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather · Wikipedia, Black-capped chickadee",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Inne wyjście: odlecieć",
+     "body": "",
+     "fields": {
+      "question": "W 1822 roku w Niemczech znaleziono bociana z afrykańską strzałą. Na co to wskazywało?",
+      "options": [
+       "Niektóre ptaki podróżują bardzo daleko",
+       "Niektóre ptaki śpią całą zimę",
+       "Niektóre ptaki chowają jedzenie"
+      ],
+      "correct": 0,
+      "explanation": "Drewno strzały pochodziło ze środkowej Afryki, więc bocian był daleko. Niektóre ptaki odlatują. Ta lekcja jest o tych, które zostają.",
+      "recall_of": "birds-3-02"
+     },
+     "art": null,
+     "source": "Wikipedia, Bird migration",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-6-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "forest",
+     "title": "Wymiana ciepła w nodze",
+     "body": "W nodze ptaka ciepła i zimna krew płyną blisko siebie. Ciepło przechodzi z ciepłej krwi do zimnej, więc duża jego część wraca do ciała.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Ciepła krew płynie w dół",
+        "x": 43.9,
+        "y": 12.7
+       },
+       {
+        "text": "Tu przechodzi ciepło",
+        "x": 46.3,
+        "y": 38.0
+       },
+       {
+        "text": "Zimna krew wraca do góry",
+        "x": 48.7,
+        "y": 61.0
+       }
+      ]
+     },
+     "art": "warm-leg",
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark",
+     "title": "Razem jest cieplej",
+     "body": "W zimne noce niektóre ptaki tulą się do siebie i dzielą się ciepłem. Szukają też schronienia, na przykład w dziupli.",
+     "fields": {
+      "image_desc": "Four round, fluffy birds sitting side by side on a branch",
+      "caption": "Każdy ptak pomaga ogrzać pozostałe"
+     },
+     "art": "huddle",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Skręcanie ogrzewania",
+     "body": "",
+     "fields": {
+      "question": "O ile °C może się ochłodzić pewna mała sikora w zimną noc?",
+      "min": 0,
+      "max": 30,
+      "answer": 12,
+      "unit": "°C",
+      "explanation": "Sikora jasnoskrzydła (ang. black-capped chickadee) może obniżyć temperaturę ciała nawet o 12 °C. Chłodniejsze ciało traci mniej ciepła."
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Wikipedia, Black-capped chickadee",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-6-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Jak możesz pomóc",
+     "body": "Wsyp jedzenie do wiszącego karmnika i wystaw świeżą wodę, bo inna może być zamarznięta. Karmnik i poidełko myj co najmniej raz w tygodniu.",
+     "fields": {
+      "image_desc": "A small blue bird next to a hanging feeder full of seeds",
+      "caption": "Jedzenie, świeża woda i mycie co tydzień"
+     },
+     "art": "feeder",
+     "source": "RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "birds-6-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Już wiesz, jak małe ptaki znoszą zimę",
+     "body": "Ciepło mają z jedzenia i bardzo się starają go nie stracić.",
+     "fields": {
+      "chain": [
+       "Nastroszone pióra zatrzymują ciepłe powietrze",
+       "Najmniejsze ptaki jedzą przez cały jasny dzień",
+       "Nocą żyją z odłożonego tłuszczu",
+       "Niektóre się ochładzają albo tulą, żeby oszczędzać ciepło",
+       "W nogach ciepła krew ogrzewa zimną"
+      ]
+     },
+     "art": "feather",
+     "source": "Cornell Lab of Ornithology, All About Birds: How Birds Survive the Cold, Feathers + Food = Warmth · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-6-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "forest",
+     "title": "Dalej: co umiesz wyczytać z ptaka?",
+     "body": "Żadnych nowości. Tylko ty i ptaki za oknem.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "birds-final",
+   "n": 7,
+   "title": "Co umiesz wyczytać z ptaka?",
+   "hook": "Żadnych nowości. Tylko ty i ptaki za oknem.",
+   "explain": "Użyj wszystkich pomysłów w nowych sytuacjach.",
+   "ask": "Czy umiesz opowiedzieć o ptakach za oknem?",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "birds-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "forest",
+     "title": "Co umiesz wyczytać z ptaka?",
+     "body": "Kilka pytań, kilka nowych sytuacji, a na koniec cały obraz.",
+     "fields": {
+      "hook": "Żadnych nowości. Tylko ty i ptaki za oknem."
+     },
+     "art": "sparrow",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "birds-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 1: skamieniałość z piórami",
+     "body": "",
+     "fields": {
+      "question": "Archeopteryks miał pióra. Której jego części nie ma dziś żaden ptak?",
+      "options": [
+       "Pustych kości",
+       "Kości widełkowej",
+       "Małych zębów"
+      ],
+      "correct": 2,
+      "explanation": "Archeopteryks miał małe zęby, inaczej niż dzisiejsze ptaki. Puste kości i kość widełkowa to cechy wspólne ptaków i innych dinozaurów.",
+      "recall_of": "birds-1-06"
+     },
+     "art": null,
+     "source": "UC Berkeley, Understanding Evolution: The origin of birds · Wikipedia, Archaeopteryx · Wikipedia, Bird anatomy · Wikipedia, Origin of birds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal",
+     "title": "Lekcja 2: mięśnie od skrzydeł",
+     "body": "",
+     "fields": {
+      "question": "Latający ptak waży 400 g. Ile mniej więcej ważą jego największe mięśnie?",
+      "min": 0,
+      "max": 400,
+      "answer": 80,
+      "unit": "g",
+      "explanation": "Mięśnie piersiowe to około 15–25% masy latającego ptaka. U tego ptaka to 60–100 g. Środek to 80.",
+      "recall_of": "birds-2-08"
+     },
+     "art": "swallow",
+     "source": "Wikipedia, Bird anatomy",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Noc bez gwiazd",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Ptak śpiewający wędruje nocą. Gęste chmury zasłaniają gwiazdy, a ziemia jest ciemna. Jaka wskazówka może mu nadal pomóc znaleźć kierunek?",
+      "options": [
+       "Pole magnetyczne Ziemi",
+       "Położenie słońca na niebie",
+       "Obrót nocnego nieba"
+      ],
+      "correct": 0,
+      "reveal": "Ptaki nie tylko czytają z nieba, ale też wyczuwają pole magnetyczne. Mają więcej niż jeden system i jedną wskazówką poprawiają inne. Jak działa zmysł magnetyczny, nadal nie wiadomo na pewno.",
+      "recall_of": "birds-3-09"
+     },
+     "art": null,
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: Navigation, How Birds Find Their Way When They Migrate · Magnetoreception in birds (review on PMC)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 4: jeden gatunek, dwa śpiewy",
+     "body": "",
+     "fields": {
+      "question": "Jeden gatunek ptaka śpiewa inaczej po każdej stronie góry. Dlaczego, najpewniej?",
+      "options": [
+       "Obu grupom wyrosły inne narządy głosu",
+       "Małe wyuczone różnice zebrały się z czasem",
+       "Jedna grupa wydaje tylko krótkie, proste głosy"
+      ],
+      "correct": 1,
+      "explanation": "Ptaki śpiewające uczą się śpiewu. Gdy grupy są rozdzielone, małe różnice mogą narastać przez pokolenia. Tak powstaje dialekt.",
+      "recall_of": "birds-4-10"
+     },
+     "art": "singer",
+     "source": "Cornell Lab of Ornithology, Bird Academy: Bird Song · Wikipedia, Bird vocalization",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Używa czy robi?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Trzy mądre ptaki chcą zdobyć jedzenie. Który z nich robi narzędzie, a nie tylko go używa?",
+      "options": [
+       "Wrona wtyka patyk w pień",
+       "Kruk używa kamienia do pudełka",
+       "Wrona zgina drut w haczyk"
+      ],
+      "correct": 2,
+      "reveal": "Ze zgiętego drutu powstaje nowe narzędzie: haczyk. Dwa pozostałe ptaki tylko używają rzeczy: patyka albo kamienia. To też mądre, ale robienie narzędzi jest rzadsze. Dzikie wrony brodate też widziano przy robieniu haczyków.",
+      "recall_of": "birds-5-03"
+     },
+     "art": "crow",
+     "source": "Audubon, Like Humans and Apes, Ravens Have the Foresight to Save for the Future · Wikipedia, Bird intelligence · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal",
+     "title": "Lekcja 6: na lodzie",
+     "body": "",
+     "fields": {
+      "question": "Dlaczego ptak, który stoi na lodzie, traci przez nogi mniej ciepła?",
+      "options": [
+       "Ciepła krew ogrzewa zimną, która wraca",
+       "Co noc wyrasta mu na nogach nowy puch",
+       "Na mrozie krew przestaje płynąć do nóg"
+      ],
+      "correct": 0,
+      "explanation": "Ciepła i zimna krew płyną w nodze blisko siebie. Ciepło przechodzi z jednej do drugiej, więc duża jego część wraca do ciała.",
+      "recall_of": "birds-6-09"
+     },
+     "art": null,
+     "source": "Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Cornell Lab of Ornithology, Bird Academy: Everything You Need To Know About Feathers · Smithsonian, Keeping Warm in Winter Is for the Birds",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "birds-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal",
+     "title": "Wybierz najlepsze wyjaśnienie",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Zimą maleńki ptak je przez cały dzień. Po mroźnej nocy waży mniej niż poprzedniego wieczoru. Które wyjaśnienie jest najlepsze?",
+      "options": [
+       "Wypuścił powietrze spomiędzy piór",
+       "Spalił tłuszcz, żeby przetrwać noc",
+       "Stracił na mrozie dużo piór"
+      ],
+      "correct": 1,
+      "reveal": "Ptaki gromadzą zapas energii, jedząc. W zimną noc ptak może drżeć godzinami i spalić większość tłuszczu. Następnego dnia musi znów jeść. Zimą najmniejszym ptakom schodzi na to cały jasny dzień.",
+      "recall_of": "birds-6-06"
+     },
+     "art": "feeder",
+     "source": "Audubon, How Do Birds Cope With Cold Winter Weather? · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · RSPB, Eight ways birds beat bitter weather",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "birds-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "sea",
+     "title": "Ptak w pięciu krokach",
+     "body": "Możesz teraz spojrzeć na żywego dinozaura i wyjaśnić, co widzisz i słyszysz.",
+     "fields": {
+      "chain": [
+       "Pióra: prawdopodobnie były na długo przed lataniem",
+       "Skrzydła: poruszają nimi duże mięśnie, a kształt podpowiada, jak ptak lata",
+       "Podróże: drogę wskazują słońce, gwiazdy i zmysł magnetyczny",
+       "Śpiew i rozum: ptaki śpiewające uczą się śpiewu, wrony groźnych twarzy",
+       "Zima: powietrze w piórach i zapas tłuszczu pomagają przetrwać noc"
+      ]
+     },
+     "art": "swallow",
+     "source": "Audubon, Star Trek: How Birds Use Electromagnetic Cues to Travel · Cornell Lab of Ornithology, All About Birds: How Do Birds Survive the Winter? · Cornell Lab of Ornithology, Bird Academy: Bird Song · Natural History Museum, How did birds and other dinosaurs learn to fly? · Smithsonian, Keeping Warm in Winter Is for the Birds · Social learning spreads knowledge about dangerous humans among American crows (2011) · Wikipedia, Bird anatomy · Wikipedia, Bird flight · Wikipedia, Dinosaur",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "birds-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "draft",
+     "title": "Twój poziom",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "birds-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "dark",
+     "title": "Wszystko, co już wiesz",
+     "body": "Każde hasło świeci się przy lekcjach, w których się pojawiło.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "birds-final-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "forest",
+     "title": "Co dalej?",
+     "body": "Ptaka umiesz już opisać. Jest jeszcze sporo do odkrycia.",
+     "fields": {
+      "next": [
+       {
+        "title": "Pszczoły",
+        "why": "O ptaku już opowiesz. A co da się wyczytać z pszczoły?"
+       },
+       {
+        "title": "Ośmiornice",
+        "why": "Mądre wrony już znasz. A jak mądra jest ośmiornica?"
+       },
+       {
+        "title": "Latanie",
+        "why": "Wiesz, co unosi ptaka. A co unosi samolot?"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wikipedia, Bird flight · Wikipedia, New Caledonian crow",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "art": {
+  "swallow": "<g class=\"bob\" transform=\"translate(104 78) rotate(-14) scale(1.2)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "sparrow": "<path d=\"M10 138H190\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"bob\" transform=\"translate(94 76) scale(1.12)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#6B4226\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#6B4226\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "archaeopteryx": "<path d=\"M84 84L8 104L4 118L14 126L88 104Z\" fill=\"#D9B48A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M84 94L12 114\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 118L88 142M112 118L116 142M80 142H94M108 142H124\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M72 92Q86 62 122 68Q130 40 154 34L160 52Q146 62 142 84Q134 116 100 118Q76 116 72 92Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M146 34Q160 22 176 34L194 44Q192 54 176 53L156 54Q142 48 146 34Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M174 53l3 6 3-6M182 52l3 6 3-6\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"37\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"163.3\" cy=\"35.7\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M118 80Q96 70 66 30Q58 44 62 54Q50 52 48 60Q58 66 60 72Q50 74 54 82Q80 104 114 100Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 30l-8-6M66 30l0-10M66 30l8-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "feathered-dino": "<path d=\"M70 78Q30 66 4 40Q8 70 60 104Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M88 104L80 126L92 144H104M112 104L122 124L112 144H126\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 88Q70 58 110 66Q128 58 136 34L154 40Q152 78 128 98Q96 118 56 88Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M132 36Q140 16 164 22L192 32Q194 46 176 46L150 48Q136 48 132 36Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M164 46l3 6 3-6M174 46l3 6 3-6\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"30\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"155.3\" cy=\"28.7\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M112 84Q134 92 142 116Q126 116 118 108Q114 116 104 110Q100 96 112 84Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M134 26l-8-10M130 34l-12-6M126 46l-12-2M20 58l-8 8M34 72l-6 10M50 84l-4 10\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "family-tree": "<path d=\"M100 152V104Q100 84 60 76Q30 70 30 44M100 104Q104 74 142 68Q170 62 170 40M118 78Q104 60 102 42\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 40Q14 14 40 18L54 26Q48 40 30 38Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"24\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"22.7\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M82 40Q86 14 112 18L128 26Q120 40 102 38Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"24\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"109.3\" cy=\"22.7\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/><g transform=\"translate(166 26) rotate(0) scale(0.42)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "feather": "<g class=\"wig\"><path d=\"M48 128Q36 92 62 60Q104 14 176 10Q180 46 158 70L146 72L148 82Q104 136 56 134Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 104L72 78M70 104L97 106\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M82 93L84 67M82 93L109 95\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 82L96 56M94 82L121 84\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106 71L108 45M106 71L133 73\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M118 60L120 34M118 60L145 62\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 49L132 23M130 49L157 51\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M142 38L144 12M142 38L169 40\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 152L170 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 128q-14-2-18-12M52 134q0 12-10 18M50 122q-14-8-14-18\" fill=\"none\" stroke=\"#B8C0C8\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "feather-hooks": "<path d=\"M30 6V154M170 6V154\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 10L112 34q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 46L112 70q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 82L112 106q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M37 118L112 142q10 6 14-4\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 22L88 44\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 58L88 80\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 94L88 116\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M163 130L88 152\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "hollow-bone": "<path d=\"M6 48Q24 30 44 46H156Q176 30 194 48Q186 62 194 78Q196 108 176 112Q164 114 156 108H44Q24 122 6 106Q-2 92 10 78Q0 62 6 48Z\" fill=\"#E3C9A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 58H150V96H50Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 94L74 60L92 94L110 60L128 94L146 60\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "flight-muscles": "<path d=\"M20 74Q40 34 100 36Q160 34 180 74Q150 62 100 64Q50 62 20 74Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 64Q100 54 142 64Q148 110 100 150Q52 110 58 64Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 70Q92 64 96 74V136Q62 110 64 70Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 70Q108 64 104 74V136Q138 110 136 70Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 74Q92 72 94 78V104Q80 94 80 74Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 74Q108 72 106 78V104Q120 94 120 74Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M96 66H104V142L100 148L96 142Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "wing-shapes": "<path d=\"M4 34Q100 4 196 34Q150 32 110 38Q104 50 100 50Q96 50 90 38Q50 32 4 34Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 82Q60 64 92 76Q96 70 100 70Q104 70 108 76Q140 64 144 82Q142 98 108 94L112 108H88L92 94Q58 98 56 82Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M34 142Q70 112 92 124Q96 116 100 116Q104 116 108 124Q130 112 166 142Q130 132 108 138L106 156H94L92 138Q70 132 34 142Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "hummingbird": "<path d=\"M176 154Q186 110 168 84\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 60Q164 52 178 62L186 80Q170 92 156 82Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M176 70l16-8M178 80l16 2\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"wig\"><path d=\"M66 74Q28 56 20 18Q62 24 84 66Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 66Q56 30 74 8Q96 34 90 64Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M58 96L22 126L40 128L42 142L74 104Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 98Q60 62 90 58Q96 38 112 42Q126 48 122 62Q116 94 84 106Q62 112 52 98Z\" fill=\"#5DA36F\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 62Q112 84 92 92Q98 72 108 64Z\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M124 54L156 68\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"112\" cy=\"52\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"113.3\" cy=\"50.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/>",
+  "night-flight": "<rect x=\"4\" y=\"6\" width=\"192\" height=\"148\" rx=\"12\" fill=\"#22365C\"/><circle cx=\"158\" cy=\"38\" r=\"18\" fill=\"#F5C04A\" stroke=\"none\"/><circle cx=\"150\" cy=\"34\" r=\"15\" fill=\"#22365C\" stroke=\"none\"/><path d=\"M28 23L30.1 27.9L35 30L30.1 32.1L28 37L25.9 32.1L21 30L25.9 27.9Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M66 17L67.5 20.5L71 22L67.5 23.5L66 27L64.5 23.5L61 22L64.5 20.5Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M104 28L105.8 32.2L110 34L105.8 35.8L104 40L102.2 35.8L98 34L102.2 32.2Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M24 79L25.5 82.5L29 84L25.5 85.5L24 89L22.5 85.5L19 84L22.5 82.5Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M182 80L183.8 84.2L188 86L183.8 87.8L182 92L180.2 87.8L176 86L180.2 84.2Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M130 62L131.2 64.8L134 66L131.2 67.2L130 70L128.8 67.2L126 66L128.8 64.8Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M60 127L61.5 130.5L65 132L61.5 133.5L60 137L58.5 133.5L55 132L58.5 130.5Z\" fill=\"#F5C04A\" stroke=\"none\"/><g class=\"bob\"><g transform=\"translate(96 92) rotate(-6) scale(0.75)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "compass": "<circle cx=\"100\" cy=\"80\" r=\"70\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"56\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 32L114 80H86Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 128L86 80H114Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"80\" r=\"7\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 12V22M100 138V148M32 80H42M158 80H168\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "tern-route": "<circle cx=\"100\" cy=\"80\" r=\"70\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 48Q66 24 92 34Q96 56 78 66Q70 92 84 108Q70 122 62 100Q42 80 40 48Z\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M112 46Q142 32 158 54Q156 80 142 84Q140 112 124 112Q116 90 112 78Q102 62 112 46Z\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M66 18Q100 6 134 18Q100 30 66 18Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M62 138Q100 126 138 138Q100 156 62 138Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M100 24Q82 60 98 88T102 130\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"2 9\"/><path d=\"M100 120L103 134M106.4 125.7L103 134 96.5 127.8\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"bob\"><g transform=\"translate(104 60) rotate(0) scale(0.36)\"><path d=\"M-30 0L-66-14L-50 0L-68 14L-28 8Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M4-4Q-20-52-62-62Q-34-30-26-2Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-34 0Q-6-18 34-10Q46-10 50 0Q36 14 6 14Q-22 14-34 0Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 4Q30 14 4 13Q18 4 46 4Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M12-2Q8 46-28 60Q-22 28-16 2Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M48-5L64 0L48 5Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"-3\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"-4.3\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "v-flight": "<g class=\"bob\"><path d=\"M85 23Q93 18 100 30Q107 18 115 23Q106 26 100 38Q94 26 85 23Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M59 51Q67 46 74 58Q81 46 89 51Q80 54 74 66Q68 54 59 51Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M111 51Q119 46 126 58Q133 46 141 51Q132 54 126 66Q120 54 111 51Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M33 79Q41 74 48 86Q55 74 63 79Q54 82 48 94Q42 82 33 79Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M137 79Q145 74 152 86Q159 74 167 79Q158 82 152 94Q146 82 137 79Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M7 107Q15 102 22 114Q29 102 37 107Q28 110 22 122Q16 110 7 107Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M163 107Q171 102 178 114Q185 102 193 107Q184 110 178 122Q172 110 163 107Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g>",
+  "syrinx": "<path d=\"M84 6H116V74Q120 92 150 112L138 136Q108 118 100 100Q92 118 62 136L50 112Q80 92 84 74Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 20H114M86 34H114M86 48H114M86 62H114\" fill=\"none\" stroke=\"#A9D3F0\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 80Q78 96 62 106L70 122Q92 108 96 94Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 80Q122 96 138 106L130 122Q108 108 104 94Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 122Q20 98 48 112L62 138Q56 158 24 156Q4 150 8 122Z\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M192 122Q180 98 152 112L138 138Q144 158 176 156Q196 150 192 122Z\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+  "singer": "<path d=\"M10 144H130\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(76 86) scale(1)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-34L72-42L54-28L70-18L49-20Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><g class=\"rise\"><ellipse cx=\"158\" cy=\"44\" rx=\"6\" ry=\"5\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M163 44V24L172 28\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"178\" cy=\"82\" rx=\"6\" ry=\"5\" fill=\"#3F7FC4\" stroke=\"none\"/><path d=\"M183 82V62L192 66\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"110\" rx=\"6\" ry=\"5\" fill=\"#5DA36F\" stroke=\"none\"/><path d=\"M155 110V90L164 94\" fill=\"none\" stroke=\"#5DA36F\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "song-lesson": "<path d=\"M4 142H196\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(56 84) scale(1)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-34L72-42L54-28L70-18L49-20Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><g class=\"rise\"><ellipse cx=\"116\" cy=\"34\" rx=\"6\" ry=\"5\" fill=\"#E8553A\" stroke=\"none\"/><path d=\"M121 34V14L130 18\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"138\" cy=\"52\" rx=\"6\" ry=\"5\" fill=\"#F08A3C\" stroke=\"none\"/><path d=\"M143 52V32L152 36\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(154 110) scale(-1 1)\"><g transform=\"translate(0 0) scale(0.55)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "crow": "<g class=\"bob\" transform=\"translate(96 82) scale(1.35)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#5F6B80\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g>",
+  "crow-hook": "<path d=\"M136 60H184V152H136Z\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M136 60V152H184V60\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M146 118H174L170 142H150Z\" fill=\"#F08A3C\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 118Q160 96 170 118\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(58 88) scale(0.95)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#5F6B80\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><path d=\"M112 62H160V96q0 12-10 10\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "crow-mask": "<path d=\"M118 54H128M184 54H196\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M124 24Q156 12 188 24Q194 78 156 114Q118 78 124 24Z\" fill=\"#B8C0C8\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"141\" cy=\"54\" rx=\"9\" ry=\"6\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"171\" cy=\"54\" rx=\"9\" ry=\"6\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M130 42q10-7 20-1M182 42q-10-7-20-1M145 90H167M156 60V74\" fill=\"none\" stroke=\"#1B2A33\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(50 94) scale(0.85)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#5F6B80\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#4A5568\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-34L72-42L54-28L70-18L49-20Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><path d=\"M106 58l6-8M108 74h8M106 90l7 5\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "brain-packed": "<ellipse cx=\"48\" cy=\"86\" rx=\"36\" ry=\"28\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"26.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"36.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"46.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"56.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"66.0\" cy=\"70.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"31.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"41.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"51.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"61.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"71.0\" cy=\"79.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"26.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"36.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"46.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"56.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"66.0\" cy=\"88.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"31.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"41.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"51.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"61.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"71.0\" cy=\"97.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"26.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"36.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"46.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"56.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"66.0\" cy=\"106.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><ellipse cx=\"144\" cy=\"80\" rx=\"48\" ry=\"58\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"130.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"150.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"120.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"140.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"160.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"180.0\" cy=\"68.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"110.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"130.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"150.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"170.0\" cy=\"86.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"120.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"140.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"160.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/><circle cx=\"180.0\" cy=\"104.0\" r=\"2.6\" fill=\"#E8553A\" stroke=\"none\"/>",
+  "seed-store": "<path d=\"M66 154Q74 90 62 6H138Q126 90 134 154Z\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"88\" cy=\"34\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"88\" cy=\"34\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"114\" cy=\"54\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"114\" cy=\"54\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"84\" cy=\"76\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"84\" cy=\"76\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"110\" cy=\"98\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"110\" cy=\"98\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><ellipse cx=\"90\" cy=\"124\" rx=\"11\" ry=\"8\" fill=\"#1B2A33\" stroke=\"none\"/><ellipse cx=\"90\" cy=\"124\" rx=\"7\" ry=\"5\" fill=\"#F5C04A\" stroke=\"none\"/><g transform=\"translate(34 74)\"><g transform=\"translate(0 0) scale(0.55)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g><path d=\"M4 106H64\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "fluffy": "<path d=\"M2 138H198\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(46 100) scale(0.62)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M14-34Q18-50 34-48Q50-44 51-30Q32-38 14-34Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g><g class=\"pulse\"><circle cx=\"136\" cy=\"82\" r=\"48\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M106 112Q136 134 168 106Q176 74 156 68Q124 78 106 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M106 50Q136 22 168 50Q140 58 106 50Z\" fill=\"#1B2A33\" stroke=\"none\"/><path d=\"M182 74L198 80L182 86Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"166\" cy=\"70\" r=\"5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"167.3\" cy=\"68.7\" r=\"1.75\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M92 66l-8-4M88 84h-9M92 102l-8 4M104 118l-5 7M124 130v5\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 130V137M146 129V137\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+  "warm-leg": "<path d=\"M62 4H138V40Q126 48 124 64V122L156 146H44L76 122V64Q74 48 62 40Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 10V124Q100 134 110 124\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 124V10\" fill=\"none\" stroke=\"#3F7FC4\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M94 50h12M94 74h12M94 98h12\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M83 60l7 9 7-9M103 84l7-9 7 9\" fill=\"none\" stroke=\"#F6EBDD\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "huddle": "<path d=\"M4 132H196\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"bob\"><circle cx=\"30\" cy=\"98\" r=\"27\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 112Q30 128 48 112Q30 98 12 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"22\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"23.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"38\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"39.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M25 97H35L30 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"76\" cy=\"98\" r=\"27\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M58 112Q76 128 94 112Q76 98 58 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"68\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"69.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"84\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"85.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M71 97H81L76 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"98\" r=\"27\" fill=\"#F0A6A0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M104 112Q122 128 140 112Q122 98 104 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"114\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"115.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"130\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"131.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M117 97H127L122 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"168\" cy=\"98\" r=\"27\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 112Q168 128 186 112Q168 98 150 112Z\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"160\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"161.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><circle cx=\"176\" cy=\"90\" r=\"3.5\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"177.3\" cy=\"88.7\" r=\"1.2249999999999999\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M163 97H173L168 104Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"2\"/></g>",
+  "feeder": "<path d=\"M100 4V24\" fill=\"none\" stroke=\"#5C6873\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M54 44L100 18L146 44Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"68\" y=\"44\" width=\"64\" height=\"82\" rx=\"4\" fill=\"#A9D3F0\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"71\" y=\"74\" width=\"58\" height=\"50\" fill=\"#F5C04A\"/><circle cx=\"80\" cy=\"84\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"94\" cy=\"92\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"108\" cy=\"82\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"120\" cy=\"96\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"84\" cy=\"106\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"100\" cy=\"110\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><circle cx=\"116\" cy=\"112\" r=\"3\" fill=\"#8A5A34\" stroke=\"none\"/><rect x=\"10\" y=\"126\" width=\"150\" height=\"10\" rx=\"4\" fill=\"#8A5A34\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"bob\" transform=\"translate(34 104)\"><g transform=\"translate(0 0) scale(0.42)\"><path d=\"M-34 8L-72 26L-62 36L-26 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 38V54M10 38V54M-12 54H4M4 54H18\" fill=\"none\" stroke=\"#F08A3C\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-38 6Q-34 -26 4-30Q14-52 34-48Q54-42 50-20Q50 30 8 40Q-30 42-38 6Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46-10Q46 26 10 36Q-6 38-12 28Q20 26 28-6Q36-14 46-10Z\" fill=\"#F5C04A\" stroke=\"none\"/><path d=\"M-30 4Q-14-18 14-8Q10 20-22 24Z\" fill=\"#3F7FC4\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50-32L70-25L49-19Z\" fill=\"#F5C04A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"-32\" r=\"4\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"37.3\" cy=\"-33.3\" r=\"1.4\" fill=\"#F6EBDD\" stroke=\"none\"/></g></g>",
+  "stork-arrow": "<path d=\"M92 104V152M108 104V152M84 152H94M100 152H112\" fill=\"none\" stroke=\"#E8553A\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 92Q56 62 110 66Q134 66 138 30L152 32Q156 88 120 106Q74 116 40 92Z\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 92Q56 72 96 78Q88 104 58 102Z\" fill=\"#1B2A33\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"26\" r=\"13\" fill=\"#F6EBDD\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M156 20L196 32L156 34Z\" fill=\"#E8553A\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"149\" cy=\"23\" r=\"3\" fill=\"#1B2A33\" stroke=\"none\"/><circle cx=\"150.3\" cy=\"21.7\" r=\"1.0499999999999998\" fill=\"#F6EBDD\" stroke=\"none\"/><path d=\"M108 6L160 78\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M152 74L168 90L164 68Z\" fill=\"#5C6873\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M108 6l-10 2M108 6l2-10M114 14l-10 2\" fill=\"none\" stroke=\"#8A5A34\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+ }
+}
