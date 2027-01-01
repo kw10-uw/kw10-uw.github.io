@@ -536,6 +536,24 @@
         "title": "Dlaczego gry wyglądają tak realistycznie",
         "subtitle": "Dwanaście efektów włączanych po kolei"
       }
+    },
+    {
+      "id": "black-death",
+      "world": "history",
+      "project": null,
+      "title": "The Black Death",
+      "subtitle": "A disease that remade Europe",
+      "lessons": 7,
+      "slides": 110,
+      "minutes": 28,
+      "checked": true,
+      "updated": "2027-01-01",
+      "art": "ship",
+      "icon": "<g transform=\"translate(5.61 -4.04) scale(0.963)\"><g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0 8) scale(1)\"><path d=\"M14 146q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0\" fill=\"none\" stroke=\"#3F83C4\" stroke-width=\"7\"></path><path d=\"M100 18V112\" stroke=\"currentColor\" stroke-width=\"4.78\"></path><clipPath id=\"s0\"><path d=\"M58 28H142Q154 58 142 88H58Q70 58 58 28Z\" fill=\"#FFF6E4\"></path></clipPath><path d=\"M58 28H142Q154 58 142 88H58Q70 58 58 28Z\" fill=\"#d0bfc0\"></path><g clip-path=\"url(#s0)\"><g transform=\"translate(-4.2 -3.1)\"><path d=\"M58 28H142Q154 58 142 88H58Q70 58 58 28Z\" fill=\"#FFF6E4\"></path></g></g><path d=\"M58 28H142Q154 58 142 88H58Q70 58 58 28Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.78\"></path><path d=\"M80 30Q90 58 80 86M100 30Q110 58 100 86M121 30Q131 58 121 86\" fill=\"none\" stroke=\"#E8442E\" stroke-width=\"7\"></path><clipPath id=\"s1\"><path d=\"M24 92L40 90V106H160V84L178 82L164 130Q160 138 150 138H52Q42 138 38 130Z\" fill=\"#9A5B34\"></path></clipPath><path d=\"M24 92L40 90V106H160V84L178 82L164 130Q160 138 150 138H52Q42 138 38 130Z\" fill=\"#83493b\"></path><g clip-path=\"url(#s1)\"><g transform=\"translate(-4.2 -3.1)\"><path d=\"M24 92L40 90V106H160V84L178 82L164 130Q160 138 150 138H52Q42 138 38 130Z\" fill=\"#9A5B34\"></path></g></g><path d=\"M24 92L40 90V106H160V84L178 82L164 130Q160 138 150 138H52Q42 138 38 130Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4.78\"></path><path d=\"M40 118H164\" stroke=\"#6E3D22\" stroke-width=\"4\"></path><path d=\"M100 18l22-6-22-6Z\" fill=\"#E8442E\" stroke=\"currentColor\" stroke-width=\"3\"></path></g></g></g>",
+      "pl": {
+        "title": "Czarna śmierć",
+        "subtitle": "Choroba, która zmieniła Europę"
+      }
     }
   ]
 }

@@ -1,0 +1,2921 @@
+{
+ "id": "black-death",
+ "world": "history",
+ "project": null,
+ "title": "The Black Death",
+ "subtitle": "A disease that remade Europe",
+ "promise": "After this path you can explain how plague reached Europe, what caused it, what people believed at the time, who was wrongly blamed, where quarantine comes from, and how life changed for the survivors.",
+ "rhythm": "One lesson a day: a week from start to finish.",
+ "concepts": [
+  {
+   "name": "Plague by trade route",
+   "intro": 1,
+   "reused": [
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "The years 1347 to 1353",
+   "intro": 1,
+   "reused": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Yersinia pestis",
+   "intro": 2,
+   "reused": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Fleas as carriers",
+   "intro": 2,
+   "reused": [
+    3,
+    7
+   ]
+  },
+  {
+   "name": "Ancient DNA as evidence",
+   "intro": 2,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Bad air (miasma)",
+   "intro": 3,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Ideas decide the remedy",
+   "intro": 3,
+   "reused": [
+    5,
+    7
+   ]
+  },
+  {
+   "name": "Scapegoats",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Rumour against evidence",
+   "intro": 4,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Quarantine",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Plague came back",
+   "intro": 5,
+   "reused": [
+    6,
+    7
+   ]
+  },
+  {
+   "name": "Scarce workers, higher pay",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  },
+  {
+   "name": "Uneven losses",
+   "intro": 6,
+   "reused": [
+    7
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "black-death-1",
+   "n": 1,
+   "title": "How did the Black Death cross Europe?",
+   "hook": "Graves in Asia, a port on the Black Sea, then ships.",
+   "explain": "Plague travelled along trade routes, reached the port of Messina by ship in October 1347, and had run through most of Europe by the early 1350s.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-1-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "How did the Black Death cross Europe?",
+     "body": "Old graves, a city under attack and ships in a Sicilian port give us clues.",
+     "fields": {
+      "hook": "The disease travelled along trade routes."
+     },
+     "art": "ship",
+     "source": "History.com, Black Death · Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature · Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-1-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "paper",
+     "title": "Too many graves from two years",
+     "body": "Two old cemeteries lie near Lake Issyk-Kul, in central Eurasia. An unusually high number of their graves date from 1338 and 1339.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Many graves from 1338 and 1339",
+        "x": 50,
+        "y": 55
+       },
+       {
+        "text": "Some texts name \"pestilence\" (mawtānā)",
+        "x": 21,
+        "y": 62
+       }
+      ]
+     },
+     "art": "graves",
+     "source": "Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "Old DNA gives a name",
+     "body": "The three were buried at Kara-Djigach, one of the two cemeteries. A 2022 study rebuilt two old genomes of the plague bacterium. Both belong to the same strain.",
+     "fields": {
+      "value": "3",
+      "unit": "of 7 people",
+      "context": "had possible traces of plague bacteria in their DNA samples"
+     },
+     "art": "tooth",
+     "source": "Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature · World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "paper",
+     "title": "What the graves can't tell us",
+     "body": "People in this valley relied on trade. Did plague leave here with traders? This study cannot answer that.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "What the study supports",
+        "value": "A source of the plague pandemic in central Eurasia, in the early 1300s"
+       },
+       {
+        "label": "What it cannot show",
+        "value": "How the disease spread"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Quick check: clues from the graves",
+     "body": "",
+     "fields": {
+      "question": "What can the study of these graves not show?",
+      "options": [
+       "That some people died of a pestilence",
+       "That many graves date from 1338 and 1339",
+       "How the disease spread"
+      ],
+      "correct": 2,
+      "explanation": "Some grave texts name a pestilence, and many graves date from 1338 and 1339. But the study cannot show how the disease spread."
+     },
+     "art": null,
+     "source": "Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-1-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "draft",
+     "title": "Plague strikes an army at Caffa",
+     "body": "Caffa was a port in the Crimea, on the Black Sea. In 1343 a Mongol army surrounded it. This is called a siege.",
+     "fields": {
+      "steps": [
+       {
+        "label": "1343",
+        "text": "A Mongol army begins a siege"
+       },
+       {
+        "label": "1344",
+        "text": "The siege ends in February"
+       },
+       {
+        "label": "1345",
+        "text": "The Mongols besiege Caffa again"
+       },
+       {
+        "label": "1346",
+        "text": "Plague in the army ends the siege"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "dark-tracery",
+     "title": "A terrible story from Caffa",
+     "body": "Gabriele de' Mussi, a notary from Piacenza, wrote that the attackers threw dead bodies into the city. He said boats then took death to Genoa, Venice and other places.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Catapult, loaded with bodies, he wrote",
+        "x": 28,
+        "y": 42
+       },
+       {
+        "text": "The city wall",
+        "x": 80,
+        "y": 60
+       }
+      ]
+     },
+     "art": "catapult",
+     "source": "Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "paper",
+     "title": "Did Caffa really matter so much?",
+     "body": "De' Mussi does not claim he saw these events. His account is probably secondhand, and no other source confirms it. The Mongols also controlled several other ports in the Crimea.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "De' Mussi's story",
+        "value": "People fleeing Caffa brought the Black Death"
+       },
+       {
+        "label": "A 2002 study",
+        "value": "He was probably wrong: the attack is unlikely to have been decisive"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "draft",
+     "title": "In stages, like a relay race",
+     "body": "Plague seems to have moved in stages, on many ships instead of a few. From the Crimea, it took more than a year to reach Europe.",
+     "fields": {
+      "familiar": "A relay race",
+      "concept": "Plague travelling by ship",
+      "pairs": [
+       {
+        "familiar": "The runners",
+        "real": "Many ships"
+       },
+       {
+        "familiar": "Each runner's part",
+        "real": "One stage by sea"
+       },
+       {
+        "familiar": "The baton",
+        "real": "The plague"
+       }
+      ],
+      "where_it_breaks": "A relay team has one baton. Plague was not limited to one ship."
+     },
+     "art": null,
+     "source": "Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Quick check: the Caffa story",
+     "body": "",
+     "fields": {
+      "question": "What makes the story of ships fleeing Caffa less convincing?",
+      "options": [
+       "Plague seems to have come in stages",
+       "Caffa was never attacked",
+       "The Mongol army had no plague"
+      ],
+      "correct": 0,
+      "explanation": "Plague took over a year to reach Europe, probably on many ships. Caffa really was besieged, and plague did strike the Mongol army."
+     },
+     "art": null,
+     "source": "Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-1-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "dark-tracery",
+     "title": "October 1347: ships reach Messina",
+     "body": "Ships from the Black Sea arrived at Messina, a port in Sicily. Sources disagree on how many: 12 or four. The authorities sent them away, but too late.",
+     "fields": {
+      "image_desc": "A medieval trading ship with a striped square sail",
+      "caption": "Most of the sailors were already dead"
+     },
+     "art": "ship",
+     "source": "History.com, Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "map",
+     "surface": "paper",
+     "title": "Follow the plague on the map",
+     "body": "",
+     "fields": {
+      "eyebrow": "Plague on the move",
+      "pins": [
+       {
+        "name": "Caffa",
+        "lon": 35.38,
+        "lat": 45.03,
+        "text": "A port in the Crimea. Plague struck the Mongol army that besieged it."
+       },
+       {
+        "name": "Messina",
+        "lon": 15.55,
+        "lat": 38.19,
+        "text": "Ships from the Black Sea brought plague here in October 1347."
+       },
+       {
+        "name": "Genoa",
+        "lon": 8.93,
+        "lat": 44.41,
+        "text": "Plague arrived in January 1348. It reached Venice in the same month."
+       },
+       {
+        "name": "Marseille",
+        "lon": 5.37,
+        "lat": 43.3,
+        "text": "Plague reached this port. The authorities chased away a ship with plague victims."
+       },
+       {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "text": "Plague had struck Paris by the middle of 1348."
+       }
+      ],
+      "note": "Borders drawn here are modern."
+     },
+     "art": null,
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · History.com, Black Death · Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Across Europe in about five years",
+     "body": "By the early 1350s, the Black Death had passed. But plague came back later, in less severe outbreaks.",
+     "fields": {
+      "events": [
+       {
+        "date": "October 1347",
+        "event": "Plague reaches Messina"
+       },
+       {
+        "date": "January 1348",
+        "event": "Genoa and Venice"
+       },
+       {
+        "date": "June 1348",
+        "event": "England"
+       },
+       {
+        "date": "1350–1352",
+        "event": "Outbreaks in Scandinavia and Russia"
+       }
+      ]
+     },
+     "art": null,
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · History.com, Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Use it: where would plague go?",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "It is 1348. Plague is in a busy port. Think about the route so far. Which place is most at risk next?",
+      "options": [
+       "A lonely farm that nobody visits",
+       "A city that trades with the port",
+       "All places equally, on the same day"
+      ],
+      "correct": 1,
+      "reveal": "Plague moved along trade routes. It reached Rome and Florence, two cities at the centre of a web of such routes. But trade does not explain everything: Milan, for example, avoided the worst."
+     },
+     "art": null,
+     "source": "History.com, Black Death · Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-1-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "paper",
+     "title": "How many people died?",
+     "body": "Totals range from over 20 million to over 50 million deaths. Records from the time are few and incomplete, and some regions lost far more people than others.",
+     "fields": {
+      "value": "30–50%",
+      "unit": "of Europe's people",
+      "context": "died, by some estimates. Totals in millions differ a lot."
+     },
+     "art": "candle",
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE · History.com, Black Death · Izdebski et al. (2022), Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic, Nature Ecology & Evolution · World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-1-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark-tracery",
+     "title": "You can now trace the plague's path",
+     "body": "Plague travelled along trade routes, probably in stages on many ships. Within about five years, it had struck much of Europe.",
+     "fields": {
+      "chain": [
+       "1338–1339: many graves in central Eurasia",
+       "The graves cannot show how it spread",
+       "October 1347: plague reaches Messina",
+       "1348: Genoa, Venice, Paris and England",
+       "Early 1350s: the Black Death has passed"
+      ]
+     },
+     "art": null,
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · History.com, Black Death · Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature · Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-1-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "paper",
+     "title": "Next: what made it so deadly?",
+     "body": "People could not see the killer. It was far too small.",
+     "fields": {},
+     "art": null,
+     "source": "World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "black-death-2",
+   "n": 2,
+   "title": "What made the Black Death so deadly?",
+   "hook": "The killer was too small for anyone to see.",
+   "explain": "A bacterium, Yersinia pestis, usually passed on by fleas, caused the plague. Ancient DNA proved it, but how it spread so fast is still debated.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-2-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "What made the Black Death so deadly?",
+     "body": "A bacterium caused it, and fleas carried it. How it spread through Europe is still not fully clear.",
+     "fields": {
+      "hook": "The killer was too small for anyone to see."
+     },
+     "art": "bacterium",
+     "source": "Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-2-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "diagram",
+     "surface": "paper",
+     "title": "Painful swellings were a clear sign",
+     "body": "These swellings are called buboes. They are swollen lymph nodes, small parts of the body's lymphatic system. People also had fever, chills, vomiting and terrible pain.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Swelling under the armpit",
+        "x": 35,
+        "y": 46
+       },
+       {
+        "text": "Swelling at the groin",
+        "x": 57,
+        "y": 76
+       }
+      ]
+     },
+     "art": "body",
+     "source": "History.com, Black Death · World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Plague comes in three forms",
+     "body": "The bubonic form, with its swellings, is the one seen most often. The other two are rarer and severe.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Bubonic: in the lymph nodes",
+        "value": "The most common form, with painful swellings"
+       },
+       {
+        "label": "Pneumonic: in the lungs",
+        "value": "The most dangerous form. Fatal unless treated early"
+       },
+       {
+        "label": "Septicaemic: in the blood",
+        "value": "Fatal unless treated early"
+       }
+      ]
+     },
+     "art": null,
+     "source": "World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "big_number",
+     "surface": "dark-tracery",
+     "title": "Without treatment, plague is very deadly",
+     "body": "Symptoms often start one to seven days after infection. Then it can go fast: untreated pneumonic plague can kill within 18 to 24 hours of the first symptoms.",
+     "fields": {
+      "value": "30–100%",
+      "unit": "of patients",
+      "context": "die if plague is not treated"
+     },
+     "art": null,
+     "source": "World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Quick check: the signs of plague",
+     "body": "",
+     "fields": {
+      "question": "What are buboes?",
+      "options": [
+       "Painful swollen lymph nodes",
+       "Insects that live on rats",
+       "Medicines used against plague"
+      ],
+      "correct": 0,
+      "explanation": "Buboes are the typical sign of bubonic plague, the most common form. They appeared at the groin or under the armpits."
+     },
+     "art": null,
+     "source": "History.com, Black Death · World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-2-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "paper",
+     "title": "The cause was a tiny bacterium",
+     "body": "It is called Yersinia pestis. Medieval doctors did not know that bacteria existed. The French biologist Alexandre Yersin discovered this one at the end of the 19th century.",
+     "fields": {
+      "image_desc": "Bacteria seen under a microscope",
+      "caption": "Yersinia pestis, the plague bacterium"
+     },
+     "art": "bacterium",
+     "source": "History.com, Black Death · World Health Organization, Plague (fact sheet) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "A flea bite can pass it on",
+     "body": "The bacterium usually lives in small mammals and their fleas. When an infected flea bites a person, the person can get plague.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Mouth parts: the bite infects",
+        "x": 21,
+        "y": 60
+       },
+       {
+        "text": "Body: can carry the bacterium",
+        "x": 60,
+        "y": 45
+       }
+      ]
+     },
+     "art": "flea",
+     "source": "World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "callback",
+     "surface": "dark-tracery",
+     "title": "The same bacterium in older graves",
+     "body": "The graves lie in the Chüy Valley in central Eurasia. The communities there relied on trade.",
+     "fields": {
+      "from": "Lesson 1: graves from 1338 and 1339",
+      "then": "Two cemeteries had unusually many graves from these years. Some inscriptions named a pestilence.",
+      "now": "Scientists found DNA of Yersinia pestis in people buried at one of them, Kara-Djigach."
+     },
+     "art": "graves",
+     "source": "Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "black-death-2-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "From lesson 1: plague reaches Europe",
+     "body": "",
+     "fields": {
+      "question": "Which port did plague reach by ship in October 1347?",
+      "options": [
+       "Venice, in Italy",
+       "Messina, in Sicily",
+       "London, in England"
+      ],
+      "correct": 1,
+      "explanation": "Ships from the Black Sea brought it to Messina. Venice was hit in January 1348, and England in June 1348.",
+      "recall_of": "black-death-1"
+     },
+     "art": "ship",
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · History.com, Black Death",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-2-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "paper",
+     "title": "Old teeth gave strong evidence",
+     "body": "Researchers had disagreed about what caused the Black Death. A study from 2011 looked for answers in East Smithfield, a cemetery in London.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Cemetery",
+        "text": "Set up in 1348 or 1349 for victims"
+       },
+       {
+        "label": "Search",
+        "text": "Researchers checked 46 teeth and 53 bones"
+       },
+       {
+        "label": "DNA",
+        "text": "Teeth still held DNA of Yersinia pestis"
+       },
+       {
+        "label": "Genome",
+        "text": "They rebuilt the bacterium's genome, its DNA code"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "tooth",
+     "source": "Bos et al. (2011), A draft genome of Yersinia pestis from victims of the Black Death, Nature",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "The old genome showed nothing special",
+     "body": "So the bacterium alone may not explain why this plague was so deadly. Other things may have mattered: the environment, the carriers, and how easily people fell ill.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "A simple idea",
+        "value": "The medieval bacterium was a specially deadly type"
+       },
+       {
+        "label": "What the genome showed",
+        "value": "No changes found only in the medieval bacterium"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Bos et al. (2011), A draft genome of Yersinia pestis from victims of the Black Death, Nature",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "paper",
+     "title": "Two of the ideas about the spread",
+     "body": "How plague spread in Europe is still not clear. Rats and their fleas, or human fleas and lice? A third idea is the lung form, pneumonic plague.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Idea 1: rats have plague",
+        "x": 22,
+        "y": 26
+       },
+       {
+        "text": "Their fleas bite people",
+        "x": 62,
+        "y": 24
+       },
+       {
+        "text": "Idea 2: a person has plague",
+        "x": 18,
+        "y": 68
+       },
+       {
+        "text": "Human fleas and lice carry it",
+        "x": 57,
+        "y": 75
+       },
+       {
+        "text": "The next person falls ill",
+        "x": 86,
+        "y": 68
+       }
+      ]
+     },
+     "art": "routes",
+     "source": "Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "dark-tracery",
+     "title": "A 2018 study tested the ideas",
+     "body": "It compared models of plague with deaths in nine old outbreaks, among them Moscow and Malta. The models were simple and left out local conditions. They are not direct proof.",
+     "fields": {
+      "value": "7 of 9",
+      "unit": "outbreaks",
+      "context": "fitted the human fleas and lice model best"
+     },
+     "art": "rat",
+     "source": "Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Spot the mistake: a bold headline",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A headline about the 2018 study says: \"Scientists prove that human fleas and lice spread the Black Death.\" What is wrong?",
+      "options": [
+       "The study did not look at fleas or lice at all",
+       "The rat model fitted best in all nine outbreaks",
+       "The study used models, which are not proof"
+      ],
+      "correct": 2,
+      "reveal": "The human fleas and lice model fitted best in seven of nine outbreaks. That supports the idea. But the models were simple, and how plague spread in Europe is still not clear."
+     },
+     "art": null,
+     "source": "Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-2-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "Plague still exists, but is treatable",
+     "body": "People in several countries still get plague. Today, antibiotics work against it if the illness is found in time.",
+     "fields": {
+      "events": [
+       {
+        "date": "October 1347",
+        "event": "Plague reaches Messina by ship"
+       },
+       {
+        "date": "Late 19th century",
+        "event": "Yersin discovers the bacterium"
+       },
+       {
+        "date": "2019–2025",
+        "event": "Most reports: DR Congo and Madagascar"
+       }
+      ]
+     },
+     "art": null,
+     "source": "History.com, Black Death · World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-2-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark-tracery",
+     "title": "You now know what caused the plague",
+     "body": "We know the bacterium. Why it was so deadly, and how it spread, is only partly understood.",
+     "fields": {
+      "chain": [
+       "Yersinia pestis, a bacterium, causes plague",
+       "Infected fleas pass it on by biting",
+       "Untreated, it kills 30 to 100 percent of patients",
+       "DNA in teeth from London showed the bacterium",
+       "How it spread in Europe is still not clear"
+      ]
+     },
+     "art": "tooth",
+     "source": "Bos et al. (2011), A draft genome of Yersinia pestis from victims of the Black Death, Nature · Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS · World Health Organization, Plague (fact sheet)",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-2-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "paper",
+     "title": "Next: what people thought caused it",
+     "body": "The planets, bad air, or the anger of God.",
+     "fields": {},
+     "art": null,
+     "source": "World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "black-death-3",
+   "n": 3,
+   "title": "What did people think caused the plague?",
+   "hook": "Planets, bad air, or an angry God.",
+   "explain": "Nobody knew about germs. People explained plague with God's anger, the planets and bad air, and their remedies followed from those ideas.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-3-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "What did people think caused the plague?",
+     "body": "Planets, bad air or an angry God: people looked for a cause, and then for a remedy to match.",
+     "fields": {
+      "hook": "Some remedies were logical. The ideas behind them were wrong."
+     },
+     "art": "planets",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-3-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "paper",
+     "title": "The real cause was still unknown",
+     "body": "During the Black Death, people had to explain the disease without knowing about this germ.",
+     "fields": {
+      "from": "Lesson 2: the germ behind the plague",
+      "then": "The plague was caused by a germ, a bacterium.",
+      "now": "In 1348, nobody had discovered it. That happened more than 500 years later, at the end of the 19th century."
+     },
+     "art": "bacterium",
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "black-death-3-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Paris doctors looked to the sky",
+     "body": "In October 1348, the medical faculty in Paris wrote a report. It pointed to 20 March 1345, when three planets met in the sign of Aquarius.",
+     "fields": {
+      "image_desc": "Three planets close together above a town",
+      "caption": "Three planets close together in the sky"
+     },
+     "art": "planets",
+     "source": "University of Wisconsin-Milwaukee (Martha Carlin), The Report of the Paris Medical Faculty, October 1348",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "paper",
+     "title": "How planets were thought to spoil air",
+     "body": "This is what the report said, not what we know today. It also said that any plague comes from God's will.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Planets",
+        "text": "Three planets meet in 1345"
+       },
+       {
+        "label": "Vapours",
+        "text": "Jupiter pulls harmful vapours from the ground"
+       },
+       {
+        "label": "Air",
+        "text": "Clean air goes bad when things mix in"
+       },
+       {
+        "label": "Bodies",
+        "text": "Hot, moist bodies are most at risk"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "badair",
+     "source": "History.com, Black Death · University of Wisconsin-Milwaukee (Martha Carlin), The Report of the Paris Medical Faculty, October 1348",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Quick check: the Paris report",
+     "body": "",
+     "fields": {
+      "question": "Besides God's will, what did the Paris report blame for the plague?",
+      "options": [
+       "Rats and their fleas",
+       "A germ in the blood",
+       "Planets and bad air"
+      ],
+      "correct": 2,
+      "explanation": "The report named three planets that met in 1345, and harmful vapours. The germ was discovered at the end of the 19th century."
+     },
+     "art": null,
+     "source": "History.com, Black Death · University of Wisconsin-Milwaukee (Martha Carlin), The Report of the Paris Medical Faculty, October 1348",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-3-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Against bad air: flowers and smoke",
+     "body": "People thought plague spread through bad air. So they filled homes with smoke or incense, and sat close to very hot fires. Flowers held to the face were thought to clean the lungs.",
+     "fields": {
+      "image_desc": "A small bunch of flowers",
+      "caption": "Flowers also covered the smell of death"
+     },
+     "art": "posy",
+     "source": "World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "paper",
+     "title": "Another idea: the body's fluids",
+     "body": "Body fluids, called humours, were linked to earth, water, air and fire. If they were out of balance, people thought, you fell ill.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Balance",
+        "text": "Humours in balance keep you healthy"
+       },
+       {
+        "label": "Illness",
+        "text": "\"Bad blood\" makes you ill"
+       },
+       {
+        "label": "Remedy",
+        "text": "Leeches on the body draw it out"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "analogy",
+     "surface": "dark-tracery",
+     "title": "A logical repair, the wrong fault",
+     "body": "If you believe the battery is flat, charging it makes sense. But it cannot help when the fuel tank is empty.",
+     "fields": {
+      "familiar": "A car that will not start",
+      "concept": "A plague remedy",
+      "pairs": [
+       {
+        "familiar": "Guess: flat battery",
+        "real": "Belief: bad air"
+       },
+       {
+        "familiar": "Charge the battery",
+        "real": "Fill homes with smoke"
+       },
+       {
+        "familiar": "Real fault: no fuel",
+        "real": "Real cause: a germ"
+       }
+      ],
+      "where_it_breaks": "A wrong repair usually costs time. Some plague remedies killed people."
+     },
+     "art": null,
+     "source": "History.com, Black Death · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Match the idea with the remedy",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Think like someone in 1348. Each remedy follows from an idea about the cause. Which pair fits together?",
+      "options": [
+       "Bad blood: carry flowers",
+       "Bad air: fill the house with smoke",
+       "Bad air: put leeches on the body"
+      ],
+      "correct": 1,
+      "reveal": "Smoke was used against bad air, and flowers were thought to clean the lungs. Leeches belong to another idea: drawing out \"bad blood\". Each remedy makes sense if you accept its idea, but the real cause was a germ."
+     },
+     "art": null,
+     "source": "History.com, Black Death · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-3-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "paper",
+     "title": "Money changed what people could try",
+     "body": "Medicine was powerless against plague. Some remedies did harm: arsenic and mercury killed people faster than the plague did.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The wealthy",
+        "value": "A potion called theriac, crushed emeralds, or leaving the area"
+       },
+       {
+        "label": "People who could not afford emeralds",
+        "value": "Arsenic or mercury. Leaving was usually not possible"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-10",
+     "order": 10,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "From lesson 2: the real carrier",
+     "body": "",
+     "fields": {
+      "question": "What do we now know could pass the plague to people?",
+      "options": [
+       "Bites of infected fleas",
+       "Bad air from the ground",
+       "Three planets in Aquarius"
+      ],
+      "correct": 0,
+      "explanation": "The germ could pass to people through the bite of infected fleas. Bad air and planets were explanations of the time.",
+      "recall_of": "black-death-2"
+     },
+     "art": null,
+     "source": "History.com, Black Death · University of Wisconsin-Milwaukee (Martha Carlin), The Report of the Paris Medical Faculty, October 1348 · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-3-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Some people punished themselves in public",
+     "body": "People called flagellants whipped themselves in public. It did not work. The pope worried about losing authority to them. He resisted, and the movement fell apart.",
+     "fields": {
+      "image_desc": "A letter with a seal"
+     },
+     "art": "bull",
+     "source": "History.com, Black Death · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "paper",
+     "title": "A wrong idea, but a sensible rule",
+     "body": "Separating the sick could not cure plague, but it helped stop the spread. People had also noticed that the disease passed between people. Why ships waited 40 days is not known for sure.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Wrong idea",
+        "text": "Bad air carries the disease"
+       },
+       {
+        "label": "Rule",
+        "text": "Keep ships waiting, later for 40 days"
+       },
+       {
+        "label": "Result",
+        "text": "Longer than plague takes to show itself"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "harbour",
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "The beaked doctor came much later",
+     "body": "This costume is from the 17th century, not the Black Death. It is usually credited to the doctor Charles de Lorme. It did not help much.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Beak with herbs, against bad air",
+        "x": 22,
+        "y": 58
+       },
+       {
+        "text": "Hat of goat leather",
+        "x": 51,
+        "y": 14
+       },
+       {
+        "text": "Coat covered in scented wax",
+        "x": 48,
+        "y": 82
+       }
+      ]
+     },
+     "art": "beak",
+     "source": "History.com, Black Death · National Geographic, plague doctors",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-3-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Spot the mistake: a film about 1348",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A film set in 1348 shows three things: a house filled with smoke, a doctor in a beaked mask, and a patient with leeches. Which one does not belong?",
+      "options": [
+       "The house filled with smoke",
+       "The doctor's beaked mask",
+       "The patient with leeches"
+      ],
+      "correct": 1,
+      "reveal": "The beaked costume is from the 17th century. Smoke and leeches were medieval remedies for plague. But the beak rests on the same old idea: its herbs were meant to keep out bad air."
+     },
+     "art": null,
+     "source": "National Geographic, plague doctors · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-3-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark-tracery",
+     "title": "You now know how people explained plague",
+     "body": "A logical remedy can rest on a wrong idea. And a wrong idea can still lead to a sensible rule.",
+     "fields": {
+      "chain": [
+       "In 1348, the germ was still unknown",
+       "People blamed God, planets and bad air",
+       "Remedies followed from such ideas",
+       "Medicine failed, and some remedies killed",
+       "Separating the sick did help"
+      ]
+     },
+     "art": "badair",
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · University of Wisconsin-Milwaukee (Martha Carlin), The Report of the Paris Medical Faculty, October 1348 · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-3-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "paper",
+     "title": "Next: who was blamed?",
+     "body": "A false story about poisoned wells ended in the murder of thousands.",
+     "fields": {},
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "black-death-4",
+   "n": 4,
+   "title": "Who was blamed for the Black Death?",
+   "hook": "A false rumour about poisoned wells cost many lives.",
+   "explain": "Jewish communities were falsely accused of poisoning wells and many were murdered, although the pope and others said the accusation made no sense.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-4-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "Who was blamed for the Black Death?",
+     "body": "Jewish communities, among others, and falsely. This is the story of what was done to them.",
+     "fields": {
+      "hook": "A false rumour about poisoned wells cost thousands of lives."
+     },
+     "art": "candle",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-4-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "paper",
+     "title": "A false rumour about wells",
+     "body": "In 1348, plague came to much of Europe. A false rumour said that Jews were poisoning wells. They were not. Thousands were murdered because of this story.",
+     "fields": {
+      "image_desc": "A village well with a roof and a bucket",
+      "caption": "A village well"
+     },
+     "art": "well",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · History.com, Black Death · Jewish Virtual Library, The Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "From lesson 3: the unknown cause",
+     "body": "",
+     "fields": {
+      "question": "Why could no doctor in 1348 name the real cause of plague?",
+      "options": [
+       "They did not know about bacteria",
+       "They were ordered to keep it secret",
+       "They had never seen a sick person"
+      ],
+      "correct": 0,
+      "explanation": "Medieval doctors had no idea about bacteria. People blamed bad air, the planets or the anger of God instead.",
+      "recall_of": "black-death-3"
+     },
+     "art": null,
+     "source": "World History Encyclopedia, Black Death · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-4-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "callback",
+     "surface": "draft",
+     "title": "When no one knows the cause",
+     "body": "The real cause of the plague was unknown, and a false story spread. Fear of the plague was one reason for the violence, a modern editor says.",
+     "fields": {
+      "from": "Lesson 3: ideas decide what people do",
+      "then": "Doctors did not know the real cause. Some remedies were burning herbs or bathing in vinegar.",
+      "now": "A false idea can lead to violence. The untrue story about wells was used against Jewish communities."
+     },
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · History.com, Black Death · Jewish Virtual Library, The Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "black-death-4-04",
+     "order": 4,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "paper",
+     "title": "Forced confessions prove nothing",
+     "body": "Jewish people were tortured to make them confess to a crime that had not happened. What they said under torture is not evidence.",
+     "fields": {
+      "steps": [
+       {
+        "label": "False claim",
+        "text": "Jews were falsely accused of poisoning wells"
+       },
+       {
+        "label": "Torture",
+        "text": "First used for this in September 1348"
+       },
+       {
+        "label": "False confession",
+        "text": "People confessed whatever their questioners suggested"
+       },
+       {
+        "label": "More victims",
+        "text": "Under torture, people accused others too"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "dark-tracery",
+     "title": "Thousands of Jewish people were murdered",
+     "body": "They were killed for something they had not done. One source says at least 200 towns and small villages. Another says about 300 Jewish communities were affected.",
+     "fields": {
+      "value": "200",
+      "unit": "towns and villages, at least",
+      "context": "where Jewish people were murdered"
+     },
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "timeline",
+     "surface": "paper",
+     "title": "Strasbourg, February 1349",
+     "body": "The town council wanted to save the Jews. It was removed. Days later, about two thousand people were burned to death, the chronicle says.",
+     "fields": {
+      "events": [
+       {
+        "date": "9-10 February",
+        "event": "The protecting council is removed"
+       },
+       {
+        "date": "14 February",
+        "event": "Jewish people murdered in their cemetery"
+       },
+       {
+        "date": "Afterwards",
+        "event": "Debts owed to them are cancelled"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "The chronicler named money as the reason",
+     "body": "He wrote that the Jews would not have been burned if they had been poor and the lords had not owed them money.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "The false accusation",
+        "value": "Poisoned wells. It was untrue."
+       },
+       {
+        "label": "The chronicler's reason",
+        "value": "Money that others owed to Jewish people"
+       },
+       {
+        "label": "A modern editor's reasons",
+        "value": "Religious hatred, fear of plague, and anger about money"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "What the chronicler understood",
+     "body": "",
+     "fields": {
+      "question": "What did the chronicler name as the reason for the murders in Strasbourg?",
+      "options": [
+       "A failed harvest",
+       "Money",
+       "A lost war"
+      ],
+      "correct": 1,
+      "explanation": "He wrote that money killed them. Lords were in debt to Jewish people, and those debts were cancelled. The accusation itself was false."
+     },
+     "art": null,
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-4-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "steps",
+     "surface": "paper",
+     "title": "The pope said it made no sense",
+     "body": "The pope argued against the false accusation. In Avignon, where he lived, he protected Jewish people.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Jews too",
+        "text": "Plague struck Jewish people as well"
+       },
+       {
+        "label": "Other nations",
+        "text": "It struck many other nations"
+       },
+       {
+        "label": "Conclusion",
+        "text": "The accusation is not believable"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "bull",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Test a rumour against the evidence",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "A message says: \"People with new phones are making the old phones slow.\" But the new phones are just as slow. What does this tell you?",
+      "options": [
+       "It is true, because many people shared it",
+       "Old phones are always slow",
+       "The story does not fit what we see"
+      ],
+      "correct": 2,
+      "reveal": "The accused have the same problem, so the story makes little sense. The pope gave a similar reason to doubt the rumour about wells: plague struck Jewish people too, and many other nations."
+     },
+     "art": null,
+     "source": "Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-4-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Others tried to protect them",
+     "body": "The rulers Charles IV and Peter IV of Aragon tried to protect Jewish people. So did leading families in Basel and the council of Strasbourg. In both towns, they failed.",
+     "fields": {
+      "image_desc": "A royal order with a crown and a red seal",
+      "caption": "A royal order with a seal"
+     },
+     "art": "law",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "big_number",
+     "surface": "paper",
+     "title": "Many fled. Strasbourg changed its rule",
+     "body": "Thousands fled to eastern Europe, including Poland. Strasbourg had decided to keep Jews out for a hundred years. The city let them in again before twenty years had passed.",
+     "fields": {
+      "value": "1368",
+      "unit": "Strasbourg",
+      "context": "the year the city let Jewish people live there again"
+     },
+     "art": "gate",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · History.com, Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-4-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark-tracery",
+     "title": "Who was blamed, and why wrongly",
+     "body": "Jewish communities were falsely accused, and thousands of people were murdered. The pope said the accusation made no sense. Some others tried to protect them.",
+     "fields": {
+      "chain": [
+       "Doctors did not know the real cause",
+       "A false rumour blamed Jewish communities",
+       "Torture forced false confessions",
+       "The pope objected: plague struck Jews too",
+       "Still, thousands of Jewish people were murdered"
+      ]
+     },
+     "art": "candle",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-4-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "paper",
+     "title": "Next: who invented quarantine?",
+     "body": "One port city made travellers wait for thirty days.",
+     "fields": {},
+     "art": null,
+     "source": "Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026)",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "black-death-5",
+   "n": 5,
+   "title": "Who invented quarantine?",
+   "hook": "One port city made travellers wait thirty days.",
+   "explain": "Plague kept coming back, so port cities began to keep travellers apart: Dubrovnik from 1377, then Venice with a permanent plague hospital in 1423.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-5-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "Who invented quarantine?",
+     "body": "Plague kept coming back. Some port cities began to keep travellers and ships apart.",
+     "fields": {
+      "hook": "A city on the Dalmatian coast made travellers wait."
+     },
+     "art": "harbour",
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-5-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "timeline",
+     "surface": "paper",
+     "title": "Plague came back again and again",
+     "body": "These later outbreaks were less severe than the Black Death. But plague also returned from time to time in the centuries after 1400.",
+     "fields": {
+      "events": [
+       {
+        "date": "1347–1352",
+        "event": "The Black Death in Europe"
+       },
+       {
+        "date": "1362–1363",
+        "event": "Plague returns"
+       },
+       {
+        "date": "1369",
+        "event": "Another outbreak"
+       },
+       {
+        "date": "1374",
+        "event": "Another outbreak"
+       },
+       {
+        "date": "1390",
+        "event": "Another outbreak"
+       }
+      ]
+     },
+     "art": null,
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "guess_number",
+     "surface": "signal-tracery",
+     "title": "Guess: how long was the wait?",
+     "body": "",
+     "fields": {
+      "question": "In 1377, Dubrovnik introduced a quarantine for travellers. How many days did it last?",
+      "min": 1,
+      "max": 90,
+      "answer": 30,
+      "unit": "days",
+      "explanation": "The first quarantine lasted 30 days. The 40-day wait came later."
+     },
+     "art": null,
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-5-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "picture",
+     "surface": "draft",
+     "title": "Dubrovnik was first, in 1377",
+     "body": "The city, in today's Croatia, was then also called Ragusa. From 1377, travellers had to wait 30 days. Another 30 days could follow in Cavtat or on the island of Mrkan.",
+     "fields": {
+      "image_desc": "A medieval trading ship with a striped square sail",
+      "caption": "A trading ship of the time"
+     },
+     "art": "ship",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "paper",
+     "title": "From 30 days to 40",
+     "body": "Later, the wait grew to 40 days. The Italian word for 40 is \"quaranta\". It gave us the word \"quarantine\".",
+     "fields": {
+      "labels": [
+       {
+        "text": "At first: 30 days",
+        "x": 45,
+        "y": 50
+       },
+       {
+        "text": "Later: ten more days",
+        "x": 50,
+        "y": 81
+       }
+      ]
+     },
+     "art": "forty",
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-05",
+     "order": 5,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "draft",
+     "title": "Why 40 days? We don't know",
+     "body": "The reason for choosing 40 is not known. There are different ideas about it. Here are two.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Idea 1: bad air",
+        "value": "People believed bad air needed 40 days to leave bodies and goods"
+       },
+       {
+        "label": "Idea 2: special numbers",
+        "value": "A link to the Pythagorean theory of numbers"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-06",
+     "order": 6,
+     "chapter": 2,
+     "template": "picture",
+     "surface": "dark-tracery",
+     "title": "1423: Venice opens a plague hospital",
+     "body": "It was the first permanent plague hospital. Such a place was called a lazaretto. Genoa adopted Venice's system in 1467.",
+     "fields": {
+      "image_desc": "A large house alone on an island",
+      "caption": "Dubrovnik had a lazaretto on an island, Lokrum"
+     },
+     "art": "island",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-07",
+     "order": 7,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Quick check: a word with history",
+     "body": "",
+     "fields": {
+      "question": "Where does the word \"quarantine\" come from?",
+      "options": [
+       "The Italian word for harbour",
+       "The name of a doctor in Venice",
+       "The Italian word for 40"
+      ],
+      "correct": 2,
+      "explanation": "\"Quaranta\" is Italian for 40. The wait was 30 days at first and was later made longer, to 40."
+     },
+     "art": null,
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-5-08",
+     "order": 8,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "paper",
+     "title": "How a ship was kept apart",
+     "body": "Venice was the first city to perfect a system for keeping ships apart. A ship could be handled like this.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Captain",
+        "text": "A lifeboat takes him to the health office"
+       },
+       {
+        "label": "Enclosure",
+        "text": "He is kept in a closed-off space"
+       },
+       {
+        "label": "Fumes",
+        "text": "The ship is treated with fumes"
+       },
+       {
+        "label": "Wait",
+        "text": "The ship is held for 40 days"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "harbour",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-09",
+     "order": 9,
+     "chapter": 2,
+     "template": "diagram",
+     "surface": "draft",
+     "title": "The rules could be very harsh",
+     "body": "Dubrovnik's punishments included prison and branding the face with a mark. Forced quarantine also led the weakest groups and minorities to flee affected areas.",
+     "fields": {
+      "labels": [
+       {
+        "text": "Armed guards watched the routes",
+        "x": 20,
+        "y": 65
+       },
+       {
+        "text": "Breaking through could mean death",
+        "x": 50,
+        "y": 68
+       }
+      ]
+     },
+     "art": "gate",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "dark-tracery",
+     "title": "Bad air again",
+     "body": "The 40-day wait was linked to a wrong idea about how disease spreads.",
+     "fields": {
+      "from": "Lesson 3: bad air as the explanation",
+      "then": "People thought plague spread through bad air, so they filled their homes with smoke.",
+      "now": "Ships were treated with fumes and held for 40 days. That was believed to be long enough for bad air to clear."
+     },
+     "art": "badair",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "black-death-5-11",
+     "order": 11,
+     "chapter": 3,
+     "template": "analogy",
+     "surface": "paper",
+     "title": "A wrong reason, a useful wait",
+     "body": "Forty days is longer than plague takes to show itself after infection. So the illness could appear while people were still kept apart.",
+     "fields": {
+      "familiar": "New fish for an aquarium",
+      "concept": "A ship in quarantine",
+      "pairs": [
+       {
+        "familiar": "New fish",
+        "real": "Arriving travellers"
+       },
+       {
+        "familiar": "A separate tank",
+        "real": "A ship held back"
+       },
+       {
+        "familiar": "Kept apart for weeks",
+        "real": "Kept apart 40 days"
+       }
+      ],
+      "where_it_breaks": "Fish cannot break the rules. People could, and the punishments were severe."
+     },
+     "art": null,
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026)",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-12",
+     "order": 12,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "From lesson 2: the real cause",
+     "body": "",
+     "fields": {
+      "question": "Bad air was the wrong explanation. What really caused the plague?",
+      "options": [
+       "A bacterium carried by fleas",
+       "Smoke from burning houses",
+       "Three planets close together"
+      ],
+      "correct": 0,
+      "explanation": "The bacterium is called Yersinia pestis. Medieval doctors did not know that bacteria existed.",
+      "recall_of": "black-death-2"
+     },
+     "art": null,
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World History Encyclopedia, Black Death · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-5-13",
+     "order": 13,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "draft",
+     "title": "The last great plagues in Europe",
+     "body": "Plague still struck hard in the 1700s. These outbreaks killed about 30 percent of the people in the towns, and sometimes more.",
+     "fields": {
+      "events": [
+       {
+        "date": "1709–1713",
+        "event": "Towns on the Baltic Sea"
+       },
+       {
+        "date": "1720",
+        "event": "Marseille, in France"
+       },
+       {
+        "date": "1770–1771",
+        "event": "Moscow, in Russia"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Paul Slack, The last great plagues in Europe, Economic History Society",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-5-14",
+     "order": 14,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Spot the mistake: a museum sign",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A museum sign says: \"We know exactly why plague epidemics disappeared from Europe: quarantine, and nothing else.\" What is wrong with it?",
+      "options": [
+       "Quarantine was never used in Europe",
+       "The reasons are still debated",
+       "Plague epidemics stopped before quarantine began"
+      ],
+      "correct": 1,
+      "reveal": "Why the epidemics disappeared is much debated. Quarantine probably helped: the historian Paul Slack says that, over time, quarantines made plague much less likely to return. A history textbook also names better hygiene as a help against plague."
+     },
+     "art": null,
+     "source": "A History of Western Society, 12th ed., ch. 11 (textbook) · Paul Slack, The last great plagues in Europe, Economic History Society · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-5-15",
+     "order": 15,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark-tracery",
+     "title": "You now know where quarantine comes from",
+     "body": "Port cities kept travellers and ships apart. Their idea about bad air was wrong, but the long wait probably helped.",
+     "fields": {
+      "chain": [
+       "Plague kept coming back after the Black Death",
+       "1377: Dubrovnik makes travellers wait 30 days",
+       "Later 40 days: \"quaranta\" in Italian",
+       "1423: Venice opens a permanent plague hospital",
+       "Why plague left Europe is still debated"
+      ]
+     },
+     "art": "forty",
+     "source": "History.com, Black Death · Paul Slack, The last great plagues in Europe, Economic History Society · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-5-16",
+     "order": 16,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "paper",
+     "title": "Next: how Europe changed",
+     "body": "In England, a large part of the workers had died. What happened to wages?",
+     "fields": {},
+     "art": null,
+     "source": "Yale Law School, Avalon Project, The Statute of Laborers",
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "black-death-6",
+   "n": 6,
+   "title": "How did the Black Death change Europe?",
+   "hook": "In England, far fewer workers. What happens to wages?",
+   "explain": "So many died that workers became scarce. In England they asked for more, the king tried to stop them, and the losses differed a lot from region to region.",
+   "final": false,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-6-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "How did the Black Death change Europe?",
+     "body": "The plague killed an estimated 30 to 50 percent of Europe's people. What came next was not the same everywhere.",
+     "fields": {
+      "hook": "Far fewer workers. What happens to wages?"
+     },
+     "art": "field",
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE · Izdebski et al. (2022), Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic, Nature Ecology & Evolution",
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-6-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Predict: what do the workers do?",
+     "body": "",
+     "fields": {
+      "mode": "predict",
+      "prompt": "In England, plague has killed a large part of the workers and servants. Others still want to hire people. What do surviving workers do?",
+      "options": [
+       "They agree to work for less",
+       "They keep asking for the same pay",
+       "They ask for higher pay"
+      ],
+      "correct": 2,
+      "reveal": "Workers were now scarce, so they could ask for more. An English royal order complained that they would not serve without \"excessive\" wages. That was the king's view of it."
+     },
+     "art": "wages",
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE · Yale Law School, Avalon Project, The Statute of Laborers",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-6-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "steps",
+     "surface": "paper",
+     "title": "The king tried to stop higher pay",
+     "body": "After the plague, an English royal order set rules for work and pay. It spoke to men and women, free or not.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Work",
+        "text": "Many able people under 60 must accept work"
+       },
+       {
+        "label": "Pay",
+        "text": "Nobody may pay more than the usual wages"
+       },
+       {
+        "label": "Food",
+        "text": "Sellers must ask a reasonable price"
+       },
+       {
+        "label": "Penalty",
+        "text": "The order threatened people with prison"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "law",
+     "source": "Yale Law School, Avalon Project, The Statute of Laborers",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-03",
+     "order": 3,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Quick check: the royal order",
+     "body": "",
+     "fields": {
+      "question": "What did the English royal order say about pay?",
+      "options": [
+       "Every worker must get double pay",
+       "Nobody may pay more than usual",
+       "Workers may set their own pay"
+      ],
+      "correct": 1,
+      "explanation": "Paying more than the usual wage was forbidden. The king was trying to stop the higher pay that workers asked for."
+     },
+     "art": null,
+     "source": "Yale Law School, Avalon Project, The Statute of Laborers",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-6-05",
+     "order": 4,
+     "chapter": 2,
+     "template": "compare",
+     "surface": "paper",
+     "title": "London skeletons suggest longer lives",
+     "body": "A 2014 study compared 464 people from three London cemeteries. The results suggest that people tended to live longer after the Black Death.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Before: graves from the 11th–12th centuries",
+        "value": "A smaller share of adults over 50"
+       },
+       {
+        "label": "After: a cemetery used from 1350 to 1538",
+        "value": "A larger share of adults over 50"
+       }
+      ]
+     },
+     "art": null,
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-06",
+     "order": 5,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Spot the mistake: a big claim",
+     "body": "",
+     "fields": {
+      "mode": "spot_the_mistake",
+      "prompt": "A headline about this study says: \"Skeletons prove that people all over Europe lived longer after the plague.\" What is wrong?",
+      "options": [
+       "The skeletons came only from London",
+       "The study did not look at any skeletons",
+       "The study found shorter lives after the plague"
+      ],
+      "correct": 0,
+      "reveal": "One city cannot speak for all of Europe. The study has other limits too: the groups were not very large, and the methods for estimating age are not perfect."
+     },
+     "art": null,
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-6-07",
+     "order": 6,
+     "chapter": 2,
+     "template": "steps",
+     "surface": "dark-tracery",
+     "title": "In 1381, people in England revolted",
+     "body": "They had several reasons. One was serfdom. Serfs owed a landlord forced labour and other duties.",
+     "fields": {
+      "steps": [
+       {
+        "label": "Poll tax",
+        "text": "Rich and poor peasants paid alike"
+       },
+       {
+        "label": "Wage laws",
+        "text": "Limits on pay, set after the plague"
+       },
+       {
+        "label": "Serfdom",
+        "text": "Landlords tried to make workers serfs again"
+       }
+      ],
+      "is_cycle": false
+     },
+     "art": "crowd",
+     "source": "Klein and Ogilvie (2017), Was Domar Right? Serfdom in Bohemia, University of Kent · World History Encyclopedia, Peasants' Revolt",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-08",
+     "order": 7,
+     "chapter": 2,
+     "template": "big_number",
+     "surface": "draft",
+     "title": "The revolt achieved little, but change went on",
+     "body": "King Richard put the revolt down, and its results were limited. But peasants kept buying their freedom from serfdom and becoming independent farmers.",
+     "fields": {
+      "value": "4",
+      "unit": "weeks",
+      "context": "is all the time the revolt lasted"
+     },
+     "art": null,
+     "source": "World History Encyclopedia, Peasants' Revolt",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-09",
+     "order": 8,
+     "chapter": 3,
+     "template": "diagram",
+     "surface": "paper",
+     "title": "Old pollen can tell about farmland",
+     "body": "A 2022 study used pollen from 261 sites in 21 regions of Europe. Pollen from grain crops was part of it. It shows how the land changed.",
+     "fields": {
+      "labels": [
+       {
+        "text": "A plant and its pollen",
+        "x": 52,
+        "y": 22
+       },
+       {
+        "text": "Old pollen in a core",
+        "x": 79,
+        "y": 55
+       }
+      ]
+     },
+     "art": "pollen",
+     "source": "Izdebski et al. (2022), Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic, Nature Ecology & Evolution",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-10",
+     "order": 9,
+     "chapter": 3,
+     "template": "compare",
+     "surface": "draft",
+     "title": "The plague did not hit everywhere equally",
+     "body": "The pollen results point to big differences between regions. But pollen shows changes in the land. It cannot give the number of people who died.",
+     "fields": {
+      "mode": "a_vs_b",
+      "rows": [
+       {
+        "label": "Some regions",
+        "value": "Hit very hard"
+       },
+       {
+        "label": "Other regions",
+        "value": "Little or no effect"
+       },
+       {
+        "label": "Poland in the fourteenth century",
+        "value": "The economy grew"
+       }
+      ]
+     },
+     "art": null,
+     "source": "Izdebski et al. (2022), Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic, Nature Ecology & Evolution",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-11",
+     "order": 10,
+     "chapter": 3,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "From lesson 5: waiting on the ship",
+     "body": "",
+     "fields": {
+      "question": "Sailors first had to wait 30 days. How long was it later?",
+      "options": [
+       "10 days",
+       "20 days",
+       "40 days"
+      ],
+      "correct": 2,
+      "explanation": "The wait on the ships grew from 30 to 40 days. The Italian word for 40 gave us \"quarantine\".",
+      "recall_of": "black-death-5"
+     },
+     "art": null,
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-6-12",
+     "order": 11,
+     "chapter": 3,
+     "template": "callback",
+     "surface": "dark-tracery",
+     "title": "Population took about 200 years to recover",
+     "body": "The Black Death itself was over by the early 1350s. Later outbreaks were less severe, but they kept coming.",
+     "fields": {
+      "from": "Lesson 5: plague kept coming back",
+      "then": "Plague returned in 1362–63, and again in 1369, 1374 and 1390.",
+      "now": "These outbreaks may have held back recovery. Europe's population was back at its old level only around 1550."
+     },
+     "art": "candle",
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE · History.com, Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "callback"
+    },
+    {
+     "id": "black-death-6-13",
+     "order": 12,
+     "chapter": 3,
+     "template": "timeline",
+     "surface": "paper",
+     "title": "Serfdom took different paths",
+     "body": "In Bohemia and most of eastern Europe, serfs' duties survived and grew. Some historians say a shortage of workers made serfdom decline. Others disagree about the causes.",
+     "fields": {
+      "events": [
+       {
+        "date": "1347",
+        "event": "Plague arrives in Europe"
+       },
+       {
+        "date": "Late Middle Ages",
+        "event": "Duties fade in most western areas"
+       },
+       {
+        "date": "From about 1500",
+        "event": "Duties grow stronger in Bohemia"
+       }
+      ]
+     },
+     "art": null,
+     "source": "History.com, Black Death · Klein and Ogilvie (2017), Was Domar Right? Serfdom in Bohemia, University of Kent",
+     "checked": true,
+     "kind": "explain"
+    },
+    {
+     "id": "black-death-6-14",
+     "order": 13,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Explain it to a friend",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A friend says: \"The Black Death ended serfdom in Europe.\" What is the best answer?",
+      "options": [
+       "True: it ended everywhere at the same time",
+       "Too simple: in most of the east it grew",
+       "Wrong: serfs' duties changed nowhere in Europe"
+      ],
+      "correct": 1,
+      "reveal": "In most of western Europe, serfs' duties broke down in the late Middle Ages. In Bohemia and most of eastern Europe, they survived and grew. How much the lack of workers mattered is still debated."
+     },
+     "art": null,
+     "source": "Klein and Ogilvie (2017), Was Domar Right? Serfdom in Bohemia, University of Kent",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-6-15",
+     "order": 14,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "dark-tracery",
+     "title": "You now know what changed, and where",
+     "body": "The plague made workers scarce. What followed depended a lot on the region.",
+     "fields": {
+      "chain": [
+       "Many workers died, so workers became scarce",
+       "In England, workers asked for higher pay",
+       "A royal order tried to stop them",
+       "Some regions were hit hard, others hardly",
+       "Serfs' duties faded in most of the west, but grew in most of the east"
+      ]
+     },
+     "art": "field",
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE · Izdebski et al. (2022), Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic, Nature Ecology & Evolution · Klein and Ogilvie (2017), Was Domar Right? Serfdom in Bohemia, University of Kent · Yale Law School, Avalon Project, The Statute of Laborers",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-6-16",
+     "order": 15,
+     "chapter": 3,
+     "template": "next_lesson",
+     "surface": "paper",
+     "title": "Next: can you explain the Black Death?",
+     "body": "No new lesson. Just you and everything you know.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  },
+  {
+   "id": "black-death-final",
+   "n": 7,
+   "title": "Can you explain the Black Death?",
+   "hook": "No new lesson. Just you and everything you know.",
+   "explain": "Use every idea on new cases.",
+   "final": true,
+   "checked": true,
+   "slides": [
+    {
+     "id": "black-death-final-00",
+     "order": 0,
+     "chapter": 1,
+     "template": "series_cover",
+     "surface": "dark-tracery",
+     "title": "Can you explain the Black Death?",
+     "body": "Six new situations, one from each lesson. Then the whole picture.",
+     "fields": {
+      "hook": "No new lesson. Just you and everything you know."
+     },
+     "art": "ship",
+     "source": null,
+     "checked": true,
+     "kind": "cover"
+    },
+    {
+     "id": "black-death-final-01",
+     "order": 1,
+     "chapter": 1,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Lesson 1: a port in 1348",
+     "body": "",
+     "fields": {
+      "question": "Imagine a trading port in 1348. How did plague most likely get there?",
+      "options": [
+       "Bad air blew in from the sea",
+       "By ship, along a trade route",
+       "It appeared everywhere on the same day"
+      ],
+      "correct": 1,
+      "explanation": "Plague seems to have moved in stages, on many ships. In October 1347, ships from the Black Sea brought it to Messina in Sicily.",
+      "recall_of": "black-death-1"
+     },
+     "art": null,
+     "source": "History.com, Black Death · Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · Wheelis (2002), Biological Warfare at the 1346 Siege of Caffa, Emerging Infectious Diseases (CDC)",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-final-02",
+     "order": 2,
+     "chapter": 1,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "New case: DNA in old teeth",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "Imagine a museum that tests teeth from a grave of 1349. It finds DNA of the plague bacterium. What does this show?",
+      "options": [
+       "Which animal brought plague to this person",
+       "How plague spread through the whole town",
+       "This person had the plague bacterium"
+      ],
+      "correct": 2,
+      "reveal": "DNA in teeth can show that the bacterium was there. A real study found it in teeth from a London plague cemetery. But how plague spread in Europe is still poorly understood: rats' fleas, or human fleas and lice?",
+      "recall_of": "black-death-2"
+     },
+     "art": "tooth",
+     "source": "Bos et al. (2011), A draft genome of Yersinia pestis from victims of the Black Death, Nature · Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS · Spyrou et al. (2022), The source of the Black Death in fourteenth-century central Eurasia, Nature",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-final-03",
+     "order": 3,
+     "chapter": 2,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "New case: a letter from 1348",
+     "body": "",
+     "fields": {
+      "mode": "transfer",
+      "prompt": "An imagined letter from 1348 says: \"We fill the house with incense, and my sister holds flowers to her face.\" Which idea is behind both?",
+      "options": [
+       "Bad air spreads the plague",
+       "Bad blood makes people ill",
+       "Fleas pass on the plague"
+      ],
+      "correct": 0,
+      "reveal": "Smoke was used against bad air, and flowers were thought to clean the lungs. The remedy followed from the idea, but the idea was wrong: a bacterium causes plague. Leeches belonged to another idea, \"bad blood\".",
+      "recall_of": "black-death-3"
+     },
+     "art": "posy",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World Health Organization, Plague (fact sheet) · World History Encyclopedia, Medieval Cures for the Black Death",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-final-04",
+     "order": 4,
+     "chapter": 2,
+     "template": "choice_quiz",
+     "surface": "signal-tracery",
+     "title": "Lesson 5: a ship must wait",
+     "body": "",
+     "fields": {
+      "question": "A ship waited 40 days. Nobody knew about bacteria. Why could it still help?",
+      "options": [
+       "The bad air had time to clear",
+       "Signs of plague often appear sooner",
+       "Sea water killed the bacterium"
+      ],
+      "correct": 1,
+      "explanation": "People thought bad air needed 40 days to clear. But signs of plague often appear one to seven days after infection, well before day 40.",
+      "recall_of": "black-death-5"
+     },
+     "art": "harbour",
+     "source": "Tognotti (2013), Lessons from the History of Quarantine, from Plague to Influenza A, Emerging Infectious Diseases (CDC) · World Health Organization, Plague (fact sheet) · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "quiz"
+    },
+    {
+     "id": "black-death-final-05",
+     "order": 5,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Explain it: a false accusation",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "A museum visitor reads that in 1348, Jewish people confessed to poisoning wells. He says: \"Then the accusation was true.\" Which answer is best?",
+      "options": [
+       "Yes: a confession is always proof",
+       "Maybe: there is no evidence either way",
+       "No: torture forced those confessions"
+      ],
+      "correct": 2,
+      "reveal": "The accusation was false. Under torture, people said what their questioners suggested. The evidence spoke against it too: plague struck Jewish people as well, and many other nations. A bacterium caused the plague, not poison.",
+      "recall_of": "black-death-4"
+     },
+     "art": "candle",
+     "source": "Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · Jewish Virtual Library, The Black Death · World History Encyclopedia, Black Death",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-final-06",
+     "order": 6,
+     "chapter": 3,
+     "template": "try_it",
+     "surface": "signal-tracery",
+     "title": "Explain it: pollen from two regions",
+     "body": "",
+     "fields": {
+      "mode": "explain",
+      "prompt": "Imagine old pollen from two regions. After 1350, one region has far less grain pollen: fields were abandoned. In the other, grain pollen keeps rising. What does this suggest?",
+      "options": [
+       "The plague did not hit both equally hard",
+       "The plague hit every region in the same way",
+       "The plague never reached Europe's villages"
+      ],
+      "correct": 0,
+      "reveal": "Fewer fields can mean fewer people to work them. A 2022 study used pollen from 261 sites. It found a heavy impact in some regions and little or none in others. But pollen cannot tell us exactly how many people died.",
+      "recall_of": "black-death-6"
+     },
+     "art": "pollen",
+     "source": "Izdebski et al. (2022), Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic, Nature Ecology & Evolution",
+     "checked": true,
+     "kind": "tryit"
+    },
+    {
+     "id": "black-death-final-07",
+     "order": 7,
+     "chapter": 3,
+     "template": "capstone",
+     "surface": "draft",
+     "title": "The Black Death in five ideas",
+     "body": "How it spread is still not fully clear.",
+     "fields": {
+      "chain": [
+       "Plague travelled along trade routes",
+       "A bacterium caused it. Doctors did not know",
+       "Jewish people were falsely blamed, and thousands murdered",
+       "From 1377, Dubrovnik made travellers wait",
+       "In England, scarce workers asked for more"
+      ]
+     },
+     "art": null,
+     "source": "DeWitte (2014), Mortality Risk and Survival in the Aftermath of the Medieval Black Death, PLOS ONE · Dean et al. (2018), Human ectoparasites and the spread of plague in Europe during the Second Pandemic, PNAS · Fordham University, Jewish History Sourcebook: The Black Death and the Jews 1348-1349 CE · History.com, Black Death · Jewish Virtual Library, The Black Death · Vesna Miović, Sanitary Cordon of the Dubrovnik Republic, Dubrovnik Annals vol. 30 (2026) · World History Encyclopedia, Black Death · Yale Law School, Avalon Project, The Statute of Laborers",
+     "checked": true,
+     "kind": "capstone"
+    },
+    {
+     "id": "black-death-final-08",
+     "order": 8,
+     "chapter": 3,
+     "template": "reward",
+     "surface": "dark-tracery",
+     "title": "Your mastery level",
+     "body": "",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "black-death-final-09",
+     "order": 9,
+     "chapter": 3,
+     "template": "knowledge_map",
+     "surface": "paper",
+     "title": "Everything you now know",
+     "body": "Every idea lights up in the lessons where you used it.",
+     "fields": {},
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "reward"
+    },
+    {
+     "id": "black-death-final-10",
+     "order": 10,
+     "chapter": 3,
+     "template": "next_paths",
+     "surface": "dark-tracery",
+     "title": "Where next?",
+     "body": "You can now explain the Black Death. Two older stories are waiting.",
+     "fields": {
+      "next": [
+       {
+        "title": "Ancient Rome",
+        "why": "Go further back in time, to a city and its empire"
+       },
+       {
+        "title": "Ancient Egypt",
+        "why": "See what graves, old texts and careful questions can tell us"
+       }
+      ]
+     },
+     "art": null,
+     "source": null,
+     "checked": true,
+     "kind": "next"
+    }
+   ]
+  }
+ ],
+ "map": {
+  "w": 340,
+  "h": 304,
+  "lon0": -11.0,
+  "lat1": 63.7089,
+  "kx": 6.0714,
+  "ky": 8.8202,
+  "country": "",
+  "around": "M271.4 253.3L269.4 255.6L265.4 256.3L263.9 255.7L263.0 254.1L262.7 252.4L264.1 252.3L265.3 251.6L266.1 252.7L269.7 251.8L269.9 253.4L270.3 252.8ZM274.7 286.6L276.4 283.9L279.9 270.1L282.2 270.1L282.6 268.4L284.3 267.3L284.7 271.3L282.7 274.0L282.7 276.3L281.7 275.8L280.5 274.9L279.0 278.0L278.9 281.1L280.5 281.9L279.0 283.1L278.6 285.3L280.3 285.3L281.7 284.2L282.1 284.8L278.8 301.8ZM282.7 276.3L282.1 284.2L278.6 285.3L279.9 282.1L280.5 281.5L278.9 281.1L279.7 275.6L280.6 274.9ZM279.9 270.1L282.1 262.9L283.2 262.0L283.3 259.3L285.3 257.3L285.2 256.3L287.2 256.0L288.0 256.5L287.3 257.5L288.0 257.8L289.0 260.3L287.2 262.4L287.5 263.6L285.7 263.7L284.9 265.2L285.6 265.9L282.6 268.4L282.2 270.1ZM283.9 273.1L284.7 271.3L283.9 267.9L285.6 265.9L285.0 264.6L286.2 263.3L287.5 263.6L287.2 262.4L289.0 260.3L288.5 258.3L287.3 257.5L288.0 256.5L285.2 256.3L284.9 249.5L283.7 248.1L284.1 245.7L285.2 245.0L286.3 246.0L287.2 244.4L287.6 242.4L289.4 242.3L288.6 240.2L289.2 237.1L291.2 237.7L291.8 238.9L294.1 238.8L298.9 236.4L301.9 238.3L305.0 238.6L309.5 237.3L313.9 234.7L318.6 234.9L321.9 234.0L323.1 232.7L324.1 235.0L320.8 239.0L318.0 239.8L317.4 241.3L317.9 247.7L316.9 255.3L315.5 258.5L290.3 276.9L287.7 276.3ZM82.1 111.3L82.5 113.5L83.6 114.4L85.8 114.0L86.6 116.3L88.7 116.7L89.2 118.3L91.1 117.9L92.2 118.6L91.9 121.1L93.9 121.5L96.0 119.5L96.2 122.7L98.7 123.6L99.9 125.3L105.7 125.6L107.5 128.3L111.8 128.2L113.1 129.4L116.6 130.1L114.2 133.1L112.8 137.5L112.9 142.2L111.6 143.6L109.1 143.1L108.5 144.3L109.5 144.5L105.9 147.9L105.8 149.5L103.9 151.1L103.8 154.0L102.9 154.4L103.0 155.0L104.1 154.9L104.9 152.9L106.1 152.2L108.0 152.5L107.9 155.0L109.4 156.9L108.0 158.7L110.3 161.4L109.6 163.1L106.9 164.1L107.7 165.8L109.3 166.6L108.5 170.6L111.3 172.7L113.3 172.3L113.5 173.2L112.2 175.9L107.6 179.1L106.8 180.3L107.3 180.9L104.3 182.3L99.4 180.8L98.9 179.5L97.4 179.7L98.5 178.4L97.3 177.7L97.5 178.9L96.3 179.6L95.3 177.5L95.9 179.6L90.8 177.9L85.7 181.7L85.2 185.9L86.1 187.7L84.6 187.3L82.1 188.6L80.6 187.7L78.9 188.4L77.2 187.1L77.2 186.1L75.5 186.2L74.9 185.2L71.2 184.0L70.7 185.4L66.6 185.4L64.8 184.0L63.3 184.7L62.2 183.1L59.0 181.7L58.1 182.3L58.3 180.5L56.8 180.3L55.9 179.3L57.8 177.5L59.1 168.9L60.4 167.9L59.7 167.0L59.1 168.3L60.1 160.1L62.1 162.1L63.5 165.9L63.2 164.8L63.8 165.0L62.8 164.1L62.0 160.8L59.2 158.8L59.7 157.9L60.8 158.7L59.8 157.4L60.0 153.5L55.9 151.8L53.9 149.0L54.7 147.1L53.2 146.1L53.7 145.0L56.3 145.5L54.6 144.6L53.0 145.2L51.3 144.7L52.3 143.6L51.6 143.0L52.4 142.9L49.6 142.9L49.1 142.5L50.1 142.5L50.4 141.7L49.1 142.1L48.7 141.5L49.0 142.4L47.8 142.1L47.8 143.2L47.8 140.9L46.4 141.2L46.9 140.4L45.9 141.2L41.7 139.2L41.4 140.2L40.2 140.3L39.9 138.8L38.1 138.2L40.7 137.6L40.2 136.5L39.1 137.0L39.1 135.6L41.4 135.8L39.7 135.6L40.7 134.7L37.8 135.5L37.9 134.0L42.7 132.1L43.4 133.0L43.6 132.1L45.0 132.5L45.4 131.1L47.2 130.9L47.2 131.6L48.0 130.9L47.8 131.9L48.5 131.3L50.5 134.1L52.7 132.4L53.4 133.4L54.3 132.8L54.8 134.0L55.0 132.4L55.9 133.1L58.6 132.9L57.4 132.0L57.4 127.7L55.8 126.4L55.0 123.3L59.1 123.6L58.9 124.8L60.0 126.7L65.5 127.3L69.3 125.7L67.3 125.2L67.9 123.5L74.2 121.1L76.0 119.0L76.9 119.2L76.2 118.5L76.4 113.3ZM118.8 189.6L119.5 189.1L118.7 188.2L119.7 186.4L122.1 185.0L123.2 185.5L123.5 182.6L124.2 182.7L124.8 190.2L123.5 194.8L122.7 197.1L120.2 195.4L121.0 194.2L119.3 193.7L120.2 192.3L119.1 192.4L119.9 191.0ZM-3.5 312.4L-0.4 308.3L3.3 305.3L7.8 297.4L8.5 294.0L6.8 291.6L7.0 284.9L10.4 277.9L10.6 274.6L15.0 268.5L21.1 265.3L25.4 261.7L28.6 254.3L30.8 246.3L34.0 245.1L34.9 248.1L37.8 251.1L40.4 251.9L43.0 250.9L43.8 251.4L44.3 250.7L46.1 251.5L47.4 251.1L48.8 249.3L49.4 252.1L50.1 252.2L49.3 251.0L50.6 252.3L53.0 252.3L56.0 255.5L55.4 256.8L56.4 257.8L55.8 258.7L56.7 261.3L56.6 268.8L58.1 273.1L60.5 275.3L59.2 276.5L59.4 278.9L51.5 278.5L48.9 279.3L49.6 281.5L44.6 282.8L43.5 287.0L45.2 288.9L44.7 291.1L40.2 292.8L35.4 297.5L33.2 301.5L32.0 301.5L31.8 300.7L28.7 301.0L20.3 302.8L14.2 308.7L14.1 312.4ZM259.6 102.4L260.5 103.0L262.5 102.6L263.5 100.4L266.6 101.1L268.3 100.0L270.2 100.7L272.0 100.1L273.6 101.9L273.8 103.7L275.7 105.2L273.7 106.4L275.1 109.1L274.4 109.9L279.8 110.3L280.2 111.6L281.4 111.9L281.0 112.5L282.1 115.0L281.6 115.4L283.0 117.8L286.0 117.2L289.0 119.1L294.0 117.1L297.5 121.8L299.3 120.4L303.2 122.6L304.5 122.0L308.4 125.0L310.4 124.5L310.5 127.7L307.7 130.0L310.0 131.1L308.3 131.4L307.4 133.4L308.6 133.5L309.2 135.2L308.5 135.8L309.6 136.3L308.0 140.2L302.8 139.8L302.0 141.4L299.4 142.2L298.6 144.7L299.3 145.1L298.2 147.1L297.9 146.5L294.7 146.7L293.5 148.4L292.8 147.9L290.6 149.1L290.0 150.6L289.6 149.3L287.1 150.8L284.8 150.4L279.3 155.5L281.4 153.2L280.4 151.7L279.9 153.6L278.1 154.6L279.1 158.7L277.4 156.4L276.0 156.6L272.0 154.4L271.2 154.3L270.3 155.8L268.5 155.1L268.6 154.2L267.9 155.0L264.1 155.5L259.9 153.7L261.4 152.6L259.5 151.8L259.2 152.4L258.1 151.0L263.3 152.1L265.0 150.5L263.1 151.2L261.2 150.6L260.9 147.3L259.5 145.1L260.9 148.1L260.5 150.5L257.9 150.6L258.7 148.9L258.1 149.6L257.7 149.1L258.1 149.8L257.0 150.9L253.7 151.3L253.6 152.7L250.2 157.5L248.7 157.6L247.3 159.6L246.7 157.7L246.8 161.0L247.4 161.1L246.9 163.1L246.8 162.0L245.5 161.2L242.4 162.5L241.6 162.2L241.1 163.0L238.9 162.3L238.0 160.9L239.8 160.5L239.7 159.2L241.3 156.6L242.6 156.2L242.5 152.2L244.0 151.5L244.1 153.0L245.6 151.9L246.6 153.0L247.2 152.0L247.9 153.2L249.7 152.5L248.3 151.5L248.5 149.1L246.2 147.8L246.2 144.5L245.3 144.9L243.8 143.4L244.3 139.7L243.5 138.7L242.3 139.0L241.5 137.5L240.1 137.2L239.7 138.0L239.3 137.1L238.7 137.4L239.0 136.5L237.3 136.5L234.2 134.3L232.0 135.4L229.7 135.1L229.3 136.0L226.5 136.7L225.7 138.6L220.2 139.4L217.9 141.1L215.8 139.0L209.2 138.8L207.3 137.7L205.7 139.0L205.2 137.8L204.0 137.7L202.0 135.0L201.2 135.0L201.2 133.5L203.8 129.0L205.6 129.6L204.5 128.3L204.3 125.1L205.0 123.8L210.7 117.6L212.4 117.3L213.2 116.2L212.2 113.8L213.4 113.4L210.3 109.4L210.2 106.6L212.4 106.9L214.9 104.3L223.2 103.9L231.6 105.4L232.3 106.9L234.9 106.9L235.1 108.0L235.8 106.7L237.2 107.2L238.1 106.3L238.8 107.4L240.5 107.2L241.2 108.6L243.3 106.5L244.8 108.9L246.7 107.8L250.0 107.9L252.2 110.0L252.8 108.8L252.1 106.8L254.5 102.8ZM210.1 107.5L210.3 102.6L207.4 100.7L208.8 98.8L212.0 96.7L211.9 93.1L209.4 86.2L214.8 86.6L217.4 85.8L217.5 84.4L221.4 83.0L221.7 84.4L223.2 84.3L222.8 82.8L221.8 82.6L223.1 80.6L223.3 78.0L225.5 77.1L226.2 75.6L228.3 75.7L229.5 74.4L227.3 73.8L228.4 70.7L230.6 69.5L234.3 69.8L234.6 68.7L237.5 66.6L238.7 67.6L240.5 67.2L241.2 68.5L243.1 67.8L245.3 68.5L244.9 69.9L245.8 70.8L248.6 69.3L251.8 69.8L254.4 71.7L253.7 74.3L255.0 76.6L253.6 78.6L256.0 80.2L255.4 81.3L256.3 81.7L257.0 83.6L260.0 85.2L259.5 87.4L263.9 88.2L263.6 89.3L265.3 90.4L265.4 91.5L263.8 91.8L261.8 93.7L257.3 92.8L256.5 94.3L258.4 96.3L258.4 100.5L259.6 102.4L254.5 102.8L252.1 106.8L252.8 108.8L252.3 110.0L250.0 107.9L246.7 107.8L244.8 108.9L243.3 106.5L241.2 108.6L240.5 107.2L238.8 107.4L238.1 106.3L237.2 107.2L235.8 106.7L235.1 108.0L234.9 106.9L232.3 106.9L231.6 105.4L223.2 103.9L214.9 104.3L212.4 106.9L210.2 106.5ZM228.3 70.9L227.3 73.8L229.5 74.4L228.3 75.7L226.2 75.6L225.5 77.1L223.3 78.0L223.1 80.6L221.8 82.6L223.3 83.5L223.1 84.3L221.7 84.4L221.4 83.0L217.5 84.4L217.3 85.9L210.2 86.5L209.4 86.2L209.0 84.1L206.4 82.6L205.0 82.5L204.5 81.6L205.5 78.5L203.8 76.2L200.8 76.6L196.6 74.3L195.9 74.6L194.6 68.7L194.6 67.3L196.3 66.0L200.9 64.3L215.2 65.7L217.8 64.1L219.0 66.2L222.6 66.8L226.3 70.3ZM346.1 -8.8L346.1 191.2L343.8 189.7L344.2 187.0L342.2 186.9L339.4 184.8L338.6 186.1L337.0 184.9L333.6 186.6L332.3 186.0L332.7 184.9L328.9 183.2L326.8 181.2L319.2 180.8L313.6 177.9L311.1 177.6L309.4 179.2L302.1 171.4L298.8 170.4L296.3 167.5L296.3 168.2L294.3 167.9L292.6 165.1L289.0 163.6L291.2 162.5L290.2 162.4L290.1 161.6L289.4 162.1L290.4 161.1L292.3 162.1L291.9 162.9L294.6 161.8L295.9 162.4L295.0 159.4L296.5 158.4L297.1 156.0L298.1 155.7L297.7 157.8L298.5 155.1L300.9 155.9L298.2 152.9L296.9 152.6L295.9 150.3L297.4 150.8L299.1 149.7L301.0 150.4L299.8 149.9L300.1 148.7L305.3 147.3L305.9 146.4L305.2 146.5L305.2 145.1L304.1 144.9L300.6 146.3L302.4 144.8L298.8 146.5L299.3 144.9L298.7 144.6L299.4 142.2L302.0 141.4L302.6 139.9L308.2 140.0L308.2 138.4L309.6 136.1L308.5 135.8L309.2 135.2L308.6 133.5L307.4 133.4L308.3 131.4L310.0 130.9L308.2 130.7L307.7 129.6L309.2 129.3L310.5 127.7L309.9 125.4L310.4 124.6L308.4 125.0L304.5 122.0L303.2 122.6L299.3 120.4L297.5 121.8L294.0 117.1L289.0 119.1L286.0 117.2L283.0 117.8L281.6 115.4L282.1 115.0L281.0 112.5L281.4 111.9L280.2 111.6L279.8 110.3L274.4 109.9L275.1 109.1L273.7 106.4L275.7 105.6L275.2 104.6L273.8 103.7L273.6 101.9L271.9 100.1L270.2 100.7L268.3 100.0L266.6 101.1L263.2 100.4L262.5 102.6L260.5 103.0L259.6 102.4L258.4 100.5L258.4 96.3L256.5 94.3L257.5 92.7L262.3 93.6L263.8 91.8L265.4 91.5L265.3 90.4L263.7 89.5L263.9 88.2L259.5 87.4L260.0 85.2L257.0 83.6L255.4 81.3L256.0 80.2L253.6 78.7L255.0 76.6L253.7 74.3L254.5 73.4L254.3 71.5L250.1 69.2L245.8 70.8L244.9 69.9L245.3 68.5L243.1 67.8L241.7 68.6L240.5 67.2L238.7 67.6L237.8 66.9L237.5 63.2L236.0 61.4L236.3 60.8L234.5 60.5L235.8 56.6L232.7 54.1L233.9 52.1L235.6 51.6L233.7 48.4L233.2 43.7L236.1 39.1L237.9 38.4L236.9 37.3L236.8 34.9L239.1 35.7L239.7 34.0L241.8 34.6L243.8 32.7L249.9 33.9L250.4 32.9L248.6 32.5L248.0 31.2L243.2 31.1L240.6 29.4L239.4 27.8L241.0 28.6L241.0 26.2L238.1 27.9L235.6 27.8L244.1 21.7L254.6 12.4L258.5 7.1L256.1 4.3L248.9 -0.1L252.5 -3.3L252.2 -4.6L249.2 -5.9L248.7 -7.6L250.0 -8.2L249.7 -8.8L278.3 -8.8L279.1 -8.0L277.7 -7.5L281.4 -5.2L282.9 -5.4L282.8 -6.2L286.7 -3.8L287.1 -2.7L294.1 -0.7L297.9 -2.7L296.9 -4.7L297.6 -5.3L296.0 -6.5L293.5 -5.6L292.2 -6.0L289.6 -8.8L298.1 -8.8L297.9 -8.3L303.6 -8.8L307.0 -7.4L309.2 -7.9L308.3 -7.8L308.7 -8.5L312.6 -7.3L312.3 -8.8ZM205.0 82.5L186.0 81.7L187.6 79.7L188.0 77.2L191.1 77.0L193.8 74.3L191.5 77.2L195.8 77.1L195.4 75.1L196.4 74.3L200.7 76.5L203.8 76.2L205.5 78.3L204.5 80.6ZM271.0 155.1L271.2 154.3L272.0 154.4L276.0 156.6L277.7 156.6L278.0 157.9L282.2 162.4L284.3 160.9L285.3 161.8L287.1 160.8L289.1 161.4L287.9 162.8L288.0 164.4L284.4 165.1L282.4 164.0L279.8 166.8L277.8 166.6L275.8 167.8L273.8 170.1L271.1 170.1L269.4 168.7L270.6 168.4L270.4 164.0L266.5 161.9L264.2 162.0L264.3 161.0L268.2 158.1L271.3 157.4L271.9 156.8L270.9 156.6ZM156.7 113.3L157.7 113.3L157.6 112.2L158.7 112.0L160.0 114.1L162.7 114.4L163.8 115.6L165.9 115.2L166.5 115.9L165.1 117.3L167.9 120.1L170.1 119.0L169.4 117.1L172.6 118.8L174.3 118.2L174.5 119.1L173.5 119.6L175.1 121.1L176.1 120.5L177.9 121.7L179.4 121.7L179.8 123.4L180.9 123.9L181.1 125.2L179.4 125.4L177.2 127.3L175.2 130.4L173.2 131.4L171.0 131.0L169.7 133.2L167.7 131.6L164.5 132.0L163.2 131.1L157.7 129.7L157.6 131.7L156.7 131.7L155.9 133.5L152.0 133.3L149.4 130.2L148.3 130.1L143.6 125.9L142.0 123.2L142.8 121.7L140.1 118.8L140.5 118.2L141.5 119.5L142.8 117.5L145.4 117.3L149.1 114.7L153.9 113.1L153.5 111.8L154.7 111.8L155.5 113.5ZM150.7 131.8L150.1 134.0L148.5 133.5L148.2 135.2L144.1 137.6L145.7 139.9L145.1 141.0L146.2 141.6L145.7 143.3L144.4 142.5L144.3 141.5L142.7 141.8L141.1 140.9L140.7 142.0L137.3 142.2L135.0 143.9L130.1 142.3L130.1 143.9L128.5 145.0L128.8 144.1L128.0 144.2L127.2 142.6L120.7 141.6L118.9 140.3L117.7 141.3L119.0 141.6L118.8 142.1L113.0 142.4L112.8 137.5L114.2 133.1L116.6 130.1L113.1 129.4L111.8 128.2L107.5 128.3L106.3 126.0L105.3 125.7L106.3 122.7L105.0 122.4L103.8 120.5L104.1 119.0L105.5 118.0L105.3 116.7L104.2 116.3L104.7 115.5L103.3 114.7L103.6 112.9L102.4 112.4L102.3 111.7L104.1 110.7L103.6 110.2L104.5 108.7L102.8 105.0L104.0 104.2L105.3 104.9L107.7 104.1L108.2 103.5L107.3 102.7L109.5 101.2L109.1 99.3L107.7 99.3L107.3 98.5L107.7 97.7L109.4 97.7L110.5 92.3L111.5 91.8L109.5 91.4L109.8 89.3L115.1 88.1L116.7 90.9L116.9 89.1L117.6 89.3L118.7 89.7L118.4 91.3L118.3 88.1L119.3 86.6L123.1 86.8L125.0 89.2L126.5 89.7L124.8 88.9L123.8 87.1L120.9 86.2L120.4 85.3L121.5 84.8L120.3 84.0L121.2 82.8L119.0 82.9L119.3 82.0L121.5 81.4L119.3 78.4L120.4 77.6L127.2 78.8L127.7 80.7L126.5 81.4L128.4 81.3L128.4 82.8L129.4 81.7L131.9 82.9L134.4 82.2L134.0 84.0L132.1 85.2L133.0 86.0L134.6 85.5L136.3 86.5L137.8 84.3L140.2 83.9L140.3 84.8L142.9 81.3L145.2 81.8L142.3 82.2L142.1 83.4L142.9 82.3L145.9 81.8L146.4 83.2L148.7 84.8L150.0 84.1L150.6 84.7L150.2 85.3L151.2 86.2L150.7 86.9L153.4 87.8L154.5 92.2L152.5 95.8L155.7 98.2L155.1 99.9L156.4 102.6L155.3 105.0L156.1 107.4L157.6 108.3L157.6 111.5L156.4 113.8L154.7 111.8L153.5 111.8L153.9 113.1L149.1 114.7L145.4 117.3L142.8 117.5L141.5 119.5L140.1 118.1L141.1 120.5L142.8 121.7L142.0 123.2L143.6 125.9ZM153.1 86.2L150.8 86.9L151.2 85.7L152.1 86.2L151.8 85.2L150.4 85.4L150.6 84.1ZM150.0 82.2L150.1 83.2L149.4 82.5L148.2 83.6L147.3 83.4L146.4 82.7L147.3 82.2L146.7 81.0L148.0 80.5L148.8 81.3L148.9 80.6L147.3 80.6L147.1 79.9L148.3 79.6L148.2 80.4L149.8 80.6L149.2 81.5ZM214.4 51.5L215.8 47.4L214.7 46.9L213.2 48.2L210.9 47.3L209.5 44.2L211.7 43.5L209.0 43.6L209.6 43.1L209.0 42.2L210.2 41.7L208.9 41.3L209.3 39.7L213.0 39.1L212.6 38.2L213.9 38.4L214.5 37.4L217.2 37.6L217.4 36.5L221.1 37.2L221.9 36.8L221.5 35.6L222.7 36.5L222.8 35.6L223.6 36.5L224.6 35.9L230.3 37.6L237.4 37.7L237.9 38.4L236.1 39.1L233.2 43.7L233.7 48.4L235.6 51.6L233.9 52.1L232.7 54.6L229.9 53.6L227.7 54.6L224.7 51.7L220.3 49.7L220.0 50.5L219.1 49.8ZM207.8 45.9L208.4 46.5L207.4 46.1L204.7 48.4L202.3 48.5L200.7 51.1L200.1 50.5L200.7 49.9L201.6 49.0L199.4 47.9L200.4 47.2L199.3 45.8L200.9 46.6L201.5 45.6L203.9 44.8ZM202.1 42.5L200.7 42.0L203.2 41.8L204.4 40.8L206.6 43.0L205.2 43.0L203.7 44.3ZM232.8 54.5L233.9 54.5L233.8 55.4L235.8 56.6L234.5 60.5L236.3 60.8L238.1 65.6L234.3 69.8L230.6 69.5L229.2 70.8L227.6 70.8L222.6 66.8L219.0 66.2L217.8 64.1L215.4 65.6L213.4 65.7L210.7 64.9L206.8 65.3L206.0 64.4L204.4 64.9L200.9 64.3L194.6 67.3L194.6 64.3L194.6 60.7L196.6 59.1L196.8 56.6L198.5 54.3L203.3 52.6L204.1 52.5L204.3 54.0L207.2 55.9L208.0 58.3L210.6 59.5L214.9 56.9L214.4 51.5L219.0 49.8L224.7 51.7L227.7 54.6L229.9 53.6ZM150.6 -8.8L149.6 -7.7L152.5 -6.5L152.8 -4.2L151.7 -2.7L147.1 -3.4L144.2 -2.5L140.7 1.0L141.0 2.1L139.6 3.7L141.0 6.2L140.2 7.1L140.2 9.9L141.5 12.6L140.6 17.5L145.0 20.8L143.9 23.5L141.2 23.9L143.3 29.0L142.6 32.0L140.5 33.6L138.7 33.8L139.0 35.3L137.7 36.2L138.5 39.3L137.6 42.2L136.3 42.4L134.6 39.8L133.8 40.4L132.0 39.6L130.9 35.1L131.5 34.0L131.9 35.0L131.7 33.5L130.4 34.0L130.8 36.8L128.9 35.1L129.8 35.7L129.8 36.8L128.9 36.6L130.6 38.9L129.7 39.1L129.4 41.0L128.9 40.5L128.8 41.4L126.6 41.9L124.7 40.5L125.6 41.9L123.2 42.6L123.9 43.4L121.9 43.8L122.6 44.4L120.9 45.0L121.0 45.8L116.6 49.3L115.7 49.4L115.4 48.4L114.8 49.6L109.3 50.4L110.2 49.5L108.7 49.9L108.1 49.5L109.2 49.1L107.6 49.3L107.6 48.7L108.0 49.8L106.4 49.3L108.3 48.0L105.6 48.0L101.1 45.5L100.0 43.7L100.4 41.9L100.9 42.2L100.5 41.2L101.5 42.7L102.3 41.8L104.0 43.0L104.6 42.9L103.6 42.6L104.0 41.9L107.0 41.1L103.4 42.4L102.4 40.8L106.0 38.7L104.2 39.2L104.4 38.4L103.2 38.5L106.5 36.6L104.7 36.9L105.0 35.8L102.8 38.4L102.5 37.6L104.2 37.3L102.1 36.8L101.1 37.9L102.4 38.4L100.9 38.9L100.7 37.9L100.2 39.1L99.8 38.0L99.6 38.9L99.3 37.9L98.9 38.5L98.4 36.7L99.4 35.8L99.6 36.3L100.1 35.0L99.7 37.1L100.6 35.6L101.7 36.2L102.5 35.7L101.7 35.6L102.1 35.1L105.0 34.1L103.0 34.8L103.0 33.9L102.2 34.7L101.1 34.0L105.0 31.6L103.8 31.8L103.7 31.0L105.4 29.5L107.1 29.0L106.4 32.0L107.2 29.3L109.9 28.3L108.7 28.3L109.2 27.5L107.2 28.9L107.4 28.1L105.0 29.3L104.3 28.6L104.1 30.5L103.2 30.4L101.6 32.8L101.9 30.8L100.4 31.3L101.4 30.7L100.6 30.6L101.6 29.3L99.6 31.6L98.0 29.6L98.9 29.2L99.0 28.1L101.1 28.9L101.7 26.4L98.5 27.6L96.7 25.7L99.8 27.2L98.6 25.9L100.4 25.0L97.9 25.6L97.0 24.3L97.7 25.0L98.0 24.0L97.2 23.5L99.9 23.9L103.8 22.8L105.4 23.8L106.9 22.3L109.0 23.1L109.4 23.8L108.5 24.4L109.6 24.2L109.9 25.1L110.3 24.3L109.3 23.1L111.2 22.8L113.5 21.8L111.6 22.1L111.2 21.4L112.8 19.6L110.9 20.4L111.5 22.2L109.0 22.9L109.3 22.3L106.6 21.9L107.5 20.3L105.9 22.9L103.4 22.1L99.7 23.2L97.4 22.5L98.7 22.3L97.0 21.5L98.4 20.9L99.1 21.7L98.7 20.8L101.0 20.7L97.5 21.0L97.8 20.1L96.8 20.2L102.0 19.9L98.9 19.7L98.0 19.0L99.3 18.9L98.0 18.6L99.6 18.8L99.2 18.2L96.9 18.2L97.0 17.4L98.2 17.5L97.6 17.1L99.3 15.9L101.2 16.1L100.9 16.7L102.9 16.4L102.6 17.4L103.2 16.5L104.3 17.1L103.6 16.5L108.2 16.2L98.1 16.0L98.0 15.3L99.6 14.9L97.7 13.4L100.0 15.0L100.7 14.5L99.5 14.0L99.9 13.4L101.7 14.3L101.2 13.6L102.6 13.4L102.3 14.9L102.9 13.8L105.4 14.5L102.8 13.1L103.6 13.3L103.1 12.6L105.1 11.8L106.4 14.1L105.6 11.7L107.5 11.1L109.2 12.7L109.0 14.2L110.4 14.2L109.2 14.1L109.5 12.7L111.6 12.7L109.0 12.2L108.0 10.9L104.7 11.1L107.3 10.7L104.8 10.4L104.8 9.8L106.9 10.1L107.8 9.3L108.8 10.0L108.6 9.4L109.9 9.3L110.1 10.4L110.2 9.5L112.6 10.6L114.0 10.0L112.1 10.0L112.5 9.1L116.3 9.0L115.8 8.2L111.6 9.0L113.4 8.1L109.1 8.7L109.4 7.9L110.6 7.9L108.7 6.9L110.7 6.1L112.3 7.0L115.2 6.4L118.7 9.3L116.3 6.7L114.6 6.2L115.9 5.3L117.4 7.3L119.6 7.8L117.9 6.6L119.4 6.4L117.6 6.5L118.2 6.1L116.4 5.2L119.3 5.3L118.9 4.7L121.1 4.4L119.1 4.5L118.2 3.7L120.0 3.2L119.4 2.5L121.5 2.1L122.0 3.7L124.3 2.7L122.8 3.0L122.5 2.4L124.4 2.0L122.4 1.8L124.9 1.5L124.4 1.1L125.7 0.6L127.3 2.5L126.5 3.4L129.1 3.9L128.1 2.4L132.9 2.3L132.1 1.7L133.1 0.9L131.9 0.9L136.3 -0.7L134.1 -1.4L136.5 -2.6L135.1 -2.9L135.8 -3.6L131.0 -0.9L133.2 -1.7L134.0 -1.1L133.0 -0.2L128.0 1.8L127.0 1.7L126.2 0.4L128.1 -0.5L124.7 0.4L126.2 -0.5L124.7 -0.6L128.7 -2.0L127.1 -1.8L128.3 -2.5L127.1 -2.2L127.5 -3.5L128.7 -3.5L128.5 -4.3L129.8 -4.2L129.1 -4.7L131.5 -5.7L130.5 -6.4L132.7 -5.9L131.5 -6.6L133.3 -6.9L133.3 -7.9L135.6 -6.4L134.9 -5.4L137.5 -6.8L136.2 -6.7L136.7 -7.4L138.3 -7.8L136.7 -7.6L136.0 -8.8ZM101.3 26.7L101.2 28.5L99.5 28.2ZM122.3 1.3L118.2 2.4L117.1 2.3L117.3 1.7L119.8 1.3L118.8 0.8L121.1 0.4ZM196.0 -8.8L195.0 -8.6L198.0 -6.6L194.1 -3.9L192.3 -0.7L191.3 -1.0L190.6 0.2L190.2 -0.4L190.1 0.5L189.9 -0.2L189.7 0.5L188.5 0.4L186.4 2.4L184.8 1.3L185.3 2.6L183.8 2.2L182.5 4.7L180.6 4.0L181.5 4.5L180.3 4.3L180.7 4.9L179.5 4.7L180.0 5.2L177.5 6.3L179.6 6.6L178.5 6.6L179.2 7.1L177.3 7.4L177.3 8.2L174.2 6.3L176.0 8.7L175.3 9.2L176.5 9.8L175.7 9.6L174.3 11.2L172.6 10.3L172.0 10.8L172.3 12.1L174.0 13.0L173.1 13.2L172.1 15.6L173.0 18.3L170.8 17.5L171.6 17.9L170.6 18.3L171.5 18.5L170.3 18.8L171.1 18.9L170.5 19.0L171.3 19.9L170.6 20.4L171.7 21.1L170.6 21.1L171.5 23.8L170.9 24.3L172.0 25.9L171.1 26.6L173.6 27.1L174.1 28.3L175.9 27.5L177.5 29.8L178.7 29.6L179.7 30.6L178.0 29.9L179.6 32.1L180.5 31.6L180.9 32.7L181.0 31.6L182.6 33.6L182.4 34.2L181.5 33.3L181.7 34.0L180.5 34.7L182.5 35.0L177.7 37.3L177.9 38.0L176.1 37.9L177.4 38.7L178.9 38.6L178.7 37.7L179.8 38.2L179.8 38.8L177.7 38.8L178.6 40.3L176.1 41.1L175.4 42.8L174.6 42.2L174.6 40.4L173.7 40.7L173.5 42.8L172.7 42.5L173.0 43.3L171.7 43.9L170.2 43.7L170.9 44.2L170.2 44.7L165.0 44.8L168.7 45.0L169.6 46.0L166.4 46.1L168.8 47.5L168.7 49.2L167.7 48.6L168.6 51.3L167.1 50.4L167.4 51.3L166.7 51.2L168.2 52.6L166.5 51.3L168.2 52.9L167.1 53.6L168.1 55.0L166.8 56.7L167.5 58.8L166.6 58.7L166.8 61.1L163.0 67.2L161.4 66.2L156.2 66.5L156.5 67.7L154.8 67.6L153.0 69.6L154.0 72.0L152.9 73.4L144.7 73.4L145.6 72.9L145.2 72.0L146.1 70.7L142.4 65.3L144.6 65.9L143.4 64.3L145.0 64.0L145.3 63.2L141.8 59.8L140.0 55.1L139.5 56.1L139.1 55.7L139.2 53.0L137.9 53.0L138.5 52.3L137.5 51.8L138.9 47.4L136.7 48.2L137.6 46.6L136.9 46.3L136.0 48.0L136.2 46.5L134.9 47.3L135.3 45.2L134.2 41.9L135.5 40.7L136.3 42.4L137.6 42.2L138.5 39.3L137.7 36.2L139.0 35.3L138.7 33.8L140.5 33.6L142.6 32.0L143.3 29.0L141.2 23.9L143.9 23.5L145.0 20.8L140.6 17.5L141.5 12.6L140.2 9.9L140.2 7.1L141.0 6.2L139.6 3.7L141.0 2.1L140.7 1.0L145.6 -3.1L151.7 -2.7L152.8 -4.2L152.5 -6.5L149.6 -7.7L150.6 -8.8ZM170.8 56.4L167.4 64.6L166.4 66.0L166.5 62.8L169.8 56.5ZM182.4 51.5L180.7 53.7L181.7 55.7L178.5 57.9L177.9 59.7L176.9 59.9L177.8 58.4L177.3 58.6L176.7 56.9L176.8 54.3L180.3 51.0L181.0 51.9L181.2 51.1ZM138.5 48.3L137.9 49.5L136.1 49.3L137.7 47.8ZM249.7 -8.8L250.0 -8.2L248.6 -7.6L249.1 -6.1L252.2 -4.6L252.5 -3.3L248.8 -0.3L256.1 4.3L258.5 7.1L256.5 10.6L244.1 21.7L235.1 28.4L233.5 28.6L232.0 27.6L230.5 28.8L228.0 28.9L228.1 27.6L229.2 27.6L228.7 27.0L226.7 29.4L224.1 28.4L225.3 29.8L223.7 29.2L224.2 30.5L223.1 29.9L223.7 30.4L223.0 30.5L222.6 29.5L218.7 31.4L218.6 30.8L216.6 31.8L215.9 31.3L216.1 32.2L215.2 32.8L214.4 32.1L209.0 33.1L209.7 32.1L208.0 34.1L205.7 34.4L208.4 32.6L207.1 33.4L208.0 32.4L205.7 31.4L206.9 29.6L203.5 30.9L204.3 30.2L203.1 30.5L204.1 29.2L201.0 28.8L199.1 28.5L199.4 27.2L197.7 28.4L196.4 26.7L197.1 26.3L196.1 23.4L197.2 23.4L197.0 22.4L197.7 22.1L197.0 20.3L197.8 20.2L196.8 19.6L197.9 19.6L197.2 18.9L198.6 19.2L195.7 15.2L196.6 12.7L195.9 11.5L195.6 12.1L195.1 11.5L195.5 9.8L194.7 9.8L195.0 8.2L196.7 7.3L197.0 5.9L198.5 6.0L197.4 4.3L199.7 4.0L200.3 5.0L200.5 4.1L202.4 3.8L201.5 2.4L202.8 2.6L202.1 1.6L202.7 2.3L203.9 0.0L205.0 0.7L205.8 -0.8L208.8 -1.8L208.7 -3.0L210.1 -2.8L209.9 -3.5L212.1 -4.8L215.6 -8.8ZM205.5 30.6L206.2 30.1L205.5 31.7L204.0 32.9L203.2 32.7L202.9 31.7L204.0 31.5L202.9 31.4L203.1 30.8ZM103.9 119.8L104.2 121.4L106.2 123.5L105.3 125.7L103.0 125.8L102.3 124.6L101.5 121.9L103.0 119.5ZM82.1 111.3L87.1 108.8L87.6 110.0L88.7 109.5L90.6 110.3L92.4 108.8L92.9 109.7L92.7 108.8L93.6 108.9L94.0 107.9L94.9 108.4L95.8 107.7L95.7 108.5L96.6 108.6L97.3 107.9L98.4 109.8L100.1 109.6L102.2 110.7L100.9 113.6L103.7 114.6L104.7 115.5L104.4 116.6L105.3 116.7L105.5 118.1L103.9 119.8L103.2 119.4L102.4 120.1L101.5 122.0L102.2 124.8L99.9 125.3L98.7 123.6L96.2 122.7L96.3 119.6L93.9 121.5L91.9 121.1L92.2 118.6L91.1 117.9L89.2 118.3L88.7 116.7L86.6 116.3L85.8 114.0L83.6 114.4L82.5 113.5ZM309.6 179.2L310.2 177.7L313.6 177.9L319.2 180.8L326.8 181.2L328.9 183.2L332.7 184.9L332.3 186.0L333.6 186.6L337.0 184.9L338.6 186.1L339.1 184.8L341.0 185.4L342.2 186.9L344.2 187.0L343.8 189.7L346.1 191.2L346.1 198.8L341.7 196.3L339.1 198.5L336.8 198.7L335.0 198.3L330.6 199.4L328.5 198.1L329.0 197.7L326.4 195.9L326.7 195.2L325.4 195.2L324.6 196.5L321.5 195.8L320.6 196.6L318.9 195.8L320.4 192.3L318.5 185.2L316.6 184.5L314.8 182.1L311.7 181.4L311.0 179.8ZM191.7 192.6L192.5 192.8L193.0 190.8L194.9 189.7L196.0 190.7L196.9 189.3L202.0 188.2L205.5 191.4L206.5 193.8L206.1 197.2L204.9 197.8L204.6 199.1L200.7 199.0L197.8 201.5L192.7 201.2L191.1 197.7ZM191.7 192.6L190.9 195.4L191.3 198.2L192.6 201.1L194.0 201.2L194.4 204.3L192.9 205.4L192.1 208.3L190.0 209.2L190.6 210.7L189.3 212.3L188.1 211.9L187.4 208.7L185.0 207.2L184.5 205.6L185.0 206.0L184.9 204.2L184.0 203.4L184.5 201.1L185.3 201.0L184.5 196.7L185.2 196.0L184.8 195.1L185.9 195.0L185.7 193.1L184.4 192.8L183.8 189.9L184.7 188.2L186.4 185.7L187.0 187.3L188.5 186.6L191.3 189.6ZM340.0 197.7L341.9 196.3L346.1 198.8L346.1 211.3L343.5 209.4L345.4 209.0L346.0 207.2L345.0 206.5L342.3 203.5L343.6 201.5L342.5 200.1L340.4 199.8L341.2 199.0ZM346.1 218.8L342.7 217.9L339.1 212.4L338.6 211.7L340.2 211.1L341.0 212.9L342.7 213.6L344.8 213.1L344.6 214.8L346.0 215.8ZM188.6 186.7L188.4 184.9L191.1 183.9L192.3 181.9L191.9 180.9L193.0 180.3L196.7 183.9L196.6 184.9L198.8 185.9L197.7 189.3L196.4 189.6L196.1 190.7L194.9 189.7L193.1 190.7L192.3 192.9L191.7 192.6L191.3 189.6L189.7 188.7ZM330.5 199.4L332.2 202.4L331.2 204.9L331.9 208.2L335.9 208.8L338.8 212.3L337.4 211.2L336.3 214.3L334.0 214.6L335.6 219.3L335.7 223.4L336.7 223.8L335.2 227.7L337.5 229.3L337.4 231.8L338.8 233.0L338.6 234.3L337.4 234.1L335.7 235.8L335.4 233.5L334.5 232.8L332.8 233.8L326.5 232.3L325.1 234.3L323.9 234.6L323.1 232.7L321.9 234.0L318.6 234.9L313.9 234.7L309.5 237.3L305.0 238.6L301.9 238.3L298.9 236.4L294.1 238.8L291.8 238.9L291.2 237.7L289.2 237.1L288.6 240.2L289.4 242.3L287.6 242.5L287.5 244.4L286.2 246.0L284.8 245.1L285.2 244.2L284.1 241.7L286.6 238.7L285.5 236.2L283.0 237.9L283.6 238.0L283.1 239.1L281.4 239.6L277.4 237.2L274.9 239.2L273.0 242.5L272.4 241.6L271.3 243.2L268.1 243.2L266.0 244.2L263.3 242.8L261.2 239.6L257.1 237.3L253.1 236.5L251.5 242.4L249.9 241.8L246.9 243.3L243.4 240.9L243.4 238.5L242.5 237.8L241.8 239.1L239.5 236.6L239.2 237.4L238.4 236.9L238.6 238.0L237.0 239.4L236.5 239.1L237.3 238.7L236.6 238.3L237.5 237.3L235.1 237.7L234.8 238.6L233.0 238.4L234.6 237.3L237.0 237.5L237.0 236.2L238.8 235.3L237.9 235.3L232.3 235.9L232.3 234.5L234.1 234.5L234.5 233.2L233.5 233.4L233.2 231.9L231.9 232.4L232.0 230.3L230.8 229.7L232.2 229.0L232.2 226.9L229.9 226.4L229.3 224.8L228.3 225.8L226.1 224.3L227.8 222.9L227.0 222.7L227.1 220.8L228.5 222.2L228.7 224.0L228.9 223.0L229.5 223.6L231.7 222.8L230.3 222.9L229.0 221.0L231.1 218.9L229.5 218.4L230.0 217.1L228.3 215.5L230.3 212.9L225.1 213.8L225.5 209.7L229.1 205.6L232.5 205.0L233.5 206.3L235.3 206.3L236.1 205.7L234.9 204.7L235.3 204.4L237.0 204.9L236.5 205.9L243.1 205.9L243.5 205.0L241.5 204.5L242.7 203.5L248.5 202.8L244.4 202.0L242.9 200.0L243.9 198.2L256.4 199.5L257.5 197.5L264.8 192.9L269.1 191.3L277.7 191.9L279.0 190.6L280.6 191.3L279.9 192.2L282.2 194.6L285.6 194.1L287.8 198.0L290.0 197.1L292.3 199.0L294.6 200.0L295.6 199.1L296.9 200.5L299.5 201.0L306.2 199.3L310.4 201.0L318.1 197.0L318.9 195.8L320.6 196.6L321.5 195.8L324.6 196.5L325.8 195.1ZM236.9 191.7L237.4 194.8L243.4 198.1L243.1 199.8L241.8 200.6L240.4 200.5L240.0 199.5L240.1 200.4L238.2 199.5L236.4 200.6L233.9 200.4L232.5 202.9L228.8 205.1L225.7 208.7L226.0 206.2L229.6 204.0L229.4 203.3L225.0 203.3L226.8 200.6L226.6 198.1L228.5 197.1L228.3 194.9L226.7 193.3L231.0 190.7L232.4 190.7L234.0 192.4ZM55.9 179.3L56.2 180.1L58.3 180.5L57.9 182.3L59.0 181.7L62.2 183.1L63.3 184.7L64.8 184.0L66.6 185.4L70.7 185.4L71.2 184.0L74.9 185.2L75.6 187.6L77.2 187.0L78.9 188.4L80.6 187.7L82.1 188.6L84.9 187.3L86.9 188.6L85.7 189.6L86.2 192.5L84.6 194.0L79.3 197.9L73.0 199.8L71.1 201.9L72.0 203.1L70.2 203.9L64.8 213.4L66.1 218.4L68.2 220.2L63.7 223.8L61.6 229.0L62.5 230.1L58.8 230.6L56.6 232.4L53.9 237.9L52.4 237.0L50.3 238.4L49.0 237.8L40.0 238.0L38.5 239.9L35.4 240.7L34.4 243.2L33.8 242.8L33.8 243.8L32.7 244.3L30.1 242.7L28.5 239.7L29.3 239.9L28.0 238.8L27.7 237.8L29.2 236.2L28.0 237.3L24.9 234.1L25.2 233.0L24.7 234.1L21.8 233.9L21.2 230.3L22.6 227.0L24.1 226.6L24.6 225.0L23.7 225.2L22.1 222.8L22.6 220.3L24.4 217.8L22.8 215.6L20.9 211.9L24.2 211.8L25.0 209.0L24.0 207.5L25.5 206.0L24.6 200.2L29.1 195.3L27.1 194.5L26.7 191.8L23.3 191.6L21.6 193.2L18.8 192.2L17.1 193.1L17.6 191.1L16.9 190.1L12.9 192.4L12.8 190.4L14.4 188.5L12.9 189.2L14.2 187.6L12.5 187.3L13.2 187.4L13.8 185.4L12.0 186.7L12.8 184.1L11.5 184.8L11.3 183.4L10.5 183.6L10.4 182.2L11.5 181.4L10.8 181.3L13.2 179.6L14.0 180.1L16.2 179.1L16.9 179.9L17.2 179.0L16.4 178.7L17.2 178.4L16.2 178.5L16.3 177.7L20.1 175.7L22.6 177.7L24.0 177.7L24.0 178.4L24.3 177.7L29.9 177.6L31.3 176.8L32.3 177.7L39.6 179.3L45.0 178.1L48.5 179.8L50.0 178.7L53.9 180.1ZM76.5 217.1L75.3 219.4L74.1 218.8L75.0 217.3ZM87.1 211.0L87.8 212.1L85.4 215.6L83.7 214.6L83.1 213.0L82.1 213.8L81.2 213.3L81.1 212.5L84.6 209.9L86.1 209.4L85.8 211.0ZM92.9 209.8L92.6 210.7L90.1 209.7L90.0 208.7L91.5 208.6ZM340.0 197.7L341.2 199.0L340.4 199.8L342.5 200.1L343.6 201.5L342.3 203.2L343.2 205.2L346.0 207.2L345.3 209.0L343.5 209.2L346.1 211.3L346.1 217.0L346.0 215.7L344.6 214.8L344.6 213.0L342.6 213.6L340.9 212.9L340.4 211.3L339.4 211.6L338.6 211.7L335.9 208.8L331.9 208.2L331.2 204.9L332.2 202.4L330.5 199.6ZM119.4 77.7L119.5 75.6L118.1 75.9L118.3 75.1L119.5 75.6L119.1 72.9L117.3 71.7L117.3 72.7L115.9 72.0L116.1 68.1L116.5 69.7L117.7 68.8L116.9 67.2L116.0 67.8L116.4 62.1L117.2 63.1L118.8 62.9L119.8 63.7L119.5 62.5L121.8 60.8L122.5 61.7L121.8 63.0L122.4 62.2L123.4 63.3L123.3 61.9L122.4 61.9L122.6 59.7L127.0 58.7L122.1 58.7L119.5 59.6L118.6 61.9L117.8 61.9L118.9 61.9L118.6 62.8L117.2 61.3L116.9 61.8L116.9 60.8L119.1 58.1L120.1 58.2L123.9 57.7L127.3 54.0L131.3 52.6L130.1 54.1L130.8 57.1L129.6 59.1L127.1 58.7L129.4 59.3L129.6 61.7L126.3 62.3L129.5 61.8L128.6 63.8L129.5 62.7L133.4 64.1L132.0 66.6L131.3 65.9L130.6 67.1L129.7 66.2L130.5 66.1L130.2 65.4L128.9 66.5L128.6 69.5L126.7 69.3L127.8 69.6L127.5 70.6L124.8 70.5L126.6 71.3L124.5 72.5L125.4 72.6L125.7 74.6L124.1 76.5L125.9 76.9L126.0 78.3L125.2 77.4L123.4 78.6ZM138.7 79.2L138.5 79.9L136.3 80.1L133.6 78.8L134.1 77.3L137.2 78.5L137.5 77.6ZM158.8 75.6L158.3 76.9L155.9 75.9L156.4 74.1ZM131.5 76.2L128.0 76.0L128.5 75.6L127.5 75.1L127.4 75.7L125.5 72.4L128.9 71.5L130.6 72.1L130.1 72.9L131.2 72.5L131.2 71.4L132.0 72.3L130.9 72.9L132.6 74.3ZM139.9 77.8L140.7 78.2L139.2 80.5L137.9 77.3L138.9 77.0L137.3 76.0L138.6 76.4L137.9 75.7L138.5 75.5L135.2 75.0L134.1 73.6L134.9 73.2L134.4 71.6L132.8 70.3L135.7 70.1L136.7 68.8L135.2 68.0L138.1 68.6L137.3 69.9L138.2 70.2L137.6 70.4L138.4 70.9L139.3 68.6L140.0 70.3L139.1 71.0L140.0 71.0L139.8 68.5L138.8 68.2L141.1 66.9L143.4 67.6L142.8 68.6L143.3 70.6L140.8 72.5L142.5 74.3L139.8 75.3L140.7 75.7L140.6 76.8L138.9 77.3ZM120.4 61.4L119.4 62.0L118.5 61.5L120.0 60.0L121.0 59.4ZM136.6 269.3L141.8 272.3L144.7 272.6L147.3 271.6L152.9 273.4L154.6 275.1L159.0 276.2L160.8 282.6L162.5 285.1L175.1 289.2L182.5 295.0L185.9 293.6L188.4 290.1L189.1 286.6L187.9 283.6L187.8 280.0L191.6 274.8L198.6 271.3L201.3 271.3L206.4 273.8L207.2 274.3L206.9 276.7L208.3 278.2L211.5 278.4L213.0 279.6L218.5 280.0L219.5 282.7L217.7 285.4L218.5 290.7L216.7 295.7L218.4 304.0L218.5 312.4L126.2 312.4L126.4 305.0L125.5 300.8L123.2 296.3L126.7 294.2L128.7 290.9L129.1 289.2L128.2 284.7L129.1 282.5L130.5 281.9L132.8 278.5L136.9 275.8ZM136.6 269.3L136.9 275.8L132.8 278.5L130.5 281.9L129.1 282.5L128.2 284.7L129.0 289.9L126.7 294.2L124.6 295.3L121.7 279.0L117.4 275.0L117.1 272.3L115.9 270.0L113.7 268.8L112.3 263.8L112.4 261.2L116.7 256.4L118.0 251.1L117.1 250.3L116.8 245.9L117.5 240.6L116.4 239.8L118.0 238.6L117.9 237.5L119.3 237.0L119.0 236.1L122.7 233.5L125.9 232.5L126.6 232.7L126.3 234.2L126.7 233.3L127.8 233.2L129.2 234.0L128.3 234.3L129.6 236.6L128.7 237.4L129.7 238.0L133.9 235.0L134.4 236.9L132.3 240.4L130.8 241.1L130.4 243.4L131.3 245.8L133.8 247.6L134.6 251.1L131.0 257.3L128.1 259.4L127.8 262.2L129.7 264.8L131.8 264.6L131.8 266.6L133.8 265.4L134.2 267.7L135.4 268.3L134.4 268.1L134.6 268.9ZM133.5 263.4L132.8 264.8L132.0 264.6L132.0 263.1ZM205.7 139.0L207.3 137.7L209.2 138.8L215.8 139.0L217.9 141.1L220.2 139.4L225.7 138.6L226.5 136.7L228.8 136.1L230.4 136.8L234.2 144.1L237.3 147.6L238.2 150.4L237.3 156.1L237.8 159.4L237.2 159.8L238.8 162.2L240.3 162.8L241.6 163.0L241.6 162.2L242.4 162.5L244.8 161.1L246.8 162.0L246.6 166.3L242.9 167.8L243.7 166.5L242.7 164.9L242.0 165.7L242.5 167.1L241.6 167.6L242.3 167.9L241.4 168.3L241.3 169.7L242.4 168.5L240.7 170.9L240.3 176.1L238.1 175.9L236.7 175.2L236.3 173.9L233.0 173.7L230.9 172.3L225.6 173.7L223.3 176.2L221.0 176.9L209.4 174.9L205.7 175.3L206.6 173.0L204.5 171.8L203.3 169.7L205.0 168.7L202.9 167.4L201.1 169.4L200.3 168.0L196.7 166.9L196.5 166.2L197.5 166.0L196.4 165.0L197.3 163.7L192.9 160.8L192.9 158.3L189.7 155.2L195.2 153.7L200.4 142.8ZM205.7 139.0L200.4 142.8L197.3 150.0L196.1 150.9L196.0 152.5L194.6 154.1L193.1 153.8L192.2 155.0L185.5 154.7L183.7 156.4L180.1 157.0L178.6 158.5L175.2 158.2L171.8 156.3L165.9 149.7L165.9 148.8L164.5 148.6L165.6 147.3L166.9 147.4L166.6 143.9L168.1 142.8L166.4 141.5L167.4 140.7L170.5 141.1L170.0 139.8L171.1 138.4L175.0 140.8L180.3 140.5L181.2 138.2L184.7 137.8L185.9 136.6L187.8 137.4L190.2 136.1L191.1 133.9L193.1 133.5L194.9 134.2L197.0 133.6L198.9 135.6L201.8 134.9L204.0 137.7L205.4 137.9ZM203.6 129.1L200.9 135.2L198.7 135.5L196.9 133.6L191.3 133.8L190.0 136.3L187.8 137.4L185.9 136.6L184.7 137.8L181.2 138.2L180.3 140.5L175.0 140.8L173.5 140.1L172.1 138.6L170.4 138.2L169.0 135.3L169.4 134.2L170.7 131.2L173.2 131.4L175.2 130.4L179.3 125.5L181.7 125.3L181.9 126.3L183.0 126.3L184.8 124.4L186.8 126.3L186.9 128.1L188.5 128.2L190.1 126.3L192.4 126.2L193.8 127.2L195.9 125.8L199.3 126.4L200.6 128.0ZM181.1 125.2L179.5 121.7L176.1 120.5L175.1 121.1L173.8 120.0L174.3 118.2L172.6 118.8L169.4 117.1L170.1 119.0L167.9 120.1L165.1 117.3L166.5 115.9L165.9 115.2L163.8 115.6L162.7 114.4L160.0 114.1L158.7 112.0L157.6 112.2L157.7 113.3L156.7 113.3L158.0 109.7L155.3 105.0L156.4 102.6L155.1 99.9L155.7 98.2L152.5 95.8L154.5 92.2L153.4 88.3L155.4 89.2L155.6 86.9L154.4 86.5L153.8 87.2L152.8 86.5L165.0 83.3L167.0 80.9L169.6 80.3L172.0 79.0L178.0 78.2L181.0 80.0L178.6 79.2L179.6 81.8L181.5 82.5L185.9 81.6L206.2 82.3L209.2 84.3L210.0 89.1L211.9 93.1L212.0 97.1L208.8 98.8L207.4 100.7L210.3 102.6L209.7 106.9L210.7 108.5L210.3 109.4L213.4 113.4L212.2 113.8L213.2 116.2L212.4 117.3L210.7 117.6L204.4 124.7L204.5 128.3L205.5 129.8L200.6 128.0L197.9 126.0L194.7 126.0L193.8 127.2L192.4 126.2L190.1 126.3L188.5 128.2L186.8 128.0L186.8 126.3L184.9 124.4L183.0 126.3L181.9 126.3ZM22.8 76.2L21.0 79.1L18.6 79.5L20.0 80.3L17.2 81.6L19.1 83.8L22.3 84.6L24.2 82.0L26.5 84.1L26.5 85.3L28.2 84.7L29.7 85.5L28.2 85.5L28.1 86.4L29.9 89.6L29.2 90.4L30.0 91.2L29.0 91.4L30.4 94.8L28.1 100.2L27.3 100.1L28.2 101.6L25.7 101.0L24.7 102.2L24.3 100.7L24.2 102.1L20.6 102.4L20.7 103.3L19.1 103.5L18.1 104.8L15.6 104.3L16.4 105.3L14.8 105.9L15.0 106.7L13.6 106.4L14.0 107.0L10.0 107.9L9.4 107.2L7.2 108.2L8.8 106.7L7.0 107.2L9.4 105.7L5.1 106.8L8.6 104.4L5.2 105.6L3.7 104.3L7.5 101.9L3.2 101.9L5.7 100.5L7.7 101.1L7.0 100.7L6.4 99.6L8.3 99.1L8.2 98.2L13.7 97.3L12.4 97.2L12.5 96.4L10.4 98.1L8.6 97.4L6.4 98.4L9.1 96.6L10.5 93.2L11.7 93.4L12.8 92.5L8.4 92.4L8.8 91.1L7.2 91.8L7.0 90.6L5.0 90.8L6.0 90.2L5.0 89.6L7.9 89.2L6.6 88.8L6.6 87.7L8.7 86.8L6.4 86.7L6.6 86.0L7.4 86.4L7.1 84.6L6.3 84.9L6.0 83.7L5.4 84.8L5.4 83.6L6.1 83.0L6.6 83.8L7.4 82.7L10.5 83.0L11.3 84.3L11.8 83.1L15.1 83.8L14.4 83.4L15.1 82.7L14.2 82.5L16.9 81.2L17.5 79.9L15.4 80.6L15.7 80.0L13.4 79.5L16.2 78.3L15.4 76.8L16.5 75.4L18.4 74.9L19.0 75.6L19.4 74.6L20.0 75.9L19.5 74.9L20.4 74.4L21.1 75.8L20.2 77.2L21.6 76.2L21.1 74.3L22.7 74.3L21.9 73.4L24.7 74.7ZM22.8 76.2L23.9 76.4L24.5 75.1L29.7 74.9L30.4 77.0L32.2 78.6L30.9 80.3L33.2 79.8L33.4 82.6L32.9 81.0L32.1 80.9L32.9 83.2L31.2 83.6L30.1 85.3L28.5 84.8L26.5 85.3L26.5 84.1L24.2 82.0L22.6 84.5L20.6 84.4L17.3 81.8L20.0 80.3L18.6 79.5L21.0 79.1ZM50.6 106.7L48.7 107.1L47.5 108.6L45.3 108.6L43.5 106.6L40.7 107.2L42.1 106.1L40.6 106.1L40.3 105.1L36.8 106.8L35.7 106.1L37.4 105.8L37.5 105.1L35.3 106.0L35.7 104.5L34.5 104.5L36.0 103.0L37.4 103.1L40.6 101.4L42.8 98.4L41.7 98.0L42.6 96.8L41.6 96.2L42.0 95.1L37.9 96.3L41.4 92.5L43.2 91.5L46.3 91.4L48.0 92.4L47.4 91.0L48.2 90.6L49.3 91.9L50.4 91.4L49.0 91.4L48.0 89.5L49.2 88.0L48.3 87.7L48.2 86.5L49.4 85.9L49.8 83.4L48.9 84.3L48.3 83.7L47.7 85.1L47.3 83.3L46.7 83.9L44.7 81.1L46.2 77.8L48.4 77.0L45.1 76.9L45.0 77.8L42.4 78.9L40.0 77.6L40.2 79.6L37.3 78.0L36.7 78.5L37.3 80.1L35.5 77.9L35.4 76.7L36.5 77.5L36.4 75.6L38.8 72.4L36.9 70.6L37.1 68.7L39.6 68.6L37.5 67.3L37.3 68.1L37.9 66.2L37.3 67.0L36.9 66.5L36.5 69.1L35.7 67.9L35.9 68.9L35.3 68.3L35.2 69.5L34.6 69.3L34.4 68.0L36.9 65.5L33.7 67.8L34.5 69.9L33.4 71.1L33.2 73.6L31.7 74.1L32.3 70.9L33.7 69.4L32.4 69.8L33.0 67.7L32.1 68.5L33.2 67.2L33.0 65.0L36.0 63.0L35.2 63.9L33.6 63.8L35.0 63.0L33.9 63.2L34.5 62.2L36.5 61.7L35.0 61.7L35.7 60.8L32.3 63.6L30.3 62.3L33.1 61.9L28.9 61.6L31.8 61.1L31.3 60.7L32.4 60.3L30.8 60.1L31.5 59.1L33.2 59.2L31.6 58.7L32.1 58.1L34.0 58.2L32.3 57.8L32.9 56.8L34.0 57.1L33.7 56.4L32.0 56.6L33.7 55.4L31.7 56.1L31.1 54.8L31.4 54.0L33.3 54.4L31.5 53.5L32.3 52.9L31.5 52.6L31.7 51.5L32.7 52.4L32.7 51.0L35.1 51.7L34.2 50.9L36.0 51.8L34.2 49.8L35.0 49.0L34.1 48.0L36.8 48.4L35.4 47.3L36.3 46.9L35.8 45.9L36.5 44.8L38.5 45.5L37.9 46.4L39.1 45.2L39.9 45.5L39.5 46.4L42.3 45.1L48.5 44.7L47.8 47.1L42.0 50.7L42.4 51.5L40.1 51.2L43.8 51.6L39.9 54.1L42.4 53.1L40.9 54.3L41.3 54.8L46.1 52.8L54.7 53.0L56.1 55.0L51.5 62.8L46.6 64.8L49.3 64.0L51.1 65.5L50.7 66.0L48.8 66.2L46.5 67.8L43.5 67.1L48.1 68.5L50.8 67.5L53.8 68.7L56.9 71.7L59.5 80.2L63.4 81.4L66.3 84.6L65.5 85.4L67.6 89.4L65.2 88.0L62.4 88.3L65.1 88.2L68.3 91.0L68.8 93.6L66.8 95.5L69.1 96.5L70.3 94.7L74.5 95.1L77.4 97.8L76.4 102.6L74.9 103.8L73.8 103.0L74.5 103.7L73.3 103.7L74.6 103.7L74.5 104.6L73.2 105.3L72.7 104.7L71.0 105.7L72.4 105.5L72.4 106.9L69.1 108.1L71.0 107.9L70.3 108.6L72.7 109.0L75.4 108.6L75.2 110.8L73.3 111.5L72.7 112.8L71.4 112.7L68.4 114.3L65.2 113.6L62.0 114.5L61.1 113.5L59.8 114.0L57.9 112.8L58.8 113.9L54.4 114.4L54.9 115.6L52.2 115.2L51.9 116.3L49.4 114.4L46.3 115.5L45.7 114.9L45.6 117.3L44.6 119.0L42.2 118.3L41.3 116.9L40.7 117.4L41.3 118.1L38.3 117.9L36.1 119.2L35.3 121.3L33.6 119.8L32.2 120.5L32.3 119.5L34.5 118.7L36.3 116.2L37.4 116.4L36.9 115.7L39.0 114.1L39.3 112.0L41.2 111.4L41.1 110.4L48.4 110.4L48.7 108.7L52.3 105.5ZM60.2 114.6L59.0 115.8L57.4 115.1L58.8 114.1ZM41.9 91.7L40.4 93.3L39.5 92.7L39.1 90.9ZM36.0 72.3L34.6 72.7L34.0 71.1L35.2 70.6ZM30.2 70.4L28.6 71.7L28.8 70.0L27.3 70.4L27.7 69.3L28.3 69.0L28.5 69.6L29.5 68.5ZM31.6 67.0L32.2 67.0L30.0 69.7L29.9 68.7ZM32.2 64.2L31.5 65.2L28.7 65.7L28.2 65.0L30.2 64.6L29.1 64.6L30.3 63.8L28.3 63.1L29.4 62.2ZM26.9 56.1L25.6 55.2L26.7 55.3L26.5 53.8L28.5 55.1L27.8 53.5L28.5 53.0L29.4 54.0L29.4 56.5L30.9 57.0L32.4 57.2L30.3 58.9L31.3 57.5L28.4 57.8L27.4 56.4L28.4 56.4L27.1 55.5ZM24.6 52.6L23.5 51.8L25.3 51.2L23.6 50.4L24.7 49.9L23.6 49.5L24.0 48.3L25.1 49.4L25.1 48.7L26.1 48.7L25.4 47.8L28.7 45.8L29.4 46.6L28.8 47.8L28.2 48.4L29.4 48.4L26.6 49.6L28.2 50.0L26.6 51.1L26.2 49.8L26.3 51.4L25.6 51.2L25.9 51.8ZM50.2 41.8L49.6 42.6L48.7 41.9L47.3 42.3L47.2 41.2L46.4 41.7L46.6 40.4L48.1 40.4L48.6 41.0L47.9 41.6ZM60.1 29.0L59.0 34.0L58.4 33.5L59.1 30.5L58.2 30.4L58.0 31.3L56.7 30.7L56.7 30.0L59.1 29.6L57.0 28.4L58.4 28.2L58.2 27.3L58.9 27.2L58.5 29.2L59.4 28.3L59.3 29.1ZM194.1 201.6L197.8 201.5L200.7 199.0L204.6 199.1L205.1 197.3L210.1 197.0L213.9 195.3L215.6 195.3L217.2 197.2L217.9 196.8L220.2 198.2L225.4 197.1L225.3 193.9L228.3 194.9L228.4 197.3L226.6 198.1L226.8 200.6L225.1 202.6L225.0 201.8L219.4 200.2L217.4 201.6L215.0 200.8L213.2 202.7L210.9 202.5L212.0 204.4L211.7 205.5L212.6 205.2L214.8 207.5L214.3 208.0L213.5 206.7L210.9 205.9L210.8 206.9L212.5 208.1L212.5 209.5L209.1 206.6L208.6 207.8L211.0 209.7L208.6 209.5L208.2 207.0L205.7 205.7L205.9 203.4L203.9 205.0L203.8 208.6L208.5 216.4L206.7 217.1L207.8 216.4L206.0 214.8L205.4 216.0L206.2 217.9L206.9 217.6L203.5 219.2L208.3 221.0L208.5 222.3L209.9 222.3L213.0 225.3L212.7 229.8L209.9 226.3L206.5 227.4L207.5 228.4L207.4 230.2L208.5 230.9L208.8 230.0L209.6 231.5L207.7 232.9L206.9 232.4L207.2 231.6L205.1 230.3L204.7 230.8L207.6 240.6L204.5 237.3L203.3 239.0L203.3 240.9L201.3 235.4L200.0 235.6L199.6 238.0L198.6 237.2L197.7 234.2L198.4 232.1L194.9 228.0L196.6 224.8L198.1 225.4L200.1 223.8L205.7 227.3L206.3 226.9L205.5 226.4L207.8 225.4L205.2 224.8L204.3 223.3L203.8 224.2L202.8 222.8L202.7 223.7L200.1 223.1L197.4 224.1L196.2 222.4L196.1 223.6L194.8 223.7L194.9 222.1L193.5 219.7L192.7 219.6L192.9 218.3L195.3 219.1L195.3 218.0L193.2 216.9L192.7 218.4L191.1 215.5L189.7 214.4L189.3 212.4L188.2 211.8L189.7 212.1L190.6 210.7L190.0 209.2L192.1 208.3L192.9 205.4L194.4 204.3ZM226.6 250.4L225.5 253.2L217.0 253.8L216.9 252.4L214.9 251.5L210.0 251.1L210.0 248.1L210.7 248.8L210.7 247.9L211.0 247.2L211.3 248.4L212.5 248.6L213.5 247.9L212.9 248.8L214.0 249.0L214.6 250.2L218.4 249.5L221.3 250.6L223.2 250.3L223.4 252.2ZM238.2 240.6L237.3 243.9L235.1 245.1L234.9 243.0ZM231.0 229.2L229.9 229.9L228.2 229.5L229.3 228.4ZM192.7 226.2L191.3 225.8L190.9 224.3L190.3 225.1L190.9 223.6L191.7 222.6ZM225.6 222.0L225.3 224.8L224.5 225.3L224.2 224.2L223.7 221.6ZM216.1 225.4L216.0 226.9L214.7 227.0L212.8 223.2L210.4 223.2L210.1 221.7L207.3 219.2L205.4 219.2L208.2 217.6L210.0 220.0L213.3 220.9L214.0 224.7ZM228.4 217.5L227.4 217.0L228.0 218.0L227.2 218.2L225.6 217.7L226.1 216.1L225.2 217.1L223.6 216.4L223.8 215.6L226.7 214.6ZM188.8 214.1L188.8 214.7L187.5 213.9L186.0 211.3L187.9 211.0L187.3 212.2ZM221.3 208.8L220.7 211.0L220.0 209.8L219.9 210.8L218.9 210.6L218.8 209.2L220.3 209.5ZM169.7 133.2L169.0 135.3L170.9 138.5L170.0 139.8L170.5 141.1L167.4 140.7L166.4 141.5L168.1 142.6L166.6 143.9L166.9 147.4L165.6 147.3L163.8 149.0L164.0 150.3L158.2 150.5L155.1 152.9L142.1 150.1L140.4 148.2L140.7 146.6L134.6 147.7L132.8 149.5L130.4 148.7L129.8 147.4L128.3 148.7L126.9 148.1L126.6 147.2L125.0 146.9L124.8 145.5L125.4 143.4L124.8 142.7L126.1 142.2L128.8 144.1L128.5 145.0L130.1 143.9L130.1 142.3L135.0 143.9L137.3 142.2L140.7 142.0L141.1 140.9L142.7 141.8L144.3 141.5L144.4 142.5L145.7 143.3L146.2 141.6L145.1 141.0L145.7 139.9L144.2 137.5L148.2 135.2L148.5 133.5L150.1 134.0L150.7 131.8L152.2 133.3L155.9 133.5L156.7 131.7L157.6 131.7L157.7 129.7L164.5 132.0L167.1 131.5L169.2 132.2ZM338.6 234.3L339.3 235.4L339.0 237.4L340.3 238.5L339.9 239.7L341.5 240.8L341.9 244.4L343.3 244.4L344.5 246.1L346.1 245.8L346.1 252.7L344.1 254.9L344.3 257.2L343.0 256.8L342.5 258.1L343.3 260.8L342.3 262.3L344.5 265.7L345.4 265.3L345.5 266.7L346.1 266.8L346.1 305.3L338.1 304.4L322.2 287.8L312.2 280.4L304.5 278.6L305.2 276.9L303.8 276.9L303.4 275.5L302.2 267.6L315.5 258.5L316.9 255.3L317.9 247.4L317.2 243.7L318.0 239.8L320.8 239.0L326.5 232.3L332.8 233.8L334.5 232.8L335.4 233.5L335.7 235.9L337.6 234.0ZM109.4 156.9L110.2 157.3L112.6 156.3L114.3 156.9L116.0 155.1L115.8 153.9L117.8 152.2L118.0 154.1L120.3 155.4L120.0 156.3L121.4 157.8L123.1 151.8L124.1 151.8L124.7 153.6L127.0 152.9L128.0 154.3L127.7 151.5L128.7 150.7L130.2 151.5L130.2 148.6L133.5 149.4L134.6 147.7L140.7 146.6L140.4 148.2L142.1 150.1L150.0 151.6L147.9 153.6L149.6 154.6L148.5 156.1L149.5 156.5L149.2 157.7L150.9 159.9L150.0 159.8L150.6 159.6L149.2 158.1L148.1 159.1L146.4 158.2L146.2 159.4L142.1 161.2L143.2 160.1L142.1 160.3L140.6 162.3L141.9 164.9L142.9 165.3L142.1 166.8L141.3 166.5L141.9 171.6L143.6 173.8L149.5 177.7L152.2 186.2L156.3 190.7L158.9 192.1L164.8 192.2L165.1 193.3L163.3 194.9L163.5 196.1L173.9 202.2L176.1 203.4L178.7 206.8L179.2 208.2L178.4 210.7L176.5 209.9L175.2 206.6L172.4 206.2L171.2 205.4L172.0 204.7L169.9 204.8L166.9 211.1L167.3 212.1L171.0 214.3L171.1 218.3L167.4 219.8L167.3 223.1L165.0 225.5L164.4 227.3L162.0 227.2L161.7 224.8L163.3 222.6L162.9 221.0L165.0 220.2L165.3 218.8L161.7 208.4L159.4 208.9L157.3 207.0L157.9 205.6L156.5 203.2L153.9 204.1L154.7 202.7L153.6 201.7L152.1 202.2L150.1 198.1L146.0 198.3L138.6 191.2L137.6 189.0L135.9 187.9L134.2 188.0L134.5 186.5L131.9 184.4L132.1 183.3L130.5 183.2L130.7 180.5L128.0 173.6L120.0 170.0L118.2 171.2L115.8 174.7L112.3 175.7L113.3 172.3L111.4 172.8L109.2 171.7L108.3 169.1L109.6 167.8L109.3 166.6L107.7 165.8L106.9 164.1L109.9 162.7L110.3 161.4L108.0 158.2ZM161.1 224.1L161.8 224.4L158.4 231.2L159.9 235.5L158.8 236.2L158.4 238.6L154.8 237.4L153.0 234.9L151.1 234.7L146.8 231.3L143.3 230.0L142.2 228.5L142.6 226.6L144.1 225.1L145.1 226.5L147.6 224.8L148.1 225.8L150.5 227.0L154.9 226.4L157.3 225.1L158.4 225.6L159.3 224.4L159.6 224.9ZM126.2 204.2L125.2 206.8L125.9 208.4L124.6 217.0L121.5 215.6L121.6 218.0L119.3 219.1L117.6 216.0L118.1 211.3L118.8 211.8L118.7 210.2L117.9 210.1L118.2 206.5L117.1 203.9L116.3 204.0L116.6 200.5L118.5 201.8L122.8 198.0L125.5 200.3L124.5 200.9L125.8 201.7ZM130.2 148.6L130.2 151.5L128.7 150.7L127.7 151.5L128.2 154.2L127.0 152.9L124.7 153.6L124.1 151.8L123.0 151.9L121.4 157.8L120.0 156.3L120.3 155.4L118.0 154.1L118.0 152.2L115.9 153.8L116.0 155.1L114.3 156.9L112.6 156.3L109.7 157.2L107.9 155.0L107.8 152.4L105.0 152.7L103.9 155.0L103.0 155.0L103.8 154.0L103.9 151.1L105.8 149.5L105.9 147.9L109.0 145.2L109.5 144.4L108.5 144.3L109.1 143.1L110.8 143.7L113.2 142.1L118.8 142.2L119.0 141.6L117.7 141.5L118.8 140.3L124.8 142.7L125.4 143.8L124.3 146.8L126.6 147.2L128.2 148.7L129.8 147.4ZM338.8 212.3L342.7 217.9L346.1 218.8L346.1 266.8L345.2 266.5L345.4 265.3L344.5 265.7L342.3 262.3L343.3 260.8L342.5 258.1L343.0 256.8L344.3 257.2L344.1 254.9L346.1 252.7L346.1 245.8L344.4 246.0L343.3 244.4L342.0 244.6L342.0 243.5L341.5 240.8L339.9 239.7L340.1 238.0L339.0 237.4L339.3 235.4L338.5 234.7L338.8 233.0L337.4 231.6L337.5 229.3L335.2 227.7L336.7 223.8L335.7 223.4L335.6 219.3L334.0 214.6L336.3 214.3L337.4 211.2ZM110.5 92.3L109.5 97.6L107.7 97.7L107.3 98.5L109.6 100.1L109.4 101.2L107.3 102.8L108.1 103.6L102.8 104.9L104.5 108.1L103.6 110.2L104.1 110.7L102.3 111.7L103.6 112.9L103.2 114.3L100.9 113.6L102.2 110.7L100.1 109.6L98.8 109.8L97.3 107.9L96.6 108.6L95.7 108.5L95.8 107.7L94.9 108.4L94.0 107.9L93.5 109.0L90.8 108.1L90.0 108.6L87.7 107.4L90.2 106.7L92.8 108.1L91.0 106.9L92.3 106.9L92.2 106.0L90.2 104.9L91.5 104.7L91.2 103.4L94.2 100.3L95.5 94.8L97.6 94.9L100.7 91.8L103.1 90.9L108.2 90.5ZM87.1 108.8L91.0 108.5L92.3 109.2L89.9 110.3L88.7 109.5L87.4 109.9ZM189.7 155.2L192.9 158.3L192.9 160.8L197.3 163.7L196.4 165.0L197.5 166.0L196.5 166.2L196.7 166.9L200.3 168.0L201.1 169.4L202.9 167.4L205.0 168.7L203.3 169.4L204.6 171.8L202.5 175.5L203.5 178.5L206.3 181.1L204.8 183.7L202.9 184.3L203.4 187.9L202.8 188.6L197.7 189.3L198.9 185.6L196.7 185.0L196.7 183.9L195.9 183.7L193.0 180.3L191.9 180.9L192.1 182.2L190.3 184.2L183.2 178.4L185.2 177.0L183.6 173.9L185.9 173.5L182.8 170.6L184.4 166.1L182.2 166.2L182.9 165.4L182.4 163.8L184.6 163.2L182.1 161.7L182.8 160.5L181.5 160.0L181.3 157.5L185.5 154.7ZM167.1 151.8L169.0 152.8L171.8 156.3L175.2 158.2L178.6 158.5L181.5 156.8L181.5 160.0L182.8 160.5L182.0 161.5L184.6 163.2L182.9 163.3L182.9 165.4L181.5 166.2L180.2 164.2L177.5 163.6L175.1 164.5L174.2 163.6L171.1 163.7L169.5 162.5L168.8 163.4L167.1 163.1L165.9 165.0L164.1 163.1L162.9 163.2L162.3 167.0L164.1 168.3L165.9 173.1L171.6 178.6L171.8 180.0L174.0 182.7L173.2 183.1L169.3 179.1L166.6 178.1L163.7 178.2L163.6 176.6L158.7 172.1L159.4 170.9L161.1 171.4L157.9 168.8L157.0 164.2L155.3 162.4L153.7 162.0L152.8 165.1L152.2 165.5L152.0 164.7L151.2 167.0L149.5 164.4L150.1 163.8L149.4 163.8L148.8 160.6L151.1 161.3L151.6 160.5L154.1 160.8L155.3 159.1L156.6 160.9L159.8 161.0L159.5 159.7L160.1 159.4L159.4 158.6L162.0 157.6L161.7 154.4L165.6 152.9L166.0 151.4ZM178.7 186.5L179.1 187.8L175.4 184.5L170.2 182.6L171.4 182.5L174.5 184.1L174.1 183.5L174.9 183.4ZM149.3 160.7L151.1 159.4L149.2 157.8L149.4 156.3L148.5 156.1L149.6 154.6L147.9 153.6L150.0 151.6L155.1 152.9L158.2 150.5L164.0 150.3L163.8 149.0L164.5 148.6L165.9 148.8L166.4 150.3L167.1 151.8L166.0 151.4L165.6 152.9L161.6 154.5L162.0 157.6L159.4 158.6L160.1 159.4L159.5 159.7L159.8 161.0L156.6 160.9L155.3 159.1L154.1 160.8ZM277.4 312.4L279.0 303.0L285.8 304.4L289.8 298.6L294.3 297.4L295.4 294.4L297.4 292.9L293.5 287.4L291.2 284.2L303.4 279.7L304.5 278.6L311.9 280.2L322.2 287.8L338.1 304.4L346.1 305.3L346.1 312.4ZM226.7 194.0L225.0 194.1L225.7 196.5L223.9 197.6L220.0 198.2L217.9 196.8L217.2 197.2L215.6 195.3L205.9 197.3L206.5 193.8L205.5 191.4L202.4 188.7L203.6 187.3L202.9 184.3L204.8 183.7L206.3 181.0L203.5 178.5L202.8 174.0L204.6 171.8L206.6 173.0L205.7 175.3L209.4 174.9L221.0 176.9L223.3 176.2L225.6 173.7L230.9 172.3L233.0 173.7L236.3 173.9L236.7 175.2L238.1 175.9L240.3 176.1L240.2 178.6L239.7 179.4L237.5 179.2L236.2 180.9L236.1 185.2L235.2 185.2L233.5 187.2L235.1 187.8L236.9 191.7L234.0 192.4L232.4 190.7L231.0 190.7L228.2 191.8ZM14.1 312.4L14.2 308.7L20.3 302.8L28.7 301.0L31.8 300.7L32.0 301.5L33.2 301.5L35.4 297.5L40.2 292.8L44.7 291.1L45.2 288.9L43.5 287.0L44.6 282.8L49.6 281.5L48.9 279.3L51.5 278.5L59.4 278.9L59.2 276.5L60.5 275.3L58.1 273.1L56.6 268.8L56.7 261.3L55.8 258.7L56.4 257.8L55.4 256.8L56.0 255.5L53.3 252.4L56.1 252.1L58.9 250.0L60.5 247.2L61.9 246.4L63.0 246.8L63.9 245.4L66.6 246.0L68.9 242.6L73.1 240.1L81.1 238.8L82.6 239.1L84.6 237.3L87.8 237.6L90.3 236.3L95.8 236.5L99.0 238.7L104.4 236.4L105.7 234.8L109.0 236.6L110.7 235.9L110.6 234.8L114.1 235.6L114.6 236.9L119.0 236.1L119.3 237.0L117.9 237.5L118.0 238.6L116.4 239.8L117.5 240.6L116.8 245.9L117.1 250.3L118.0 251.1L116.8 256.3L114.3 258.4L112.2 263.0L113.7 268.8L115.9 270.0L117.4 275.0L121.7 279.0L124.6 295.3L123.2 296.3L125.5 300.8L126.4 305.0L126.2 312.4ZM77.2 187.0L75.6 187.6L75.5 186.8L76.2 185.8L77.2 186.1ZM179.1 187.8L178.7 183.1L180.0 182.5L181.1 179.6L182.6 179.9L181.6 178.3L182.0 177.8L183.3 178.0L185.8 181.1L190.3 183.5L189.3 184.9L188.4 184.9L188.7 186.3L187.1 187.4L186.5 185.8L185.9 186.1L183.8 189.9L184.4 192.8L181.5 189.0L179.5 188.0L180.3 188.0L180.2 187.2ZM174.0 183.6L171.6 178.6L165.9 173.1L164.1 168.3L162.3 167.0L162.6 163.5L164.0 163.1L165.9 165.0L167.1 163.1L168.8 163.4L169.5 162.5L171.1 163.7L174.2 163.6L175.1 164.5L177.5 163.6L180.0 164.4L181.3 166.2L184.4 166.1L182.8 170.6L185.9 173.4L183.6 173.9L185.1 177.6L181.6 178.2L182.6 179.9L181.1 179.6L180.0 182.5L178.8 182.7L179.1 186.5L174.9 183.4ZM21.8 233.9L19.3 235.6L14.7 234.5L12.2 235.4L13.6 229.1L12.8 227.2L13.4 223.6L12.5 222.5L14.5 223.1L13.5 221.8L13.4 222.5L10.7 223.1L10.6 220.9L12.5 219.9L12.1 218.7L13.6 217.1L12.5 217.6L11.5 220.5L9.2 220.5L9.7 214.6L10.8 214.3L11.6 212.8L13.4 208.1L12.7 207.3L13.6 203.5L14.7 202.4L14.2 201.7L13.7 203.4L14.3 198.9L13.2 194.4L14.0 193.9L13.0 194.1L12.9 192.8L14.4 191.0L16.9 190.1L17.3 191.6L16.8 192.5L17.6 193.2L18.8 192.2L21.6 193.2L23.3 191.6L26.7 191.8L27.1 194.5L29.1 195.3L24.6 200.2L25.5 206.0L24.0 207.5L25.0 209.0L24.2 211.8L20.9 211.9L22.4 213.9L22.7 216.1L24.4 217.7L22.6 220.3L22.1 222.8L23.7 225.2L24.6 225.0L24.1 226.6L22.6 227.0L21.2 230.3ZM228.4 136.3L229.7 135.1L232.0 135.4L234.4 134.3L237.3 136.5L239.0 136.5L238.7 137.4L239.3 137.1L239.7 138.0L240.3 137.2L241.6 137.6L242.6 139.1L243.7 138.8L244.3 139.7L243.8 143.4L245.3 144.9L246.2 144.5L246.2 147.8L248.5 149.1L248.3 151.5L249.7 152.5L247.9 153.2L247.2 152.0L246.6 153.0L245.6 151.9L244.5 152.7L244.0 153.0L244.0 151.5L242.5 152.2L242.6 156.2L241.3 156.6L239.7 159.2L239.8 160.5L238.0 160.9L237.2 159.8L237.8 159.4L237.3 156.1L238.3 152.4L237.4 148.0L232.6 141.5L230.7 137.1ZM283.9 273.1L287.7 276.3L290.2 276.9L302.2 267.6L303.8 276.8L305.0 276.6L305.3 277.5L303.4 279.7L291.2 284.2L297.4 292.9L295.4 294.4L294.3 297.4L289.8 298.6L285.8 304.4L279.0 303.0L279.6 298.0L282.0 287.3L282.7 274.0ZM274.7 286.6L278.6 301.8L275.7 312.4L270.6 312.4L268.9 310.6L268.2 306.1L265.4 302.1L264.6 297.2L263.1 300.9L264.6 302.9L264.9 306.4L267.9 312.4L218.5 312.4L218.4 304.0L216.7 295.7L218.5 290.7L217.7 285.4L219.5 282.7L220.4 284.0L224.4 283.1L232.7 285.1L233.4 286.5L235.9 286.4L236.3 287.6L239.4 287.8L243.0 290.0L245.9 288.9L249.3 285.6L250.2 286.4L251.1 284.0L252.2 284.4L254.8 283.3L252.3 284.8L253.4 285.1L255.7 284.2L254.9 283.4L255.6 283.1L258.4 284.6L260.7 283.9L262.3 285.9L260.4 283.8L259.7 286.0L261.3 286.6L261.7 288.0L262.8 287.3L262.3 285.9L264.7 288.0L266.7 287.1L265.3 288.2L267.2 288.0L267.8 286.8L267.9 288.1L274.4 285.7ZM272.6 252.6L270.0 253.2L269.7 251.5L267.2 252.0L266.3 252.5L265.4 251.8L266.5 251.7L266.7 249.7L271.1 250.0L276.8 247.1L272.9 250.5L273.3 252.7ZM38.8 85.1L37.7 85.1L38.2 83.7L40.2 82.0L40.6 83.1ZM189.5 30.7L188.8 31.2L189.4 30.5L188.6 31.0L188.6 30.0L188.1 30.2L188.5 31.9L187.9 32.3L186.5 31.4L186.1 30.4L186.9 30.0L187.1 31.0L187.8 30.2L186.9 29.6L187.4 29.1L189.9 30.2ZM22.9 13.6L23.7 12.4L25.6 14.5L25.9 15.6ZM24.0 12.5L24.7 12.1L24.7 12.9L25.4 12.5L26.4 13.4L26.4 14.5Z",
+  "rivers": "",
+  "lakes": "",
+  "source": "Map: Natural Earth",
+  "labels": [
+   {
+    "t": "Mediterranean",
+    "lon": 18.0,
+    "lat": 35.0,
+    "sea": 1
+   },
+   {
+    "t": "Black Sea",
+    "lon": 34.0,
+    "lat": 43.2,
+    "sea": 1
+   },
+   {
+    "t": "France",
+    "lon": 1.37,
+    "lat": 46.71
+   },
+   {
+    "t": "Morocco",
+    "lon": -5.28,
+    "lat": 32.61
+   },
+   {
+    "t": "Ukraine",
+    "lon": 30.97,
+    "lat": 48.79
+   },
+   {
+    "t": "Belarus",
+    "lon": 28.32,
+    "lat": 53.7
+   },
+   {
+    "t": "Russia",
+    "lon": 34.77,
+    "lat": 53.13
+   },
+   {
+    "t": "Germany",
+    "lon": 10.32,
+    "lat": 51.09
+   },
+   {
+    "t": "Norway",
+    "lon": 7.3,
+    "lat": 60.85
+   },
+   {
+    "t": "Sweden",
+    "lon": 16.11,
+    "lat": 59.53
+   },
+   {
+    "t": "Finland",
+    "lon": 23.85,
+    "lat": 61.76
+   },
+   {
+    "t": "Turkey",
+    "lon": 32.81,
+    "lat": 38.96
+   },
+   {
+    "t": "Spain",
+    "lon": -4.43,
+    "lat": 39.9
+   },
+   {
+    "t": "Libya",
+    "lon": 18.54,
+    "lat": 31.24
+   },
+   {
+    "t": "Poland",
+    "lon": 18.87,
+    "lat": 51.92
+   },
+   {
+    "t": "Algeria",
+    "lon": 2.69,
+    "lat": 33.19
+   }
+  ]
+ },
+ "art": {
+  "ship": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(0 0) scale(1)\"><path d=\"M100 18V112\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M58 28H142Q154 58 142 88H58Q70 58 58 28Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M80 30Q90 58 80 86M100 30Q110 58 100 86M121 30Q131 58 121 86\" fill=\"none\" stroke=\"#C9412F\" stroke-width=\"7\"/><path d=\"M24 92L40 90V106H160V84L178 82L164 130Q160 138 150 138H52Q42 138 38 130Z\" fill=\"#9A5B34\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 118H164\" stroke=\"#6E3D22\" stroke-width=\"4\"/><path d=\"M100 18l22-6-22-6Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"3\"/></g></g><path d=\"M6 136q12-10 24 0t24 0t24 0t24 0t24 0t24 0t24 0t20 0V150H6Z\" fill=\"#3F83C4\"/></g>",
+  "graves": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 124Q50 92 100 116T200 104V152H0Z\" fill=\"#7DA35A\"/><path d=\"M8 70L48 26L78 62L112 18L160 74L192 50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" opacity=\".45\"/><g transform=\"translate(42 98)\"><path d=\"M-20 34V4Q-20-20 0-20Q20-20 20 4V34Z\" fill=\"#C8C2B4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-10 2h20M-10 11h20M-10 20h12\" stroke=\"#7A7466\" stroke-width=\"3\"/></g><g transform=\"translate(100 88)\"><path d=\"M-20 34V4Q-20-20 0-20Q20-20 20 4V34Z\" fill=\"#C8C2B4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-10 2h20M-10 11h20M-10 20h12\" stroke=\"#7A7466\" stroke-width=\"3\"/></g><g transform=\"translate(158 98)\"><path d=\"M-20 34V4Q-20-20 0-20Q20-20 20 4V34Z\" fill=\"#C8C2B4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-10 2h20M-10 11h20M-10 20h12\" stroke=\"#7A7466\" stroke-width=\"3\"/></g></g>",
+  "caravan": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"160\" cy=\"34\" r=\"16\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M0 128Q60 104 120 122T200 116V152H0Z\" fill=\"#E9BE6A\"/><g class=\"bob\"><path d=\"M58 118V86M74 118V90M116 118V90M130 118V86\" stroke=\"currentColor\" stroke-width=\"12\"/><path d=\"M58 118V86M74 118V90M116 118V90M130 118V86\" stroke=\"#C98F4A\" stroke-width=\"6\"/><path d=\"M136 88Q142 66 124 66Q116 36 100 62Q92 74 88 62Q76 36 64 66Q52 72 40 52Q40 40 28 34Q14 34 14 44L30 50Q34 84 54 92H128Q134 92 136 88Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M84 54h22l8 28h-36Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"26\" cy=\"42\" r=\"2.500\" fill=\"#1B2A33\"/></g></g>",
+  "catapult": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M128 152V76h12v-10h12v10h12v-10h12v10h12v76Z\" fill=\"#B9B2A2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M150 108h16v44h-16Z\" fill=\"#4A3422\"/><path d=\"M6 150H196\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 136L56 72L92 136Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"12\"/><path d=\"M20 136L56 72L92 136Z\" fill=\"none\" stroke=\"#9A5B34\" stroke-width=\"6\"/><path d=\"M88 110L30 40\" stroke=\"currentColor\" stroke-width=\"12\"/><path d=\"M88 110L30 40\" stroke=\"#C98F4A\" stroke-width=\"6\"/><circle cx=\"86\" cy=\"108\" r=\"13\" fill=\"#7A7466\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M18 42Q26 24 42 36L30 46Z\" fill=\"#6E3D22\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M52 26Q90 2 128 50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"3 9\"/></g>",
+  "bacterium": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"100\" cy=\"80\" r=\"70\" fill=\"#F7E6C8\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><g transform=\"rotate(-24 76 62)\"><rect x=\"46\" y=\"48\" width=\"60\" height=\"28\" rx=\"14\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M58 62h6M88 62h6\" stroke=\"#FFD9C9\" stroke-width=\"9\"/></g><g transform=\"rotate(30 124 98)\"><rect x=\"96\" y=\"84\" width=\"58\" height=\"27\" rx=\"13\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M108 97h6M136 97h6\" stroke=\"#FFD9C9\" stroke-width=\"9\"/></g><g transform=\"rotate(80 72 112)\"><rect x=\"52\" y=\"101\" width=\"40\" height=\"22\" rx=\"11\" fill=\"#E2785C\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"rotate(10 130 46)\"><rect x=\"110\" y=\"36\" width=\"40\" height=\"21\" rx=\"10\" fill=\"#E2785C\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g></g>",
+  "flea": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g class=\"bob\"><g transform=\"translate(82 80) scale(1.45)\"><path d=\"M10 22L-2 40L8 46M26 26L22 44L32 48M44 24L62 30L58 52L74 54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-20 4Q-16-20 16-26Q56-28 62 2Q58 26 24 28Q-8 28-20 4Z\" fill=\"#B5652E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M6-22Q0 4 8 26M26-26Q20 4 28 28M44-20Q40 4 46 24\" fill=\"none\" stroke=\"#6E3D22\" stroke-width=\"3\"/><path d=\"M-20 4Q-30 0-26-12Q-16-18-6-16\" fill=\"#D9893A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-17\" cy=\"-6\" r=\"3\" fill=\"#1B2A33\"/><path d=\"M-24 4L-30 20\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g><path d=\"M14 150H186\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "rat": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(68 88) scale(1.12)\"><path d=\"M62 18Q92 24 98 2Q100-10 112-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\"/><path d=\"M62 18Q92 24 98 2Q100-10 112-8\" fill=\"none\" stroke=\"#E3A49A\" stroke-width=\"4\"/><path d=\"M-46 14Q-30-8-14-8Q12-32 42-20Q68-8 66 22H-30Q-42 22-46 14Z\" fill=\"#8C8279\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-12\" cy=\"-12\" r=\"9\" fill=\"#E3A49A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-28\" cy=\"5\" r=\"3\" fill=\"#1B2A33\"/><path d=\"M-14 22v6M-4 22v6M46 22v6M56 22v6\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M12 124H188\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "body": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M84 46Q56 48 50 78L36 112Q34 122 44 122Q50 122 52 114L70 82V104L64 150H94L100 118L106 150H136L130 104V82L148 114Q150 122 156 122Q166 122 164 112L150 78Q144 48 116 46Z\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M68 92H132L134 118H66Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"27\" r=\"20\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"pulse\"><circle cx=\"87\" cy=\"47\" r=\"7\" fill=\"#C9412F\"/><circle cx=\"71\" cy=\"74\" r=\"8\" fill=\"#C9412F\"/><circle cx=\"114\" cy=\"122\" r=\"8\" fill=\"#C9412F\"/></g></g>",
+  "tooth": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M24 46Q24 16 50 24Q66 30 82 24Q108 16 108 46Q108 74 96 90Q92 140 80 138Q72 136 70 102Q66 94 62 102Q60 136 52 138Q40 140 36 90Q24 74 24 46Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M38 46Q38 36 48 36\" fill=\"none\" stroke=\"#D8CBB0\" stroke-width=\"5\"/><g class=\"pulse\"><path d=\"M138 30h30M138 62h30M134 96h36M138 128h30\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M134 14C134 46 172 46 172 78S134 110 134 142\" fill=\"none\" stroke=\"#C9412F\" stroke-width=\"7\"/><path d=\"M172 14C172 46 134 46 134 78S172 110 172 142\" fill=\"none\" stroke=\"#3F9B7A\" stroke-width=\"7\"/></g></g>",
+  "routes": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M44 48H66M44 112H66\" stroke=\"none\" fill=\"none\"/><g transform=\"translate(44 40) scale(0.52)\"><path d=\"M62 18Q92 24 98 2Q100-10 112-8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"9\"/><path d=\"M62 18Q92 24 98 2Q100-10 112-8\" fill=\"none\" stroke=\"#E3A49A\" stroke-width=\"4\"/><path d=\"M-46 14Q-30-8-14-8Q12-32 42-20Q68-8 66 22H-30Q-42 22-46 14Z\" fill=\"#8C8279\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-12\" cy=\"-12\" r=\"9\" fill=\"#E3A49A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-28\" cy=\"5\" r=\"3\" fill=\"#1B2A33\"/><path d=\"M-14 22v6M-4 22v6M46 22v6M56 22v6\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(116 36) scale(0.34)\"><path d=\"M10 22L-2 40L8 46M26 26L22 44L32 48M44 24L62 30L58 52L74 54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-20 4Q-16-20 16-26Q56-28 62 2Q58 26 24 28Q-8 28-20 4Z\" fill=\"#B5652E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M6-22Q0 4 8 26M26-26Q20 4 28 28M44-20Q40 4 46 24\" fill=\"none\" stroke=\"#6E3D22\" stroke-width=\"3\"/><path d=\"M-20 4Q-30 0-26-12Q-16-18-6-16\" fill=\"#D9893A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-17\" cy=\"-6\" r=\"3\" fill=\"#1B2A33\"/><path d=\"M-24 4L-30 20\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(172 14) scale(0.8)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g transform=\"translate(36 88) scale(0.8)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#8E5BA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#8E5BA6\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g transform=\"translate(106 118) scale(0.34)\"><path d=\"M10 22L-2 40L8 46M26 26L22 44L32 48M44 24L62 30L58 52L74 54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-20 4Q-16-20 16-26Q56-28 62 2Q58 26 24 28Q-8 28-20 4Z\" fill=\"#B5652E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M6-22Q0 4 8 26M26-26Q20 4 28 28M44-20Q40 4 46 24\" fill=\"none\" stroke=\"#6E3D22\" stroke-width=\"3\"/><path d=\"M-20 4Q-30 0-26-12Q-16-18-6-16\" fill=\"#D9893A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"-17\" cy=\"-6\" r=\"3\" fill=\"#1B2A33\"/><path d=\"M-24 4L-30 20\" stroke=\"currentColor\" stroke-width=\"4\"/></g><g transform=\"translate(172 88) scale(0.8)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"3\"/></g><path d=\"M78 58l10 0M140 42h10M58 120h16M140 120h10\" fill=\"none\" stroke=\"#C9412F\" stroke-width=\"5\"/><path d=\"M6 78H194\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"4 7\"/></g>",
+  "planets": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M4 118Q100 58 196 118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-dasharray=\"3 8\"/><g class=\"bob\"><circle cx=\"46\" cy=\"76\" r=\"25\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"104\" cy=\"58\" r=\"33\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M73 48h62M72 62h64M78 76h52\" stroke=\"#B5652E\" stroke-width=\"5\"/><circle cx=\"162\" cy=\"76\" r=\"19\" fill=\"#F2D9A0\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M132 86Q160 90 194 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g><path d=\"M20 20l3 8 8 3-8 3-3 8-3-8-8-3 8-3ZM178 14l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\" fill=\"#F2B430\"/><path d=\"M30 152V138h12v-10h12v10h18v-20l10-12 10 12v20h20v-10h12v10h14v-16h14v30Z\" fill=\"#6E3D22\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "badair": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(22 80) scale(1)\"><rect x=\"0\" y=\"26\" width=\"40\" height=\"40\" fill=\"#F1E2C3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-6 28L20 0L46 28Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"14\" y=\"44\" width=\"12\" height=\"22\" fill=\"#6E3D22\"/></g><g transform=\"translate(78 70) scale(1.15)\"><rect x=\"0\" y=\"26\" width=\"40\" height=\"40\" fill=\"#F1E2C3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-6 28L20 0L46 28Z\" fill=\"#9A5B34\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"14\" y=\"44\" width=\"12\" height=\"22\" fill=\"#6E3D22\"/></g><g transform=\"translate(140 80) scale(1)\"><rect x=\"0\" y=\"26\" width=\"40\" height=\"40\" fill=\"#F1E2C3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-6 28L20 0L46 28Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"14\" y=\"44\" width=\"12\" height=\"22\" fill=\"#6E3D22\"/></g><path d=\"M6 150H194\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><path d=\"M20 58Q4 54 12 38Q22 22 42 30Q56 8 82 20Q108 4 126 24Q152 12 164 32Q190 34 184 52Q178 66 156 60Q138 72 116 60Q92 72 72 60Q44 70 20 58Z\" fill=\"#8FA35A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M44 46q10-10 20 0t20 0M104 42q10-10 20 0t20 0\" fill=\"none\" stroke=\"#5B6B34\" stroke-width=\"4\"/></g></g>",
+  "posy": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M84 150L98 88M100 150V86M116 150L104 88\" stroke=\"currentColor\" stroke-width=\"9\"/><path d=\"M84 150L98 88M100 150V86M116 150L104 88\" stroke=\"#5E8F4A\" stroke-width=\"5\"/><path d=\"M78 108Q100 120 122 108L118 124Q100 132 82 124Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"bob\"><g transform=\"translate(58 62)\"><g fill=\"#C9B6FF\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"0\" cy=\"-12\" r=\"10\"/><circle cx=\"12\" cy=\"-3\" r=\"10\"/><circle cx=\"7\" cy=\"11\" r=\"10\"/><circle cx=\"-7\" cy=\"11\" r=\"10\"/><circle cx=\"-12\" cy=\"-3\" r=\"10\"/></g><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#F2B430\"/></g><g transform=\"translate(142 62)\"><g fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"0\" cy=\"-12\" r=\"10\"/><circle cx=\"12\" cy=\"-3\" r=\"10\"/><circle cx=\"7\" cy=\"11\" r=\"10\"/><circle cx=\"-7\" cy=\"11\" r=\"10\"/><circle cx=\"-12\" cy=\"-3\" r=\"10\"/></g><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#F2B430\"/></g><g transform=\"translate(100 38)\"><g fill=\"#E2785C\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"0\" cy=\"-12\" r=\"10\"/><circle cx=\"12\" cy=\"-3\" r=\"10\"/><circle cx=\"7\" cy=\"11\" r=\"10\"/><circle cx=\"-7\" cy=\"11\" r=\"10\"/><circle cx=\"-12\" cy=\"-3\" r=\"10\"/></g><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#F2B430\"/></g><g transform=\"translate(100 82)\"><g fill=\"#C9B6FF\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"0\" cy=\"-12\" r=\"10\"/><circle cx=\"12\" cy=\"-3\" r=\"10\"/><circle cx=\"7\" cy=\"11\" r=\"10\"/><circle cx=\"-7\" cy=\"11\" r=\"10\"/><circle cx=\"-12\" cy=\"-3\" r=\"10\"/></g><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#F2B430\"/></g></g></g>",
+  "beak": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M34 152Q38 104 92 100Q148 104 154 152Z\" fill=\"#3C3A45\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M70 56Q72 30 102 30Q134 32 134 64Q134 102 104 108Q78 108 72 86Q40 92 12 118Q24 74 70 56Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 72Q44 80 30 98\" fill=\"none\" stroke=\"#8A5A2E\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"62\" r=\"13\" fill=\"#BFE0E6\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M50 36H156\" stroke=\"currentColor\" stroke-width=\"13\"/><path d=\"M50 36H156\" stroke=\"#3C3A45\" stroke-width=\"6\"/><path d=\"M74 34Q74 8 102 8Q132 8 132 34Z\" fill=\"#3C3A45\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "fire": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M44 140L156 124M44 124L156 140\" stroke=\"currentColor\" stroke-width=\"17\"/><path d=\"M44 140L156 124M44 124L156 140\" stroke=\"#9A5B34\" stroke-width=\"10\"/><g class=\"flick\"><path d=\"M100 126Q54 124 58 86Q62 66 80 54Q80 70 90 72Q88 34 116 14Q112 44 132 58Q148 72 144 94Q140 124 100 126Z\" fill=\"#E8742E\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 124Q78 122 80 100Q84 86 98 76Q100 90 112 92Q122 100 118 112Q112 124 100 124Z\" fill=\"#F2C94A\"/></g></g>",
+  "well": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M52 96V36M148 96V36\" stroke=\"currentColor\" stroke-width=\"12\"/><path d=\"M52 96V36M148 96V36\" stroke=\"#9A5B34\" stroke-width=\"6\"/><path d=\"M34 42L100 8L166 42Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 42V66\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M86 66h28l-5 24h-18Z\" fill=\"#9A5B34\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M34 98H166L158 150H42Z\" fill=\"#B9B2A2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M39 116H161M41 133H159M70 99v17M112 99v17M90 116v17M134 116v17M62 133v16M108 133v16\" stroke=\"#7A7466\" stroke-width=\"3\"/><path d=\"M28 98H172\" stroke=\"currentColor\" stroke-width=\"11\"/><path d=\"M28 98H172\" stroke=\"#D5CFC0\" stroke-width=\"5\"/></g>",
+  "bull": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M46 22H154Q166 22 166 34V116H58V34Q58 22 46 22Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 22Q34 22 34 34V44H58\" fill=\"#E6D3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M76 44h72M76 58h72M76 72h72M76 86h44\" stroke=\"#9A7B55\" stroke-width=\"4\"/><path d=\"M108 116L98 134M116 116L126 134\" stroke=\"#C9412F\" stroke-width=\"5\"/><circle cx=\"112\" cy=\"134\" r=\"17\" fill=\"#8D97A3\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"112\" cy=\"134\" r=\"8\" fill=\"none\" stroke=\"#5E6873\" stroke-width=\"3\"/></g>",
+  "candle": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M62 140H138\" stroke=\"currentColor\" stroke-width=\"14\"/><path d=\"M62 140H138\" stroke=\"#C98F4A\" stroke-width=\"7\"/><rect x=\"82\" y=\"66\" width=\"36\" height=\"70\" rx=\"4\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M82 82q8 12 14 0t10 0t12-2\" fill=\"none\" stroke=\"#D8CBB0\" stroke-width=\"4\"/><path d=\"M100 66V54\" stroke=\"currentColor\" stroke-width=\"4\"/><g class=\"flick\"><path d=\"M100 56Q82 48 100 16Q118 48 100 56Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/></g></g>",
+  "harbour": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 90H58V152H0Z\" fill=\"#B9B2A2\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(4 26) scale(0.95)\"><rect x=\"0\" y=\"26\" width=\"40\" height=\"40\" fill=\"#F1E2C3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-6 28L20 0L46 28Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"14\" y=\"44\" width=\"12\" height=\"22\" fill=\"#6E3D22\"/></g><path d=\"M58 104H78\" stroke=\"currentColor\" stroke-width=\"10\"/><path d=\"M6 124q12-10 24 0t24 0t24 0t24 0t24 0t24 0t24 0t20 0V150H6Z\" fill=\"#3F83C4\"/><g class=\"bob\"><g transform=\"translate(92 34) scale(0.56)\"><path d=\"M100 18V112\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M58 28H142Q154 58 142 88H58Q70 58 58 28Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M80 30Q90 58 80 86M100 30Q110 58 100 86M121 30Q131 58 121 86\" fill=\"none\" stroke=\"#C9412F\" stroke-width=\"7\"/><path d=\"M24 92L40 90V106H160V84L178 82L164 130Q160 138 150 138H52Q42 138 38 130Z\" fill=\"#9A5B34\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 118H164\" stroke=\"#6E3D22\" stroke-width=\"4\"/><path d=\"M100 18l22-6-22-6Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"3\"/></g></g><path d=\"M78 20V108\" stroke=\"#C9412F\" stroke-width=\"5\" stroke-dasharray=\"4 10\"/></g>",
+  "island": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 118q12-10 24 0t24 0t24 0t24 0t24 0t24 0t24 0t20 0V150H6Z\" fill=\"#3F83C4\"/><path d=\"M26 128Q40 102 100 102T176 128Q140 142 100 142T26 128Z\" fill=\"#7DA35A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M48 112V66H152V112Z\" fill=\"#F1E2C3\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 68L60 46H140L160 68Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M88 112V90Q88 80 100 80Q112 80 112 90V112Z\" fill=\"#6E3D22\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M62 82h12v14h-12ZM126 82h12v14h-12Z\" fill=\"#3F83C4\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M100 46V18\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M100 18l26 8-26 8Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"/></g>",
+  "forty": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"22\" y=\"22\" width=\"156\" height=\"126\" rx=\"10\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M22 48V32Q22 22 32 22H168Q178 22 178 32V48Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><rect x=\"32.0\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"49.3\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"66.6\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"83.9\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"101.2\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"118.5\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"135.8\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"153.1\" y=\"58\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"32.0\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"49.3\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"66.6\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"83.9\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"101.2\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"118.5\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"135.8\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"153.1\" y=\"75\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"32.0\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"49.3\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"66.6\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"83.9\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"101.2\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"118.5\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"135.8\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"153.1\" y=\"92\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"32.0\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"49.3\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"66.6\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"83.9\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"101.2\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"118.5\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#2E6B5E\"/><rect x=\"135.8\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"153.1\" y=\"109\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"32.0\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"49.3\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"66.6\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"83.9\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"101.2\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"118.5\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"135.8\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><rect x=\"153.1\" y=\"126\" width=\"12\" height=\"11\" rx=\"2\" fill=\"#F2B430\"/><path d=\"M56 12V32M144 12V32\" stroke=\"currentColor\" stroke-width=\"7\"/></g>",
+  "gate": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 150V50h16V34h18v16h16V34h18v16h44V34h18v16h16V34h18v16h16v100Z\" fill=\"#B9B2A2\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M66 150V98Q66 66 100 66Q134 66 134 98V150Z\" fill=\"#6E3D22\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M84 72V150M100 66V150M116 72V150M66 96H134M66 122H134\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(40 88) scale(0.95)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#8D97A3\" stroke=\"currentColor\" stroke-width=\"3\"/></g><path d=\"M20 58V148\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M20 42l8 18h-16Z\" fill=\"#D5DCE2\" stroke=\"currentColor\" stroke-width=\"3\"/></g>",
+  "field": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M0 84Q100 60 200 84V152H0Z\" fill=\"#C98F4A\"/><path d=\"M10 104Q100 82 190 104M4 122Q100 100 196 122M0 142Q100 120 200 142\" fill=\"none\" stroke=\"#8A5A2E\" stroke-width=\"5\"/><circle cx=\"34\" cy=\"32\" r=\"15\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><g transform=\"translate(112 58) scale(1.05)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"3\"/></g><path d=\"M138 46V126\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M138 46Q164 44 172 66Q156 56 138 58Z\" fill=\"#D5DCE2\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M22 126v-26M22 110l-7-7M22 110l7-7M22 101l-6-7M22 101l6-7\" stroke=\"#F2C94A\" stroke-width=\"4\"/><path d=\"M42 126v-26M42 110l-7-7M42 110l7-7M42 101l-6-7M42 101l6-7\" stroke=\"#F2C94A\" stroke-width=\"4\"/><path d=\"M62 126v-26M62 110l-7-7M62 110l7-7M62 101l-6-7M62 101l6-7\" stroke=\"#F2C94A\" stroke-width=\"4\"/></g>",
+  "wages": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M100 24V136M66 142H134\" stroke=\"currentColor\" stroke-width=\"6\"/><path d=\"M36 58L164 34\" stroke=\"currentColor\" stroke-width=\"6\"/><circle cx=\"100\" cy=\"46\" r=\"7\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M36 58L16 104M36 58L56 104M164 34L142 78M164 34L186 78\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M10 104H62Q58 122 36 122Q14 122 10 104Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M138 78H190Q186 96 164 96Q142 96 138 78Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><g fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"3\"><ellipse cx=\"28\" cy=\"98\" rx=\"13\" ry=\"6\"/><ellipse cx=\"44\" cy=\"96\" rx=\"13\" ry=\"6\"/><ellipse cx=\"36\" cy=\"87\" rx=\"13\" ry=\"6\"/><ellipse cx=\"37\" cy=\"77\" rx=\"13\" ry=\"6\"/></g><g transform=\"translate(164 46) scale(0.52)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"3\"/></g></g>",
+  "law": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M40 18H150Q162 18 162 30V122H52V30Q52 18 40 18Z\" fill=\"#FFF6E4\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M40 18Q28 18 28 30V40H52\" fill=\"#E6D3A8\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M68 40h78M68 54h78M68 68h50\" stroke=\"#9A7B55\" stroke-width=\"4\"/><path d=\"M76 108V92l12 8 14-16 14 16 12-8v16Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"146\" cy=\"128\" r=\"18\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"146\" cy=\"128\" r=\"8\" fill=\"none\" stroke=\"#8E1F19\" stroke-width=\"3\"/></g>",
+  "crowd": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(34 76) scale(1.1)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#8E5BA6\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#8E5BA6\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g transform=\"translate(168 76) scale(1.1)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g transform=\"translate(68 66) scale(1.25)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#2E6B5E\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g transform=\"translate(134 66) scale(1.25)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#C9412F\" stroke=\"currentColor\" stroke-width=\"3\"/></g><g transform=\"translate(101 58) scale(1.45)\"><path d=\"M-17 58Q-19 22 0 20Q19 22 17 58Z\" fill=\"#3F83C4\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"8\" r=\"12\" fill=\"#EFC79B\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M-13 8Q-14-9 0-9Q14-9 13 8Q8-1 0-1Q-8-1-13 8Z\" fill=\"#3F83C4\" stroke=\"currentColor\" stroke-width=\"3\"/></g><path d=\"M22 20V96M178 20V96\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M14 36V14M22 36V10M30 36V14M14 36H30M170 36V14M178 36V10M186 36V14M170 36H186\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M6 148H194\" stroke=\"currentColor\" stroke-width=\"4\"/></g>",
+  "pollen": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M48 152V44M48 120Q24 112 20 88Q44 92 48 120M48 104Q72 96 78 72Q52 76 48 104\" fill=\"#7DA35A\" stroke=\"currentColor\" stroke-width=\"4\"/><ellipse cx=\"38\" cy=\"52\" rx=\"8\" ry=\"12\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"58\" cy=\"52\" rx=\"8\" ry=\"12\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"38\" cy=\"32\" rx=\"8\" ry=\"12\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"58\" cy=\"32\" rx=\"8\" ry=\"12\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"3\"/><ellipse cx=\"48\" cy=\"18\" rx=\"8\" ry=\"12\" fill=\"#E9BE6A\" stroke=\"currentColor\" stroke-width=\"3\"/><g class=\"bob\" fill=\"#F2C94A\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"84\" cy=\"26\" r=\"6\"/><circle cx=\"100\" cy=\"42\" r=\"6\"/><circle cx=\"112\" cy=\"22\" r=\"6\"/><circle cx=\"118\" cy=\"56\" r=\"6\"/></g><rect x=\"134\" y=\"28\" width=\"48\" height=\"124\" rx=\"8\" fill=\"#6E3D22\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M136 50h44v16h-44ZM136 92h44v14h-44ZM136 126h44v10h-44Z\" fill=\"#C98F4A\"/><g fill=\"#F2C94A\"><circle cx=\"148\" cy=\"80\" r=\"4\"/><circle cx=\"166\" cy=\"76\" r=\"4\"/><circle cx=\"156\" cy=\"116\" r=\"4\"/><circle cx=\"170\" cy=\"118\" r=\"4\"/><circle cx=\"160\" cy=\"40\" r=\"4\"/></g></g>",
+  "meal": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"100\" cy=\"118\" rx=\"88\" ry=\"26\" fill=\"#C98F4A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M26 104Q20 62 66 60Q112 62 106 104Q66 118 26 104Z\" fill=\"#E0A35A\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M46 70l10 16M64 66l8 16M82 70l6 14\" stroke=\"#9A5B34\" stroke-width=\"4\"/><path d=\"M112 110Q132 84 164 100L182 90V120L164 112Q136 126 112 110Z\" fill=\"#8FB6C4\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"126\" cy=\"106\" r=\"3\" fill=\"#1B2A33\"/><path d=\"M128 30h32v36q0 12-16 12t-16-12Z\" fill=\"#F2B430\" stroke=\"currentColor\" stroke-width=\"4\"/><path d=\"M160 38q16 0 14 14t-14 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"/></g>"
+ }
+}
